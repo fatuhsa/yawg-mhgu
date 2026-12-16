@@ -1,21 +1,26 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import type { NavWeaponItem } from '@/components/islands/MobileNav';
 import type { StyleSection } from '@/components/islands/StyleTabs';
+import { localePath, type Locale } from '@/lib/i18n';
 
 export type GuideEntry = CollectionEntry<'guides'>;
 
-export async function getOrderedGuides(locale: 'en' | 'id' | 'es' = 'en') {
+export async function getOrderedGuides(locale: Locale = 'en') {
   const all = await getCollection('guides', ({ data }) => data.locale === locale);
   return all.sort(
     (a, b) => a.data.weaponOrder - b.data.weaponOrder || a.data.sectionOrder - b.data.sectionOrder
   );
 }
 
-export function sectionHref(weaponSlug: string, section: string) {
-  return section === 'overview' ? `/guides/${weaponSlug}` : `/guides/${weaponSlug}/${section}`;
+export function sectionHref(weaponSlug: string, section: string, locale: Locale = 'en') {
+  const base = section === 'overview' ? `/guides/${weaponSlug}` : `/guides/${weaponSlug}/${section}`;
+  return localePath(locale, base);
 }
 
-export function buildSidebarGroups(guides: GuideEntry[]): {
+export function buildSidebarGroups(
+  guides: GuideEntry[],
+  locale: Locale = 'en'
+): {
   label: string;
   items: NavWeaponItem[];
 }[] {
@@ -28,13 +33,14 @@ export function buildSidebarGroups(guides: GuideEntry[]): {
         abbr: g.data.abbr,
         weaponSlug: g.data.weaponSlug,
         category: g.data.category,
+        overviewHref: sectionHref(g.data.weaponSlug, 'overview', locale),
         sections: [],
       });
     }
     weaponMap.get(g.data.weaponSlug)!.sections.push({
       key: g.data.section,
       label: g.data.sectionLabel,
-      href: sectionHref(g.data.weaponSlug, g.data.section),
+      href: sectionHref(g.data.weaponSlug, g.data.section, locale),
     });
   }
 
@@ -50,7 +56,6 @@ export function splitStylesHtml(html: string): {
   introHtml: string;
   sections: StyleSection[];
 } {
-  // Split at every <h3 id="...">...</h3>
   const h3Regex = /<h3\s+id="([^"]+)">([\s\S]*?)<\/h3>/g;
   const matches = Array.from(html.matchAll(h3Regex));
 
@@ -58,7 +63,6 @@ export function splitStylesHtml(html: string): {
     return { introHtml: html, sections: [] };
   }
 
-  // Filter to main style/forte headings (exclude Basic Controls / Beast Controls if we want them in intro, or keep all H3 as tabs)
   const firstIdx = matches[0].index ?? 0;
   const introHtml = html.slice(0, firstIdx).trim();
 

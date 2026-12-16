@@ -9,20 +9,25 @@ A fast, searchable, multi-page documentation site for **Yet Another Weapon Guide
 
 ## Features
 
-- **60 Structured Weapon Guides (15 Weapons × 4 Sub-pages):**
+- **Multi-Language Support (`EN` · `ID` · `ES` — 187 Static Pages):**
+  - Complete translations for **English** (`/`), **Bahasa Indonesia** (`/id`), and **Español** (`/es`), with all MHGU in-game terms, weapon names, Hunting Styles, Hunter Arts, skills, moves, and monster names preserved accurately.
+  - Mobile-first language switcher in the header and slide-over mobile drawer.
+- **60 Structured Weapon Guides per Language (15 Weapons × 4 Sub-pages):**
   - **Blademaster (11):** Great Sword, Long Sword, Sword and Shield, Dual Blades, Hammer, Hunting Horn, Lance, Gunlance, Switch Axe, Charge Blade, Insect Glaive
   - **Gunner (3):** Light Bowgun, Heavy Bowgun, Bow
   - **Prowler (1):** Prowler (*Ket*)
   - Each weapon is split into **Overview** (`/guides/<weapon>`), **Styles & Controls** (`/guides/<weapon>/styles`), **Hunter Arts / Support & Skills** (`/guides/<weapon>/arts`), and **Weapons & Builds** (`/guides/<weapon>/builds`).
 - **Astro Islands Architecture (Zero-JS static prose + targeted hydration):**
-  - `SearchModal` (`client:idle`) — Instant `⌘K` / `/` search dialog across all 60 guide sections, headings, styles, arts, and builds.
-  - `StyleTabs` (`client:visible`) — Interactive Radix-powered tab switcher & side-by-side **Compare All** toggle for all 6 Hunting Styles (and 8 Prowler Fortes).
-  - `TocSpy` (`client:idle`) — `IntersectionObserver` scroll-spy for the right-hand *On This Page* outline.
-  - `MobileNav` (`client:media="(max-width: 1024px)"`) — Responsive slide-over navigation drawer.
+  - `SearchModal` (`client:idle`) — Instant `⌘K` / `/` localized search dialog across all 60 sections per language.
+  - `StyleTabs` (`client:visible`) — Interactive Radix-powered tab switcher & **Show All** toggle for all 6 Hunting Styles (and 8 Prowler Fortes).
+  - `TocSpy` (`client:idle`) — `IntersectionObserver` scroll-spy for desktop + collapsible *Jump to section* on mobile/tablet.
+  - `MobileNav` (`client:media="(max-width: 1024px)"`) — Responsive slide-over navigation drawer with language switcher.
   - `ThemeToggle` (`client:idle`) — Dark/light theme toggle persisted in `localStorage`.
+- **Production SEO & Social Previews:**
+  - Auto-generated multi-language XML sitemap (`sitemap-index.xml`) via `@astrojs/sitemap` with `xhtml:link` `hreflang` alternates.
+  - Canonical URLs, `hreflang` (`en`, `id`, `es`, `x-default`), Open Graph (`og-image.jpg`), Twitter Cards, and JSON-LD structured data (`WebSite`, `TechArticle`, `BreadcrumbList`).
 - **shadcn/ui & Tailwind CSS v4:** Reusable UI primitives (`Button`, `Badge`, `Card`, `Input`, `Dialog`, `Tabs`, `Separator`) with `@tailwindcss/typography`.
-- **i18n-Ready Content Collections:** Configured in `astro.config.mjs` (`en` default, `id` ready) with English docs stored under `src/content/guides/en/`.
-- **Dedicated Credits & Sources Page:** Available at `/credits` with full attribution and direct links to all 15 source documents.
+- **Dedicated Credits & Sources Page:** Available at `/credits` (`/id/credits`, `/es/credits`) with full attribution and direct links to all 15 source documents.
 
 ---
 
@@ -88,12 +93,9 @@ bun run preview
 
 ---
 
-## Adding Indonesian Translations (i18n)
+## Contributing Translations
 
-The site is pre-configured for multi-language routing (`defaultLocale: 'en'`, `locales: ['en', 'id']`, `prefixDefaultLocale: false` in `astro.config.mjs`):
-
-1. Add translated Markdown files under `src/content/guides/id/<weapon>/{overview,styles,arts,builds}.md` with `locale: "id"` in frontmatter.
-2. Add localized `/id/...` routes using `getOrderedGuides('id')`.
+Want to add a new language or refine existing translations? See [CONTRIBUTING.md](./CONTRIBUTING.md) for the branch workflow, YAML frontmatter rules, and the MHGU **Do Not Translate** terminology glossary.
 
 ---
 

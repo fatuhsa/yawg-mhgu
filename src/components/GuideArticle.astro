@@ -6,6 +6,7 @@ import { Card } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { StyleTabs } from '@/components/islands/StyleTabs';
 import { sectionHref, splitStylesHtml, type GuideEntry } from '@/lib/guides';
+import { SITE_URL, UI_STRINGS, localePath, type Locale } from '@/lib/i18n';
 import { ChevronLeft, ChevronRight, List } from 'lucide-react';
 
 interface Props {
@@ -13,9 +14,11 @@ interface Props {
   weaponSections: GuideEntry[];
   prev: GuideEntry | null;
   next: GuideEntry | null;
+  locale?: Locale;
 }
 
-const { guide, weaponSections, prev, next } = Astro.props;
+const { guide, weaponSections, prev, next, locale = 'en' } = Astro.props;
+const t = UI_STRINGS[locale];
 const { Content, headings } = await render(guide);
 
 const categoryVariant =
@@ -29,17 +32,70 @@ const isStylesPage = guide.data.section === 'styles';
 const renderedHtml = isStylesPage ? guide.rendered?.html ?? '' : '';
 const stylesParsed = isStylesPage ? splitStylesHtml(renderedHtml) : null;
 const jumpHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
+
+const pageUrl = `${SITE_URL}${sectionHref(guide.data.weaponSlug, guide.data.section, locale)}`;
+const overviewUrl = `${SITE_URL}${sectionHref(guide.data.weaponSlug, 'overview', locale)}`;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    headline: guide.data.title,
+    description: guide.data.summary,
+    inLanguage: locale,
+    url: pageUrl,
+    author: {
+      '@type': 'Person',
+      name: 'Awesomeosity',
+    },
+    about: {
+      '@type': 'VideoGame',
+      name: 'Monster Hunter Generations Ultimate',
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: t.allWeapons,
+        item: `${SITE_URL}${localePath(locale, '/')}`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: guide.data.weapon,
+        item: overviewUrl,
+      },
+      ...(guide.data.section !== 'overview'
+        ? [
+            {
+              '@type': 'ListItem',
+              position: 3,
+              name: guide.data.sectionLabel,
+              item: pageUrl,
+            },
+          ]
+        : []),
+    ],
+  },
+];
 ---
 
 <DocsLayout
   title={guide.data.title}
   description={guide.data.summary}
+  locale={locale}
   currentWeapon={guide.data.weaponSlug}
   currentSection={guide.data.section}
   headings={headings}
+  ogType="article"
+  jsonLd={jsonLd}
 >
   <nav class="mb-3 flex items-center gap-1.5 text-xs text-muted-foreground" aria-label="Breadcrumb">
-    <a href="/" class="hover:text-foreground transition-colors">All Weapons</a>
+    <a href={localePath(locale, '/')} class="hover:text-foreground transition-colors">{t.allWeapons}</a>
     <span>/</span>
     <span class="text-foreground font-medium truncate">{guide.data.weapon}</span>
   </nav>
@@ -54,13 +110,12 @@ const jumpHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
     </h1>
   </header>
 
-  <!-- Mobile-first swipeable section tabs -->
   <div class="mb-5 flex items-center gap-1 overflow-x-auto no-scrollbar rounded-lg border bg-muted/50 p-1">
     {weaponSections.map((sec) => {
       const active = sec.data.section === guide.data.section;
       return (
         <a
-          href={sectionHref(sec.data.weaponSlug, sec.data.section)}
+          href={sectionHref(sec.data.weaponSlug, sec.data.section, locale)}
           class={`shrink-0 rounded-md px-3 py-2 sm:py-1.5 text-xs sm:text-sm font-medium transition-colors ${
             active
               ? 'bg-background text-foreground shadow-xs'
@@ -73,15 +128,14 @@ const jumpHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
     })}
   </div>
 
-  <!-- Mobile / Tablet quick section jump -->
   {!isStylesPage && jumpHeadings.length > 2 && (
     <details class="xl:hidden mb-6 rounded-xl border bg-card px-4 py-3 text-sm">
       <summary class="flex cursor-pointer items-center justify-between font-medium list-none select-none">
         <span class="inline-flex items-center gap-2">
           <List className="h-4 w-4 text-primary" />
-          Jump to section
+          {t.jumpToSection}
         </span>
-        <span class="text-xs text-muted-foreground">{jumpHeadings.length} sections</span>
+        <span class="text-xs text-muted-foreground">{t.sectionsCount(jumpHeadings.length)}</span>
       </summary>
       <ul class="mt-3 space-y-1.5 border-t pt-3 text-xs sm:text-sm">
         {jumpHeadings.map((h) => (
@@ -103,6 +157,9 @@ const jumpHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
       client:visible
       introHtml={stylesParsed.introHtml}
       sections={stylesParsed.sections}
+      headingLabel={t.chooseStyle}
+      showAllLabel={t.showAll}
+      oneByOneLabel={t.oneByOne}
     />
   ) : (
     <article class="prose prose-neutral dark:prose-invert max-w-none break-words prose-headings:scroll-mt-20 prose-h2:border-b prose-h2:pb-2 prose-h3:text-primary prose-p:leading-relaxed">
@@ -114,11 +171,11 @@ const jumpHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
 
   <nav class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4" aria-label="Pagination">
     {prev ? (
-      <a href={sectionHref(prev.data.weaponSlug, prev.data.section)} class="group block">
+      <a href={sectionHref(prev.data.weaponSlug, prev.data.section, locale)} class="group block">
         <Card className="p-4 transition-colors group-hover:border-primary/50 group-hover:bg-accent/40">
           <div class="flex items-center gap-1 text-xs uppercase tracking-wider text-muted-foreground">
             <ChevronLeft className="h-3.5 w-3.5" />
-            Previous
+            {t.previous}
           </div>
           <div class="mt-1 font-semibold text-sm text-primary">
             {prev.data.weapon} — {prev.data.sectionLabel}
@@ -130,10 +187,10 @@ const jumpHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
     )}
 
     {next ? (
-      <a href={sectionHref(next.data.weaponSlug, next.data.section)} class="group block sm:text-right">
+      <a href={sectionHref(next.data.weaponSlug, next.data.section, locale)} class="group block sm:text-right">
         <Card className="p-4 transition-colors group-hover:border-primary/50 group-hover:bg-accent/40">
           <div class="flex items-center sm:justify-end gap-1 text-xs uppercase tracking-wider text-muted-foreground">
-            Next
+            {t.next}
             <ChevronRight className="h-3.5 w-3.5" />
           </div>
           <div class="mt-1 font-semibold text-sm text-primary">

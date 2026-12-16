@@ -1,0 +1,161 @@
+---
+import DocsLayout from '@/layouts/DocsLayout.astro';
+import { Badge } from '@/components/ui/badge';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Separator } from '@/components/ui/separator';
+import { buttonVariants } from '@/components/ui/button';
+import { getOrderedGuides, sectionHref } from '@/lib/guides';
+import { SITE_URL, UI_STRINGS, localePath, type Locale } from '@/lib/i18n';
+import { ArrowRight, BookOpen, Shield, Crosshair, Cat } from 'lucide-react';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = UI_STRINGS[locale];
+
+const allGuides = await getOrderedGuides(locale);
+const overviewGuides = allGuides.filter((g) => g.data.section === 'overview');
+const sectionsByWeapon = new Map<string, typeof allGuides>();
+for (const g of allGuides) {
+  const arr = sectionsByWeapon.get(g.data.weaponSlug) ?? [];
+  arr.push(g);
+  sectionsByWeapon.set(g.data.weaponSlug, arr);
+}
+
+const groups = [
+  {
+    label: 'Blademaster',
+    variant: 'blademaster' as const,
+    icon: Shield,
+    items: overviewGuides.filter((g) => g.data.category === 'Blademaster'),
+  },
+  {
+    label: 'Gunner',
+    variant: 'gunner' as const,
+    icon: Crosshair,
+    items: overviewGuides.filter((g) => g.data.category === 'Gunner'),
+  },
+  {
+    label: 'Prowler',
+    variant: 'prowler' as const,
+    icon: Cat,
+    items: overviewGuides.filter((g) => g.data.category === 'Prowler'),
+  },
+];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'YAWG MHGU — Yet Another Weapon Guide',
+  url: `${SITE_URL}${localePath(locale, '/')}`,
+  inLanguage: locale,
+  description: t.siteTagline,
+};
+---
+
+<DocsLayout
+  title={t.heroTitle}
+  description={t.siteTagline}
+  locale={locale}
+  currentWeapon=""
+  currentSection=""
+  jsonLd={jsonLd}
+>
+  <section class="space-y-4 pb-6 sm:pb-8">
+    <p class="text-xs font-medium uppercase tracking-wider text-primary">
+      {t.heroEyebrow}
+    </p>
+
+    <div class="space-y-2.5">
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight">
+        {t.heroTitle}
+      </h1>
+      <p class="text-sm sm:text-base text-muted-foreground leading-relaxed max-w-2xl">
+        {t.heroDesc}
+      </p>
+    </div>
+
+    <div class="flex flex-wrap gap-2">
+      <Badge variant="default">{t.badgeWeapons}</Badge>
+      <Badge variant="secondary">{t.badgeStyles}</Badge>
+      <Badge variant="outline">{t.badgeBuilds}</Badge>
+    </div>
+
+    <div class="pt-1 flex flex-wrap gap-2.5">
+      <a href={sectionHref('gs', 'overview', locale)} class={buttonVariants({ variant: 'default', size: 'sm' })}>
+        <BookOpen className="h-4 w-4" />
+        Great Sword
+        <ArrowRight className="h-3.5 w-3.5" />
+      </a>
+      <a href={sectionHref('ls', 'overview', locale)} class={buttonVariants({ variant: 'outline', size: 'sm' })}>
+        Long Sword
+      </a>
+      <a href={sectionHref('hbg', 'overview', locale)} class={buttonVariants({ variant: 'outline', size: 'sm' })}>
+        Heavy Bowgun
+      </a>
+      <a href={localePath(locale, '/credits')} class={buttonVariants({ variant: 'ghost', size: 'sm' })}>
+        {t.credits}
+      </a>
+    </div>
+  </section>
+
+  <Separator className="mb-7" />
+
+  <div class="space-y-9">
+    {groups.map((group) => {
+      const Icon = group.icon;
+      return (
+        <section class="space-y-3.5">
+          <div class="flex items-center gap-2.5">
+            <Icon className="h-5 w-5 text-primary" />
+            <h2 class="text-lg sm:text-xl font-semibold tracking-tight">{group.label}</h2>
+            <Badge variant={group.variant}>{group.items.length}</Badge>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+            {group.items.map((guide) => {
+              const secs = sectionsByWeapon.get(guide.data.weaponSlug) ?? [];
+              return (
+                <Card className="flex flex-col justify-between transition-colors hover:border-primary/50">
+                  <CardHeader className="p-4 pb-2.5">
+                    <div class="flex items-center justify-between gap-2">
+                      <CardTitle className="text-base">
+                        <a
+                          href={sectionHref(guide.data.weaponSlug, 'overview', locale)}
+                          class="hover:text-primary transition-colors"
+                        >
+                          {guide.data.weapon}
+                        </a>
+                      </CardTitle>
+                      <Badge variant="outline" className="font-mono text-[11px]">
+                        {guide.data.abbr}
+                      </Badge>
+                    </div>
+                    <CardDescription className="line-clamp-2 text-xs leading-relaxed pt-1">
+                      {guide.data.summary}
+                    </CardDescription>
+                  </CardHeader>
+
+                  <CardContent className="p-4 pt-1">
+                    <div class="flex flex-wrap gap-1.5">
+                      {secs.map((s) => (
+                        <a
+                          href={sectionHref(s.data.weaponSlug, s.data.section, locale)}
+                          class="rounded-md border bg-muted/50 px-2.5 py-1 text-xs text-muted-foreground hover:border-primary/40 hover:text-foreground transition-colors"
+                        >
+                          {s.data.sectionLabel}
+                        </a>
+                      ))}
+                    </div>
+                  </CardContent>
+                </Card>
+              );
+            })}
+          </div>
+        </section>
+      );
+    })}
+  </div>
+</DocsLayout>

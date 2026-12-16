@@ -14,9 +14,18 @@ export interface StyleSection {
 interface StyleTabsProps {
   introHtml: string;
   sections: StyleSection[];
+  headingLabel?: string;
+  showAllLabel?: string;
+  oneByOneLabel?: string;
 }
 
-export function StyleTabs({ introHtml, sections }: StyleTabsProps) {
+export function StyleTabs({
+  introHtml,
+  sections,
+  headingLabel = 'Choose a Style',
+  showAllLabel = 'Show All',
+  oneByOneLabel = 'One by One',
+}: StyleTabsProps) {
   const [compareAll, setCompareAll] = React.useState(false);
   const [activeTab, setActiveTab] = React.useState(sections[0]?.id ?? '');
 
@@ -53,7 +62,7 @@ export function StyleTabs({ introHtml, sections }: StyleTabsProps) {
       )}
 
       <div className="flex items-center justify-between gap-3">
-        <h2 className="text-lg sm:text-xl font-semibold tracking-tight">Choose a Style</h2>
+        <h2 className="text-lg sm:text-xl font-semibold tracking-tight">{headingLabel}</h2>
         <Button
           variant={compareAll ? 'default' : 'outline'}
           size="sm"
@@ -63,12 +72,12 @@ export function StyleTabs({ introHtml, sections }: StyleTabsProps) {
           {compareAll ? (
             <>
               <Layers className="h-3.5 w-3.5" />
-              <span>One by One</span>
+              <span>{oneByOneLabel}</span>
             </>
           ) : (
             <>
               <Columns2 className="h-3.5 w-3.5" />
-              <span>Show All</span>
+              <span>{showAllLabel}</span>
             </>
           )}
         </Button>

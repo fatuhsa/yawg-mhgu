@@ -7,7 +7,13 @@ export interface TocHeading {
   text: string;
 }
 
-export function TocSpy({ headings }: { headings: TocHeading[] }) {
+export function TocSpy({
+  headings,
+  title = 'On This Page',
+}: {
+  headings: TocHeading[];
+  title?: string;
+}) {
   const [activeSlug, setActiveSlug] = React.useState(headings[0]?.slug ?? '');
 
   React.useEffect(() => {
@@ -39,7 +45,7 @@ export function TocSpy({ headings }: { headings: TocHeading[] }) {
   return (
     <div>
       <h2 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-3">
-        On This Page
+        {title}
       </h2>
       <ul className="space-y-1.5 text-[13px] border-l pl-3">
         {headings.map((h) => {

@@ -1,0 +1,12 @@
+---
+import CreditsPage from '@/components/CreditsPage.astro';
+import type { Locale } from '@/lib/i18n';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'id' } }, { params: { lang: 'es' } }];
+}
+
+const lang = Astro.params.lang as Locale;
+---
+
+<CreditsPage locale={lang} />

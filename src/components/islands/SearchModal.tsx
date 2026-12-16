@@ -19,7 +19,21 @@ export interface SearchEntry {
   snippet: string;
 }
 
-export function SearchModal({ items }: { items: SearchEntry[] }) {
+export interface SearchLabels {
+  placeholder: string;
+  shortLabel: string;
+  emptyPrefix: string;
+  hintDesktop: string;
+  quickJump: string;
+}
+
+export function SearchModal({
+  items,
+  labels,
+}: {
+  items: SearchEntry[];
+  labels: SearchLabels;
+}) {
   const [open, setOpen] = React.useState(false);
   const [query, setQuery] = React.useState('');
   const [activeIdx, setActiveIdx] = React.useState(0);
@@ -90,21 +104,24 @@ export function SearchModal({ items }: { items: SearchEntry[] }) {
         variant="outline"
         size="sm"
         onClick={() => setOpen(true)}
-        aria-label="Search guides"
-        className="h-9 px-2.5 sm:w-52 sm:px-3 justify-between text-muted-foreground font-normal"
+        aria-label={labels.shortLabel}
+        className="h-9 px-2.5 sm:w-48 md:w-52 sm:px-3 justify-between text-muted-foreground font-normal"
       >
         <span className="inline-flex items-center gap-2 truncate">
           <Search className="h-4 w-4 sm:h-3.5 sm:w-3.5 shrink-0" />
-          <span className="hidden sm:inline truncate">Search weapons, skills...</span>
+          <span className="hidden sm:inline truncate">{labels.shortLabel}</span>
         </span>
-        <kbd className="pointer-events-none hidden md:inline-flex h-5 items-center gap-1 rounded border bg-muted px-1.5 font-mono text-[10px] font-medium text-muted-foreground">
+        <kbd className="pointer-events-none hidden lg:inline-flex h-5 items-center gap-1 rounded border bg-muted px-1.5 font-mono text-[10px] font-medium text-muted-foreground">
           ⌘K
         </kbd>
       </Button>
 
       <Dialog open={open} onOpenChange={setOpen}>
-        <DialogContent className="w-[calc(100vw-1.5rem)] max-w-xl top-4 translate-y-0 sm:top-1/2 sm:-translate-y-1/2 overflow-hidden" hideClose>
-          <DialogTitle className="sr-only">Search Weapon Guides</DialogTitle>
+        <DialogContent
+          className="w-[calc(100vw-1.5rem)] max-w-xl top-4 translate-y-0 sm:top-1/2 sm:-translate-y-1/2 overflow-hidden"
+          hideClose
+        >
+          <DialogTitle className="sr-only">{labels.shortLabel}</DialogTitle>
           <div className="flex items-center border-b px-3">
             <Search className="h-4 w-4 shrink-0 text-muted-foreground mr-2" />
             <Input
@@ -112,7 +129,7 @@ export function SearchModal({ items }: { items: SearchEntry[] }) {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={handleInputKeyDown}
-              placeholder="Search weapons, styles, skills, monsters..."
+              placeholder={labels.placeholder}
               className="border-0 shadow-none focus-visible:ring-0 h-12 px-0 text-base sm:text-sm"
             />
           </div>
@@ -120,7 +137,7 @@ export function SearchModal({ items }: { items: SearchEntry[] }) {
           <div className="max-h-[65vh] sm:max-h-96 overflow-y-auto p-2 space-y-1">
             {results.length === 0 ? (
               <div className="py-10 text-center text-sm text-muted-foreground">
-                No guides found for "{query}".
+                {labels.emptyPrefix} "{query}".
               </div>
             ) : (
               results.map((item, idx) => {
@@ -165,8 +182,8 @@ export function SearchModal({ items }: { items: SearchEntry[] }) {
             )}
           </div>
           <div className="hidden sm:flex items-center justify-between border-t bg-muted/40 px-3 py-2 text-[11px] text-muted-foreground">
-            <span>↑↓ Move · ↵ Open · Esc Close</span>
-            <span>Quick jump across all weapons</span>
+            <span>{labels.hintDesktop}</span>
+            <span>{labels.quickJump}</span>
           </div>
         </DialogContent>
       </Dialog>

@@ -1,0 +1,39 @@
+---
+import GuideArticle from '@/components/GuideArticle.astro';
+import { getOrderedGuides } from '@/lib/guides';
+import type { Locale } from '@/lib/i18n';
+
+export async function getStaticPaths() {
+  const locales: Locale[] = ['id', 'es'];
+  const paths = [];
+
+  for (const lang of locales) {
+    const all = await getOrderedGuides(lang);
+    for (let index = 0; index < all.length; index++) {
+      const guide = all[index];
+      if (guide.data.section !== 'overview') continue;
+      paths.push({
+        params: { lang, weapon: guide.data.weaponSlug },
+        props: {
+          locale: lang,
+          guide,
+          weaponSections: all.filter((g) => g.data.weaponSlug === guide.data.weaponSlug),
+          prev: index > 0 ? all[index - 1] : null,
+          next: index < all.length - 1 ? all[index + 1] : null,
+        },
+      });
+    }
+  }
+  return paths;
+}
+
+const { locale, guide, weaponSections, prev, next } = Astro.props;
+---
+
+<GuideArticle
+  locale={locale}
+  guide={guide}
+  weaponSections={weaponSections}
+  prev={prev}
+  next={next}
+/>

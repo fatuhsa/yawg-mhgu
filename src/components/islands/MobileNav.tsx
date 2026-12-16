@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { Menu, ChevronRight } from 'lucide-react';
+import { Menu, ChevronRight, Globe } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
@@ -10,16 +10,40 @@ export interface NavWeaponItem {
   abbr: string;
   weaponSlug: string;
   category: 'Blademaster' | 'Gunner' | 'Prowler';
+  overviewHref: string;
   sections: { key: string; label: string; href: string }[];
+}
+
+export interface LocaleLink {
+  code: string;
+  label: string;
+  href: string;
+  active: boolean;
 }
 
 interface MobileNavProps {
   groups: { label: string; items: NavWeaponItem[] }[];
   currentWeapon: string;
   currentSection: string;
+  homeHref: string;
+  creditsHref: string;
+  homeLabel: string;
+  creditsLabel: string;
+  languageLabel: string;
+  localeLinks: LocaleLink[];
 }
 
-export function MobileNav({ groups, currentWeapon, currentSection }: MobileNavProps) {
+export function MobileNav({
+  groups,
+  currentWeapon,
+  currentSection,
+  homeHref,
+  creditsHref,
+  homeLabel,
+  creditsLabel,
+  languageLabel,
+  localeLinks,
+}: MobileNavProps) {
   const [open, setOpen] = React.useState(false);
 
   return (
@@ -36,15 +60,40 @@ export function MobileNav({ groups, currentWeapon, currentSection }: MobileNavPr
 
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogContent className="left-0 top-0 h-full w-[84vw] max-w-xs translate-x-0 translate-y-0 rounded-none border-r p-5 overflow-y-auto">
-          <DialogTitle className="mb-5 flex items-center gap-2">
+          <DialogTitle className="mb-4 flex items-center gap-2">
             <span className="font-bold">YAWG</span>
             <Badge variant="secondary">MHGU</Badge>
           </DialogTitle>
 
+          {/* Language Switcher inside Mobile Drawer */}
+          <div className="mb-5 rounded-lg border bg-muted/40 p-2">
+            <div className="flex items-center gap-1.5 px-1 pb-1.5 text-[11px] font-medium text-muted-foreground">
+              <Globe className="h-3.5 w-3.5" />
+              <span>{languageLabel}</span>
+            </div>
+            <div className="grid grid-cols-3 gap-1">
+              {localeLinks.map((loc) => (
+                <a
+                  key={loc.code}
+                  href={loc.href}
+                  onClick={() => setOpen(false)}
+                  className={cn(
+                    'rounded-md py-1.5 text-center text-xs font-semibold transition-colors',
+                    loc.active
+                      ? 'bg-primary text-primary-foreground'
+                      : 'bg-background text-muted-foreground hover:text-foreground'
+                  )}
+                >
+                  {loc.label}
+                </a>
+              ))}
+            </div>
+          </div>
+
           <nav className="space-y-6">
             <div className="space-y-1">
               <a
-                href="/"
+                href={homeHref}
                 onClick={() => setOpen(false)}
                 className={cn(
                   'block rounded-lg px-3 py-2.5 text-sm font-medium transition-colors',
@@ -53,10 +102,10 @@ export function MobileNav({ groups, currentWeapon, currentSection }: MobileNavPr
                     : 'text-muted-foreground hover:bg-accent hover:text-foreground'
                 )}
               >
-                All Weapons
+                {homeLabel}
               </a>
               <a
-                href="/credits"
+                href={creditsHref}
                 onClick={() => setOpen(false)}
                 className={cn(
                   'block rounded-lg px-3 py-2.5 text-sm font-medium transition-colors',
@@ -65,7 +114,7 @@ export function MobileNav({ groups, currentWeapon, currentSection }: MobileNavPr
                     : 'text-muted-foreground hover:bg-accent hover:text-foreground'
                 )}
               >
-                Credits &amp; Sources
+                {creditsLabel}
               </a>
             </div>
 
@@ -79,7 +128,7 @@ export function MobileNav({ groups, currentWeapon, currentSection }: MobileNavPr
                   return (
                     <div key={w.weaponSlug}>
                       <a
-                        href={`/guides/${w.weaponSlug}`}
+                        href={w.overviewHref}
                         onClick={() => setOpen(false)}
                         className={cn(
                           'flex items-center justify-between rounded-lg px-3 py-2.5 text-sm transition-colors',

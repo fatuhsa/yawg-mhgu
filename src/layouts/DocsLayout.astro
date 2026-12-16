@@ -1,6 +1,8 @@
 ---
 import '@/styles/global.css';
-import searchIndex from '@/data/search-index.json';
+import searchEn from '@/data/search-index.json';
+import searchId from '@/data/search-index-id.json';
+import searchEs from '@/data/search-index-es.json';
 import { Badge } from '@/components/ui/badge';
 import { buttonVariants } from '@/components/ui/button';
 import { SearchModal, type SearchEntry } from '@/components/islands/SearchModal';
@@ -8,38 +10,137 @@ import { TocSpy, type TocHeading } from '@/components/islands/TocSpy';
 import { MobileNav } from '@/components/islands/MobileNav';
 import { ThemeToggle } from '@/components/islands/ThemeToggle';
 import { buildSidebarGroups, getOrderedGuides } from '@/lib/guides';
+import {
+  LOCALES,
+  SITE_URL,
+  UI_STRINGS,
+  localePath,
+  switchLocaleHref,
+  type Locale,
+} from '@/lib/i18n';
 import { ChevronRight, ExternalLink } from 'lucide-react';
 
 interface Props {
   title: string;
   description?: string;
+  locale?: Locale;
   currentWeapon?: string;
   currentSection?: string;
   headings?: TocHeading[];
+  ogType?: 'website' | 'article';
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const {
   title,
-  description = 'Yet Another Weapon Guide (YAWG) for Monster Hunter Generations Ultimate (MHGU).',
+  description,
+  locale = 'en',
   currentWeapon = '',
   currentSection = '',
   headings = [],
+  ogType = 'website',
+  noindex = false,
+  jsonLd,
 } = Astro.props;
 
-const guides = await getOrderedGuides('en');
-const groups = buildSidebarGroups(guides);
+const t = UI_STRINGS[locale];
+const metaDesc = (description || t.siteTagline).replace(/\s+/g, ' ').trim().slice(0, 160);
+const titleLocaleSuffix = locale === 'id' ? ' (ID)' : locale === 'es' ? ' (ES)' : '';
+const fullTitle = `${title}${titleLocaleSuffix} | YAWG MHGU`;
+
+const guides = await getOrderedGuides(locale);
+const groups = buildSidebarGroups(guides, locale);
 const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
-const entries = searchIndex as SearchEntry[];
+
+const searchMap: Record<Locale, SearchEntry[]> = {
+  en: searchEn as SearchEntry[],
+  id: searchId as SearchEntry[],
+  es: searchEs as SearchEntry[],
+};
+const entries = searchMap[locale];
+
+const homeHref = localePath(locale, '/');
+const creditsHref = localePath(locale, '/credits');
+
+const currentPathname = Astro.url.pathname;
+const cleanPathname = currentPathname.replace(/\/+$/, '') || '/';
+const canonicalUrl = `${SITE_URL}${cleanPathname === '/' ? '/' : cleanPathname}`;
+const ogImageUrl = `${SITE_URL}/og-image.jpg`;
+
+const currentLocaleObj = LOCALES.find((l) => l.code === locale) ?? LOCALES[0];
+const localeLinks = LOCALES.map((l) => ({
+  code: l.code,
+  label: l.label,
+  href: noindex ? localePath(l.code, '/') : switchLocaleHref(currentPathname, l.code),
+  active: l.code === locale,
+}));
+
+const searchLabels = {
+  placeholder: t.searchPlaceholder,
+  shortLabel: t.searchShort,
+  emptyPrefix: t.searchEmpty,
+  hintDesktop: t.searchHintDesktop,
+  quickJump: t.searchQuickJump,
+};
+
+const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 ---
 
 <!doctype html>
-<html lang="en" class="dark">
+<html lang={locale} class="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={description} />
+    <title>{fullTitle}</title>
+    <meta name="description" content={metaDesc} />
+    <meta name="theme-color" content="#0f111a" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>{title} | YAWG MHGU</title>
+    <link rel="icon" href="/favicon.ico" />
+
+    {noindex ? (
+      <meta name="robots" content="noindex, nofollow" />
+    ) : (
+      <>
+        <link rel="canonical" href={canonicalUrl} />
+        {localeLinks.map((l) => (
+          <link
+            rel="alternate"
+            hreflang={l.code}
+            href={`${SITE_URL}${l.href === '/' ? '/' : l.href}`}
+          />
+        ))}
+        <link
+          rel="alternate"
+          hreflang="x-default"
+          href={`${SITE_URL}${switchLocaleHref(currentPathname, 'en')}`}
+        />
+      </>
+    )}
+
+    <!-- Open Graph -->
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content="YAWG MHGU" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={metaDesc} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content={currentLocaleObj.ogLocale} />
+    {LOCALES.filter((l) => l.code !== locale).map((l) => (
+      <meta property="og:locale:alternate" content={l.ogLocale} />
+    ))}
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Yet Another Weapon Guide — Monster Hunter Generations Ultimate" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={metaDesc} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    {jsonLdList.map((schema) => (
+      <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))}
+
     <script is:inline>
       const saved = localStorage.getItem('yawg-theme');
       if (saved === 'light') {
@@ -51,34 +152,63 @@ const entries = searchIndex as SearchEntry[];
   </head>
   <body class="min-h-screen bg-background text-foreground">
     <header class="sticky top-0 z-40 h-14 border-b bg-background/90 backdrop-blur-md">
-      <div class="mx-auto flex h-full max-w-[1440px] items-center justify-between gap-3 px-4 lg:px-6">
-        <div class="flex items-center gap-2.5 min-w-0">
+      <div class="mx-auto flex h-full max-w-[1440px] items-center justify-between gap-2 sm:gap-3 px-3 sm:px-4 lg:px-6">
+        <div class="flex items-center gap-2 min-w-0">
           <MobileNav
             client:media="(max-width: 1024px)"
             groups={groups}
             currentWeapon={currentWeapon}
             currentSection={currentSection}
+            homeHref={homeHref}
+            creditsHref={creditsHref}
+            homeLabel={t.allWeapons}
+            creditsLabel={t.creditsTitle}
+            languageLabel={t.language}
+            localeLinks={localeLinks}
           />
-          <a href="/" class="flex items-center gap-2 font-bold tracking-tight truncate">
+          <a href={homeHref} class="flex items-center gap-2 font-bold tracking-tight truncate">
             <span class="text-base">YAWG</span>
             <Badge variant="secondary" className="text-[11px]">MHGU</Badge>
           </a>
         </div>
 
         <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <SearchModal client:idle items={entries} />
+          <SearchModal client:idle items={entries} labels={searchLabels} />
+
+          <!-- Compact Language Switcher -->
+          <div
+            class="hidden sm:inline-flex items-center rounded-md border bg-muted/50 p-0.5"
+            role="navigation"
+            aria-label={t.language}
+          >
+            {localeLinks.map((l) => (
+              <a
+                href={l.href}
+                hreflang={l.code}
+                class={`rounded px-2 py-1 text-[11px] font-semibold transition-colors ${
+                  l.active
+                    ? 'bg-background text-foreground shadow-xs'
+                    : 'text-muted-foreground hover:text-foreground'
+                }`}
+              >
+                {l.label}
+              </a>
+            ))}
+          </div>
+
           <ThemeToggle client:idle />
+
           <a
-            href="/credits"
+            href={creditsHref}
             class={buttonVariants({ variant: 'ghost', size: 'sm', className: 'hidden md:inline-flex' })}
           >
-            Credits
+            {t.credits}
           </a>
           <a
             href="https://github.com/fatuhsa/yawg-mhgu"
             target="_blank"
             rel="noopener noreferrer"
-            class={buttonVariants({ variant: 'outline', size: 'sm', className: 'hidden md:inline-flex' })}
+            class={buttonVariants({ variant: 'outline', size: 'sm', className: 'hidden lg:inline-flex' })}
           >
             GitHub
             <ExternalLink className="h-3.5 w-3.5" />
@@ -92,24 +222,24 @@ const entries = searchIndex as SearchEntry[];
         <nav class="space-y-6" aria-label="Weapon guides navigation">
           <div class="space-y-1">
             <a
-              href="/"
+              href={homeHref}
               class={`block rounded-md px-3 py-2 text-sm font-medium transition-colors ${
                 currentWeapon === ''
                   ? 'bg-primary/15 text-primary'
                   : 'text-muted-foreground hover:bg-accent hover:text-foreground'
               }`}
             >
-              All Weapons
+              {t.allWeapons}
             </a>
             <a
-              href="/credits"
+              href={creditsHref}
               class={`block rounded-md px-3 py-2 text-sm font-medium transition-colors ${
                 currentWeapon === 'credits'
                   ? 'bg-primary/15 text-primary'
                   : 'text-muted-foreground hover:bg-accent hover:text-foreground'
               }`}
             >
-              Credits &amp; Sources
+              {t.creditsTitle}
             </a>
           </div>
 
@@ -124,7 +254,7 @@ const entries = searchIndex as SearchEntry[];
                 return (
                   <div>
                     <a
-                      href={`/guides/${w.weaponSlug}`}
+                      href={w.overviewHref}
                       class={`flex items-center justify-between rounded-md px-2.5 py-1.5 text-sm transition-colors ${
                         isExpanded
                           ? 'bg-accent text-foreground font-semibold'
@@ -176,7 +306,7 @@ const entries = searchIndex as SearchEntry[];
       </main>
 
       <aside class="hidden xl:block sticky top-14 h-[calc(100vh-3.5rem)] overflow-y-auto border-l px-5 py-8">
-        <TocSpy client:idle headings={tocHeadings} />
+        <TocSpy client:idle headings={tocHeadings} title={t.onThisPage} />
       </aside>
     </div>
   </body>
