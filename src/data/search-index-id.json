@@ -112,7 +112,10 @@
       "Guild Style",
       "Striker Style",
       "Aerial Style",
-      "Alchemy Style"
+      "Adept Style",
+      "Valor Style",
+      "Alchemy Style",
+      "Wilds LS Mod (Community Mod)"
     ],
     "snippet": "Dua slot Hunter Art (1 SP Art). Gunakan Fade Slashes untuk masuk ke Spirit Combos, memperpanjang Spirit Combos milikmu, dan banyak lagi! - X - Overhead Slash - 26% damage - A - Thr..."
   },
@@ -126,9 +129,13 @@
     "sectionLabel": "Hunter Arts",
     "href": "/id/guides/ls/arts",
     "headings": [
-      "Weeb Hunter Arts"
+      "Weeb Hunter Arts",
+      "Sakura Slash (桜花気刃斬)",
+      "Unhinged Spirit (練気解放円月斬り)",
+      "Critical Juncture (鏡花の構え)",
+      "Devouring Demon (妖刀羅刹)"
     ],
-    "snippet": "桜花気刃斬 - Sakura Slash Memusatkan seluruh energi wibu-mu ke dalam bilah pedang, lalu menebas ke depan dua kali. Berkat kekuatan wibu murni, tebasan yang mengenai target akan disusul ..."
+    "snippet": "Memusatkan seluruh energi wibu-mu ke dalam bilah pedang, lalu menebas ke depan dua kali. Berkat kekuatan wibu murni, tebasan yang mengenai target akan disusul oleh serangan tebasan..."
   },
   {
     "id": "ls-builds",

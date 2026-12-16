@@ -121,7 +121,11 @@ Aerial Style forces you to hop off of monsters to gain access to your Spirit Sla
 
 Am I Kawaii Yet? Before obtaining White Spirit Gauge, with Spirit: B, then Post-Aerial Hop, R, R, R, R The main way you’ll get up to White Spirit Gauge. This combo is extremely long, so you’ll have to wait until the monster is downed, most likely from your mounts, in order to initiate it.
 
-Nani The Fuck Is This After obtaining White Spirit Gauge, with Spirit: B,R, R After you get White Spirit Gauge, this is the combo that you’ll be performing. This style has extremely good Spirit Gauge maintenance, so long as you can reliably land the Roundslash. Bushido Style 1 Hunter Art slot (1 SP Art). Cannot perform SpiritRoundslashes or normal Fade Slashes, but lets you counterattack and gain Spirit Gauge boosts easily, as long as you dodge incoming attacks!
+Nani The Fuck Is This After obtaining White Spirit Gauge, with Spirit: B,R, R After you get White Spirit Gauge, this is the combo that you’ll be performing. This style has extremely good Spirit Gauge maintenance, so long as you can reliably land the Roundslash.
+
+### Adept Style
+
+*(Bushido Style)* — 1 Hunter Art slot (1 SP Art). Cannot perform Spirit Roundslashes or normal Fade Slashes, but lets you counterattack and gain Spirit Gauge boosts easily, as long as you dodge incoming attacks!
 
 - Cannot Spirit Roundslash.
 
@@ -143,7 +147,9 @@ Your waifu is trash With Spirit: Post-Bushido Dodge, X, R The most common way yo
 
 [Insert Waifu] Is Best Girl Post-Bushido Dodge, X, X, X, X, A A combo for charging up Spirit on Bushido LS. Thiscan lead into your typical combos.
 
-Brave Style 1 Hunter Art slot (1 SP Art). Literally become a godwhen you enter Brave State by Guard Pointing everything that comes your way. In any state:
+### Valor Style
+
+*(Brave Style)* — 1 Hunter Art slot (1 SP Art). Literally become a god when you enter Valor/Brave State by Guard Pointing everything that comes your way. In any state:
 
 - Y - Brave Sheathe
 
@@ -224,3 +230,29 @@ People Die When They Are Killed X, X, X (repeat) The typical Spirit charging com
 TL Note: ‘Keikaku’ Means ‘Plan’ X, A, X, A (repeat) An alternative combo that uses the Fade Slashes assignedto A.
 
 The style hierarchy is USE BRAVE ALSO DON’T FAIL THECOUNTER OTHERWISE YOU’LL DIE IN A POOL OF YOUR OWN TEARS WHILE EVERYONE ELSE IS LAUGHING AT YOU cough Anyway Brave > Striker/Bushido > Guild/Aerial/Alchemy,because Guard Points leading into 51 MV instant counters are a totally balanced gameplay mechanic when you combine them with immortality when you press Y. Striker because LS arts are great,Bushido because upkeeping Spirit is easy with the right monsters. Guild and Alchemy are slower paced than the other two, while Aerial really needs a good opening to get started.
+
+### Wilds LS Mod (Community Mod)
+
+> **Community Mod Notice:** This moveset is **not** part of vanilla MHGU. It comes from the open-source mod [**MHGU-Wilds-Long-Sword**](https://github.com/zeta233/MHGU-Wilds-Long-Sword) by **zeta233** (based on **Akumi-xu**'s MHW Long Sword moveset port), designed for **MHGU Recomp (Windows / Android)** and Switch/emulators using **Switch Forge** (`Wilds-LS-World` inside `mods/`).
+
+Ports the **Monster Hunter Wilds** Long Sword moveset—plus the **Lingyue Boost Bracer** expansion—into MHGU with dedicated support across **all 6 Hunting Styles**.
+
+**Core Controls (Default Bindings):**
+
+- **R + B** (unsheathed / after attacks) — **Special Sheathe**. From the stance, press **X** for **Iai Slash** or **R** for **Iai Spirit Slash** (counters incoming hits and levels up Spirit Gauge).
+- **R + A** (during attack recovery) — **Foresight Slash** (upgraded to **Foresight Whirl Slash** in Red Spirit / Valor Blue Spirit), chaining into **Spirit Roundslash** (`R`) or **Spinning Crimson Slash** (`R` again).
+- **R + X** — **Spirit Thrust** into **Spirit Helm Breaker** (7 delayed follow-up hits; steer midair with Left Stick) and **Spirit Release Slash** (12 delayed follow-up hits).
+- **Red Spirit X Combo** — **Crimson Slash I → II → III**, cancelable into Spirit Slash (`R`), Foresight Slash (`R + A`), or Special Sheathe (`R + B`).
+- **Hold R** — **Spirit Charge** into charged Spirit Roundslash; can cancel during startup/charge into Special Sheathe (`B`) or Foresight Slash (`A`).
+- **Hold LT (Focus Mode) + R3 (Lock-on)** — Aim directional slashes with the Right Stick; press **Focus + R + Y** for **Focus Strike** to pop monster **Wounds** for bonus %HP damage (`0.6% / 1.0% / 1.4%` sequentially per wound), directional double-slash finishers, and Spirit level gain (Guild) or `+250` Valor Gauge (Valor).
+- **ZR** (idle) / **ZR + X + A** — **Lingyue Boost Bracer** (stores up to 3 charge bars) & **Radiant Sheathe / Radiant Flash Slash** with **Offset** clash frames and high-damage follow-ups. *(With the optional R/ZR swap patch, ZR replaces R for attacks and R triggers Boost/Radiant Sheathe.)*
+
+**How It Integrates Across All 6 Styles:**
+
+- **Guild Style:** Full Wilds moveset (Special Sheathe, Iai/Iai Spirit Slash, Foresight Slash, Crimson Slash, Spirit Thrust/Helm Breaker, Spirit Release Slash, Focus Strike, Spirit Charge, Boost Bracer) plus seamless Hunter Art cancels with `Sakura Slash` and `Critical Juncture`.
+- **Valor Style:** Retains native `Y` **Valor Sheathe** and Blue Spirit **Guard Point** (`Valor Spirit Slash I`), while adding **Crimson Slash**, Valor-gauge **Red Foresight Slash**, **Focus Strike** (`+250` Valor Gauge on wound pop), **Enhanced Valor Sheathe** while Boost is active, and unsheathe `ZR + X + A` **Radiant Flash Slash** Offset.
+- **Adept Style:** Keeps native Adept Evade + `X` counter, chaining `R` into **Spirit Release Slash** (consumes 1 Spirit level); successful Iai Spirit Slash chains `R` → follow-up → `R` → **Spirit Reckoning** (`25` Spirit). Keeps Special Sheathe & Boost Bracer; Foresight Slash and normal Roundslash are disabled.
+- **Aerial Style:** Ground attacks gain Special Sheathe, Iai/Iai Spirit Slash, Foresight Slash, and Boost Bracer; midair retains native Aerial Spirit III plus aerial landing buffers `R + B` (land into Special Sheathe) and `Focus + R + Y` (land into Focus Strike).
+- **Striker & Alchemy Styles:** Share Guild's Wilds controls while keeping all **3 Hunter Art slots**. Striker preserves native backstep Fade Slash; Alchemy preserves Side Fade Slash, native Spirit III → Roundslash Alchemy Gauge gain, and `R + Y` mid-roll for the **Alchemy Barrel**.
+
+**Download & Documentation:** [github.com/zeta233/MHGU-Wilds-Long-Sword](https://github.com/zeta233/MHGU-Wilds-Long-Sword)

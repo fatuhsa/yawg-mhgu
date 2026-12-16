@@ -70,6 +70,9 @@ export interface UiStrings {
   all6Styles: string;
   eightFortes: string;
   language: string;
+  communityModsHeading: string;
+  wildsLsModDesc: string;
+  viewModRepo: string;
 }
 
 export const UI_STRINGS: Record<Locale, UiStrings> = {
@@ -115,6 +118,9 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     all6Styles: 'All 6 Styles',
     eightFortes: '8 Fortes',
     language: 'Language',
+    communityModsHeading: 'Community Mods',
+    wildsLsModDesc: "Ports Monster Hunter Wilds Long Sword moveset & Lingyue Boost Bracer to MHGU Recomp / Switch Forge across all 6 styles, built by zeta233 (based on Akumi-xu's MHW LS port).",
+    viewModRepo: 'View Mod Repo',
   },
   id: {
     siteTagline: 'Panduan lengkap Yet Another Weapon Guide (YAWG) Monster Hunter Generations Ultimate (MHGU) dalam Bahasa Indonesia — kontrol, Hunting Style, Hunter Arts, dan build Low Rank hingga Endgame.',
@@ -158,6 +164,9 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     all6Styles: '6 Style Lengkap',
     eightFortes: '8 Forte',
     language: 'Bahasa',
+    communityModsHeading: 'Mod Komunitas',
+    wildsLsModDesc: 'Porting moveset Long Sword Monster Hunter Wilds & ekspansi Lingyue Boost Bracer untuk MHGU Recomp / Switch Forge di seluruh 6 style, karya zeta233 (berbasis port MHW LS oleh Akumi-xu).',
+    viewModRepo: 'Buka Repo Mod',
   },
   es: {
     siteTagline: 'Guía completa Yet Another Weapon Guide (YAWG) de Monster Hunter Generations Ultimate (MHGU) en español — controles, Hunting Styles, Hunter Arts y builds desde Low Rank hasta Endgame.',
@@ -201,5 +210,8 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     all6Styles: 'Los 6 Styles',
     eightFortes: '8 Fortes',
     language: 'Idioma',
+    communityModsHeading: 'Mods Comunitarios',
+    wildsLsModDesc: 'Port del moveset de Long Sword de Monster Hunter Wilds y la expansión Lingyue Boost Bracer para MHGU Recomp / Switch Forge en los 6 styles, por zeta233 (basado en el port MHW LS de Akumi-xu).',
+    viewModRepo: 'Ver Repo del Mod',
   },
 };

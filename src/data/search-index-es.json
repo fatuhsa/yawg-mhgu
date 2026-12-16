@@ -112,7 +112,10 @@
       "Guild Style",
       "Striker Style",
       "Aerial Style",
-      "Alchemy Style"
+      "Adept Style",
+      "Valor Style",
+      "Alchemy Style",
+      "Wilds LS Mod (Community Mod)"
     ],
     "snippet": "Dos ranuras de Hunter Art (1 SP Art). ¡Usa Fade Slashes para iniciar Spirit Combos, extender tus Spirit Combos y mucho más! - X - Overhead Slash - 26% damage - A - Thrust - 14% dam..."
   },
@@ -126,9 +129,13 @@
     "sectionLabel": "Hunter Arts",
     "href": "/es/guides/ls/arts",
     "headings": [
-      "Hunter Arts de Weeb"
+      "Hunter Arts de Weeb",
+      "Sakura Slash (桜花気刃斬)",
+      "Unhinged Spirit (練気解放円月斬り)",
+      "Critical Juncture (鏡花の構え)",
+      "Devouring Demon (妖刀羅刹)"
     ],
-    "snippet": "桜花気刃斬 - Sakura Slash: Concentra toda tu energía weeb en tu hoja y luego corta dos veces hacia adelante. Por pura fuerza weeb, los tajos que conectaron atacarán con cortes adicional..."
+    "snippet": "Concentra toda tu energía weeb en tu hoja y luego corta dos veces hacia adelante. Por pura fuerza weeb, los tajos que conectaron atacarán con cortes adicionales unos instantes desp..."
   },
   {
     "id": "ls-builds",

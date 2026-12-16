@@ -17,7 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Weeb Hunter Arts
 
-桜花気刃斬 - Sakura Slash Memusatkan seluruh energi wibu-mu ke dalam bilah pedang, lalu menebas ke depan dua kali. Berkat kekuatan wibu murni, tebasan yang mengenai target akan disusul oleh serangan tebasan lanjutan beberapa saat kemudian.
+### Sakura Slash (桜花気刃斬)
+
+Memusatkan seluruh energi wibu-mu ke dalam bilah pedang, lalu menebas ke depan dua kali. Berkat kekuatan wibu murni, tebasan yang mengenai target akan disusul oleh serangan tebasan lanjutan beberapa saat kemudian.
 
 HA Rank | To Charge | Total Damage
 I | 670 (1004 SP) | 10 + 10 + 40 + 40 = 100% / 4 hits
@@ -29,7 +31,9 @@ Mengenakan salah satu dari tebasan tersebut akan menaikkan Spirit Gauge milikmu 
 
 桜花気刃斬, uhuk, maaf, Sakura Slash adalah HA yang sangat bagus secara keseluruhan, karena memadukan damage sekaligus utilitas. Cukup dengan mendaratkan salah satu tebasan berjangkauan luasnya ke monster mana pun, Spirit Gauge milikmu akan langsung naik level—memungkinkanmu, misalnya, melakukan Spirit Roundslash lalu membatalkannya ke HA ini. Atau, jika kamu tidak punya waktu untuk melakukan satu Spirit Combo penuh, kamu cukup mengaktifkan art ini dan menaikkan level gauge-mu, atau yang lebih sering, mempertahankan Red Spirit. Kamu juga bisa menggunakan ini pada Brave LS untuk mendapatkan White Spirit saat kamu tidak sedang dalam Brave Mode… entah untuk alasan apa?
 
-練気解放円月斬り- Unhinged Spirit Menahan energi wibu yang terpendam di dalam dirimu, lalu berseru bahwa seseorang adalah waifu-mu, dan melepaskan Spirit Slash ke depan. Selama durasi HA ini, kamu akan memiliki Spirit Gauge tak terbatas dan tidak akan kehilangan efek aktif dari Spirit Gauge tersebut.
+### Unhinged Spirit (練気解放円月斬り)
+
+Menahan energi wibu yang terpendam di dalam dirimu, lalu berseru bahwa seseorang adalah waifu-mu, dan melepaskan Spirit Slash ke depan. Selama durasi HA ini, kamu akan memiliki Spirit Gauge tak terbatas dan tidak akan kehilangan efek aktif dari Spirit Gauge tersebut.
 
 HA Rank | To Charge | Durasi
 
@@ -42,7 +46,9 @@ Tebasan pembuka dari HA ini dapat disambungkan ke sisa Spirit Combo, dan memilik
 
 Kegunaan Unhinged Spirit bergantung pada seberapa sering monster membuka celah, yang… memang tidak terlalu sering, harus diakui. Tetap saja, HA ini punya kegunaannya sendiri, seperti melakukan spam Spirit Slashes di Alchemy LS untuk mengisi gauge dengan cepat atau di Aerial LS untuk mengabaikan konsumsi Spirit yang tinggi.
 
-鏡花の構え - Critical Juncture Pertahankan pilihanmu soal subs vs. dubs, lalu angkat pedangmu ke suatu arah. Jika ada serangan yang mengenai dirimu dan bisa di-block, langsung lakukan serangan balik (counter attack) secara instan.
+### Critical Juncture (鏡花の構え)
+
+Pertahankan pilihanmu soal subs vs. dubs, lalu angkat pedangmu ke suatu arah. Jika ada serangan yang mengenai dirimu dan bisa di-block, langsung lakukan serangan balik (counter attack) secara instan.
 
 HA Rank | To Charge | Damage
 
@@ -53,7 +59,9 @@ III | 1250 (1700 SP) | 180%
 
 Critical Juncture sangat efektif melawan sebagian besar monster di dalam game. Namun, kamu perlu tahu bahwa jika sebuah serangan memiliki beberapa bagian (multi-part), kamu akan meng-counter bagian pertamanya lalu tetap terkena efek tambahannya. Karena alasan itu, sebaiknya kamu hanya meng-block serangan yang bukan multi-part. Oh, dan pastikan kamu benar-benar menghadap ke arah datangnya serangan, kalau tidak kamu akan terkena pukul hingga keluar dari animasi counter-mu.
 
-妖刀羅刹 - Devouring Demon Serahkan dirimu pada amarah wibu setelah melihat tier list anime yang buruk selama animasi singkat. Setelah itu, untuk beberapa saat, HP-mu akan berkurang seiring waktu, tetapi Attack milikmu akan meningkat dan seranganmu akan memulihkan sebagian dari red health milikmu secara instan.
+### Devouring Demon (妖刀羅刹)
+
+Serahkan dirimu pada amarah wibu setelah melihat tier list anime yang buruk selama animasi singkat. Setelah itu, untuk beberapa saat, HP-mu akan berkurang seiring waktu, tetapi Attack milikmu akan meningkat dan seranganmu akan memulihkan sebagian dari red health milikmu secara instan.
 
 HA Rank | To Charge | Durasi | Efek
 

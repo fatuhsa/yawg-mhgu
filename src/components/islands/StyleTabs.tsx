@@ -1,13 +1,15 @@
 import * as React from 'react';
-import { Columns2, Layers } from 'lucide-react';
+import { Columns2, Layers, Sparkles } from 'lucide-react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Button } from '@/components/ui/button';
+import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 export interface StyleSection {
   id: string;
   label: string;
   title: string;
+  isMod?: boolean;
   html: string;
 }
 
@@ -88,7 +90,15 @@ export function StyleTabs({
           {sections.map((sec) => (
             <Card key={sec.id} id={sec.id}>
               <CardHeader className="border-b pb-3">
-                <CardTitle className="text-lg text-primary">{sec.title}</CardTitle>
+                <div className="flex flex-wrap items-center gap-2">
+                  <CardTitle className="text-lg text-primary">{sec.title}</CardTitle>
+                  {sec.isMod && (
+                    <Badge variant="secondary" className="gap-1 text-[11px]">
+                      <Sparkles className="h-3 w-3 text-primary" />
+                      Community Mod
+                    </Badge>
+                  )}
+                </div>
               </CardHeader>
               <CardContent className="pt-4">
                 <div
@@ -103,7 +113,8 @@ export function StyleTabs({
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
           <TabsList className="w-full justify-start flex-nowrap overflow-x-auto no-scrollbar sm:flex-wrap">
             {sections.map((sec) => (
-              <TabsTrigger key={sec.id} value={sec.id} className="shrink-0 py-2 sm:py-1.5">
+              <TabsTrigger key={sec.id} value={sec.id} className="shrink-0 gap-1.5 py-2 sm:py-1.5">
+                {sec.isMod && <Sparkles className="h-3.5 w-3.5 text-primary" />}
                 {sec.label}
               </TabsTrigger>
             ))}
@@ -112,7 +123,15 @@ export function StyleTabs({
             <TabsContent key={sec.id} value={sec.id}>
               <Card id={sec.id}>
                 <CardHeader className="border-b pb-3">
-                  <CardTitle className="text-lg sm:text-xl text-primary">{sec.title}</CardTitle>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <CardTitle className="text-lg sm:text-xl text-primary">{sec.title}</CardTitle>
+                    {sec.isMod && (
+                      <Badge variant="secondary" className="gap-1 text-[11px]">
+                        <Sparkles className="h-3 w-3 text-primary" />
+                        Community Mod
+                      </Badge>
+                    )}
+                  </div>
                 </CardHeader>
                 <CardContent className="pt-4 sm:pt-5">
                   <div

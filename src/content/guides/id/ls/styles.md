@@ -125,7 +125,9 @@ Am I Kawaii Yet? Sebelum mendapatkan White Spirit Gauge, dengan Spirit: B, lalu 
 
 Nani The Fuck Is This Setelah mendapatkan White Spirit Gauge, dengan Spirit: B, R, R Setelah kamu mendapatkan White Spirit Gauge, inilah combo yang akan terus kamu lakukan. Style ini memiliki pemeliharaan Spirit Gauge yang sangat bagus, selama kamu bisa mendaratkan Roundslash secara konsisten.
 
-Bushido Style 1 slot Hunter Art (1 SP Art). Tidak dapat melakukan Spirit Roundslashes atau Fade Slashes normal, tetapi memungkinkanmu melakukan serangan balik dan menaikkan Spirit Gauge dengan mudah, selama kamu berhasil menghindari serangan yang datang!
+### Adept Style
+
+*(Bushido Style)* — 1 slot Hunter Art (1 SP Art). Tidak dapat melakukan Spirit Roundslashes atau Fade Slashes normal, tetapi memungkinkanmu melakukan serangan balik dan menaikkan Spirit Gauge dengan mudah, selama kamu berhasil menghindari serangan yang datang!
 
 - Tidak dapat melakukan Spirit Roundslash.
 
@@ -147,7 +149,9 @@ Your waifu is trash Dengan Spirit: setelah Bushido Dodge, X, R Cara paling umum 
 
 [Insert Waifu] Is Best Girl Setelah Bushido Dodge, X, X, X, X, A Combo untuk mengisi Spirit pada Bushido LS. Ini dapat disambungkan ke combo biasamu.
 
-Brave Style 1 slot Hunter Art (1 SP Art). Secara harfiah membuatmu menjadi dewa saat memasuki Brave State dengan melakukan Guard Point terhadap segala sesuatu yang datang ke arahmu. Dalam state apa pun:
+### Valor Style
+
+*(Brave Style)* — 1 slot Hunter Art (1 SP Art). Secara harfiah membuatmu menjadi dewa saat memasuki Valor/Brave State dengan melakukan Guard Point terhadap segala sesuatu yang datang ke arahmu. Dalam state apa pun:
 
 - Y - Brave Sheathe
 
@@ -228,3 +232,29 @@ People Die When They Are Killed X, X, X (ulang) Combo pengisi Spirit khas untuk 
 TL Note: ‘Keikaku’ Means ‘Plan’ X, A, X, A (ulang) Combo alternatif yang menggunakan Fade Slashes yang dipetakan ke tombol A.
 
 Hierarki style-nya adalah PAKAI BRAVE DAN JANGAN GAGAL MELAKUKAN COUNTER KALAU TIDAK KAMU AKAN MATI BERGENANG AIR MATA SEMENTARA ORANG LAIN MENERTAWAKANMU uhuk. Pokoknya Brave > Striker/Bushido > Guild/Aerial/Alchemy, karena Guard Points yang langsung berujung pada instant counter 51 MV adalah mekanik gameplay yang sangat seimbang jika digabungkan dengan keabadian saat menekan Y. Striker dipilih karena art LS sangat bagus, sedangkan Bushido karena menjaga Spirit terasa mudah saat melawan monster yang tepat. Guild dan Alchemy bertempo lebih lambat dibanding dua style lainnya, sementara Aerial benar-benar membutuhkan celah yang bagus untuk memulai.
+
+### Wilds LS Mod (Community Mod)
+
+> **Catatan Mod Komunitas:** Moveset ini **bukan** bagian dari MHGU vanilla. Panduan ini berasal dari mod *open-source* [**MHGU-Wilds-Long-Sword**](https://github.com/zeta233/MHGU-Wilds-Long-Sword) karya **zeta233** (berbasis port moveset MHW Long Sword oleh **Akumi-xu**) untuk **MHGU Recomp (Windows / Android)** serta Switch/emulator dengan **Switch Forge** (folder `Wilds-LS-World` di dalam `mods/`).
+
+Memporting moveset Long Sword dari **Monster Hunter Wilds**—ditambah ekspansi **Lingyue Boost Bracer**—ke dalam MHGU dengan dukungan khusus untuk **seluruh 6 Hunting Styles**.
+
+**Kontrol Inti (Tombol Default):**
+
+- **R + B** (saat senjata terhunus / setelah serangan) — **Special Sheathe**. Dari kuda-kuda ini, tekan **X** untuk **Iai Slash** atau **R** untuk **Iai Spirit Slash** (meng-counter serangan masuk dan menaikkan level Spirit Gauge).
+- **R + A** (di jendela recovery serangan) — **Foresight Slash** (meningkat menjadi **Foresight Whirl Slash** di Red Spirit / Valor Blue Spirit), lanjut **R** untuk **Spirit Roundslash** atau tekan **R** lagi untuk **Spinning Crimson Slash**.
+- **R + X** — **Spirit Thrust** menuju **Spirit Helm Breaker** (7 hit lanjutan; arah udara bisa diatur dengan Left Stick) dan **Spirit Release Slash** (12 hit lanjutan).
+- **Combo X saat Red Spirit** — **Crimson Slash I → II → III**, dapat disambung ke Spirit Slash (`R`), Foresight Slash (`R + A`), atau Special Sheathe (`R + B`).
+- **Tahan R** — **Spirit Charge** menuju charged Spirit Roundslash; bisa dibatalkan saat awal/charge ke Special Sheathe (`B`) atau Foresight Slash (`A`).
+- **Tahan LT (Focus Mode) + R3 (Lock-on)** — Mengarahkan tebasan dengan Right Stick; tekan **Focus + R + Y** untuk **Focus Strike** guna memecahkan **Wounds** monster untuk bonus damage %HP (`0.6% / 1.0% / 1.4%` berurutan per wound), finisher tebasan ganda berarah, serta naik level Spirit (Guild) atau `+250` Valor Gauge (Valor).
+- **ZR** (diam) / **ZR + X + A** — **Lingyue Boost Bracer** (menyimpan hingga 3 bar charge) & **Radiant Sheathe / Radiant Flash Slash** dengan frame **Offset** dan serangan susulan ber-damage tinggi. *(Jika memakai patch tukar tombol R/ZR, ZR menggantikan R untuk serangan dan R mengaktifkan Boost/Radiant Sheathe.)*
+
+**Integrasi pada Seluruh 6 Style:**
+
+- **Guild Style:** Mendapatkan paket Wilds penuh (Special Sheathe, Iai/Iai Spirit Slash, Foresight Slash, Crimson Slash, Spirit Thrust/Helm Breaker, Spirit Release Slash, Focus Strike, Spirit Charge, Boost Bracer) plus cancel Hunter Arts dengan `Sakura Slash` dan `Critical Juncture`.
+- **Valor Style:** Tetap mempertahankan `Y` **Valor Sheathe** asli dan **Guard Point** Blue Spirit (`Valor Spirit Slash I`), ditambah **Crimson Slash**, **Red Foresight Slash** berbasis Valor Gauge, **Focus Strike** (`+250` Valor Gauge saat memecahkan wound), **Enhanced Valor Sheathe** saat Boost aktif, serta unsheathe `ZR + X + A` **Radiant Flash Slash** Offset.
+- **Adept Style:** Mempertahankan Adept Evade asli + counter `X` yang lanjut `R` ke **Spirit Release Slash** (mengonsumsi 1 level Spirit); Iai Spirit Slash yang sukses lanjut `R` → tebasan susulan → `R` → **Spirit Reckoning** (`25` Spirit). Tetap punya Special Sheathe & Boost Bracer; Foresight Slash dan Roundslash biasa dinonaktifkan.
+- **Aerial Style:** Serangan darat mendapat Special Sheathe, Iai/Iai Spirit Slash, Foresight Slash, dan Boost Bracer; di udara tetap mempertahankan Aerial Spirit III asli, plus buffer mendarat `R + B` (langsung Special Sheathe saat mendarat) dan `Focus + R + Y` (langsung Focus Strike saat mendarat).
+- **Striker & Alchemy Styles:** Menggunakan skema tombol Wilds seperti Guild sambil mempertahankan seluruh **3 slot Hunter Art**. Striker mempertahankan Fade Slash mundur asli; Alchemy mempertahankan Side Fade Slash, pengisian Alchemy Gauge dari Spirit III → Roundslash asli, serta `R + Y` saat roll khusus untuk **Alchemy Barrel**.
+
+**Unduhan & Dokumentasi:** [github.com/zeta233/MHGU-Wilds-Long-Sword](https://github.com/zeta233/MHGU-Wilds-Long-Sword)

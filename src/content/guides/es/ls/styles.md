@@ -125,7 +125,9 @@ Aerial Style te obliga a saltar sobre los monstruos para volver a tener acceso a
 
 Nani The Fuck Is This: Después de obtener White Spirit Gauge, con Spirit: B, R, R. Después de conseguir White Spirit Gauge, este es el combo que estarás realizando. Este estilo tiene un mantenimiento de Spirit Gauge extremadamente bueno, siempre y cuando puedas conectar con fiabilidad el Roundslash.
 
-Bushido Style: 1 ranura de Hunter Art (1 SP Art). No puedes realizar Spirit Roundslashes ni Fade Slashes normales, ¡pero te permite contraatacar y ganar subidas de Spirit Gauge fácilmente, siempre que esquives ataques entrantes!
+### Adept Style
+
+*(Bushido Style)* — 1 ranura de Hunter Art (1 SP Art). No puedes realizar Spirit Roundslashes ni Fade Slashes normales, ¡pero te permite contraatacar y ganar subidas de Spirit Gauge fácilmente, siempre que esquives ataques entrantes!
 
 - No puedes hacer Spirit Roundslash.
 
@@ -147,7 +149,9 @@ Tu waifu es basura: Con Spirit: después de Bushido Dodge, X, R. La forma más c
 
 [Inserta tu waifu] es Best Girl: Después de Bushido Dodge, X, X, X, X, A. Un combo para cargar Spirit en Bushido LS. Esto puede enlazar hacia tus combos típicos.
 
-Brave Style: 1 ranura de Hunter Art (1 SP Art). Literalmente te conviertes en un dios cuando entras en Brave State haciendo Guard Point a todo lo que se te cruce. En cualquier estado:
+### Valor Style
+
+*(Brave Style)* — 1 ranura de Hunter Art (1 SP Art). Literalmente te conviertes en un dios cuando entras en Valor/Brave State haciendo Guard Point a todo lo que se te cruce. En cualquier estado:
 
 - Y - Brave Sheathe
 
@@ -228,3 +232,29 @@ La gente muere cuando la matan: X, X, X (repetir). El combo típico para cargar 
 Nota de TL: «Keikaku» significa «Plan»: X, A, X, A (repetir). Un combo alternativo que utiliza los Fade Slashes asignados a A.
 
 La jerarquía de estilos es USA BRAVE Y TAMPOCO FALLES EL CONTRAATAQUE O MORIRÁS EN UN CHARCO DE TUS PROPIAS LÁGRIMAS MIENTRAS TODOS LOS DEMÁS SE RÍEN DE TI cof En fin, Brave > Striker/Bushido > Guild/Aerial/Alchemy, porque los Guard Points que encadenan en contraataques instantáneos de 51 MV son una mecánica de juego totalmente equilibrada cuando los combinas con inmortalidad al presionar Y. Striker porque las arts de LS son geniales, Bushido porque mantener el Spirit es fácil contra los monstruos adecuados. Guild y Alchemy tienen un ritmo más lento que los otros dos, mientras que Aerial realmente necesita una buena apertura para arrancar.
+
+### Wilds LS Mod (Community Mod)
+
+> **Nota de Mod Comunitario:** Este moveset **no** forma parte de MHGU vanilla. Proviene del mod *open-source* [**MHGU-Wilds-Long-Sword**](https://github.com/zeta233/MHGU-Wilds-Long-Sword) de **zeta233** (basado en el port de MHW Long Sword de **Akumi-xu**) para **MHGU Recomp (Windows / Android)** y Switch/emuladores con **Switch Forge** (carpeta `Wilds-LS-World` dentro de `mods/`).
+
+Adapta el moveset de Long Sword de **Monster Hunter Wilds**—junto con la expansión **Lingyue Boost Bracer**—a MHGU con soporte dedicado para **los 6 Hunting Styles**.
+
+**Controles Principales (Por Defecto):**
+
+- **R + B** (desenvainado / tras ataques) — **Special Sheathe**. Desde la postura, pulsa **X** para **Iai Slash** o **R** para **Iai Spirit Slash** (contraataca golpes entrantes y sube el nivel de Spirit Gauge).
+- **R + A** (en la ventana de recuperación) — **Foresight Slash** (mejorado a **Foresight Whirl Slash** en Red Spirit / Valor Blue Spirit), encadenando con **Spirit Roundslash** (`R`) o **Spinning Crimson Slash** (`R` de nuevo).
+- **R + X** — **Spirit Thrust** hacia **Spirit Helm Breaker** (7 golpes retrasados; dirige en el aire con Left Stick) y **Spirit Release Slash** (12 golpes retrasados).
+- **Combo X en Red Spirit** — **Crimson Slash I → II → III**, cancelable en Spirit Slash (`R`), Foresight Slash (`R + A`) o Special Sheathe (`R + B`).
+- **Mantener R** — **Spirit Charge** hacia Spirit Roundslash cargado; se puede cancelar al inicio/carga hacia Special Sheathe (`B`) o Foresight Slash (`A`).
+- **Mantener LT (Focus Mode) + R3 (Lock-on)** — Apunta tajos direccionales con el stick derecho; pulsa **Focus + R + Y** para **Focus Strike** y reventar **Wounds** del monstruo con daño extra porcentual (`0.6% / 1.0% / 1.4%` secuencial), remates direccionales dobles y subida de Spirit (Guild) o `+250` Valor Gauge (Valor).
+- **ZR** (en reposo) / **ZR + X + A** — **Lingyue Boost Bracer** (hasta 3 barras de carga) y **Radiant Sheathe / Radiant Flash Slash** con frames de **Offset** y remates de alto daño. *(Con el parche opcional de intercambio R/ZR, ZR reemplaza a R en ataques y R activa Boost/Radiant Sheathe.)*
+
+**Integración en los 6 Styles:**
+
+- **Guild Style:** Kit completo de Wilds (Special Sheathe, Iai/Iai Spirit Slash, Foresight Slash, Crimson Slash, Spirit Thrust/Helm Breaker, Spirit Release Slash, Focus Strike, Spirit Charge, Boost Bracer) más cancelaciones con `Sakura Slash` y `Critical Juncture`.
+- **Valor Style:** Mantiene el `Y` **Valor Sheathe** nativo y el **Guard Point** en Blue Spirit (`Valor Spirit Slash I`), añadiendo **Crimson Slash**, **Red Foresight Slash** con Valor Gauge, **Focus Strike** (`+250` Valor Gauge al romper wound), **Enhanced Valor Sheathe** con Boost activo y **Radiant Flash Slash** Offset al desenvainar con `ZR + X + A`.
+- **Adept Style:** Mantiene Adept Evade nativo + contraataque `X` que encadena con `R` hacia **Spirit Release Slash** (consume 1 nivel de Spirit); un Iai Spirit Slash exitoso encadena `R` → corte de seguimiento → `R` → **Spirit Reckoning** (`25` Spirit). Mantiene Special Sheathe y Boost Bracer; Foresight Slash y Roundslash normal están desactivados.
+- **Aerial Style:** Los ataques en tierra ganan Special Sheathe, Iai/Iai Spirit Slash, Foresight Slash y Boost Bracer; en el aire mantiene Aerial Spirit III nativo más buffers al aterrizar: `R + B` (aterriza en Special Sheathe) y `Focus + R + Y` (aterriza en Focus Strike).
+- **Striker y Alchemy Styles:** Comparten los controles Wilds de Guild conservando los **3 espacios de Hunter Art**. Striker conserva el Fade Slash hacia atrás nativo; Alchemy conserva Side Fade Slash, la carga de Alchemy Gauge con Spirit III → Roundslash y `R + Y` al rodar para el **Alchemy Barrel**.
+
+**Descarga y Documentación:** [github.com/zeta233/MHGU-Wilds-Long-Sword](https://github.com/zeta233/MHGU-Wilds-Long-Sword)

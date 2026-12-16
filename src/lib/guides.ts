@@ -70,11 +70,14 @@ export function splitStylesHtml(html: string): {
     const startAfterH3 = (m.index ?? 0) + m[0].length;
     const endIdx = i + 1 < matches.length ? (matches[i + 1].index ?? html.length) : html.length;
     const rawTitle = m[2].replace(/<[^>]+>/g, '').trim();
-    const shortLabel = rawTitle.replace(/\s+Style$/i, '').trim();
+    const isMod = /\(community mod\)/i.test(rawTitle);
+    const cleanTitle = rawTitle.replace(/\s*\(Community Mod\)\s*/i, '').trim();
+    const shortLabel = cleanTitle.replace(/\s+Style$/i, '').trim();
     return {
       id: m[1],
       label: shortLabel,
-      title: rawTitle,
+      title: cleanTitle,
+      isMod,
       html: html.slice(startAfterH3, endIdx).trim(),
     };
   });
