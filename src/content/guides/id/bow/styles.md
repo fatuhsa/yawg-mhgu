@@ -11,7 +11,7 @@ sectionLabel: "Style & Kontrol"
 sectionOrder: 2
 locale: "id"
 pages: 25
-summary: "Bow memungkinkanmu menyerang dari jarak menengah dan memberikan efek phial! Pelajari kontrol serta kelebihan dan kekurangan setiap Style untuk Bow."
+summary: "Tembakan charge jarak menengah dengan coating dan Power Shot."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 21
-summary: "The Sword and Shield is a fast, versatile weapon, capable of a little bit of every other type of weapon. It has the ability to block, forward roll,has gapclosers, has both strong and weak attacks, and can even do a littl..."
+summary: "Fast, agile blade with item use, oils, and versatile Hunter Arts."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -19,7 +19,7 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 ### Guild Style
 
-Two Hunter Art slots (1 SP Art). Endlessly chain yourattacks with the potent backstep charge attack, use items while unsheathed, quickly attack with a flurry of slashes, and do a little bit of everything!
+Two Hunter Art slots (1 SP Art). Endlessly chain your attacks with the potent backstep charge attack, use items while unsheathed, quickly attack with a flurry of slashes, and do a little bit of everything!
 
 - X + A or Forward + X while sheathed -Rush Slash (provides Super Armor for a brief period) - 18% damage
 
@@ -61,7 +61,7 @@ Two Hunter Art slots (1 SP Art). Endlessly chain yourattacks with the potent bac
 
 - While Guarding, Y - Use Item
 
-Guild Style features all of the classical Sword and Shield moves, including the bad ones which you never want to use. It also features the ability tochain into most other moves at any time, whether it’s with the Round Slash or with the Backstep Charge.This makes Guild SnS quite versatile and easy to use to boot.
+Guild Style features all of the classical Sword and Shield moves, including the bad ones which you never want to use. It also features the ability to chain into most other moves at any time, whether it’s with the Round Slash or with the Backstep Charge.This makes Guild SnS quite versatile and easy to use to boot.
 
 **Recommended Hunter Arts:**
 
@@ -81,13 +81,13 @@ Super Armored Item Use X + A, R + Y. This short combo will allow you to use item
 
 ### Striker Style
 
-Three Hunter Art slots (1 SP Art). Lose access tothe backstep charge attack in exchange for an additional HA slot, as well as Super Armor wheneveryou use an item while unsheathed.
+Three Hunter Art slots (1 SP Art). Lose access to the backstep charge attack in exchange for an additional HA slot, as well as Super Armor wheneveryou use an item while unsheathed.
 
 - Cannot Backstep Charge.
 
 - Has natural Super Armor when using items while unsheathed.
 
-Striker Style only loses the Backstep Charge, whichremoves your ability to infinitely extend your combo, but gains infinitely more use in the form of that 3rd HA Slot. With it you can run one more of SnS’s fantastic arts, which is usually going to be Round Force. Be honest, you weren’treally using that combo extend capability were you?
+Striker Style only loses the Backstep Charge, which removes your ability to infinitely extend your combo, but gains infinitely more use in the form of that 3rd HA Slot. With it you can run one more of SnS’s fantastic arts, which is usually going to be Round Force. Be honest, you weren’treally using that combo extend capability were you?
 
 **Recommended Hunter Arts:**
 
@@ -149,7 +149,7 @@ Post-Dodge Distance Closing B, then after successfully dodging an attack, X + A,
 
 Post-Dodge Leaping Assault B, then after successfully dodging an attack, X, X. The basic Post-Adept Dodge combo for close-range monsters.
 
-Backstep Strike X + A, X, X, X, Back + A, then after successfullydodging an attack, X, (repeat from first X) This combo utilizes the Backstep Charge Adept Dodge,and generally makes you look cool as hell if you can pull it off.
+Backstep Strike X + A, X, X, X, Back + A, then after successfullydodging an attack, X, (repeat from first X) This combo utilizes the Backstep Charge Adept Dodge, and generally makes you look cool as hell if you can pull it off.
 
 ### Valor Style
 
@@ -187,7 +187,7 @@ Valor Backflip Rush While in Valor State: X, X, X + A, wait for followup, X + A.
 
 ### Alchemy Style
 
-Three Hunter Art slots (3 SP Arts). Lose many of themore annoying attacks to perform Round Slashes faster and earlier in a combo, as well as gain access to the Alchemy Barrel.
+Three Hunter Art slots (3 SP Arts). Lose many of the more annoying attacks to perform Round Slashes faster and earlier in a combo, as well as gain access to the Alchemy Barrel.
 
 - Cannot Shield Combo.
 

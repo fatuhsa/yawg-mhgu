@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "id"
 pages: 33
-summary: "Light Bowgun menghadirkan kekuatan Rapid Fire sekaligus memiliki mobilitas seperti Gunner lainnya"
+summary: "Gunner lincah andalkan Rapid Fire, elemen, dan amunisi status."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

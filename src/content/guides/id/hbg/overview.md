@@ -11,7 +11,7 @@ sectionLabel: "Ringkasan"
 sectionOrder: 1
 locale: "id"
 pages: 28
-summary: "Saksikan kekuatan murni Bowgun dengan Heavy Bowgun! Lakukan Siege untuk menembakkan peluru lebih cepat! Hempaskan monster dengan kekuatan layaknya meriam! Jika kamu ingin merasakan kekuatan sesungguhnya, mainkan Heavy Bowgun!"
+summary: "Meriam berdaya hancur tinggi berbasis Siege Mode dan Pierce."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

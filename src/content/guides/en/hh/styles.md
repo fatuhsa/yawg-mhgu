@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 31
-summary: "Special Thanks to: Bubbles"
+summary: "Blunt weapon that chains attacks into party-wide melody buffs."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -97,7 +97,7 @@ Fortissimo Forward + X, R, Left + R A combo good for approaching while Reciting 
 
 - X + A - Sweep ‘n Slam (Note 3)
 
-Striker Style has the same moveset as FU, while alsohaving the Recital mechanic of the modern games. This leads to bad times. Not only are you stuckin recovery after performing Sweep ‘n Slam, but you don’t have Flourish to pump out the notesthat are more awkward to get. All this for an extra HA slot… with which you can do… what exactly?
+Striker Style has the same moveset as FU, while also having the Recital mechanic of the modern games. This leads to bad times. Not only are you stuckin recovery after performing Sweep ‘n Slam, but you don’t have Flourish to pump out the notesthat are more awkward to get. All this for an extra HA slot… with which you can do… what exactly?
 
 **Recommended Hunter Arts:**
 
@@ -113,7 +113,7 @@ Slur A, A, A A quick way to smack the monster’s tail to help sever it.
 
 ### Aerial Style
 
-1 Hunter Art slot (1 SP Art). Aerial Jump on top ofmonsters to perform a Flourish with any two notes, and perform a faster Recital.
+1 Hunter Art slot (1 SP Art). Aerial Jump on top of monsters to perform a Flourish with any two notes, and perform a faster Recital.
 
 - Cannot Flourish.
 
@@ -131,7 +131,7 @@ Aerial Style removes your ability to perform Flourishesin exchange for a faster 
 
 Double Sharp B, then Post-Aerial Hop, (any two note combinations),R, R This is a good way to finish the last two notes of your Melody, then immediately Reciting it.
 
-Sharp Key Signature Forward + X, X, B, then Post-Aerial Hop, (any twonote combinations), R, R A good way to set up any Melody with a Note 1 starter,or Self-Improvement, then immediately Reciting it.
+Sharp Key Signature Forward + X, X, B, then Post-Aerial Hop, (any two note combinations), R, R A good way to set up any Melody with a Note 1 starter, or Self-Improvement, then immediately Reciting it.
 
 ### Adept Style
 
@@ -151,7 +151,7 @@ Adept Style is like Aerial Style in terms of which moves are removed, but it let
 
 - Absolute Readiness
 
-Common Time B, then Post-Adept Dodge, (any 3 note combinations),R, R The basic Post-Adept Dodge combo. Quickly set up anythree-note Melodies, then immediately Recite it. Pretty neat.
+Common Time B, then Post-Adept Dodge, (any 3 note combinations),R, R The basic Post-Adept Dodge combo. Quickly set up any three-note Melodies, then immediately Recite it. Pretty neat.
 
 ### Valor Style
 
@@ -201,7 +201,7 @@ Tuplet While in Valor State: Forward + X, B, R, R A way to perform the Valor Bra
 
 ### Alchemy Style
 
-3 Hunter Art slots (3 SP Arts). Charge the AlchemyBarrel to give your team enhanced support with items as well as Melodies!
+3 Hunter Art slots (3 SP Arts). Charge the Alchemy Barrel to give your team enhanced support with items as well as Melodies!
 
 - Cannot Flourish.
 

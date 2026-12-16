@@ -11,7 +11,7 @@ sectionLabel: "Resumen"
 sectionOrder: 1
 locale: "es"
 pages: 25
-summary: "El Bow te permite atacar desde media distancia y aplicar efectos de phials."
+summary: "Disparos cargados a media distancia con coatings y Power Shots."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

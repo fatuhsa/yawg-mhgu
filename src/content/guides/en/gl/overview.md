@@ -11,13 +11,13 @@ sectionLabel: "Overview"
 sectionOrder: 1
 locale: "en"
 pages: 24
-summary: "Special Thanks to: Kapu"
+summary: "Armored lance mixing pokes, explosive shelling, and Wyvern's Fire."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Intro
 
-Special Thanks to: Kapu#1178 for giving it a once-overand providing feedback before release.
+Special Thanks to: Kapu#1178 for giving it a once-over and providing feedback before release.
 
 The only weapon that can poke and boom at the same time, Gunlance! Build up heat by shelling, then lock your heat by Wyvernsfire! Use that heat to deal more damage with your thrusts! Use different shell types for different purposes, and blow down the monster with explosions!
 
@@ -25,7 +25,7 @@ Please do not attempt to request edit access. Your request will be ignored. If y
 
 ### Purpose
 
-This guide is meant for new players of Monster HunterGenerations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-schoolgames, and wish to play as Gunlance. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
+This guide is meant for new players of Monster Hunter Generations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-school games, and wish to play as Gunlance. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
 
 ### Guide Contents
 
@@ -35,9 +35,9 @@ This guide will contain a comprehensive guide on GL controls, commentary on GL s
 
 ### How Do I Play Gunlance?
 
-- Thrust with X, Shell with A. You can also perform an upswing attack with X + A, which is useful for extending combos. You can guard with R, from whichyou can also thrust or shell.
+- Thrust with X, Shell with A. You can also perform an upswing attack with X + A, which is useful for extending combos. You can guard with R, from which you can also thrust or shell.
 
-- You must shell in order to increase the Heat Gauge,which you see in the top-left. Each color of the gauge corresponds to a different amount of raw boost, Yellow being none, Orange 15%, and Red 20%.
+- You must shell in order to increase the Heat Gauge, which you see in the top-left. Each color of the gauge corresponds to a different amount of raw boost, Yellow being none, Orange 15%, and Red 20%.
 
 - Making the Heat Gauge fill completely will completelyempty the Heat Gauge and force you to overheat, preventing the Heat Gauge from moving.
 
@@ -57,15 +57,15 @@ This guide will contain a comprehensive guide on GL controls, commentary on GL s
 
 2. Use shells to extend your combos when you’ve locked your Heat.
 
-3. Like Lance,ending your Guard has a long animation. Backstep to quickly end the animation.
+3. Like Lance, ending your Guard has a long animation. Backstep to quickly end the animation.
 
-4. Also like Lance,you may move around while Guarding. Moving while Guarding lets you restore Stamina at a normal rate.
+4. Also like Lance, you may move around while Guarding. Moving while Guarding lets you restore Stamina at a normal rate.
 
 5. Each Shell type is good at different things, reflected in damage modifiers for specific actions.
 
 6. Normal: Has a standard explosion radius as well asa standard Heat Gauge. Best at Full Bursts. Loads 5 shots.
 
-7. Long: Has an increased range and the Red portion ofthe Gauge is extended. Good at both Full Bursts and Charged Shots, but deals more damagewith WyvernsFire. Loads 3 shots.
+7. Long: Has an increased range and the Red portion of the Gauge is extended. Good at both Full Bursts and Charged Shots, but deals more damagewith WyvernsFire. Loads 3 shots.
 
 8. Wide: Spreads out over a wider area and the Orange potion of the Gauge is extended. Good at Charged Shots, but is weak at Full Bursts. Loads2 shots.
 
@@ -91,9 +91,9 @@ This guide will contain a comprehensive guide on GL controls, commentary on GL s
 
 - Alchemy Gunlance lets you Wyvernsfire more often and doesn’t let you perform Upswing mid-combo in exchange for the Alchemy Barrel.
 
-- The Gunlance HAs are hit and miss.On the one hand you have Dragon’s Breath, which maxes your Heat Gauge and locks it there for a few minutes,and is fantastic, as well as Blast Dash which gives Gunlance some much-needed mobility.
+- The Gunlance HAs are hit and miss.On the one hand you have Dragon’s Breath, which maxes your Heat Gauge and locks it there for a few minutes, and is fantastic, as well as Blast Dash which gives Gunlance some much-needed mobility.
 
-- On the other hand you have the mediocre Dragon Blastwhich deals fixed damage while you stay still as well as the sadly disappointing AA Flares,which is basically a shell combo.
+- On the other hand you have the mediocre Dragon Blastwhich deals fixed damage while you stay still as well as the sadly disappointing AA Flares, which is basically a shell combo.
 
 ### Cool Stuff
 

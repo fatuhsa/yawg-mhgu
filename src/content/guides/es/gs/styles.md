@@ -11,7 +11,7 @@ sectionLabel: "Estilos y Controles"
 sectionOrder: 2
 locale: "es"
 pages: 20
-summary: "La Great Sword tiene un kit sencillo, aunque dominar el arma puede llevar muchas horas de práctica y cacería real. Carga tus ataques y descárgalos todos sobre el monstruo de un solo golpe, o entra y sal realizando ataques simpl..."
+summary: "Tajos cargados lentos y masivos centrados en aberturas."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

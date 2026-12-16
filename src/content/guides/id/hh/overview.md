@@ -11,7 +11,7 @@ sectionLabel: "Ringkasan"
 sectionOrder: 1
 locale: "id"
 pages: 31
-summary: "Ucapan Terima Kasih Khusus kepada: Bubbles"
+summary: "Senjata tumpul yang merangkai serangan menjadi buff melodi tim."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

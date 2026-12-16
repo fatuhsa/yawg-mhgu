@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "en"
 pages: 20
-summary: "If you want to play a weapon that can pack a punch but also has good mobility, then Long Sword is for you. Long Sword has the power to empoweritself through its Spirit Combos and gracefully move around the enemy with Fad..."
+summary: "Fluid combos and Spirit Gauge counters with generous reach."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -27,7 +27,7 @@ II 750 (1100 SP) 10 + 10 + 40 + 20 + 40 + 20 = 140% / 6 hits
 
 III 830 (1196 SP) 10 + 10 + 40 + 15 + 15 + 40 + 15 + 15 = 160% / 8 hits Connecting any of the slashes will level your Spirit Gauge by one level, but only once for each use of this HA.
 
-桜花気刃斬, cough, sorry, Sakura Slash is a great HA overall,packing both damage and utility. Simply landing one of the wide-range slashes on any monster will instantly level your Spirit Gauge, letting you, say, perform a Spirit Roundslash andcanceling that into this HA. Or, if you don’t havethe time to perform a full Spirit Combo, you can just pop this and level up your gauge, or more often, maintain Red Spirit. You can also use this on BraveLS to get White Spirit while you don’t have Brave Mode… for some reason?
+桜花気刃斬, cough, sorry, Sakura Slash is a great HA overall, packing both damage and utility. Simply landing one of the wide-range slashes on any monster will instantly level your Spirit Gauge, letting you, say, perform a Spirit Roundslash andcanceling that into this HA. Or, if you don’t have the time to perform a full Spirit Combo, you can just pop this and level up your gauge, or more often, maintain Red Spirit. You can also use this on BraveLS to get White Spirit while you don’t have Brave Mode… for some reason?
 
 ### Unhinged Spirit (練気解放円月斬り)
 
@@ -41,7 +41,7 @@ II 500 (800 SP) 60
 
 III 580 (896 SP) 90 The opening slash of this HA can chain into the restof the Spirit Combo, and has the same MV as Spirit Slash I - 28% damage.
 
-Unhinged Spirit’s usefulness relies on how often the monster leaves itself open, which… isn’t much of the time admittedly. Still, this HA has its uses,like spamming Spirit Slashes on Alchemy LS to charge the gauge quickly or on Aerial LS to ignore the highconsumption of Spirit.
+Unhinged Spirit’s usefulness relies on how often the monster leaves itself open, which… isn’t much of the time admittedly. Still, this HA has its uses, like spamming Spirit Slashes on Alchemy LS to charge the gauge quickly or on Aerial LS to ignore the highconsumption of Spirit.
 
 ### Critical Juncture (鏡花の構え)
 

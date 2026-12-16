@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 33
-summary: "Light Bowgun provides the power of Rapid Fire whilealso having the mobility of any self"
+summary: "Agile gunner firing Rapid Fire ammo, elements, and status shots."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -75,7 +75,7 @@ Striker Style replaces one of your mobility tools for an additional HA slot, whi
 
 - B - Aerial Hop
 
-- After Aerial Hopping, you’ll Power Load automatically,as long as you were unsheathed and if you could Reload.
+- After Aerial Hopping, you’ll Power Load automatically, as long as you were unsheathed and if you could Reload.
 
 - Post-Aerial Hop, X + A -Aerial Downward Shot
 
@@ -99,7 +99,7 @@ Striker Style replaces one of your mobility tools for an additional HA slot, whi
 
 - After Adept Reload or Post-Adept Dodge, A F- ire Shot
 
-Adept Style is the best LBG style simply due to thepower boost it gets from Adept Reloading. If performed frequently, you can also reposition quickly and maintain enhanced damage.
+Adept Style is the best LBG style simply due to the power boost it gets from Adept Reloading. If performed frequently, you can also reposition quickly and maintain enhanced damage.
 
 **Recommended Hunter Arts:**
 
@@ -107,13 +107,13 @@ Adept Style is the best LBG style simply due to thepower boost it gets from Adep
 
 ### Valor Style
 
-1 Hunter Art slot (1 SP Art). Use the Valor Load topower up your shots, and enter Valor Mode to enable a special type of shot fired when you sidestep. In any mode:
+1 Hunter Art slot (1 SP Art). Use the Valor Load to power up your shots, and enter Valor Mode to enable a special type of shot fired when you sidestep. In any mode:
 
 - Cannot Backstep from idle.
 
 - Y - Valor Stance
 
-- During Valor Stance, X - Valor Load(If performed while sparks are emitted from the Bowgun during the Valor Stance animation, loads more quickly. You must release Y to activate this effect. Additionally provides Recoil Down +1 as longas the Valor Load is in effect.) Outside of Valor Mode:
+- During Valor Stance, X - Valor Load(If performed while sparks are emitted from the Bowgun during the Valor Stance animation, loads more quickly. You must release Y to activate this effect. Additionally provides Recoil Down +1 as long as the Valor Load is in effect.) Outside of Valor Mode:
 
 - Cannot perform a Step after Fire Shot.
 
@@ -125,7 +125,7 @@ Adept Style is the best LBG style simply due to thepower boost it gets from Adep
 
 - On performing the third step in a step combo - Valor Buster (fires 3 Valor S in quick succession)
 
-Valor Style is gimmicky. The Valor S fired don’t have much effect and can’t be fired precisely. If you’re using Valor LBG, then you should focus on the fixedreload time that Valor Load offers. If you’re playing Valor LBG, you either 1) think Adept LBG istoo hard :( or 2) you have the reaction time of a snail on acid.
+Valor Style is gimmicky. The Valor S fired don’t have much effect and can’t be fired precisely. If you’re using Valor LBG, then you should focus on the fixedreload time that Valor Load offers. If you’re playing Valor LBG, you either 1) think Adept LBG is too hard :( or 2) you have the reaction time of a snail on acid.
 
 **Recommended Hunter Arts:**
 
@@ -137,7 +137,7 @@ Valor Style is gimmicky. The Valor S fired don’t have much effect and can’t 
 
 - In midair when zero shots are loaded, A - Jumping Reload Swing
 
-- To charge the Alchemy Barrel faster,land shots in Critical Distance.
+- To charge the Alchemy Barrel faster, land shots in Critical Distance.
 
 - In the Alchemy Barrel, Alchemy S replaces AlchemyWhetstones. When loaded, Alchemy S is Rapid Fired automatically, and charges HAs faster.
 

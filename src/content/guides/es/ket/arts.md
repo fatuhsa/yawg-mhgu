@@ -11,7 +11,7 @@ sectionLabel: "Support y Skills"
 sectionOrder: 3
 locale: "es"
 pages: 0
-summary: "El arma predilecta tanto para las señoras locas de los gatos como para los hipsters del meta — guía de Prowler (Ket) para Monster Hunter Generations Ultimate."
+summary: "Juega como Palico usando Support Moves, Boomerangs y 8 Fortes."
 styles: ["Charisma", "Fighting", "Protection", "Assist", "Healing", "Bombing", "Gathering", "Beast"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

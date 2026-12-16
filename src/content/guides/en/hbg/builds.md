@@ -11,13 +11,13 @@ sectionLabel: "Weapons & Builds"
 sectionOrder: 4
 locale: "en"
 pages: 28
-summary: "Witness the sheer power of a Bowgun with Heavy Bowgun!Seige in order to fire shots faster! Blow away monsters with the force of a cannon! If you wantto feel the power, play Heavy Bowgun!"
+summary: "High-damage cannon built around Siege Mode and Pierce fire."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Shot Almanac - HBG Vers.
 
-This section will cover all of the shot types as well as their Siege incarnations, if available. But before we cover shots, let’s cover Critical Distance andother important things related to shot types.
+This section will cover all of the shot types as well as their Siege incarnations, if available. But before we cover shots, let’s cover Critical Distance and other important things related to shot types.
 
 ### Critical Distance
 
@@ -33,7 +33,7 @@ Long Yellow 0.8
 
 Ex. Long Red 0.5
 
-Being in Critical Distance is very important for allGunner weapons, as it is a skill-free 50% damage boost. Constantly being in Critical Distance takestime, effort, and experience to learn but knowing when you’re hitting in Critical Distance goes a longway. Not all shots have Critical Distance, but most of them do. In the shot type section, I’ll note whichshots do and do not have Critical Distance.
+Being in Critical Distance is very important for all Gunner weapons, as it is a skill-free 50% damage boost. Constantly being in Critical Distance takes time, effort, and experience to learn but knowing when you’re hitting in Critical Distance goes a long way. Not all shots have Critical Distance, but most of them do. In the shot type section, I’ll note which shots do and do not have Critical Distance.
 
 ### Recoil
 
@@ -43,7 +43,7 @@ Your bowgun has a separate Recoil rating which reducesthe amount of recoil you�
 
 Your Bowgun’s Recoil Ratings can be one of the following: Minimum (3 levels) < V. Low < Low < Some < Average< High < V. High < Maximum (2 levels) Yes, you can lower your Bowgun’s Recoil tobelow Minimum, and there’s 3 levels of it. In practice this doesn’t matter unless you’re spamming Wyvern S.
 
-For all shot types, you’ll have a range for No Recoil,then there will be two stages where you’ll have Low Recoil. After that comes High Recoil. In the Shot Type descriptions, I’ll list the last point whereyou fire recoillessly.
+For all shot types, you’ll have a range for No Recoil, then there will be two stages where you’ll have Low Recoil. After that comes High Recoil. In the Shot Type descriptions, I’ll list the last point whereyou fire recoillessly.
 
 Siege reduces the effects of Recoil, but doesnot lower the level of Recoil, as erroneously believed.
 
@@ -71,7 +71,7 @@ Shot Level Damage Recoilless Req. Fast Reload Req.
 
 3 10% per bounce High Bel. Avg Normal S. Lv. 3 bounce off of the monster randomly.Bounces do not benefit from Critical Distance. Siege Capacity: 15
 
-Pierce Hits the monster multiple times with a single projectile. Has a slightly higher recoil and slightly lower reload speed than Pellet. Critical Distance does notstart until a certain distance. Critical Distance extends for each successive level of Pierce. Benefitsfrom the Pierce/Pierce Up skill.
+Pierce Hits the monster multiple times with a single projectile. Has a slightly higher recoil and slightly lower reload speed than Pellet. Critical Distance does not start until a certain distance. Critical Distance extends for each successive level of Pierce. Benefitsfrom the Pierce/Pierce Up skill.
 
 Shot Level Damage Recoilless Req. Fast Reload Req.
 
@@ -81,7 +81,7 @@ Shot Level Damage Recoilless Req. Fast Reload Req.
 
 3 7% * 5 hits Some Fast Siege Capacity: 12
 
-Pellet Hits multiple monsters with a spray of bullets. Hasslightly lower recoil and faster reload speed than Pierce. Does not have Critical Distance, but insteadhas Optimal Distance, where hitting in Optimal Distance deals the maximum amount of hits. This Distanceis delayed for a bit. Optimal Distance extends with each level of Pellet. Benefits from thePellet/Spread Up skill.
+Pellet Hits multiple monsters with a spray of bullets. Hasslightly lower recoil and faster reload speed than Pierce. Does not have Critical Distance, but insteadhas Optimal Distance, where hitting in Optimal Distance deals the maximum amount of hits. This Distanceis delayed for a bit. Optimal Distance extends with each level of Pellet. Benefits from the Pellet/Spread Up skill.
 
 Shot Level Damage Recoilless Req. Fast Reload Req.
 
@@ -167,7 +167,7 @@ Damage Recoilless Req. Fast Reload Req.
 
 Covers the special Internal Shots, which cannot becrafted and are tied to the Bowgun of your choice. All Internal Shots benefit from TrueShot Up.
 
-Force Acts as a more powerful Normal-like shot, with additionalRecoil.
+Force Acts as a more powerful Normal-like shot, with additional Recoil.
 
 Shot Level Damage Recoilless Req. Fast Reload Req.
 
@@ -317,13 +317,13 @@ If you plan on using lolValor at all, you want to choose an HBG with a relevant 
 
 **Low Rank (Village 1-6*, Hub 1-3*)**
 
-- **Petrified Cannon:** The most basic of HBGs, you’ll probably drop thislike a hot sack of rocks as soon as you get access to the **Meteor Bazooka**. Useful for self-defense.
+- **Petrified Cannon:** The most basic of HBGs, you’ll probably drop this like a hot sack of rocks as soon as you get access to the **Meteor Bazooka**. Useful for self-defense.
 
 - **Meteor Bazooka:** The only real reason that you’ll use this is to be slightly better at a slightly earlier point than the **Petrified Cannon** since this is a decent enoughHBG to be used at this point in the game.
 
-- **Hidden Gambit:** Hidden Gambit has natural Some recoil which means you can take advantage of the 4-capacity P2 it has, and you can Siege the P1s ifyou really want to do that.
+- **Hidden Gambit:** Hidden Gambit has natural Some recoil which means you can take advantage of the 4-capacity P2 it has, and you can Siege the P1s if you really want to do that.
 
-- **Bite Blaster:** Has a very good natural capacity of Normal 2s andcan even Siege those. Also has natural Some Recoil, but it’s more meant for the Pellet Sthat this HBG can fire.
+- **Bite Blaster:** Has a very good natural capacity of Normal 2s and can even Siege those. Also has natural Some Recoil, but it’s more meant for the Pellet Sthat this HBG can fire.
 
 - **Cirrus Blaster:** The Mizutsune HBG is very solid since it has good capacity of all levels of Pierce and has natural Some recoil it can leverage in order to fire all of those recoillessly.
 
@@ -335,13 +335,13 @@ If you plan on using lolValor at all, you want to choose an HBG with a relevant 
 
 - **Sayyad Cannon / Seditious Cannon:** The Seregios HBG remains a good option for Siege-lessgameplay through early High Rank since it upgrades fairly early on. You still have to keep in mind that this is a pure-Normal HBG unless you can get Recoil Down, which is rare early-game.Seditious Cannon is basically a straight upgrade.
 
-- **Hidden Gambit:** The Nargacuga HBG is still pretty great, especiallywhen you upgrade it, as that will let you get slightly higher capacities on Pierce S Lv. 1.
+- **Hidden Gambit:** The Nargacuga HBG is still pretty great, especially when you upgrade it, as that will let you get slightly higher capacities on Pierce S Lv. 1.
 
 - **Bite Blaster:** Yup, still good. Good Normal 2 capacity, good Pelletcapacity (if you really want that), and still that natural Some recoil.
 
-- **Cirrus Blaster:** Same story. Natural Some Recoil, good Pierce capacities,just a great Siege-less HBG.
+- **Cirrus Blaster:** Same story. Natural Some Recoil, good Pierce capacities, just a great Siege-less HBG.
 
-- **Queen’s Longfire:** The Rathian HBG really takes me back to 3U, whereit was the Normal HBG of choice, especially when you Limiter Removal it. It’s stillgood here, with a really high Normal capacity, but no Siege on the Normal 2s. A great option forNormal Siege-less gameplay.
+- **Queen’s Longfire:** The Rathian HBG really takes me back to 3U, whereit was the Normal HBG of choice, especially when you Limiter Removal it. It’s still good here, with a really high Normal capacity, but no Siege on the Normal 2s. A great option forNormal Siege-less gameplay.
 
 - **Guerrera Cannon:** V. Fast Reload Speed will make you reload at the speedof nyoom, and good Pierce capacities promote good Pierce 1 gameplay. Avg. Recoil sortasucks but that doesn’t matter for Pierce 1s.
 
@@ -359,17 +359,17 @@ If you plan on using lolValor at all, you want to choose an HBG with a relevant 
 
 - **Biting Blast:** The Najarala HBG is basically still valued for thequalities it had in High Rank. Good Normal capacity, Siegable, natural Some Recoil, and 2 slots.
 
-- **Queen’s Farflier:** Yup, it’s got a lot of Normal capacity. Great forno-Siege gameplay.
+- **Queen’s Farflier:** Yup, it’s got a lot of Normal capacity. Great for no-Siege gameplay.
 
-- **Mountainous Roar:** High raw, natural Some Recoil, good Pierce capacity,this is great for Pierce cycling and Siege-less gameplay.
+- **Mountainous Roar:** High raw, natural Some Recoil, good Pierce capacity, this is great for Pierce cycling and Siege-less gameplay.
 
 - **Thorn Cannon:** Basically has everything the Nargacuga HBG has exceptfor the Some Recoil, which limits this to Pierce S Lv. 1 without a level of Recoil Down. But hey, this is also a good Nibelsnarf killer.
 
 ### Endgame HBG Recommendations
 
-- **Orcus Quarcus:** In recent times, Orcus Quarcus has taken over the HBG meta. It gives up 10 raw for an extra slot and access to both levels of Para S, being ableto Siege Para S Lv. 2. With that, you can get a relatively easy para off with Valor Loads tobuild the Valor Gauge effortlessly, at the cost of a little bit of damage.
+- **Orcus Quarcus:** In recent times, Orcus Quarcus has taken over the HBG meta. It gives up 10 raw for an extra slot and access to both levels of Para S, being ableto Siege Para S Lv. 2. With that, you can get a relatively easy para off with Valor Loads to build the Valor Gauge effortlessly, at the cost of a little bit of damage.
 
-- **Daora’s Ceti:** What used to be a competitive option at the highest levels of play has now turned into just a very solid option. The lack of utility means it’s fallen off in recent times, but it’s still the most damaging of the Holy Trinity of Valor HBG. Daora’sCeti has Slicing S to quickly build the Valor Gauge and access to Pierce S Lv. 1 recoillessly. Plus,it’s got hella raw and some natural Affinity.
+- **Daora’s Ceti:** What used to be a competitive option at the highest levels of play has now turned into just a very solid option. The lack of utility means it’s fallen off in recent times, but it’s still the most damaging of the Holy Trinity of Valor HBG. Daora’sCeti has Slicing S to quickly build the Valor Gauge and access to Pierce S Lv. 1 recoillessly. Plus, it’s got hella raw and some natural Affinity.
 
 - **Diablastazooka:** The third piece of the Holy Trinity, the Diablos HBGhas the capability to Siege both Pierce 1 and Pierce 2. The V. Slow Reload Speed doesn’t mattersince you’re Sieging a bunch, and the -30% Affinity, well people either negate it or take advantage of it with the occasional Bitter Affinity set. You will have to get Recoil Down +1in order to enable the Pierce 2 Siege to be recoilless.
 
@@ -385,17 +385,17 @@ If you plan on using lolValor at all, you want to choose an HBG with a relevant 
 
 - **Wyvern Crasher:** The Astalos HBG carries a whole bunch of Thunder Sand it’s actually solid on the raw-ish part otherwise. You definitely won’t run out of Thunder S if you use this at least.
 
-- **Valía Cannon:** High raw, high Affinity, V. Fast Reload Speed, andaccess to both P.Freeze levels. This is a solid HBG, if it weren’t for the Avg. Recoil thatprevents you from using the other Pierce levels.
+- **Valía Cannon:** High raw, high Affinity, V. Fast Reload Speed, and access to both P.Freeze levels. This is a solid HBG, if it weren’t for the Avg. Recoil that prevents you from using the other Pierce levels.
 
 ## What Skills Should I Use?
 
-Since you’re a Gunner, you can’t use Blademaster progression sets like they can, and often they’ll have different skill point distributions from you. Furthermore, you’ll have to go into mixed sets as soon as you hit late High Rank and early G-Rank, sincefull sets by then are underwhelming compared to the mixed set potential you can have.
+Since you’re a Gunner, you can’t use Blademaster progression sets like they can, and often they’ll have different skill point distributions from you. Furthermore, you’ll have to go into mixed sets as soon as you hit late High Rank and early G-Rank, since full sets by then are underwhelming compared to the mixed set potential you can have.
 
 ### Progression Armor Sets
 
 **Low Rank (Village 1-6*, Hub 1-3*)**
 
-- **BuJaBu:** Even Gunners take advantage of BuJaBu, but they canonly get Attack Up (M) at maximum instead of Attack Up (L) without additional slots available.
+- **BuJaBu:** Even Gunners take advantage of BuJaBu, but they can only get Attack Up (M) at maximum instead of Attack Up (L) without additional slots available.
 
 - **Ceanataur:** Ceanataur’s Ammo Saver effect is alright for saving ammo. It’s not Razor Sharp, but this can save you a few shots, especially this early in the game where you don’t have much combine materials.
 
@@ -407,15 +407,15 @@ Since you’re a Gunner, you can’t use Blademaster progression sets like they 
 
 - **Malfestio S:** Has Weakness Exploit by itself, so you can have moreappropriate Defense while not giving up too much damage.
 
-- **Rathalos S:** Rathalos S provides more points in Attack than LRRathalos and still provides Weakness Exploit. Not a bad choice if you want to go into G-Rank,but you still have many more options.
+- **Rathalos S:** Rathalos S provides more points in Attack than LRRathalos and still provides Weakness Exploit. Not a bad choice if you want to go into G-Rank, but you still have many more options.
 
 - **Rathalos / Glavenus Mix S:** This set requires Rathalos from head to waist, andGlavenus Leggings S. Gem in for skills appropriate, until you get Attack Up (S), Weakness Exploit, and Shot Booster. The main thing about this set is that it gets you Shot Booster relativelyeasily, and with damage booster skills to boot.
 
 - **Rathalos / Lagi Mix S:** You’ll need at least a two slot charm, or another source of external slots for this set, but it provides at least both Weakness Exploit and Pierce/Pierce Up. If you have a 3-slot charm, then you can get Attack Up (S) in addition. This is composed of **Rath S/Rath S/Lagi S/Rath S/Lagi S**, with the appropriate gem-ins.
 
-- **Silver Sol:** Full Silver Sol provides Weakness Exploit and CriticalBoost, good for boosting your damage even further on weakspots. Good if you don’t really want to bother with mixed sets at the start of G-Rank.
+- **Silver Sol:** Full Silver Sol provides Weakness Exploit and Critical Boost, good for boosting your damage even further on weakspots. Good if you don’t really want to bother with mixed sets at the start of G-Rank.
 
-- **Hayasol Variant:** A **Hayasol** Variant refers to one of the variants basedon the famous Blademaster mixset, **Hayasol**. Composed mainly of the **Hayabusa Feather**,various **Silver Sol** parts, as well as potentially Lodestar or even Vaik parts, you typicallyreplace one of the skills - usually Razor Sharp - with the shot type up of your choice. If usingPierce, replace Critical Eye with Shot Booster.
+- **Hayasol Variant:** A **Hayasol** Variant refers to one of the variants based on the famous Blademaster mixset, **Hayasol**. Composed mainly of the **Hayabusa Feather**,various **Silver Sol** parts, as well as potentially Lodestar or even Vaik parts, you typicallyreplace one of the skills - usually Razor Sharp - with the shot type up of your choice. If usingPierce, replace Critical Eye with Shot Booster.
 
 - **Esurient R:** Esurient R has a lot of slots but only access to Normal/RapidUp. This is great if you’re, say, doing a RF Normal-focused LBG set.
 
@@ -425,37 +425,37 @@ I really discourage using full sets in G-Rank, since most sets don’t provide t
 
 - **Rathalos X:** Rathalos X has Attack Up (L) and Weakness Exploitby itself, but it has Hearing +6 for some reason. Even though you’re a Gunner and have littleto no use for this.
 
-- **Rathalos / Lagi Mix X:** Same as in High Rank, but with the parts replacedby their G-Rank versions. You have enough slots on the set to get Pierce/Pierce and WeaknessExploit from gem-ins on the armor naturally, so use that charm bonus to get more Attack points, if nothing else.
+- **Rathalos / Lagi Mix X:** Same as in High Rank, but with the parts replacedby their G-Rank versions. You have enough slots on the set to get Pierce/Pierce and Weakness Exploit from gem-ins on the armor naturally, so use that charm bonus to get more Attack points, if nothing else.
 
-- **Esurient XR:** Esurient XR features multiple Normal/Rapid Up pointsacross its armor pieces, making you have 22 points in Normal/Rapid Up. Obviously, youwant to mix this into Normal focused sets.
+- **Esurient XR:** Esurient XR features multiple Normal/Rapid Up pointsacross its armor pieces, making you have 22 points in Normal/Rapid Up. Obviously, you want to mix this into Normal focused sets.
 
 ### Skill Recommendations
 
-- **Evade Extender:** Required if you plan on not using Valor HBG at all. Evade Extender really makes it easier to play HBG since it eases up your positioning, chases,evasions, and more.
+- **Evade Extender:** Required if you plan on not using Valor HBG at all. Evade Extender really makes it easier to play HBG since it eases up your positioning, chases, evasions, and more.
 
 - **Normal/Rapid Up, Pierce/Pierce Up, Pellet/Spread Up:** Your essential damage boosting skill in G-Rank. Increasesyour damage by 10%, or 30% if using Pellet S, as long as you use the correct ammotype. Since you’ll mostly be using the one ammo type, this is an easy boost to your overall damage.
 
-- **Shot Booster:** Shot Booster provides a +50% extension to your CriticalDistance. You should only use this for Pierce focused sets, as that’ll make it a lot easier to make it hit in Critical Distance. Also of note: you don’t necessarily need this if you’re a god of positioning. Perfect distancing and movement will allow you to always hit in Critical Distance, more or less. But since most people aren’t gods (and if you’re reading this guide, you definitely aren’t one), Shot Booster is pretty useful.
+- **Shot Booster:** Shot Booster provides a +50% extension to your Critical Distance. You should only use this for Pierce focused sets, as that’ll make it a lot easier to make it hit in Critical Distance. Also of note: you don’t necessarily need this if you’re a god of positioning. Perfect distancing and movement will allow you to always hit in Critical Distance, more or less. But since most people aren’t gods (and if you’re reading this guide, you definitely aren’t one), Shot Booster is pretty useful.
 
 - **Weakness Exploit:** Provides 50% Affinity as long as you hit weakspots. You’re a Gunner, so unless the monster is literally made of shitzones or it has a weakspot which you can’t hit consistently, this skill is always valued.
 
 - **Repeat Offender:** Provides up to 30% Affinity as long as you keep hitting the monster. Useful if you don’t have access to Weakness Exploit or can’t use it well forwhatever reason.
 
-- **Critical Boost:** Critical Boost boosts your Attack even further ifyou do a Critical Hit. Very useful if you have a bunch of Affinity, either from skills or naturally.
+- **Critical Boost:** Critical Boost boosts your Attack even further if you do a Critical Hit. Very useful if you have a bunch of Affinity, either from skills or naturally.
 
-- **Critical Eye:** Critical Eye is typically used to round out a set,but is hard to get in large amounts in G-Rank, unless you use Hayabusa Feather.
+- **Critical Eye:** Critical Eye is typically used to round out a set, but is hard to get in large amounts in G-Rank, unless you use Hayabusa Feather.
 
 - **Challenger:** On the other hand, Challenger points can be gotten fairly easily in G-Rank, and G-Rank monsters enrage easily. A great skill, especially if you get +2.
 
-- **Bitter Affinity:** Only used as a niche set on Diablos HBG. Itis effective in that niche though, since you usually won’t have enough Expert points to compensate forthe negative Affinity because you’re also taking…
+- **Bitter Affinity:** Only used as a niche set on Diablos HBG. Itis effective in that niche though, since you usually won’t have enough Expert points to compensate for the negative Affinity because you’re also taking…
 
 - **Recoil Down:** HBG can’t reduce its Recoil through Attachments unlikeLBG. Siege also does not ignore the effects of Recoil, so you’ll need to take this onHBGs where you can’t quite reach the Recoil necessary to fire shots recoillessly. Though realistically this is only taken on the Diablos HBG to allow the use of its P2 Siege.
 
-- **Peak Performance:** Peak Performance is a simple +20 raw when you’re atmaximum health. Blademasters can’t use it, but if you’re a Gunner, you won’t take chip damage or significant damage as easily as Blademasters will, letting you take advantage of this.
+- **Peak Performance:** Peak Performance is a simple +20 raw when you’re at maximum health. Blademasters can’t use it, but if you’re a Gunner, you won’t take chip damage or significant damage as easily as Blademasters will, letting you take advantage of this.
 
 - **[Elem] Atk, Elemental Atk Up:** Use this on elemental sets. Since Elemental S’s damagescales with your raw, Elemental Atk Up bolsters your damage even further, required to make the most use of the Internal-only P.Element Lv. 2 RFs.
 
-- **Elemental Crit:** If you can somehow get both Elemental and CriticalEye on the same HBG, then this skill is great, as it will amplify your elemental damage by 35% on crits.
+- **Elemental Crit:** If you can somehow get both Elemental and Critical Eye on the same HBG, then this skill is great, as it will amplify your elemental damage by 35% on crits.
 
 - **Ammo Saver:** Nice but not strictly necessary on HBG. You’re usuallycarrying Mass Combiner if you’re using the cursed style, so you’ll have plenty of shots anyway.
 
@@ -463,8 +463,8 @@ I really discourage using full sets in G-Rank, since most sets don’t provide t
 
 ## Final Thoughts
 
-Valor HBG is the fastest gun not only in the West,but also the East, the North, the South, the Sky, the Sea, and everything in between. It is extremelypowerful. Well, probably not just because it has a free Evasion +2 in Valor Style, gains more damagewhen you Valor Load, and has the degree of safety with Valor Sheathe, but also because Pierce1 is still busted in this game. The rate at which you can pump out Pierce 1 in Valor Style is the main reasonbehind most of its fast kill times. The other styles are solid but are overshadowed, and the HAsare actually really mostly bad, which is the one flaw that HBG has in this game. Most matchups arerendered moot because you can just Valor spam all over the monster and they die. It’s… too broken.Just… Valor responsibly, okay?
+Valor HBG is the fastest gun not only in the West, but also the East, the North, the South, the Sky, the Sea, and everything in between. It is extremelypowerful. Well, probably not just because it has a free Evasion +2 in Valor Style, gains more damagewhen you Valor Load, and has the degree of safety with Valor Sheathe, but also because Pierce1 is still busted in this game. The rate at which you can pump out Pierce 1 in Valor Style is the main reasonbehind most of its fast kill times. The other styles are solid but are overshadowed, and the HAsare actually really mostly bad, which is the one flaw that HBG has in this game. Most matchups arerendered moot because you can just Valor spam all over the monster and they die. It’s… too broken.Just… Valor responsibly, okay?
 
 Looking for more guides? Great Sword Long Sword Sword and Shield Dual Blades Hammer Hunting Horn Lance Gunlance Switch Axe Charge Blade Insect Glaive Light Bowgun Bow Prowler
 
-Or a damage calculator? Try Yet Another Damage CalculatorUnite! Love the guide? Then consider donating! YAWG and the Yet Another series of Guides and Tools will always be free to use. Github Mirror for my guides, in case they’re takendown: https://github.com/Awesomeosity/YAWGs
+Or a damage calculator? Try Yet Another Damage Calculator Unite! Love the guide? Then consider donating! YAWG and the Yet Another series of Guides and Tools will always be free to use. Github Mirror for my guides, in case they’re taken down: https://github.com/Awesomeosity/YAWGs

@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 28
-summary: "Insect Glaive allows you to vault into the air whenever and wherever you wish! Utilize your Kinsect to collect Extracts in order to enhance your abilities!Attack with the power and speed of the infinite combo, and dance ..."
+summary: "Vaults into aerial combos while Kinsect extracts boost your stats."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -69,7 +69,7 @@ Two Hunter Art slots (1 SP Art), infinite combo enabled.
 
 - Midair X - Double Jumping Strikes - 17% + 7% = 24% damage / 2 hits
 
-Guild Style is the classical powerhouse of all of the IG styles featuring everything you need on IG without frills or gimmicks. You can execute the infinite combo as much as you want, so long as you have Red Extract. It also provides a fair amount ofmobility by giving you purely vertical vaults and the ability to side roll quickly out of most attacks, letting you be aggressive.
+Guild Style is the classical powerhouse of all of the IG styles featuring everything you need on IG without frills or gimmicks. You can execute the infinite combo as much as you want, so long as you have Red Extract. It also provides a fair amount of mobility by giving you purely vertical vaults and the ability to side roll quickly out of most attacks, letting you be aggressive.
 
 **Recommended Hunter Arts:**
 
@@ -123,7 +123,7 @@ Ghetto Infinite Lunges: Forward X, Forward X, Forward X, repeat. An infinite com
 
 ### Aerial Style
 
-1 Hunter Art slot (1 SP Art). Use the Aerial Hop tojump off of monsters and swarm them with continual aerial-based assault. Improves the power and flexibilityof vaults.
+1 Hunter Art slot (1 SP Art). Use the Aerial Hop to jump off of monsters and swarm them with continual aerial-based assault. Improves the power and flexibilityof vaults.
 
 - Cannot perform a standard Vault.
 
@@ -171,7 +171,7 @@ Back Vault Assault X, Back + R + B, X. The easiest way to get to a backwards vau
 
 ### Valor Style
 
-1 Hunter Art slot (1 SP Art). Charge Valor State toimprove your attacks with the help of the Kinsect. In any state:
+1 Hunter Art slot (1 SP Art). Charge Valor State to improve your attacks with the help of the Kinsect. In any state:
 
 - Y - Valor Sheath
 
@@ -199,7 +199,7 @@ Back Vault Assault X, Back + R + B, X. The easiest way to get to a backwards vau
 
 - Kinsect will be recalled with Double Roundhouse
 
-Valor Style IG is effectively like Guild IG but withoutcertain useless attacks in exchange for a modicum of safety via the Valor Sheath. The kinsect accompanying your attacks is a simple boost, and even without Valor State up, you can perform the infinite combo. Valor Style otherwise doesn’t affect the Kinsect at all. Also of note is that theKinsect’s damage can charge HAs even faster than you would normally, since it accompanies your attacks.
+Valor Style IG is effectively like Guild IG but without certain useless attacks in exchange for a modicum of safety via the Valor Sheath. The kinsect accompanying your attacks is a simple boost, and even without Valor State up, you can perform the infinite combo. Valor Style otherwise doesn’t affect the Kinsect at all. Also of note is that theKinsect’s damage can charge HAs even faster than you would normally, since it accompanies your attacks.
 
 **Recommended Hunter Arts:**
 
@@ -211,7 +211,7 @@ Combined Extract Aggression: (While in Valor Mode) R + X, X, X, A, A, X, X, A,(r
 
 ### Alchemy Style
 
-3 Hunter Art slots (3 SP Arts). Charge the AlchemyBarrel to give you and your teammates useful items and increase your SP Level.
+3 Hunter Art slots (3 SP Arts). Charge the Alchemy Barrel to give you and your teammates useful items and increase your SP Level.
 
 - Cannot Charge Kinsect.
 
@@ -229,7 +229,7 @@ Combined Extract Aggression: (While in Valor Mode) R + X, X, X, A, A, X, X, A,(r
 
 - Charge the Alchemy Gauge quickly by using Triple Roundhouse
 
-Alchemy Style loses out on the infinite combo but otherwise doesn’t screw with the Kinsect controlsor anything. It’s still quite underwhelming since itmakes you use the slower attacks to build Alch Gauge, though.
+Alchemy Style loses out on the infinite combo but otherwise doesn’t screw with the Kinsect controlsor anything. It’s still quite underwhelming since it makes you use the slower attacks to build Alch Gauge, though.
 
 **Recommended Hunter Arts:**
 

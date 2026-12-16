@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 24
-summary: "Dual Blades are the fastest hitting weapon in thegame, and they can hit even harder with Demon Mode active. Filling up the Demon Gauge willlet you enter Archdemon Mode, which lets you have access to the faster Demon Mode..."
+summary: "Relentless multi-hit attacks powered by Demon and Archdemon Mode."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -63,7 +63,7 @@ Two Hunter Art slots (1 SP Art), go into Demon Modeand charge your guard to ente
 
 - After Demon Jumping Rounds, X -Demon Jumping Finisher- (16% * 2) + (10% * 2) + (7% * 2) = 66% damage / 6 hits Archdemon Mode:
 
-- Only active if you’re outside of Demon Mode and theDemon Gauge is flashing, which happens after you fill it up with attacks from DemonMode.
+- Only active if you’re outside of Demon Mode and the Demon Gauge is flashing, which happens after you fill it up with attacks from Demon Mode.
 
 - X - Arch Slice I- 8% + 12% = 20% damage / 2 hits
 
@@ -91,7 +91,7 @@ Two Hunter Art slots (1 SP Art), go into Demon Modeand charge your guard to ente
 
 - After Arch Jumping Slashes, X - Demon Jumping Finisher- (16% * 2) + (10% * 2) + (7% * 2) = 66% damage / 6 hits
 
-Guild Style is the classic Dual Blades style withall of the enhancements it received in MH4U. It can charge up the Demon Gauge relatively quickly withWhirling Dervish and Demon Dances and can use Archdemon Mode to maneuver around the monster easily.This style does pale in comparison to the fancier styles, like Adept or Striker, but Guild DBsis solid for learning.
+Guild Style is the classic Dual Blades style with all of the enhancements it received in MH4U. It can charge up the Demon Gauge relatively quickly withWhirling Dervish and Demon Dances and can use Archdemon Mode to maneuver around the monster easily.This style does pale in comparison to the fancier styles, like Adept or Striker, but Guild DBsis solid for learning.
 
 **Recommended Hunter Arts:**
 
@@ -101,11 +101,11 @@ Guild Style is the classic Dual Blades style withall of the enhancements it rece
 
 Demon Charging While in Demon Mode - X, X, A, X, X, (repeat) The infinite way to charge up Demon Gauge while the monster is down.
 
-Demon Dervishing While in Demon Mode - Sp. Attack Button, X, X, X This combo starts off with a Whirling Dervish, whichis an effective tool both for gapclosing and damage.
+Demon Dervishing While in Demon Mode - Sp. Attack Button, X, X, X This combo starts off with a Whirling Dervish, which is an effective tool both for gapclosing and damage.
 
-Mid-Combo Demon Cancel While in Demon Mode - X, X, A, R Transition out of Demon Mode in the middle of yourattack like this. You can also use other combos to smoothly transition out of Demon Mode, this is justone example.
+Mid-Combo Demon Cancel While in Demon Mode - X, X, A, R Transition out of Demon Mode in the middle of your attack like this. You can also use other combos to smoothly transition out of Demon Mode, this is just one example.
 
-Archdemon Blitz While in Archdemon Mode - Sp. Attack Button, X, X,X Basically the same as the Demon Dervishing combo,but in Archdemon Mode.
+Archdemon Blitz While in Archdemon Mode - Sp. Attack Button, X, X,X Basically the same as the Demon Dervishing combo, but in Archdemon Mode.
 
 Fast Hurricane Dance While in Archdemon Mode - X, X+A A simple and quick way to get to Hurricane Dance.
 
@@ -113,7 +113,7 @@ Hurricane Dance Assault While in Archdemon Mode - Sp. Attack Button, X, X,X, A, 
 
 ### Striker Style
 
-3 Hunter Art slots (1 SP Art), sacrifices the DemonGauge and Archdemon Mode for better Demon Dances and a stronger Whirling Dervish! Normal Mode:
+3 Hunter Art slots (1 SP Art), sacrifices the Demon Gauge and Archdemon Mode for better Demon Dances and a stronger Whirling Dervish! Normal Mode:
 
 - (No changes) Demon Mode:
 
@@ -121,9 +121,9 @@ Hurricane Dance Assault While in Archdemon Mode - Sp. Attack Button, X, X,X, A, 
 
 - Demon Whirling Dervish- (5% * 4) + (10% * 2) = 40% damage / 6 hits -> (8% * 4) + (11% * 2) = 54% damage / 6 hits (+14% damage) Archdemon Mode:
 
-- Cannot be entered due to the removal of the DemonGauge.
+- Cannot be entered due to the removal of the Demon Gauge.
 
-Striker Style puts your power behind Demon Mode inexchange for sacrificing the utility and speed of Archdemon Mode. Though you may miss Archdemon Mode,abusing Mega Dash Juices will let you stay in Demon Mode as long as you don’t get hit orget affected by the monster in any other way. By extension, Striker Style also has a significant power boost due to Demon Mode granting you more damage.
+Striker Style puts your power behind Demon Mode in exchange for sacrificing the utility and speed of Archdemon Mode. Though you may miss Archdemon Mode, abusing Mega Dash Juices will let you stay in Demon Mode as long as you don’t get hit or get affected by the monster in any other way. By extension, Striker Style also has a significant power boost due to Demon Mode granting you more damage.
 
 **Recommended Hunter Arts:**
 
@@ -171,9 +171,9 @@ Aerial Style is very niche, though it fills its niche well. Aerial Dual Blades l
 
 - Absolute Readiness Hop and Down While in Demon Mode, B, then Post-Aerial Hop, X, X A simple and easy Post-Aerial Hop combo. The lastX is to lag cancel while attacking.
 
-Mid-air Demon Transition While in Demon or Archdemon Mode, B, R If you want to get damage in Aerial Style before entering or exiting Demon Mode, this is a cool way to do it. Remember that if you run out of stamina inmid-air, you’ll exit Demon Mode prematurely.
+Mid-air Demon Transition While in Demon or Archdemon Mode, B, R If you want to get damage in Aerial Style before entering or exiting Demon Mode, this is a cool way to do it. Remember that if you run out of stamina in mid-air, you’ll exit Demon Mode prematurely.
 
-Easy Gapclose ‘n Hopping While in Demon or Archdemon Mode, X+A, X, X, X, B,then Post-Aerial Hop, X Uses the Whirling Dervish to gapclose into the monster,rather than using the Aerial Hop. It’s much faster and you deal damage during it too.
+Easy Gapclose ‘n Hopping While in Demon or Archdemon Mode, X+A, X, X, X, B,then Post-Aerial Hop, X Uses the Whirling Dervish to gapclose into the monster, rather than using the Aerial Hop. It’s much faster and you deal damage during it too.
 
 ### Adept Style
 
@@ -195,19 +195,19 @@ Easy Gapclose ‘n Hopping While in Demon or Archdemon Mode, X+A, X, X, X, B,the
 
 - After landing from Adept Arch Dodge -Adept Arch Dashes
 
-Adept Style isn’t as broken as it was before since you have to upkeep Demon Gauge by actually going into Demon Mode now, but it’s still a force to bereckoned with. The Adept Dodges will, more often than not, automatically connect with the monster since you’re automatically counterattacking, and the followup Demon Dashes provide complete invincibility,providing protection against multi-hit attacks. You can even cancel the dashes at any time by pressing X before performing one, so you can perform multiple Adept Dodges in a row. Truly a highskill-cap weapon/style combo.
+Adept Style isn’t as broken as it was before since you have to upkeep Demon Gauge by actually going into Demon Mode now, but it’s still a force to bereckoned with. The Adept Dodges will, more often than not, automatically connect with the monster since you’re automatically counterattacking, and the followup Demon Dashes provide complete invincibility, providing protection against multi-hit attacks. You can even cancel the dashes at any time by pressing X before performing one, so you can perform multiple Adept Dodges in a row. Truly a high skill-cap weapon/style combo.
 
 **Recommended Hunter Arts:**
 
 - Absolute Readiness / Wolf’s Maw III
 
-EZ Modo While in Demon or Archdemon Mode: B Yeah, literally just pressing B is effective in thisstyle. And people wonder why Adept was nerfed in GU.
+EZ Modo While in Demon or Archdemon Mode: B Yeah, literally just pressing B is effective in this style. And people wonder why Adept was nerfed in GU.
 
 EZ Modo Canceling While in Demon or Archdemon Mode: B, then Post-Adept Dodge, X before you dash You can cancel out of performing the dashes by performing an attack, after which you can perform another Adept Dodge… whoo wee.
 
 ### Valor Style
 
-1 Hunter Art slot (1 SP Art). No more Demon Gaugefor you, but automatically enters Archdemon Mode when the Valor Gauge is full! Pressing R lets youperform a dash with a Guard Point at the beginning that will restore sharpness if connected! In any mode:
+1 Hunter Art slot (1 SP Art). No more Demon Gaugefor you, but automatically enters Archdemon Mode when the Valor Gauge is full! Pressing R lets you perform a dash with a Guard Point at the beginning that will restore sharpness if connected! In any mode:
 
 - Cannot enter Demon Mode.
 
@@ -233,7 +233,7 @@ EZ Modo Canceling While in Demon or Archdemon Mode: B, then Post-Adept Dodge, X 
 
 - After Valor Sheath, X - Valor Whirling Dervish - (5% * 4) + (10% * 2) = 40% damage / 6 hits
 
-Valor Style places a focus on Archdemon Mode, sinceyou gain its attacks when you fill the Valor Gauge. Instead of being able to refill the Demon Gaugehowever, you gain access to the Demon Run, which lets you restore Sharpness and counterattack at the same time, as well as the True Demon Dance, which deals more damage than the standard DemonDance. Use this if you don’t mind not having Demon Mode.
+Valor Style places a focus on Archdemon Mode, since you gain its attacks when you fill the Valor Gauge. Instead of being able to refill the Demon Gaugehowever, you gain access to the Demon Run, which lets you restore Sharpness and counterattack at the same time, as well as the True Demon Dance, which deals more damage than the standard DemonDance. Use this if you don’t mind not having Demon Mode.
 
 **Recommended Hunter Arts:**
 
@@ -245,7 +245,7 @@ Valor Dance ‘n Charge Y, X+A This variant performs the Hurricane Dance, which 
 
 Counter Strikes While in Valor Mode: R, then after you counter, X,X, X After countering an attack, you can start off into the combo with freshly sharpened DBs.
 
-True Demon Dance While in Valor Mode: X, X+A The power of the True Demon Dance is not to be ignored,especially if you have a time where you can perform it. You can also press X afterwards to perform a Whirling Dervish, if you have the time.
+True Demon Dance While in Valor Mode: X, X+A The power of the True Demon Dance is not to be ignored, especially if you have a time where you can perform it. You can also press X afterwards to perform a Whirling Dervish, if you have the time.
 
 ### Alchemy Style
 
@@ -281,10 +281,10 @@ Alchemy Style’s main draw is the Alchemy Barrel. Thisstyle removes all forms o
 
 - Wolf’s Maw III
 
-Simple Six-Way Slash While in Demon Mode, X, X, X+A A simple combo involving the sheer basics of DemonMode DBs.
+Simple Six-Way Slash While in Demon Mode, X, X, X+A A simple combo involving the sheer basics of Demon Mode DBs.
 
 Long Arch Combo While in Archdemon Mode: X+A, X, X, X, X This combo performs gapclosing and Hurricane Dancesin a single string of attacks. Use if you’ve got the time.
 
 Short Arch Combo While in Archdemon Mode: X, X, X This faster variant performs the Hurricane Dance faster.
 
-The Style hierarchy goes Striker > Adept > Valor > Aerial > Guild/Alchemy. The cost of a few MDJs in Striker is outweighed by the fantastic DB HAs andthe constant boost from Demon Mode. Adept basically makes you immortal, so long as you can keep up with the Demon Gauge draining on you. Valor is a generally fun style to use, and is perfect if you don’t like Demon Mode much, but is hard to charge. Aerial is average, but it does fill its niche well enough. Guild and Alchemy mostly feel like weaker forms of the other styles, especially with Guild’s 2 HA slots, and Alchemy’s lack of the Whirling Dervish, but they’re perfectly fine to play.
+The Style hierarchy goes Striker > Adept > Valor > Aerial > Guild/Alchemy. The cost of a few MDJs in Striker is outweighed by the fantastic DB HAs and the constant boost from Demon Mode. Adept basically makes you immortal, so long as you can keep up with the Demon Gauge draining on you. Valor is a generally fun style to use, and is perfect if you don’t like Demon Mode much, but is hard to charge. Aerial is average, but it does fill its niche well enough. Guild and Alchemy mostly feel like weaker forms of the other styles, especially with Guild’s 2 HA slots, and Alchemy’s lack of the Whirling Dervish, but they’re perfectly fine to play.

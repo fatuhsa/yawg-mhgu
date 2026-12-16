@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "es"
 pages: 24
-summary: "Agradecimiento especial a: Kapu"
+summary: "Lanza pesada que mezcla estocadas, shelling y Wyvern's Fire."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

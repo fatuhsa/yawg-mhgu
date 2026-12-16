@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "es"
 pages: 33
-summary: "Light Bowgun ofrece el poder del Rapid Fire mientras mantiene al mismo tiempo la movilidad de cualquier Gunner que se precie."
+summary: "Gunner ágil especializado en Rapid Fire, elemento y status."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "en"
 pages: 21
-summary: "Switch the way you play with Switch Axe! Having twodistinct movesets and the ability to fluidly switch between the two of them, Switch Axe can be extremely fun to play and to master. Hack monsters down with the force beh..."
+summary: "Morphs between mobile Axe swings and phial-charged Sword combos."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -37,7 +37,7 @@ II (Axe) 15 + 17 + 22 + (Tempest Axe) 16 + (10 * 3) + 34 + (Sword) 24 + 29 + 35 
 
 III (Axe) 18 + 20 + 25 + (Tempest Axe) 16 + (10 * 3) + 34 + (Sword) 28 + 33 + 40 + (30 * 4) + (Demon Riot) 90 + 40 = 494% Applies Phial only during the Sword Mode segment.
 
-The most powerful HA in the entire game, only crippledby its use time and the fact that the other HAs can do more for less. You can try to use this, but after you get slapped around by a Narga a few times, you’ll probably conclude that this HAs use cases areincredibly few and far between. For full meme, use both Tempest Axe and Demon Riot and watch as yourhunter pulls off an incredibly long combo that you’ll probably go to sleep in the middle of, or miss.
+The most powerful HA in the entire game, only crippledby its use time and the fact that the other HAs can do more for less. You can try to use this, but after you get slapped around by a Narga a few times, you’ll probably conclude that this HAs use cases areincredibly few and far between. For full meme, use both Tempest Axe and Demon Riot and watch as your hunter pulls off an incredibly long combo that you’ll probably go to sleep in the middle of, or miss.
 
 It’s also important to note that you can readjust yourself at various points in the HA, so if the monster happens to move, which will happen a lot, you can point yourself in its direction, so you don’t look like an idiot when you use the finisher on the air. Also, you stop performing the HA if you run out of Switch Gauge, so you should probably keep an eye on it.
 
@@ -71,7 +71,7 @@ The other half of the famed Demon Riot/Energy Chargecombo of Gen, Energy Charge 
 
 ### Tempest Axe
 
-Performs a few opening swings in Axe Mode, then empowersyour hunter to perform the Hack ‘n Slash faster, consuming less stamina. Furthermore,you move at twice the speed while you’re in Axe Mode and you can also perform an enhanced finisher when you press X during Hack ‘n Slash. HA Rank To Charge Duration
+Performs a few opening swings in Axe Mode, then empowersyour hunter to perform the Hack ‘n Slash faster, consuming less stamina. Furthermore, you move at twice the speed while you’re in Axe Mode and you can also perform an enhanced finisher when you press X during Hack ‘n Slash. HA Rank To Charge Duration
 
 I 420 (704 SP) 120 seconds
 
@@ -79,4 +79,4 @@ II 500 (800 SP) 150
 
 III 580 (896 SP) 180 Opening swings deal 22% + 22% = 44% damage. During Hack ‘n Slash (any style), can perform the special finisher by press X. The finisher deals 25% + 55% = 80% damage.
 
-The new HA introduced in GU, Tempest Axe functionsas a parallel to Demon Riot, except it makes your Hack ‘n Slash swings more efficient in termsof Stamina and they also speed up the more you Hack ‘n Slash. The finisher, which can be accessed in all styles, is also pretty good in terms of damage. It also charges quickly, which means it canbe maintained fairly easily, as opposed to Demon Riot. Though Tempest Axe is still outshinedin terms of meta usage as compared to Energy Charge/Demon Riot.
+The new HA introduced in GU, Tempest Axe functionsas a parallel to Demon Riot, except it makes your Hack ‘n Slash swings more efficient in termsof Stamina and they also speed up the more you Hack ‘n Slash. The finisher, which can be accessed in all styles, is also pretty good in terms of damage. It also charges quickly, which means it can be maintained fairly easily, as opposed to Demon Riot. Though Tempest Axe is still outshinedin terms of meta usage as compared to Energy Charge/Demon Riot.

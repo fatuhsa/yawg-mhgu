@@ -11,7 +11,7 @@ sectionLabel: "Senjata & Build"
 sectionOrder: 4
 locale: "id"
 pages: 25
-summary: "Bow memungkinkanmu menyerang dari jarak menengah dan memberikan efek phial! Pelajari tipe arrow, Coating, rekomendasi Bow progresi hingga Endgame, serta armor dan skill terbaik."
+summary: "Tembakan charge jarak menengah dengan coating dan Power Shot."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "en"
 pages: 20
-summary: "Lance has one of the strongest shields in the game, letting you perform blocks extremely effectively. Lance’s moveset is simple, yet effective,capable of precise strikes on a monster. Pros can take Lance to the highest l..."
+summary: "Unbreakable shield guards paired with relentless precision pokes."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -27,9 +27,9 @@ I 250 (500 SP)
 
 II 330 (596 SP)
 
-III 420 (704 SP) With higher ranks, distance travelled increases. Eachcharging hitbox has 10% damage, while the Finisher has 30% damage, Impact-type and 50% damage,Cut-type
+III 420 (704 SP) With higher ranks, distance travelled increases. Eachcharging hitbox has 10% damage, while the Finisher has 30% damage, Impact-type and 50% damage, Cut-type
 
-Shield Assault isn’t particularly useful as an actual damage HA, but it can see use as a defensive HA. Since you travel a lot of distance while guarding, this HA is useful for gapclosing or getting out ofthe way of an attack without automatically sheathing your weapon. It charges quickly too, lending to its usefulness.
+Shield Assault isn’t particularly useful as an actual damage HA, but it can see use as a defensive HA. Since you travel a lot of distance while guarding, this HA is useful for gapclosing or getting out of the way of an attack without automatically sheathing your weapon. It charges quickly too, lending to its usefulness.
 
 ### Corkscrew Jab
 

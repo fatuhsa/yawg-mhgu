@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 25
-summary: "Bow lets you attack from mid"
+summary: "Mid-range charged shots with coatings, Power Shots, and mobility."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -75,7 +75,7 @@ Striker Style is simply underwhelming, due to the lack of Power Shots. Power Sho
 
 ### Aerial Style
 
-1 Hunter Art slot (1 SP Art). Use the Aerial Hop tojump off of monsters and fire two shots directly downwards.
+1 Hunter Art slot (1 SP Art). Use the Aerial Hop to jump off of monsters and fire two shots directly downwards.
 
 - Cannot Power Shot on the ground.
 
@@ -89,7 +89,7 @@ Striker Style is simply underwhelming, due to the lack of Power Shots. Power Sho
 
 - After Firing Downwards, A -Fire Second Shot Downwards(fires Charge Lv. 2)
 
-Aerial Style is absolute trash, and if I see you usingit ever you will never be a real Bow user. Something worth noting though is that you can use up to 3 shots in mid-air, by doing X, A, A. It’s not going to make up for the poor damage output, but you can pretend like you’re helping?
+Aerial Style is absolute trash, and if I see you using it ever you will never be a real Bow user. Something worth noting though is that you can use up to 3 shots in mid-air, by doing X, A, A. It’s not going to make up for the poor damage output, but you can pretend like you’re helping?
 
 **Recommended Hunter Arts:**
 
@@ -121,7 +121,7 @@ Adept Style is fairly solid, with the ability to perform Insta-charges after dod
 
 ### Valor Style
 
-1 Hunter Art slot (1 SP Art). Use the new Valor ArcShots to charge your Valor Gauge and enter Valor State to fire off two Power Shots, with the seconddealing more damage. In any state:
+1 Hunter Art slot (1 SP Art). Use the new Valor ArcShots to charge your Valor Gauge and enter Valor State to fire off two Power Shots, with the second dealing more damage. In any state:
 
 - Cannot Backstep with Y.
 
@@ -151,13 +151,13 @@ Adept Style is fairly solid, with the ability to perform Insta-charges after dod
 
 - After firing a Power Shot, A -Valor Power Shot
 
-- After firing a Valor Arc Shot, A - Power Arc Shot Valor Style on Bow is easy to charge up, but remember the type of your Arc Shot, as that does matter when positioning to fire those Valor Arc Shots. Once charged, you gain massive charge rate boosts and a 2nd Power Shot to play with that does 30% moredamage. Needless to say, TrueShot Up is very valuable on Valor Bow, and even without it Valor Bowperforms astronomically well in most matchups. Make sure you aim those Power Shots well and you’llsee great returns. Recommended Hunter Arts:
+- After firing a Valor Arc Shot, A - Power Arc Shot Valor Style on Bow is easy to charge up, but remember the type of your Arc Shot, as that does matter when positioning to fire those Valor Arc Shots. Once charged, you gain massive charge rate boosts and a 2nd Power Shot to play with that does 30% more damage. Needless to say, TrueShot Up is very valuable on Valor Bow, and even without it Valor Bowperforms astronomically well in most matchups. Make sure you aim those Power Shots well and you’llsee great returns. Recommended Hunter Arts:
 
 - Haste Rain III / Tactical Retreat III / Absolute Readiness
 
 ### Alchemy Style
 
-3 Hunter Art slots (3 SP Arts). Charge the AlchemyBarrel to give you and your teammates useful items and increase your SP Level. Equip the Alchemy Coatingsto charge HAs faster.
+3 Hunter Art slots (3 SP Arts). Charge the Alchemy Barrel to give you and your teammates useful items and increase your SP Level. Equip the Alchemy Coatingsto charge HAs faster.
 
 - Cannot Power Shot.
 
@@ -167,7 +167,7 @@ Adept Style is fairly solid, with the ability to perform Insta-charges after dod
 
 - After a forward roll, R + Y -Alchemy Barrel
 
-- To Charge the Alchemy Barrel faster,land shots in Critical Distance.
+- To Charge the Alchemy Barrel faster, land shots in Critical Distance.
 
 Alchemy Style on Bow, like most other Alchemy stylecombos, is fairly underwhelming for the cost of Power Shots. Alchemy Coatings don’t actually increase your damage, so solo play can’t really get a lot out of this style. Loading Coatings faster may seemgood on the Status Bows, but then you realize that Status Bow isn’t really super-great. If you mustplay this however, focus on outputting damage with Power Coatings, then use the stocked-up AlchemyCoatings to provide constant SP-state support to your teammates.
 

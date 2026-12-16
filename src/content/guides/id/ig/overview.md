@@ -11,7 +11,7 @@ sectionLabel: "Ringkasan"
 sectionOrder: 1
 locale: "id"
 pages: 28
-summary: "Insect Glaive memungkinkanmu melompat ke udara kapan pun dan di mana pun kamu mau! Manfaatkan Kinsect-mu untuk mengumpulkan Extract demi meningkatkan kemampuanmu! Serang dengan kekuatan dan kecepatan infinite combo, serta menarilah..."
+summary: "Lompat ke kombo udara sambil kumpulkan extract lewat Kinsect."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

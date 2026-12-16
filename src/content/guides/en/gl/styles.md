@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 24
-summary: "Special Thanks to: Kapu"
+summary: "Armored lance mixing pokes, explosive shelling, and Wyvern's Fire."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -19,7 +19,7 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 ### Guild Style
 
-Two Hunter Art slots (1 SP Art). Easy access to someof Gunlance’s stronger and more useful moves.
+Two Hunter Art slots (1 SP Art). Easy access to some of Gunlance’s stronger and more useful moves.
 
 - X - Thrust - 21% damage
 
@@ -69,7 +69,7 @@ Guild Style allows easy access to the slam, allowing you to Full Burst anytime n
 
 It’s Getting Hot In Here A, A, X, A After a single-shell reload, you can perform a Slam, after which you perform a Full Burst. This combo’s effectiveness at increasing your Heat will mostlydepend on the shell type.
 
-Now We’re Cooking Forward + R + A, A (repeat) A shell-only way to boost your Heat. It’s a bit slow,but you don’t have to fully reload.
+Now We’re Cooking Forward + R + A, A (repeat) A shell-only way to boost your Heat. It’s a bit slow, but you don’t have to fully reload.
 
 Full Heat Locker Forward + X, X, X, X, X + A A thrust combo which ends in a Wyvernsfire. Useful if you’re near maximum Heat.
 
@@ -81,7 +81,7 @@ Full Burst Reload X, X, X, A, B, A A simple way to perform a Full Burst and imme
 
 ### Striker Style
 
-3 Hunter Art slots (1 SP Art). Can’t perform Slam,but gives you a 3rd Thrust instead as well as a 3rd HA slot to use Gunlance’s cool HAs.
+3 Hunter Art slots (1 SP Art). Can’t perform Slam, but gives you a 3rd Thrust instead as well as a 3rd HA slot to use Gunlance’s cool HAs.
 
 - Cannot perform Slam or Jumping Slam.
 
@@ -89,7 +89,7 @@ Full Burst Reload X, X, X, A, B, A A simple way to perform a Full Burst and imme
 
 - After Striker 3rd Thrust, X + A - Wyvernsfire
 
-Striker Style is perfectly okay for basic play, only losing the slam as compared to other styles. This makes Full Bursting difficult, but if you run BlastDash you can still Full Burst that way. Striker isuseful for long combo strings interspersed with occasional shelling, as well as using the two Absolute HAs for enhanced mobility, letting Striker be significantly more mobile than other GL styles.
+Striker Style is perfectly okay for basic play, only losing the slam as compared to other styles. This makes Full Bursting difficult, but if you run BlastDash you can still Full Burst that way. Striker is useful for long combo strings interspersed with occasional shelling, as well as using the two Absolute HAs for enhanced mobility, letting Striker be significantly more mobile than other GL styles.
 
 **Recommended Hunter Arts:**
 
@@ -107,7 +107,7 @@ Super Heat Charger Forward + R + A, (repeat) A, A, R + A Uses shells to build up
 
 ### Aerial Style
 
-1 Hunter Art slot (1 SP Art). Lets you hop off ofthe monster and easily perform Aerial Slams, which can lead into Full Bursts.
+1 Hunter Art slot (1 SP Art). Lets you hop off of the monster and easily perform Aerial Slams, which can lead into Full Bursts.
 
 - Cannot perform Backstep.
 
@@ -123,7 +123,7 @@ Super Heat Charger Forward + R + A, (repeat) A, A, R + A Uses shells to build up
 
 - If reloading - 40% damage
 
-Aerial Style can easily let you spam Full Bursts,and even lets you perform a mid-air shelling to slam combo. Favors Normal shelling types above others.Oh, and shelling doesn’t deal mounting damage.
+Aerial Style can easily let you spam Full Bursts, and even lets you perform a mid-air shelling to slam combo. Favors Normal shelling types above others.Oh, and shelling doesn’t deal mounting damage.
 
 **Recommended Hunter Arts:**
 
@@ -159,7 +159,7 @@ Super Charged X, R + A (repeat) A simple thrust into charged shell loop.
 
 True Combo Post-Adept Guard, X, X, A A standard Adept Guard combo. Omit the Full Burstas necessary.
 
-Adept Guard Wyvernsfire Post-Adept Guard, X, X, X + A Instead of using a Full Burst at the end of your combo,you can use Wyvernsfire instead if you run the risk of maxing out on Heat.
+Adept Guard Wyvernsfire Post-Adept Guard, X, X, X + A Instead of using a Full Burst at the end of your combo, you can use Wyvernsfire instead if you run the risk of maxing out on Heat.
 
 ### Valor Style
 
@@ -211,7 +211,7 @@ Valor Style focuses on shell damage, which is certainly unique, but doesn’t tr
 
 - Absolute Readiness
 
-Valor Shelling Charge Y, then A, (repeat) A simple way to quickly charge both Heat and ValorGauge.
+Valor Shelling Charge Y, then A, (repeat) A simple way to quickly charge both Heat and Valor Gauge.
 
 Valor Loading Swing Y, then X, X, A Provides a way to reload shells, attack, and charge the Valor Gauge all at the same time.
 

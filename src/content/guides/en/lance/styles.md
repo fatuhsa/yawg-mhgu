@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 20
-summary: "Lance has one of the strongest shields in the game, letting you perform blocks extremely effectively. Lance’s moveset is simple, yet effective,capable of precise strikes on a monster. Pros can take Lance to the highest l..."
+summary: "Unbreakable shield guards paired with relentless precision pokes."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -61,7 +61,7 @@ Two Hunter Art slots (1 SP Art), access to the multitudeof Charge Finishers and 
 
 - While midair and Charge!-ing, X - Jumping Charge Finisher- 50% damage
 
-Guild Style is a classic style with access to all of the classic Lance moves and thrust combos. Or,well, they used to be classic until they added the Strong Thrusts. Due to the addition of the Strong Thrusts, it’s not necessary to combo into them anymore, since they’re slow and only apply three smaller hits. If you have an elemental Lance though Strong Thrustsmight be good ideas.
+Guild Style is a classic style with access to all of the classic Lance moves and thrust combos. Or, well, they used to be classic until they added the Strong Thrusts. Due to the addition of the Strong Thrusts, it’s not necessary to combo into them anymore, since they’re slow and only apply three smaller hits. If you have an elemental Lance though Strong Thrustsmight be good ideas.
 
 **Recommended Hunter Arts:**
 
@@ -71,7 +71,7 @@ Guild Style is a classic style with access to all of the classic Lance moves and
 
 Anywhere there’s X, you can replace that with X+A or A and it’ll be the same. Standard Thrust Combo X, X, X The basic thrust combo that Capcom wants you to use. I mean, I won’t judge you if you use it either.
 
-Infinite Thrust Combo X, X, R + A, repeat. The power of the infinite combo, but on Lance, andwithout the icky sticky infinite thrust.
+Infinite Thrust Combo X, X, R + A, repeat. The power of the infinite combo, but on Lance, and without the icky sticky infinite thrust.
 
 Block-Advance Lead-In Forward + R + X, X, X, X Start your combo off right with blocking and gapclosing at the same time!
 
@@ -103,7 +103,7 @@ Striker Style removes the clunky Strong Thrusts in favor of the old 3rd Thrusts,
 
 - Enraged Guard III
 
-Striker Standard Combo X, X, X Now here’s a classic combo. No fuss, no muss, justyour classic three-hit combo string.
+Striker Standard Combo X, X, X Now here’s a classic combo. No fuss, no muss, just your classic three-hit combo string.
 
 Striker Infinite (Repeat) X, X, R + A Yeah it’s just the Guild infinite. Sure the third hit might be good but it doesn’t let you combo into itself.
 
@@ -119,13 +119,13 @@ One Hunter Art slot (1 SP Art), access to a forwardAerial Hop rather than a back
 
 - B - Aerial Hop
 
-- Post-Aerial Hop,you automatically guard until you attack.
+- Post-Aerial Hop, you automatically guard until you attack.
 
 - Any attack in mid-air - Aerial Strong Thrust - 15% * 3 = 45% damage / 3 hits
 
 - In mid-air, X + A - Aerial Charge!
 
-- After landing from an Aerial Hop but not attacking,Forward + X - Block-Advance
+- After landing from an Aerial Hop but not attacking, Forward + X - Block-Advance
 
 Aerial Style on Lance actually allows Lance to performa quick forward hop rather than the back hop it normally has, and it also allows you to clobber down enemies with the Aerial Strong Thrusts, which deal three hits a pop. It otherwise doesn’t have anythingof note other than the fact that you can’t perform any other step evades in Aerial Style, which can screw up the typical Lance playstyle. But you’re playing Aerial, you can’t expect anything typical.
 
@@ -189,7 +189,7 @@ Valor Gauge Charge!-ing Y, then X + A. A good way to transition into a Charge! U
 
 Valor Smashing Thrusts While in Valor State: X + A, X, X, X A combo for immediately counterattacking an incoming attack, or to quickly gapclose slightly.
 
-Valor Smashing Charge! X + A, X + A, X This combo goes from the Shield Smash into the Charge! Useful for using the Charge Finisher. Valor Smashing Counter X + A, R + A, A, A This combo stacks multiple Guard Points in a row,allowing you to more easily block consecutive attacks. Be sure to vary up the timing depending onwhat attack is incoming.
+Valor Smashing Charge! X + A, X + A, X This combo goes from the Shield Smash into the Charge! Useful for using the Charge Finisher. Valor Smashing Counter X + A, R + A, A, A This combo stacks multiple Guard Points in a row, allowing you to more easily block consecutive attacks. Be sure to vary up the timing depending on what attack is incoming.
 
 ### Alchemy Style
 
@@ -207,7 +207,7 @@ Three Hunter Art slots (3 SP Arts), use Strong Thruststo charge the Alchemy Barr
 
 - To charge the Alchemy Barrel Quickly, useStrong LowThrusts or Strong High Thrusts.
 
-Alchemy Style is weird, but you can at least go from a guard to a thrust combo more efficiently and effectively than other styles. With that ability, you can guard an attack, then immediately go into a thrust combo, rather than use a slightly-slower back step or Counter Thrust. Keep in mind that any Alchemy Earplugs you make are slightly redundant sinceyou have a shield and can presumably use it.
+Alchemy Style is weird, but you can at least go from a guard to a thrust combo more efficiently and effectively than other styles. With that ability, you can guard an attack, then immediately go into a thrust combo, rather than use a slightly-slower back step or Counter Thrust. Keep in mind that any Alchemy Earplugs you make are slightly redundant since you have a shield and can presumably use it.
 
 **Recommended Hunter Arts:**
 
@@ -219,4 +219,4 @@ Alchemy Style is weird, but you can at least go from a guard to a thrust combo m
 
 Alchemy Chain-From-Guard Thrusts While Guarding, X, X, X. This combo lets you immediately attack after a block, unique for Alchemy Style.
 
-The Style Hierarchy goes Striker > Everything Else.Lance’s HAs are genuinely great, and the buff as heck Striker Charge Finisher can just work over manymonsters. Everything else with the Strong Thrusts are either awkward to use or awkward to work around. Alchemy or Guild are perhaps the least-bad styles as they have the HA slots to compensate.Adept and Valor with their improved Guarding capabilities are decent, and Aerial at least has the spam going on for it.
+The Style Hierarchy goes Striker > Everything Else.Lance’s HAs are genuinely great, and the buff as heck Striker Charge Finisher can just work over many monsters. Everything else with the Strong Thrusts are either awkward to use or awkward to work around. Alchemy or Guild are perhaps the least-bad styles as they have the HA slots to compensate.Adept and Valor with their improved Guarding capabilities are decent, and Aerial at least has the spam going on for it.

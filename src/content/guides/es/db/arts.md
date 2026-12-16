@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "es"
 pages: 24
-summary: "Las Dual Blades son el arma que golpea más rápido en el juego, y pueden pegar aún más fuerte con Demon Mode activo. Llenar la Demon Gauge te permitirá entrar en Archdemon Mode, lo que te da acceso a los ataques más rápidos de Demon Mode..."
+summary: "Ataques multihit frenéticos impulsados por Demon y Archdemon Mode."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

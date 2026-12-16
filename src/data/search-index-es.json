@@ -18,7 +18,7 @@
       "Aspectos del Meta",
       "Detalles Útiles"
     ],
-    "snippet": "La Great Sword tiene un kit sencillo, aunque dominar el arma puede llevar muchas horas de práctica y cacería real. Carga tus ataques y descárgalos todos sobre el monstruo de un sol..."
+    "snippet": "Tajos cargados lentos y masivos centrados en aberturas."
   },
   {
     "id": "gs-styles",
@@ -96,7 +96,7 @@
       "Cosas del Meta",
       "Datos Interesantes"
     ],
-    "snippet": "Si quieres jugar con un arma que pegue fuerte pero que también tenga buena movilidad, entonces la Long Sword es para ti. ¡La Long Sword tiene el poder de potenciarse a sí misma med..."
+    "snippet": "Combos fluidos y counters de Spirit Gauge con gran alcance."
   },
   {
     "id": "ls-styles",
@@ -176,7 +176,7 @@
       "Aspectos del meta",
       "Consejos útiles"
     ],
-    "snippet": "La Sword and Shield es un arma rápida y versátil, capaz de hacer un poco de todo lo que hacen otros tipos de armas. Tiene la capacidad de bloquear, rodar hacia adelante, acercarse ..."
+    "snippet": "Espada ágil con uso de objetos, oils y Hunter Arts versátiles."
   },
   {
     "id": "sns-styles",
@@ -254,7 +254,7 @@
       "Cosas del Meta",
       "Datos Interesantes"
     ],
-    "snippet": "Las Dual Blades son el arma que golpea más rápido en el juego, y pueden pegar aún más fuerte con Demon Mode activo. Llenar la Demon Gauge te permitirá entrar en Archdemon Mode, lo ..."
+    "snippet": "Ataques multihit frenéticos impulsados por Demon y Archdemon Mode."
   },
   {
     "id": "db-styles",
@@ -333,7 +333,7 @@
       "Datos del meta",
       "Trucos útiles"
     ],
-    "snippet": "Hammer es la más ofensiva de las dos armas de tipo Impact en el juego, infligiendo daño principalmente en hitzones distintas a las de la mayoría de las demás armas. Hammer tiene la..."
+    "snippet": "Golpes contundentes móviles centrados en la cabeza y el KO."
   },
   {
     "id": "hammer-styles",
@@ -412,7 +412,7 @@
       "Datos del meta",
       "Datos curiosos"
     ],
-    "snippet": "Agradecimientos especiales a: Bubbles#9188 por aportar comentarios sobre la guía antes del lanzamiento oficial. ¡Hunting Horn! ¡La única arma con la capacidad de otorgar buffs a tu..."
+    "snippet": "Arma contundente que encadena ataques en melodías de apoyo."
   },
   {
     "id": "hh-styles",
@@ -492,7 +492,7 @@
       "Aspectos del Meta",
       "Curiosidades y Trucos"
     ],
-    "snippet": "La Lance tiene uno de los escudos más fuertes del juego, lo que te permite realizar bloqueos de forma sumamente efectiva. El conjunto de movimientos de la Lance es simple pero efec..."
+    "snippet": "Escudo inquebrantable combinado con estocadas precisas constantes."
   },
   {
     "id": "lance-styles",
@@ -571,7 +571,7 @@
       "Aspectos del Meta",
       "Detalles Geniales"
     ],
-    "snippet": "Agradecimiento especial a: Kapu#1178 por darle una revisión general y aportar comentarios antes del lanzamiento. ¡La única arma que puede pinchar y explotar al mismo tiempo, Gunlan..."
+    "snippet": "Lanza pesada que mezcla estocadas, shelling y Wyvern's Fire."
   },
   {
     "id": "gl-styles",
@@ -656,7 +656,7 @@
       "Lo Meta",
       "Cosas Geniales"
     ],
-    "snippet": "¡Cambia tu forma de jugar con Switch Axe! Con dos movesets distintos y la capacidad de alternar con fluidez entre ambos, la Switch Axe puede ser sumamente divertida de jugar y de d..."
+    "snippet": "Alterna entre tajos móviles de Axe y combos cargados de Sword."
   },
   {
     "id": "sa-styles",
@@ -736,7 +736,7 @@
       "Aspectos del Meta",
       "Detalles Geniales"
     ],
-    "snippet": "¡Carga tus phials y derriba a tus enemigos con la Charge Blade! La segunda de las dos armas transformables en MHGU, el estilo de juego de la Charge Blade te permite cargar Phials e..."
+    "snippet": "Carga phials en Sword, bloquea con Guard Points y estalla en Axe."
   },
   {
     "id": "cb-styles",
@@ -818,7 +818,7 @@
       "Aspectos del Meta",
       "Trucos y Curiosidades"
     ],
-    "snippet": "¡Insect Glaive te permite impulsarte por los aires cuando y donde quieras! ¡Utiliza tu Kinsect para recolectar Extracts y potenciar tus habilidades! Ataca con el poder y la velocid..."
+    "snippet": "Salta a combos aéreos mientras tu Kinsect potencia tus estadísticas."
   },
   {
     "id": "ig-styles",
@@ -906,7 +906,7 @@
       "Aspectos del Meta",
       "Detalles Interesantes"
     ],
-    "snippet": "Light Bowgun ofrece el poder del Rapid Fire mientras mantiene al mismo tiempo la movilidad de cualquier Gunner que se precie. ¡Aprovecha tu movilidad para llenar de agujeros al mon..."
+    "snippet": "Gunner ágil especializado en Rapid Fire, elemento y status."
   },
   {
     "id": "lbg-styles",
@@ -992,7 +992,7 @@
       "Sobre el Meta",
       "Detalles Geniales"
     ],
-    "snippet": "¡Presencia el poder puro de una Bowgun con Heavy Bowgun! ¡Usa Siege para disparar más rápido! ¡Haz volar a los monstruos con la fuerza de un cañón! Si quieres sentir el poder, ¡jue..."
+    "snippet": "Cañón de gran potencia centrado en Siege Mode y munición Pierce."
   },
   {
     "id": "hbg-styles",
@@ -1077,7 +1077,7 @@
       "Aspectos del Meta",
       "Trucos Útiles"
     ],
-    "snippet": "¡El Bow te permite atacar desde media distancia y aplicar efectos de phials! ¡Carga para aumentar tu daño y cambiar el tipo de disparo mientras apuntas con precisión a los puntos d..."
+    "snippet": "Disparos cargados a media distancia con coatings y Power Shots."
   },
   {
     "id": "bow-styles",
@@ -1160,7 +1160,7 @@
       "Cosas del meta",
       "Cosas geniales"
     ],
-    "snippet": "El “arma” predilecta tanto para las señoras locas de los gatos como para los hipsters del meta, el ket te permite no hacer nada de daño a lo largo de una cacería, ¡lo cual es algo ..."
+    "snippet": "Juega como Palico usando Support Moves, Boomerangs y 8 Fortes."
   },
   {
     "id": "ket-styles",

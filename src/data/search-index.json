@@ -18,7 +18,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "The Great Sword has a simple kit, yet mastering the weapon can take many hours of practice and actual hunting. Charge your attacks, then drop it all on the monster in a single go, ..."
+    "snippet": "Slow, massive charged slashes built around monster openings."
   },
   {
     "id": "gs-styles",
@@ -56,7 +56,7 @@
       "Brimstone Slash",
       "Moonbreaker"
     ],
-    "snippet": "Drags your Great Sword along the ground, then swings upward, dealing multiple hits of damage. Increasing ranks of this HA provides more hits thatdeal more damage. HA Rank To Charge..."
+    "snippet": "Drags your Great Sword along the ground, then swings upward, dealing multiple hits of damage. Increasing ranks of this HA provides more hits that deal more damage. HA Rank To Charge..."
   },
   {
     "id": "gs-builds",
@@ -76,7 +76,7 @@
       "Skill Recommendations",
       "Final Thoughts"
     ],
-    "snippet": "The best GSs to use are typically ones with high Sharpness ratings, but not necessarily a long length of that high Sharpness. Because of this, a GS canfocus on slightly different t..."
+    "snippet": "The best GSs to use are typically ones with high Sharpness ratings, but not necessarily a long length of that high Sharpness. Because of this, a GS can focus on slightly different t..."
   },
   {
     "id": "ls-overview",
@@ -96,7 +96,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "If you want to play a weapon that can pack a punch but also has good mobility, then Long Sword is for you. Long Sword has the power to empoweritself through its Spirit Combos and g..."
+    "snippet": "Fluid combos and Spirit Gauge counters with generous reach."
   },
   {
     "id": "ls-styles",
@@ -176,7 +176,7 @@
       "Meta Stuff",
       "Cool Tips"
     ],
-    "snippet": "The Sword and Shield is a fast, versatile weapon, capable of a little bit of every other type of weapon. It has the ability to block, forward roll,has gapclosers, has both strong a..."
+    "snippet": "Fast, agile blade with item use, oils, and versatile Hunter Arts."
   },
   {
     "id": "sns-styles",
@@ -196,7 +196,7 @@
       "Valor Style",
       "Alchemy Style"
     ],
-    "snippet": "Two Hunter Art slots (1 SP Art). Endlessly chain yourattacks with the potent backstep charge attack, use items while unsheathed, quickly attack with a flurry of slashes, and do a l..."
+    "snippet": "Two Hunter Art slots (1 SP Art). Endlessly chain your attacks with the potent backstep charge attack, use items while unsheathed, quickly attack with a flurry of slashes, and do a l..."
   },
   {
     "id": "sns-arts",
@@ -254,7 +254,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "Dual Blades are the fastest hitting weapon in thegame, and they can hit even harder with Demon Mode active. Filling up the Demon Gauge willlet you enter Archdemon Mode, which lets ..."
+    "snippet": "Relentless multi-hit attacks powered by Demon and Archdemon Mode."
   },
   {
     "id": "db-styles",
@@ -333,7 +333,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "Hammer is the more offensive of two Impact-type weaponsin the game, mainly dealing damage based on different hitzones than most other weapons. Hammer has the ability to KO or Stun ..."
+    "snippet": "Mobile blunt strikes focused on head sniping and monster KOs."
   },
   {
     "id": "hammer-styles",
@@ -412,7 +412,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "Special Thanks to: Bubbles#9188 for providing feedbackon the guide before official release. Hunting Horn! The only weapon with the ability tobuff your comrades without the use of i..."
+    "snippet": "Blunt weapon that chains attacks into party-wide melody buffs."
   },
   {
     "id": "hh-styles",
@@ -492,7 +492,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "Lance has one of the strongest shields in the game, letting you perform blocks extremely effectively. Lance’s moveset is simple, yet effective,capable of precise strikes on a monst..."
+    "snippet": "Unbreakable shield guards paired with relentless precision pokes."
   },
   {
     "id": "lance-styles",
@@ -571,7 +571,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "Special Thanks to: Kapu#1178 for giving it a once-overand providing feedback before release. The only weapon that can poke and boom at the same time, Gunlance! Build up heat by she..."
+    "snippet": "Armored lance mixing pokes, explosive shelling, and Wyvern's Fire."
   },
   {
     "id": "gl-styles",
@@ -591,7 +591,7 @@
       "Valor Style",
       "Alchemy Style"
     ],
-    "snippet": "Two Hunter Art slots (1 SP Art). Easy access to someof Gunlance’s stronger and more useful moves. - X - Thrust - 21% damage - After Thrust, X - Thrust II- 21% damage - Forward + X ..."
+    "snippet": "Two Hunter Art slots (1 SP Art). Easy access to some of Gunlance’s stronger and more useful moves. - X - Thrust - 21% damage - After Thrust, X - Thrust II- 21% damage - Forward + X ..."
   },
   {
     "id": "gl-arts",
@@ -656,7 +656,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "Switch the way you play with Switch Axe! Having twodistinct movesets and the ability to fluidly switch between the two of them, Switch Axe can be extremely fun to play and to maste..."
+    "snippet": "Morphs between mobile Axe swings and phial-charged Sword combos."
   },
   {
     "id": "sa-styles",
@@ -715,7 +715,7 @@
       "Skill Recommendations",
       "Final Thoughts"
     ],
-    "snippet": "When it comes to SA Phial Types, there’s usually onlyone answer when people ask about it. “Power Phial or bust!” And that answer would be right. Butwe’ll cover all the other SA Phi..."
+    "snippet": "When it comes to SA Phial Types, there’s usually only one answer when people ask about it. “Power Phial or bust!” And that answer would be right. Butwe’ll cover all the other SA Phi..."
   },
   {
     "id": "cb-overview",
@@ -736,7 +736,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "Charge up your phials and knock your enemies down with Charge Blade! The second of two switchy-swappy weapons in MHGU, the Charge Blade playstylelets you charge up Phials in Sword ..."
+    "snippet": "Builds phials in Sword, blocks with Guard Points, bursts in Axe."
   },
   {
     "id": "cb-styles",
@@ -818,7 +818,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "Insect Glaive allows you to vault into the air whenever and wherever you wish! Utilize your Kinsect to collect Extracts in order to enhance your abilities!Attack with the power and..."
+    "snippet": "Vaults into aerial combos while Kinsect extracts boost your stats."
   },
   {
     "id": "ig-styles",
@@ -906,7 +906,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "Light Bowgun provides the power of Rapid Fire whilealso having the mobility of any self-respecting Gunner. Utilize your mobility to fill the monster with holes, as well as the flex..."
+    "snippet": "Agile gunner firing Rapid Fire ammo, elements, and status shots."
   },
   {
     "id": "lbg-styles",
@@ -992,7 +992,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "Witness the sheer power of a Bowgun with Heavy Bowgun!Seige in order to fire shots faster! Blow away monsters with the force of a cannon! If you wantto feel the power, play Heavy B..."
+    "snippet": "High-damage cannon built around Siege Mode and Pierce fire."
   },
   {
     "id": "hbg-styles",
@@ -1056,7 +1056,7 @@
       "Skill Recommendations",
       "Final Thoughts"
     ],
-    "snippet": "This section will cover all of the shot types as well as their Siege incarnations, if available. But before we cover shots, let’s cover Critical Distance andother important things ..."
+    "snippet": "This section will cover all of the shot types as well as their Siege incarnations, if available. But before we cover shots, let’s cover Critical Distance and other important things ..."
   },
   {
     "id": "bow-overview",
@@ -1077,7 +1077,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "Bow lets you attack from mid-range and apply phial effects! Charge in order to boost your damage and change your shot type while sniping away at a monster’s weakspots! Stay mobile ..."
+    "snippet": "Mid-range charged shots with coatings, Power Shots, and mobility."
   },
   {
     "id": "bow-styles",
@@ -1160,7 +1160,7 @@
       "Meta Stuff",
       "Cool Stuff"
     ],
-    "snippet": "The premiere “weapon” of choice for crazy cat ladies and meta hipsters alike, ket lets you deal no damage over the course of a hunt, which is something no other weapon does! It als..."
+    "snippet": "Play as a Palico using Support Moves, Boomerangs, and 8 Fortes."
   },
   {
     "id": "ket-styles",

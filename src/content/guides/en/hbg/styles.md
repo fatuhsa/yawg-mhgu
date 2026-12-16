@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 28
-summary: "Witness the sheer power of a Bowgun with Heavy Bowgun!Seige in order to fire shots faster! Blow away monsters with the force of a cannon! If you wantto feel the power, play Heavy Bowgun!"
+summary: "High-damage cannon built around Siege Mode and Pierce fire."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -51,11 +51,11 @@ Guild Style is your basic HBG gameplay, where youcan play with or without Siege.
 
 ### Striker Style
 
-3 Hunter Art slots (1 SP Art). Disables Siege butgrants you an extra HA slot.
+3 Hunter Art slots (1 SP Art). Disables Siege but grants you an extra HA slot.
 
 - Cannot Siege.
 
-Striker Style is often quoted to have ‘all the negatives of Limiter Removal but none of the benefits’ and to be honest, that’s true. However, if you didn’tplan on Sieging anyway, Striker is a good choice. Or was until Alchemy HBG came along and was basicallythe same.
+Striker Style is often quoted to have ‘all the negatives of Limiter Removal but none of the benefits’ and to be honest, that’s true. However, if you didn’tplan on Sieging anyway, Striker is a good choice. Or was until Alchemy HBG came along and was basically the same.
 
 **Recommended Hunter Arts:**
 
@@ -67,7 +67,7 @@ Striker Style is often quoted to have ‘all the negatives of Limiter Removal bu
 
 ### Aerial Style
 
-1 Hunter Art slot (1 SP Art). Use the Aerial Hop tojump off of monsters and rapidly fire Seigable ammunition!
+1 Hunter Art slot (1 SP Art). Use the Aerial Hop to jump off of monsters and rapidly fire Seigable ammunition!
 
 - Can roll out of Siege. Forward rolling out of Siegedoes not make you Aerial Hop.
 
@@ -105,7 +105,7 @@ Aerial Style is a meme. You can’t precisely aim your shots, which kills your d
 
 - After Power Load, X -Siege
 
-Adept Style is like mini-Valor if Valor HBG is toohard for you. :( It provides plenty of protection,so long as you time the Adept Dodge right. If you fail, you’lltake extra time to recover.
+Adept Style is like mini-Valor if Valor HBG is toohard for you. :( It provides plenty of protection, so long as you time the Adept Dodge right. If you fail, you’lltake extra time to recover.
 
 **Recommended Hunter Arts:**
 
@@ -155,7 +155,7 @@ Valor Style breaks the game.
 
 - After a forward roll, R + Y -Alchemy Barrel
 
-- To charge the Alchemy Barrel faster,land shots in Critical Distance.
+- To charge the Alchemy Barrel faster, land shots in Critical Distance.
 
 Alchemy Style is basically a better Striker Style, simply due to the barrel and faster Reload Speed.
 

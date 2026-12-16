@@ -11,7 +11,7 @@ sectionLabel: "Armas y Builds"
 sectionOrder: 4
 locale: "es"
 pages: 31
-summary: "Agradecimientos especiales a: Bubbles"
+summary: "Arma contundente que encadena ataques en melodías de apoyo."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

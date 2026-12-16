@@ -11,17 +11,17 @@ sectionLabel: "Overview"
 sectionOrder: 1
 locale: "en"
 pages: 21
-summary: "The Sword and Shield is a fast, versatile weapon, capable of a little bit of every other type of weapon. It has the ability to block, forward roll,has gapclosers, has both strong and weak attacks, and can even do a littl..."
+summary: "Fast, agile blade with item use, oils, and versatile Hunter Arts."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Intro
 
-The Sword and Shield is a fast, versatile weapon, capable of a little bit of every other type of weapon. It has the ability to block, forward roll,has gapclosers, has both strong and weak attacks, and can even do a little bit of KO damage. The maindraw to Sword and Shield is the ability to use items whilst unsheathed, making this a perfect weapon for newcomers to the series. With the addition of oils, SnS play is a bit deeper for those who have already mastered SnS. Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
+The Sword and Shield is a fast, versatile weapon, capable of a little bit of every other type of weapon. It has the ability to block, forward roll, has gapclosers, has both strong and weak attacks, and can even do a little bit of KO damage. The maindraw to Sword and Shield is the ability to use items whilst unsheathed, making this a perfect weapon for newcomers to the series. With the addition of oils, SnS play is a bit deeper for those who have already mastered SnS. Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
 
 ### Purpose
 
-This guide is meant for new players of Monster HunterGenerations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-schoolgames, and wish to play as Sword and Shield. Note that this guide will not assume any priorknowledge, regardless of games played before in the Monster Hunter series.
+This guide is meant for new players of Monster Hunter Generations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-school games, and wish to play as Sword and Shield. Note that this guide will not assume any priorknowledge, regardless of games played before in the Monster Hunter series.
 
 ### Guide Contents
 
@@ -53,11 +53,11 @@ This guide will contain a comprehensive guide on Sword and Shield controls, comm
 
 ### Meta Stuff
 
-- SnS loves long Sharpness grades. Similarly to DBs,SnS hits a lot, making longer Sharpness bars more valuable than a shorter, higher grade of Sharpness.
+- SnS loves long Sharpness grades. Similarly to DBs, SnS hits a lot, making longer Sharpness bars more valuable than a shorter, higher grade of Sharpness.
 
-- Also like DBs,SnS loves elemental and status damage due to their hit count. Unlike DBs though, SnS’s status values are actually somewhat considerable, making Status SnS better than Status DBs.
+- Also like DBs, SnS loves elemental and status damage due to their hit count. Unlike DBs though, SnS’s status values are actually somewhat considerable, making Status SnS better than Status DBs.
 
-- SnS’s Oils should be selected partially based on the monster, but the Oils typically used are Affinity Oil and Mind’s Eye Oil,the former for obvious reasons, and the latter for its sharpness-restoration effect when combined with Chaos Oil.
+- SnS’s Oils should be selected partially based on the monster, but the Oils typically used are Affinity Oil and Mind’s Eye Oil, the former for obvious reasons, and the latter for its sharpness-restoration effect when combined with Chaos Oil.
 
 - Striker SnS is the most popular way to play SnS due to its access to 3 HA slots.The only thing you lose with Striker is the backstep charge attack to extend your combos, which isn’t really needed unless you’re fully locking down the monster. SnS has fantastic arts as well, which we’ll get to later.
 
@@ -97,8 +97,8 @@ This guide will contain a comprehensive guide on Sword and Shield controls, comm
 
 - Most items when used via R + Y won’t make you sheathafterwards, except for Whetstones and other items that make you sheathe at the end of the animation.
 
-- The Directional A-Button attacks involving your shieldwill knock around hunters. If you see a pesky LS user constantly tripping you, knock ‘em intothe air.
+- The Directional A-Button attacks involving your shieldwill knock around hunters. If you see a pesky LS user constantly tripping you, knock ‘em into the air.
 
 - Attacks involving a sword have a slight sharpness modifier applied to them letting you bounce less.
 
-- After some attacks, like the Rush Slash or after rolling,you can reorient yourself in a direction slightly, letting you be more accurate with your attacks.
+- After some attacks, like the Rush Slash or after rolling, you can reorient yourself in a direction slightly, letting you be more accurate with your attacks.

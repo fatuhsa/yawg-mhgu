@@ -11,17 +11,17 @@ sectionLabel: "Overview"
 sectionOrder: 1
 locale: "en"
 pages: 20
-summary: "If you want to play a weapon that can pack a punch but also has good mobility, then Long Sword is for you. Long Sword has the power to empoweritself through its Spirit Combos and gracefully move around the enemy with Fad..."
+summary: "Fluid combos and Spirit Gauge counters with generous reach."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Intro
 
-If you want to play a weapon that can pack a punch but also has good mobility, then Long Sword is for you. Long Sword has the power to empoweritself through its Spirit Combos and gracefully move around the enemy with Fade Slashes!Also, let’s be honest, you want to be a weeb if you want to play Long Sword. DON’T LIE. WE ALL KNOW. It’s basically a requirement to play Long Sword. Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
+If you want to play a weapon that can pack a punch but also has good mobility, then Long Sword is for you. Long Sword has the power to empower itself through its Spirit Combos and gracefully move around the enemy with Fade Slashes! Also, let’s be honest, you want to be a weeb if you want to play Long Sword. DON’T LIE. WE ALL KNOW. It’s basically a requirement to play Long Sword. Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
 
 ### Purpose
 
-This guide is meant for new players of Monster HunterGenerations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-schoolgames, and wish to play as Long Sword. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
+This guide is meant for new players of Monster Hunter Generations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-school games, and wish to play as Long Sword. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
 
 ### Guide Contents
 
@@ -33,7 +33,7 @@ How Do I PlayWeaboo BladeLong Sword?
 
 - Charge your Weaboo Gauge Spirit Gauge by attacking the monster. Charge up the Spirit Gauge fully to prevent it from draining over time quickly, and to gain a damage boost.
 
-- Scream out anime references every time you attack, and yell out famous anime quotes every time you use an HA. This grants you +0 attack, butgrants you +50 cringe.
+- Scream out anime references every time you attack, and yell out famous anime quotes every time you use an HA. This grants you +0 attack, but grants you +50 cringe.
 
 - Consume Spirit Gauge by attacking with R, performingSpirit Slashes. These Spirit Slashes cannot bounce, and they deal a lot of damage.
 
@@ -43,7 +43,7 @@ How Do I PlayWeaboo BladeLong Sword?
 
 - OwO what’s this
 
-- You may perform Fade Slashes with X+A either to theside after an attack, or back anytime. Use this to back off of monsters effectively, or to move around to the side of the monster.
+- You may perform Fade Slashes with X+A either to the side after an attack, or back anytime. Use this to back off of monsters effectively, or to move around to the side of the monster.
 
 ### Hot Tips
 
@@ -53,7 +53,7 @@ How Do I PlayWeaboo BladeLong Sword?
 
 3. Even if you don’t or can’t level up your Spirit Gauge from Spirit Slashes, they still deal quite a bit of damage. If you have spare Spirit Gauge, definitely consider using one or two hits from the Spirit Combo.
 
-4. Definitely try to trip your teammates while using Long Sword, since you’re good at that sort of thing. In particular, Lance loves being tripped sincethey don’t have to guard attacks while they’re flinching from your attacks.
+4. Definitely try to trip your teammates while using Long Sword, since you’re good at that sort of thing. In particular, Lance loves being tripped since they don’t have to guard attacks while they’re flinching from your attacks.
 
 5. If you’re in Red Spirit, you can refresh the durationof Red Spirit fully by landing a Spirit Roundslash. Definitely try to maintain Red Spiritwhen you have an opening.
 
@@ -63,7 +63,7 @@ How Do I PlayWeaboo BladeLong Sword?
 
 8. WAIT PLEASE NO DON’T CHARGE ME ALL I’M DOING IS JOB MY AAAAAA
 
-9. If you’re playing in Multiplayer, stay the fuck awayfrom literally everyone else. Long Sword can’t really stop itself from tripping everyone else, and it’s notorious for tripping other people into making them cart. If the monster’s down, youshould go find an isolated place to cut away at the monster.
+9. If you’re playing in Multiplayer, stay the fuck awayfrom literally everyone else. Long Sword can’t really stop itself from tripping everyone else, and it’s notorious for tripping other people into making them cart. If the monster’s down, you should go find an isolated place to cut away at the monster.
 
 ### Meta Stuff
 
@@ -73,11 +73,11 @@ How Do I PlayWeaboo BladeLong Sword?
 
 - Brave LS is the LS style of choice for many weebs out there.Charging up the Brave Gauge will let you counterattack incoming attacks with a Guard Point when you use Spirit Slash I, and either directly lead into the other Spirit Attacks or into another counter when you cancel the attack with X.
 
-- Bushido LS, along with Striker LS back up Brave LS. Bushido LS lets you maintain a high level of Spirit Gauge without needing a large opening. Dodge,then expend Spirit Gauge after attacking to instantly level your Spirit Gauge.
+- Bushido LS, along with Striker LS back up Brave LS. Bushido LS lets you maintain a high level of Spirit Gauge without needing a large opening. Dodge, then expend Spirit Gauge after attacking to instantly level your Spirit Gauge.
 
 - Striker LS removes the Side Fade Slashes for an extraHA slot, which is great since LS’s arts are great.
 
-- Guild LS lacks the fanciness of the other styles aswell as 3 HA slots, but is relatively solid with the basic, versatile moveset. It also lets you performSpirit Slashes after Fade Slashes.
+- Guild LS lacks the fanciness of the other styles as well as 3 HA slots, but is relatively solid with the basic, versatile moveset. It also lets you performSpirit Slashes after Fade Slashes.
 
 - Alchemy LS forces you to perform standard attackswith the X button and Side Fade Slashes with the A button, but also lets you use the Alchemy Barrel.
 

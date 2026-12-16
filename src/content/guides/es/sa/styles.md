@@ -11,7 +11,7 @@ sectionLabel: "Estilos y Controles"
 sectionOrder: 2
 locale: "es"
 pages: 21
-summary: "¡Cambia tu forma de jugar con Switch Axe! Con dos movesets distintos y la capacidad de alternar con fluidez entre ambos, la Switch Axe puede ser sumamente divertida de jugar y de dominar. Taja a los monstruos con la fuerza..."
+summary: "Alterna entre tajos móviles de Axe y combos cargados de Sword."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

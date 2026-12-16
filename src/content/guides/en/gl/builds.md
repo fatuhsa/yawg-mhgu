@@ -11,7 +11,7 @@ sectionLabel: "Weapons & Builds"
 sectionOrder: 4
 locale: "en"
 pages: 24
-summary: "Special Thanks to: Kapu"
+summary: "Armored lance mixing pokes, explosive shelling, and Wyvern's Fire."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -95,7 +95,7 @@ Shot Lvl. Fixed Damage Fire Damage
 
 - Deals slightly more damage with Charged Shots than other shell types.
 
-- Consumes 3 Sharpness per shot (reduced to 1 with RazorSharp).
+- Consumes 3 Sharpness per shot (reduced to 1 with Razor Sharp).
 
 - In Valor State, Valor Super Load and Valor Super Swingreloads 2 at once.
 
@@ -173,7 +173,7 @@ Shells Loaded Damage Modifier
 
 ## What GL To Use?
 
-Usually the shot type of the Gunlance doesn’t particularly matter during progression, but Wide shots are generally recommended for endgame stuff. Though, it doesn’t really matter even when it’s endgame either. Focus on GLs with a long amount ofSharpness rather than a thin amount, and go for raw Gunlances, though elemental GL… exists. It’s notas great as raw GL but it’s serviceable.
+Usually the shot type of the Gunlance doesn’t particularly matter during progression, but Wide shots are generally recommended for endgame stuff. Though, it doesn’t really matter even when it’s endgame either. Focus on GLs with a long amount ofSharpness rather than a thin amount, and go for raw Gunlances, though elemental GL… exists. It’s not as great as raw GL but it’s serviceable.
 
 ### Progression Recommendations
 
@@ -181,7 +181,7 @@ Usually the shot type of the Gunlance doesn’t particularly matter during progr
 
 - **Petrified Gunlance (Normal Lv. 1):** The starting Gunlance is useful for both starting out at the very beginning of the game and when you level it up to level 4, which is when it gets Green Sharpness.
 
-- **Rogue Gunlance (Wide Lv. 1):** Somewhat oddly, unlike the other Great Maccao weapons,this needs Disc Stones in order to create it, or you can upgrade it from the Iron Gunlance.This features Wide shots instead, so it’s easier to build heat with.
+- **Rogue Gunlance (Wide Lv. 1):** Somewhat oddly, unlike the other Great Maccao weapons, this needs Disc Stones in order to create it, or you can upgrade it from the Iron Gunlance.This features Wide shots instead, so it’s easier to build heat with.
 
 - **Hidden Gunlance (Long Lv. 2):** The Nargacuga Gunlance is solid due to the large amountof Green Sharpness, as well as the high amount of Affinity it naturally has. Note thatAffinity cannot affect shelling damage.
 
@@ -197,15 +197,15 @@ Usually the shot type of the Gunlance doesn’t particularly matter during progr
 
 - **Obsidian Gunlance (Long Lv. 2):** High raw and some natural Blue, perfect for startingout in early High Rank. Consider farming for the Wyvern Gems as soon as you can to upgrade this.
 
-- **Burning Kabeira (Wide Lv. 2):** Useful in early High Rank since it gets 160 raw relativelyearly on in the rank. Doesn’t get Blue Sharpness until you upgrade it with High Rank parts,but remains useful for late High Rank once you do.
+- **Burning Kabeira (Wide Lv. 2):** Useful in early High Rank since it gets 160 raw relatively early on in the rank. Doesn’t get Blue Sharpness until you upgrade it with High Rank parts, but remains useful for late High Rank once you do.
 
 - **Jaya Gunlance (Long Lv. 2) /Seditious Gunlance (Long Lv. 3):** The two Seregios Gunlances are useful due to the auto-sharpening mechanic to upkeep the Sharpness, the Jaya Gunlance for more outright damage or the Seditious Gunlance for the increased Sharpness. I suggest going for the Hyperversion if you progress through Hub, since Gunlance eats Sharpness up.
 
 - **Hidden Gunlance (Long Lv. 3):** The Nargacuga Gunlance can be upgraded fairly earlyon, and later in High Rank it gains White Sharpness. All that natural Affinity is nice too.
 
-- **Usurper’s Roar (Normal Lv. 3):** Gets to 170 raw once upgraded, and it also has natural Blue Sharpness, though not very much of it. Still, if you like Normal-type shelling, thenthis is the Gunlance to use.
+- **Usurper’s Roar (Normal Lv. 3):** Gets to 170 raw once upgraded, and it also has natural Blue Sharpness, though not very much of it. Still, if you like Normal-type shelling, then this is the Gunlance to use.
 
-- **Ukiyo no Yamiwo (Long Lv. 2):** The Mizutsune Gunlance gets Blue Sharpness once youupgrade it with HR Mizutsune parts, and it gains a bit of Affinity as it is levelled up. A useful Water-type Gunlance.
+- **Ukiyo no Yamiwo (Long Lv. 2):** The Mizutsune Gunlance gets Blue Sharpness once you upgrade it with HR Mizutsune parts, and it gains a bit of Affinity as it is levelled up. A useful Water-type Gunlance.
 
 - **Diablos Cannon (Wide Lv. 3):** The Diablos Gunlance has obscenely high raw but a slight negative Affinity. Look at that Wide Lv. 3 though, isn’t it great?
 
@@ -213,7 +213,7 @@ Usually the shot type of the Gunlance doesn’t particularly matter during progr
 
 - **Elder Gunlance (Wide Lv. 3):** High raw, White Sharpness, and Wide-type shot. Easilythe best thing you can make for early G-Rank Progression.
 
-- **Fading Night (Long Lv. 3):** The Nargacuga Gunlance, once you upgrade it with G-RankNarga parts, has respectable raw, high Affinity, two slots, and even gets PurpleSharpness.
+- **Fading Night (Long Lv. 3):** The Nargacuga Gunlance, once you upgrade it with G-RankNarga parts, has respectable raw, high Affinity, two slots, and even gets Purple Sharpness.
 
 - **Despot’s Phlogiston (Normal Lv. 4):** Gets White Sharpness in G-Rank, as well as a good 280 raw with Normal Lv. 4, so this is probably the best Gunlance to take to Ahtal-Ka.
 
@@ -223,21 +223,21 @@ Usually the shot type of the Gunlance doesn’t particularly matter during progr
 
 ### Endgame GL Recommendations
 
-- **Was-Ankh (Wide Lv. 4):** The Ahtal-Ka Gunlance is incredibly solid as far as Gunlances go. 330 raw, triple slots, additional Defense if you’re into that kinda stuff,but the largest draw is the natural Purple Sharpness. Compared to other Ahtal-Ka weapons, the Gunlance has more Purple Sharpness naturally due to the whole shelling business being a thing. You won’t need Sharpness +2 with this one, though having Sharpness +2 is nice.
+- **Was-Ankh (Wide Lv. 4):** The Ahtal-Ka Gunlance is incredibly solid as far as Gunlances go. 330 raw, triple slots, additional Defense if you’re into that kinda stuff, but the largest draw is the natural Purple Sharpness. Compared to other Ahtal-Ka weapons, the Gunlance has more Purple Sharpness naturally due to the whole shelling business being a thing. You won’t need Sharpness +2 with this one, though having Sharpness +2 is nice.
 
-- **Elderfrost Broadside (Wide Lv. 4):** Has a really high raw, at 380, a somewhat low 16 Ice,and Wide shots. Used mainly for hella damage, and you’ll also need to use Sharpness +2 to get the White Sharpness on this GL, but it’s really potent despite it. Can be used in general play, as opposed to the Blangonga GL.
+- **Elderfrost Broadside (Wide Lv. 4):** Has a really high raw, at 380, a somewhat low 16 Ice, and Wide shots. Used mainly for hella damage, and you’ll also need to use Sharpness +2 to get the White Sharpness on this GL, but it’s really potent despite it. Can be used in general play, as opposed to the Blangonga GL.
 
 - **Demonic Blizzard (Long Lv. 4):** Yes, the Blangonga Gunlance is a thing. Good god.Has a good 330 raw, a solid 38 Ice, some natural Affinity at 15%, two slots, and Long shells.Does require Sharpness +2 to get Purple Sharpness, but you’re probably running Jho Ceana anyway. Use on Ice-weak monsters.
 
-- **Atum-Ra Obelisk (Wide Lv. 4):** It does have low raw and an inability to get PurpleSharpness, but it does have a crazy 76 Dragon as well as triple slots. Wide shells are also nice for building Heat. Use on them Dragon-weak monsters, like Fatalis or something.
+- **Atum-Ra Obelisk (Wide Lv. 4):** It does have low raw and an inability to get Purple Sharpness, but it does have a crazy 76 Dragon as well as triple slots. Wide shells are also nice for building Heat. Use on them Dragon-weak monsters, like Fatalis or something.
 
 - **Oppressor’s Skyfall (Normal Lv. 4):** The best Normal Gunlance in the game, and the bestThunder one too. Has a good 320 raw, decent 38 Thunder, two slots, and Normal Lv. 4 shells.Requires Sharpness +2 for Purple Sharpness.
 
 **Elemental GL Recommendations:** GL can’t shoot elemental shells, so the choice of Elemental GL is based purely on the thrusting damage… which it always should.
 
-- **Causta Agnakhnua (Long Lv. 4):** The G-Rank branch-off Agnaktor Gunlance has a good 310 raw, a solid 45 Fire, 15% natural Affinity, and two slots, as well as Long type shellingfor easy Heat locking. It helps that it has the highest amount of Fire of all the Gunlances inthe game.
+- **Causta Agnakhnua (Long Lv. 4):** The G-Rank branch-off Agnaktor Gunlance has a good 310 raw, a solid 45 Fire, 15% natural Affinity, and two slots, as well as Long type shellingfor easy Heat locking. It helps that it has the highest amount of Fire of all the Gunlances in the game.
 
-- **Ajimura Chinju (Normal Lv. 4):** Sadly, Deviant Boost doesn’t really help Gunlance…unless you’re playing Striker Gunlance, which I respect. The decent amount of Water damage,solid raw, and good natural Affinity really helps this Gunlance out, as well as the great length of Purple Sharpness with Sharpness +2.
+- **Ajimura Chinju (Normal Lv. 4):** Sadly, Deviant Boost doesn’t really help Gunlance…unless you’re playing Striker Gunlance, which I respect. The decent amount of Water damage, solid raw, and good natural Affinity really helps this Gunlance out, as well as the great length of Purple Sharpness with Sharpness +2.
 
 **Status GL Recommendations:** GL doesn’t really hit fast enough to justify these, rather than normal Lance which has its normal thrusts which can hit multiple times.
 
@@ -245,21 +245,21 @@ Usually the shot type of the Gunlance doesn’t particularly matter during progr
 
 - **Shattercannon (Long Lv. 4):** cursed_volvi.gl has a usable amount of Purple Sharpnesswithout sacrificing all of its raw. The slight negative Affinity is disappointing, but doesn’t make it unplayable, and the Long type shell means you won’t be spending forever to build up the Heat.
 
-- **Cloaked Gloaming (Wide Lv. 4):** The Nightcloak Gunlance, unlike Nightcloak itself,isn’t disappointing, though it does lack Purple Sharpness, even with Sharpness +2. Is the strongestof all Sleep Gunlances in terms of raw, as well as having the Wide shell type to build that Heat quickly.
+- **Cloaked Gloaming (Wide Lv. 4):** The Nightcloak Gunlance, unlike Nightcloak itself, isn’t disappointing, though it does lack Purple Sharpness, even with Sharpness +2. Is the strongestof all Sleep Gunlances in terms of raw, as well as having the Wide shell type to build that Heat quickly.
 
 - **Zvolta Annihilator (Wide Lv. 4):** The Hyper Brachy Gunlance is a solid Gunlance with a usable amount of Purple, and a decent 320 raw as well as a decent 35 Blast. Wide-type shellsreally help build the Heat too.
 
-- **Powderkeg Nova (Normal Lv. 4):** The Hellblade GL doesn’t require Sharpness +2 at all,but has slightly lower raw and Blast than the Hyper Brachy GL, as well as Normal shelltype.
+- **Powderkeg Nova (Normal Lv. 4):** The Hellblade GL doesn’t require Sharpness +2 at all, but has slightly lower raw and Blast than the Hyper Brachy GL, as well as Normal shelltype.
 
 A Random Assortment of Other Gunlances with Shot Lv.5 Which Aren’t Necessarily Meta But Gunlance Isn’t Really Meta Anyway So Normal:
 
-- **Daora’s Tempest (Normal Lv. 5):** Lower than average raw, but has quite a bit of White Sharpness, freeing you from needing Sharpness +2 if you don’t need Purple Sharpness, andit also has 52 Ice, which is crazy high. If you’re fighting Nibelsnarf or something, you couldconsider using this.
+- **Daora’s Tempest (Normal Lv. 5):** Lower than average raw, but has quite a bit of White Sharpness, freeing you from needing Sharpness +2 if you don’t need Purple Sharpness, and it also has 52 Ice, which is crazy high. If you’re fighting Nibelsnarf or something, you couldconsider using this.
 
 - **Blackhare Cannon (Normal Lv. 5):** The Snowbaron Gunlance has 310 raw, 30 Ice, and 15%natural Affinity. A decent all-rounder for a Normal GL.
 
 **Long:**
 
-- **World’s Demise (Long Lv. 5):** The Silver Rathalos Gunlance has a higher than normalamount of Dragon, with 42, and a decent 320 raw. It’s also got 2 slots, and Long-typeshells. To be honest, there’s quite a few decent Long-type Gunlances with Long Lv. 5, and thishappens to be a good all-round Dragon option.
+- **World’s Demise (Long Lv. 5):** The Silver Rathalos Gunlance has a higher than normal amount of Dragon, with 42, and a decent 320 raw. It’s also got 2 slots, and Long-typeshells. To be honest, there’s quite a few decent Long-type Gunlances with Long Lv. 5, and thishappens to be a good all-round Dragon option.
 
 - **Endgültige Wahrheit (Long Lv. 5):** The Gold/Silver Rath Gunlance replaces Dragon withFire, and is similar in other stats. Good if you want to stack more Affinity skills than Agnaktor’s GL.
 
@@ -279,7 +279,7 @@ A Random Assortment of Other Gunlances with Shot Lv.5 Which Aren’t Necessarily
 
 ## What Skills Should I Use?
 
-Contrary to what people think, Artillery on Gunlance could be described as actually detrimental to the overall GL experience. Artillery reduces the Heatbuilt up from shells, so more shells = more sharpness loss. Expert is only worse, since itreduces your Wyvernsfire cooldown, which means you have to lock your Heat more. Yeah I dunno… Anyway, other than that,you can use your typical Blademaster skills.
+Contrary to what people think, Artillery on Gunlance could be described as actually detrimental to the overall GL experience. Artillery reduces the Heatbuilt up from shells, so more shells = more sharpness loss. Expert is only worse, since it reduces your Wyvernsfire cooldown, which means you have to lock your Heat more. Yeah I dunno… Anyway, other than that, you can use your typical Blademaster skills.
 
 ### Progression Armor Sets
 
@@ -287,9 +287,9 @@ Contrary to what people think, Artillery on Gunlance could be described as actua
 
 - **BuJaBu:** The classic progression set. **Bulldrome Cap** / **Jaggi Mail** / **Bulldrome Vambraces** / **Jaggi Faulds** / **Bulldrome Greaves** and a few Attack jewels can get you AuL early in the game.
 
-- **Ceanataur:** Ceanataur’s set provides Razor Sharp and a few pointsin Expert, increasing your Affinity. As a Gunlance user, Razor Sharp is core to your playstyle,since shelling eats Sharpness up, and quickly too. Get this.
+- **Ceanataur:** Ceanataur’s set provides Razor Sharp and a few pointsin Expert, increasing your Affinity. As a Gunlance user, Razor Sharp is core to your playstyle, since shelling eats Sharpness up, and quickly too. Get this.
 
-- **Rathalos:** Rathalos’s set provides Attack and Weakness Exploit,which is great for maximizing your damage output. If you just want to build a full set,then this is the way to do it.
+- **Rathalos:** Rathalos’s set provides Attack and Weakness Exploit, which is great for maximizing your damage output. If you just want to build a full set, then this is the way to do it.
 
 - **Rathalos Mixset:** The Rathalos Mixset, made up of **Rathalos Cap** / **Rathalos Mail** / **Ceanataur Vambraces** / **Rathalos Faulds** / **Bnahabra Boots** and a fewgems can get you Razor Sharp and Weakness Exploit, as well as, if you’re lucky, AttackUp (S). Infinitely more useful than vanilla Rathalos, since the Razor Sharp here is great forGL play.
 
@@ -305,9 +305,9 @@ Contrary to what people think, Artillery on Gunlance could be described as actua
 
 - **Ceanataur X/GX/XR:** Ceanataur’s G-Rank set, of which I recommend the Xversion for GL, is just more Expert points as compared to the High and Low rank versions. ‘spretty standard.
 
-- **Rathalos X:** Rathalos X should be able to take you through HR Break,but you can also ignore the Earplugs to be honest. You have a shield, use it.
+- **Rathalos X:** Rathalos X should be able to take you through HR Break, but you can also ignore the Earplugs to be honest. You have a shield, use it.
 
-- **Rathalos Mixset X:** The **Rathalos Mixset** can be just as potent in G-Rank,but it has a slight variation on the parts you need to make it. Use **Rathalos X/Rathalos X/Rathalos X/Vaik X/Bnahabra X**.
+- **Rathalos Mixset X:** The **Rathalos Mixset** can be just as potent in G-Rank, but it has a slight variation on the parts you need to make it. Use **Rathalos X/Rathalos X/Rathalos X/Vaik X/Bnahabra X**.
 
 - **Jho Ceana:** The legendary Jho Ceana provides Sharpness +2 and Razor Sharp from base, and you just need **Esurient XR** and **Ceanataur XR** parts alternating.Gem in the rest of your skills and you’ll be all set for all sorts of endgame content.
 
@@ -315,7 +315,7 @@ Contrary to what people think, Artillery on Gunlance could be described as actua
 
 - **Razor Sharp:** Razor Sharp lets you conserve more sharpness, which when it comes to shelling on Gunlance, is vital for effective play, especially when managing the Heat Gauge.
 
-- **Weakness Exploit:** Even though shells can’t crit, Weakness Exploit stillis a large amount of your damage which is boosted by it. Your thrusts tend to do more damage than shelling anyway.
+- **Weakness Exploit:** Even though shells can’t crit, Weakness Exploit still is a large amount of your damage which is boosted by it. Your thrusts tend to do more damage than shelling anyway.
 
 - **Repeat Offender:** Shells should contribute to the RO Modifier, letting you build up the Affinity bonus easily. Take if you can’t hit the weakspot of the monster easily.
 
@@ -331,10 +331,10 @@ Contrary to what people think, Artillery on Gunlance could be described as actua
 
 ## Final Thoughts
 
-Oh Gunlance, why do you get screwed every iteration of MonHun? It’s like the devs are somehow afraid of Fixed damage, yet Charge Blade isrunning around out there without a care in the world. Or maybe Capcom is actually made up of a bunch of Gunlance mains, and they fear that what they’ve made is too powerful for the world at large. Who knows? All we know is that Gunlance is pretty slooooow, and that what they did to it in Gen with the Heat Gauge didn’t help much. Gunlance styles patch up its issues somewhat, though no style will truly fix the Gunlance’s low MVs and lack of mobility. The HAs are decent, but they’re stuck onGunlance, so that’s not doing them any favors. Gunlance is hella fun though, so there’s that.
+Oh Gunlance, why do you get screwed every iteration of MonHun? It’s like the devs are somehow afraid of Fixed damage, yet Charge Blade is running around out there without a care in the world. Or maybe Capcom is actually made up of a bunch of Gunlance mains, and they fear that what they’ve made is too powerful for the world at large. Who knows? All we know is that Gunlance is pretty slooooow, and that what they did to it in Gen with the Heat Gauge didn’t help much. Gunlance styles patch up its issues somewhat, though no style will truly fix the Gunlance’s low MVs and lack of mobility. The HAs are decent, but they’re stuck onGunlance, so that’s not doing them any favors. Gunlance is hella fun though, so there’s that.
 
 Looking for more guides? Great Sword Long Sword Sword and Shield Dual Blades Hammer Hunting Horn Lance Switch Axe Charge Blade Insect Glaive Light Bowgun Heavy Bowgun Bow Prowler
 
-Or a damage calculator? Try Yet Another Damage CalculatorUnite! Love the guide? Then consider donating! YAWG and the Yet Another series of Guides and Tools will always be free to use.
+Or a damage calculator? Try Yet Another Damage Calculator Unite! Love the guide? Then consider donating! YAWG and the Yet Another series of Guides and Tools will always be free to use.
 
-Github Mirror for my guides, in case they’re takendown: https://github.com/Awesomeosity/YAWGs
+Github Mirror for my guides, in case they’re taken down: https://github.com/Awesomeosity/YAWGs

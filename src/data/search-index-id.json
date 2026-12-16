@@ -18,7 +18,7 @@
       "Seputar Meta",
       "Hal Menarik"
     ],
-    "snippet": "Great Sword memiliki kit yang sederhana, namun menguasai senjata ini membutuhkan berjam-jam latihan dan perburuan sungguhan. Charge seranganmu, lalu lepaskan semuanya ke monster se..."
+    "snippet": "Tebasan charge lambat berdaya hancur besar untuk celah monster."
   },
   {
     "id": "gs-styles",
@@ -96,7 +96,7 @@
       "Hal-Hal Meta",
       "Hal-Hal Keren"
     ],
-    "snippet": "Jika kamu ingin memainkan senjata yang memiliki daya hancur kuat sekaligus mobilitas yang bagus, maka Long Sword adalah pilihan yang tepat. Long Sword memiliki kekuatan untuk mempe..."
+    "snippet": "Kombo mengalir dan counter Spirit Gauge dengan jangkauan luas."
   },
   {
     "id": "ls-styles",
@@ -176,7 +176,7 @@
       "Pembahasan Meta",
       "Tips Keren"
     ],
-    "snippet": "Sword and Shield adalah senjata yang cepat dan serbaguna, mampu melakukan sedikit dari kemampuan setiap jenis senjata lainnya. Senjata ini memiliki kemampuan untuk melakukan block,..."
+    "snippet": "Pedang cepat nan lincah dengan item, oil, dan Hunter Art serbaguna."
   },
   {
     "id": "sns-styles",
@@ -254,7 +254,7 @@
       "Seputar Meta",
       "Hal Menarik Lainnya"
     ],
-    "snippet": "Dual Blades adalah senjata dengan serangan tercepat di dalam game, dan serangannya bisa menjadi jauh lebih kuat saat Demon Mode aktif. Mengisi Demon Gauge akan membuatmu masuk ke A..."
+    "snippet": "Serangan multi-hit bertubi-tubi berkat Demon dan Archdemon Mode."
   },
   {
     "id": "db-styles",
@@ -333,7 +333,7 @@
       "Hal-Hal Meta",
       "Hal-Hal Keren"
     ],
-    "snippet": "Hammer adalah senjata yang lebih ofensif di antara dua senjata bertipe Impact dalam game ini, yang terutama menghasilkan damage berdasarkan hitzone yang berbeda dibandingkan kebany..."
+    "snippet": "Serangan tumpul lincah yang fokus menghajar kepala dan KO."
   },
   {
     "id": "hammer-styles",
@@ -412,7 +412,7 @@
       "Pembahasan Meta",
       "Hal-Hal Menarik"
     ],
-    "snippet": "Ucapan Terima Kasih Khusus kepada: Bubbles#9188 yang telah memberikan masukan untuk panduan ini sebelum rilis resmi. Hunting Horn! Satu-satunya senjata dengan kemampuan untuk membe..."
+    "snippet": "Senjata tumpul yang merangkai serangan menjadi buff melodi tim."
   },
   {
     "id": "hh-styles",
@@ -492,7 +492,7 @@
       "Pembahasan Meta",
       "Hal Menarik"
     ],
-    "snippet": "Lance memiliki salah satu shield terkuat di dalam game, memungkinkanmu melakukan block dengan sangat efektif. Moveset Lance sederhana namun efektif, mampu melancarkan serangan pres..."
+    "snippet": "Perisai kokoh dipadukan tusukan presisi tanpa henti."
   },
   {
     "id": "lance-styles",
@@ -571,7 +571,7 @@
       "Seputar Meta",
       "Hal Menarik"
     ],
-    "snippet": "Terima kasih khusus kepada: Kapu#1178 yang telah meninjau ulang dan memberikan masukan sebelum panduan ini dirilis. Satu-satunya senjata yang bisa menusuk dan meledakkan sekaligus,..."
+    "snippet": "Tombak berperisai dengan tusukan, shelling ledak, dan Wyvern's Fire."
   },
   {
     "id": "gl-styles",
@@ -656,7 +656,7 @@
       "Seputar Meta",
       "Hal Keren"
     ],
-    "snippet": "Ubah caramu bermain dengan Switch Axe! Memiliki dua moveset berbeda dan kemampuan untuk berpindah dengan mulus di antara keduanya, Switch Axe sangat seru untuk dimainkan dan dikuas..."
+    "snippet": "Berubah mulus antara tebasan Axe lincah dan kombo Sword ber-phial."
   },
   {
     "id": "sa-styles",
@@ -736,7 +736,7 @@
       "Seputar Meta",
       "Hal Menarik"
     ],
-    "snippet": "Isi penuh Phial-mu dan jatuhkan musuhmu dengan Charge Blade! Sebagai senjata kedua dari dua senjata bergaya switchy-swappy di MHGU, gaya bermain Charge Blade memungkinkanmu mengisi..."
+    "snippet": "Isi phial di Sword, tahan dengan Guard Point, ledakkan di Axe."
   },
   {
     "id": "cb-styles",
@@ -818,7 +818,7 @@
       "Hal-Hal Meta",
       "Hal-Hal Keren"
     ],
-    "snippet": "Insect Glaive memungkinkanmu melakukan vault ke udara kapan pun dan di mana pun kamu mau! Manfaatkan Kinsect-mu untuk mengumpulkan Extract demi meningkatkan kemampuanmu! Serang den..."
+    "snippet": "Lompat ke kombo udara sambil kumpulkan extract lewat Kinsect."
   },
   {
     "id": "ig-styles",
@@ -906,7 +906,7 @@
       "Hal Meta",
       "Hal Menarik"
     ],
-    "snippet": "Light Bowgun menghadirkan kekuatan Rapid Fire sekaligus memiliki mobilitas yang layak dimiliki oleh seorang Gunner sejati. Manfaatkan mobilitasmu untuk menghujani monster dengan te..."
+    "snippet": "Gunner lincah andalkan Rapid Fire, elemen, dan amunisi status."
   },
   {
     "id": "lbg-styles",
@@ -992,7 +992,7 @@
       "Hal-Hal Meta",
       "Hal-Hal Menarik"
     ],
-    "snippet": "Saksikan kekuatan murni Bowgun dengan Heavy Bowgun! Lakukan Siege untuk menembakkan peluru lebih cepat! Hempaskan monster dengan kekuatan layaknya meriam! Jika kamu ingin merasakan..."
+    "snippet": "Meriam berdaya hancur tinggi berbasis Siege Mode dan Pierce."
   },
   {
     "id": "hbg-styles",
@@ -1077,7 +1077,7 @@
       "Hal-Hal Meta",
       "Trik Keren"
     ],
-    "snippet": "Bow memungkinkanmu menyerang dari jarak menengah dan memberikan efek phial! Charge untuk meningkatkan damage dan mengganti tipe shot sambil menembak tepat ke weakspot monster! Teta..."
+    "snippet": "Tembakan charge jarak menengah dengan coating dan Power Shot."
   },
   {
     "id": "bow-styles",
@@ -1160,7 +1160,7 @@
       "Hal-Hal Meta",
       "Hal-Hal Keren"
     ],
-    "snippet": "“Senjata” pilihan utama bagi para pecinta kucing garis keras maupun hipster meta, ket memungkinkanmu untuk tidak menghasilkan damage sama sekali sepanjang perburuan, sesuatu yang t..."
+    "snippet": "Main sebagai Palico dengan Support Move, Boomerang, dan 8 Forte."
   },
   {
     "id": "ket-styles",

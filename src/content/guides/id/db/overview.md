@@ -11,7 +11,7 @@ sectionLabel: "Ringkasan"
 sectionOrder: 1
 locale: "id"
 pages: 24
-summary: "Dual Blades adalah senjata dengan serangan tercepat di dalam game, dan serangannya bisa menjadi jauh lebih kuat saat Demon Mode aktif. Mengisi Demon Gauge akan membuatmu masuk ke Archdemon Mode, yang memberimu akses ke serangan Demon Mode yang lebih cepat..."
+summary: "Serangan multi-hit bertubi-tubi berkat Demon dan Archdemon Mode."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

@@ -11,7 +11,7 @@ sectionLabel: "Ringkasan"
 sectionOrder: 1
 locale: "id"
 pages: 20
-summary: "Jika kamu ingin memainkan senjata yang memiliki daya hancur kuat sekaligus mobilitas yang bagus, maka Long Sword adalah pilihan yang tepat. Long Sword memiliki kekuatan untuk memperkuat dirinya melalui Spirit Combos dan bergerak anggun mengelilingi musuh dengan Fade Slashes..."
+summary: "Kombo mengalir dan counter Spirit Gauge dengan jangkauan luas."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

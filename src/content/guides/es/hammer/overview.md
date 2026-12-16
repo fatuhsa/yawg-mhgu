@@ -11,7 +11,7 @@ sectionLabel: "Resumen"
 sectionOrder: 1
 locale: "es"
 pages: 19
-summary: "Hammer es el más ofensivo de los dos Impact"
+summary: "Golpes contundentes móviles centrados en la cabeza y el KO."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

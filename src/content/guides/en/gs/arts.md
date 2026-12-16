@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "en"
 pages: 20
-summary: "The Great Sword has a simple kit, yet mastering the weapon can take many hours of practice and actual hunting. Charge your attacks, then drop it all on the monster in a single go, or run in and out while performing simpl..."
+summary: "Slow, massive charged slashes built around monster openings."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -19,7 +19,7 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 ### Ground Slash
 
-Drags your Great Sword along the ground, then swings upward, dealing multiple hits of damage. Increasing ranks of this HA provides more hits thatdeal more damage.
+Drags your Great Sword along the ground, then swings upward, dealing multiple hits of damage. Increasing ranks of this HA provides more hits that deal more damage.
 
 HA Rank To Charge Total Damage
 
@@ -27,7 +27,7 @@ I 630 (956 SP) 50 + 20 * 2 = 90% / 3 hits
 
 II 670 (1004 SP) 50 + 21 * 3 = 113% / 4 hits III 830 (1196 SP) 50 + 22 * 4 = 138% / 5 hits
 
-This HA is okay, but is eclipsed by the presence ofcharge attacks, since in the time you’ll execute this you can likely perform one full charge combo. It alsoknocks up ally hunters too, interrupting them. I’d suggest against using this.
+This HA is okay, but is eclipsed by the presence of charge attacks, since in the time you’ll execute this you can likely perform one full charge combo. It alsoknocks up ally hunters too, interrupting them. I’d suggest against using this.
 
 ### Lion’s Maw
 
@@ -45,7 +45,7 @@ Lion’s Maw is the best GS HA among the bunch, simplybecause it boosts your nex
 
 ### Brimstone Slash
 
-Performs an ultra-focused powerful charge. If youtake an attack while you’re charging, you’ll automatically unleash the attack.
+Performs an ultra-focused powerful charge. If you take an attack while you’re charging, you’ll automatically unleash the attack.
 
 HA Rank To Charge Max Charge Level
 
@@ -79,4 +79,4 @@ II 500 (800 SP) 12 + 70 = 82% / 2 hits 0.9x + 2.0x
 
 III 830 (1196 SP) 10 + 12 + 80 = 102% / 3 0.9x + 0.9x + 2.5x hits
 
-Moonbreaker is another solid GS art, purely because it isn’t Brimstone Slash nor Ground Slash. It does deal slightly less damage than Ground Slash, but makes up for it in the utility department, letting you break parts easily. Like all offensive HAs, thiscan be interrupted by any monster actions which go past Super Armor.
+Moonbreaker is another solid GS art, purely because it isn’t Brimstone Slash nor Ground Slash. It does deal slightly less damage than Ground Slash, but makes up for it in the utility department, letting you break parts easily. Like all offensive HAs, this can be interrupted by any monster actions which go past Super Armor.

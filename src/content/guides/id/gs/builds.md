@@ -11,7 +11,7 @@ sectionLabel: "Senjata & Build"
 sectionOrder: 4
 locale: "id"
 pages: 20
-summary: "Great Sword memiliki kit yang sederhana, namun menguasai senjata ini membutuhkan berjam-jam latihan dan perburuan sungguhan. Charge seranganmu, lalu lepaskan semuanya ke monster sekaligus, atau keluar-masuk sambil melakuk..."
+summary: "Tebasan charge lambat berdaya hancur besar untuk celah monster."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

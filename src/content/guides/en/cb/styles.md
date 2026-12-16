@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 24
-summary: "Charge up your phials and knock your enemies down with Charge Blade! The second of two switchy"
+summary: "Builds phials in Sword, blocks with Guard Points, bursts in Axe."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -61,11 +61,11 @@ Two Hunter Art slots (1 SP Art). Has the power toShield Thrust and Quick Charge,
 
 - If not using a phial - 18% damage
 
-- After AED I or after Upswing, A -Amped ElementalDischarge II(Uses 1 phial if able, applies two Elemental Discharges, one for each swing.)- 20% + 45% = 65% damage / 2 hits
+- After AED I or after Upswing, A -Amped Elemental Discharge II(Uses 1 phial if able, applies two Elemental Discharges, one for each swing.)- 20% + 45% = 65% damage / 2 hits
 
 - If not using a phial - 15% + 35% = 50% damage / 2 hits
 
-- X + A, or after AED II, A -Super Amped ElementalDischarge (Uses 1 phial if able, applies three Elemental Discharges at once.) - 75% damage
+- X + A, or after AED II, A -Super Amped Elemental Discharge (Uses 1 phial if able, applies three Elemental Discharges at once.) - 75% damage
 
 - If not using a phial - 60% damage
 
@@ -97,11 +97,11 @@ Super Charger Sword Mode:X, X, X, A, hold to flash then release, X A full combo 
 
 Post-Charge Quick-Shield Charge Sword Mode, with Phials ready to be charged:R + A, A, A, A, cancel with R A quick combo that will let you immediately charge your shield with phials out of Sword Mode.
 
-Quick Shield Charge Sword Mode, with Phials charged:X + A, X + A, X + A The fastest way to Shield Charge. This used to be a better combo in 4U, but it got nerfed. Axe ‘n Blast Axe Mode, with Phials charged:Forward + A, A, (repeat) X, A A gapclosing infinite Axe Mode combo that consumesa bunch of phials. Use this on a downed monster.
+Quick Shield Charge Sword Mode, with Phials charged:X + A, X + A, X + A The fastest way to Shield Charge. This used to be a better combo in 4U, but it got nerfed. Axe ‘n Blast Axe Mode, with Phials charged: Forward + A, A, (repeat) X, A A gapclosing infinite Axe Mode combo that consumesa bunch of phials. Use this on a downed monster.
 
-Axe ‘n Blast Alt. Axe Mode, with Phials charged:Forward + A, A, (repeat), wait for step back, X, A This slower variant doesn’t knock your teammates up.
+Axe ‘n Blast Alt. Axe Mode, with Phials charged: Forward + A, A, (repeat), wait for step back, X, A This slower variant doesn’t knock your teammates up.
 
-Full Chain Super Axe Mode, with at least 3 Phials charged:Forward + A, A, A, Back + X (if Shield Charge active) This combo executes a single Super relatively quickly.
+Full Chain Super Axe Mode, with at least 3 Phials charged: Forward + A, A, A, Back + X (if Shield Charge active) This combo executes a single Super relatively quickly.
 
 ### Striker Style
 
@@ -125,9 +125,9 @@ Striker Style is favored for the extra boost that Red Shield grants, as well as 
 
 Roundslash Spam Sword Mode:X + A, X, X, (repeat) side + B, X Gapcloses, then proceeds to spam round slashes. Good for quickly charging up your phials, while providing protection through GPs.
 
-Axe Gapcloser Axe Mode:Forward + X, A, A, Back + X (if Shield Chargeactive) A slightly extended combo Axe Combo that starts with an approach option that ends in a Super.
+Axe Gapcloser Axe Mode: Forward + X, A, A, Back + X (if Shield Chargeactive) A slightly extended combo Axe Combo that starts with an approach option that ends in a Super.
 
-Axe Infinite Axe Mode:Forward + X, (repeat) X, X A phialless option to deal damage in Axe Mode. There’snot gonna be many cases where this is used, though.
+Axe Infinite Axe Mode: Forward + X, (repeat) X, X A phialless option to deal damage in Axe Mode. There’snot gonna be many cases where this is used, though.
 
 ### Aerial Style
 
@@ -161,7 +161,7 @@ Aerial Style’s Super AED can really put the kibosh on monsters, as the swing a
 
 Gapclosing Power Charge Sword Mode:X + A, B, then Post-Aerial Hop, X, X,X, X This combines an approach option into a string of attacks ending with a Roundslash. Good if you don’t have much Stamina to burn.
 
-Aerial AED Axe Mode:Forward + X, B, then Post-Aerial Hop, A Uses a gapclose then strikes with an Aerial Super. Good option for starting a longer string of attacks on downed monsters.
+Aerial AED Axe Mode: Forward + X, B, then Post-Aerial Hop, A Uses a gapclose then strikes with an Aerial Super. Good option for starting a longer string of attacks on downed monsters.
 
 ### Adept Style
 
@@ -197,15 +197,15 @@ Adept Style rewards masters of both Adept styles by letting you not only quickly
 
 Gapclose ‘n Guard Sword Mode:X + A, A, hold to flash then release, X This is an effective way to charge phials while protecting yourself from incoming attacks.
 
-Quick Phial Charge Sword Mode:Post-Adept Guard, A, X This combo can lead into longer strings of attacks.
+Quick Phial Charge Sword Mode: Post-Adept Guard, A, X This combo can lead into longer strings of attacks.
 
-Quick Shield Charge Sword Mode:Post-Adept Guard, X This quickly charges up your shield with any phials that you have loaded.
+Quick Shield Charge Sword Mode: Post-Adept Guard, X This quickly charges up your shield with any phials that you have loaded.
 
 Post Dodge Discharges Axe Mode, or Sheathed with Phials Charged:Post-Adept Dodge, A (or R + X + A from Sheath), A, Back + X (if Shield Charged) A simple Post-Adept Dodge combo that ends in a Super.
 
 ### Valor Style
 
-1 Hunter Art slot (1 SP Art). Removes your Guard Pointswhile outside of Valor State and makes it more difficult to execute Morph Attacks, but once in ValorState, has GPs when you dash and lets you perform an Infinite AED combo. In any state:
+1 Hunter Art slot (1 SP Art). Removes your Guard Pointswhile outside of Valor State and makes it more difficult to execute Morph Attacks, but once in Valor State, has GPs when you dash and lets you perform an Infinite AED combo. In any state:
 
 - Y - Valor Sheathe Sword Mode:
 
@@ -261,13 +261,13 @@ Post Dodge Discharges Axe Mode, or Sheathed with Phials Charged:Post-Adept Dodge
 
 - Absolute Readiness
 
-Valor Double Charge Sword Mode:Y, then A, X Charges both your Phials and Valor Gauge in SwordMode.
+Valor Double Charge Sword Mode:Y, then A, X Charges both your Phials and Valor Gauge in Sword Mode.
 
 Valor Discharging Charge Axe Mode:Y, then A This expends phials while charging up your Valor Gauge.
 
 Valor Sword Aggression Sword Mode, Valor State:B, (repeat) X + A, A, X This combo takes advantage of the super-quick Charged Slash you get in SnS Mode to quickly charge up Phials.
 
-Valor Axe Aggression Axe Mode, Valor State:A, (repeat) A, A If you’ve got a bunch of phials to expend then try this combo. It’ll stun the monster pretty quickly,to boot.
+Valor Axe Aggression Axe Mode, Valor State:A, (repeat) A, A If you’ve got a bunch of phials to expend then try this combo. It’ll stun the monster pretty quickly, to boot.
 
 Valor Ultra Axe Axe Mode, Valor State, with Phials Charged:A, A, A, X + A An Ultra-cool combo that consumes your phials in a long combo. Sure, you could just mash X+A instantly, but where’s the fun in that?
 
@@ -307,4 +307,4 @@ Chained Charges X + A, (repeat) A, X An infinite loop that charges phials quickl
 
 Super Quick Shield Charge X + A, X + A An extremely quick combo that instantly charges your shield.
 
-The style hierarchy goes Striker > Aerial > Valor > Guild/Adept/Alchemy. Striker’s 5% boost really makes a good difference, and the Dash Slash GP isreally handy. Every other style is more or less solid. Aerial is a standout among the fodder since it has the 90% damage SAED, but will need a specific set to work well. Valor CB has the fancy dash GPs and can Ultra whenever without the fear of losing Red Shield. Guild should only be used if youmiss the Shield Bash, Adept if you don’t want to play Valor, and Alchemy if you don’t want to play Striker.
+The style hierarchy goes Striker > Aerial > Valor > Guild/Adept/Alchemy. Striker’s 5% boost really makes a good difference, and the Dash Slash GP is really handy. Every other style is more or less solid. Aerial is a standout among the fodder since it has the 90% damage SAED, but will need a specific set to work well. Valor CB has the fancy dash GPs and can Ultra whenever without the fear of losing Red Shield. Guild should only be used if youmiss the Shield Bash, Adept if you don’t want to play Valor, and Alchemy if you don’t want to play Striker.

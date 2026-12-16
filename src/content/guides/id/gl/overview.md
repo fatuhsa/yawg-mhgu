@@ -11,7 +11,7 @@ sectionLabel: "Ringkasan"
 sectionOrder: 1
 locale: "id"
 pages: 24
-summary: "Terima kasih khusus kepada: Kapu"
+summary: "Tombak berperisai dengan tusukan, shelling ledak, dan Wyvern's Fire."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

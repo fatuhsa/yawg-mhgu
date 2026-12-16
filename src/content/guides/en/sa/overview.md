@@ -11,19 +11,19 @@ sectionLabel: "Overview"
 sectionOrder: 1
 locale: "en"
 pages: 21
-summary: "Switch the way you play with Switch Axe! Having twodistinct movesets and the ability to fluidly switch between the two of them, Switch Axe can be extremely fun to play and to master. Hack monsters down with the force beh..."
+summary: "Morphs between mobile Axe swings and phial-charged Sword combos."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Intro
 
-Switch the way you play with Switch Axe! Having twodistinct movesets and the ability to fluidly switch between the two of them, Switch Axe can be extremely fun to play and to master. Hack monsters down with the force behind Axe Mode, whilecutting them down with the utility and speed of Sword Mode! Abuse the power of Demon Riot and Energy Charge in GU to amplify your damage output! Use the long recovery frames to precisely iframe attacks!
+Switch the way you play with Switch Axe! Having two distinct movesets and the ability to fluidly switch between the two of them, Switch Axe can be extremely fun to play and to master. Hack monsters down with the force behind Axe Mode, whilecutting them down with the utility and speed of Sword Mode! Abuse the power of Demon Riot and Energy Charge in GU to amplify your damage output! Use the long recovery frames to precisely iframe attacks!
 
 Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
 
 ### Purpose
 
-This guide is meant for new players of Monster HunterGenerations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-schoolgames, and wish to play as Switch Axe. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
+This guide is meant for new players of Monster Hunter Generations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-school games, and wish to play as Switch Axe. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
 
 ### Guide Contents
 
@@ -33,11 +33,11 @@ This guide will contain a comprehensive guide on Switch Axe controls, details on
 
 ### How Do I Play Switch Axe?
 
-- SA has two modes, the Axe and the Sword. Axe Mode’sattacks are slower and don’t apply the Phial of your SA, but they’re more powerful, and provide a measure of utility while you’re low on Switch Gauge. Sword Mode’s attacks are faster anduse the Phial of your SA. In exchange, they’re often weaker than the Axe Attacks.
+- SA has two modes, the Axe and the Sword. Axe Mode’sattacks are slower and don’t apply the Phial of your SA, but they’re more powerful, and provide a measure of utility while you’re low on Switch Gauge. Sword Mode’s attacks are faster and use the Phial of your SA. In exchange, they’re often weaker than the Axe Attacks.
 
 - The Switch Gauge charges over time while you’re outside of Sword Mode and is drained with every Sword Mode attack you do. While you’re under40% Gauge, you can Reload with R to instantly regain 40% Switch Gauge, and be able to switch back to Sword Mode.
 
-- You can switch between Modes while you’re idle withR, and some attacks can even combo into a morph attack with R. Try it out, and see whatattacks can perform a morph-to attack. You can morph to Sword Mode only when you have greaterthan 40% Switch Gauge, otherwise, you’ll reload.
+- You can switch between Modes while you’re idle withR, and some attacks can even combo into a morph attack with R. Try it out, and see what attacks can perform a morph-to attack. You can morph to Sword Mode only when you have greaterthan 40% Switch Gauge, otherwise, you’ll reload.
 
 - You may not be able to switch to Sword Mode when you’rebelow 40%, but you can still attack in Sword Mode until you deplete your Switch Gauge.When you do, you’ll be forced back into Axe Mode, so be sure to not deplete it in a bad place.
 
@@ -47,13 +47,13 @@ This guide will contain a comprehensive guide on Switch Axe controls, details on
 
 ### Hot Tips
 
-1. If, while you’re in Axe Mode and you need to Reload,you perform a Morph-To-Sword attack, you’ll reload instead of performing the attack.
+1. If, while you’re in Axe Mode and you need to Reload, you perform a Morph-To-Sword attack, you’ll reload instead of performing the attack.
 
 2. The Switch Axe in particular has a lengthy time after your attacks during which you can sidestep or roll. More experienced SA players can abuse this fact to precisely time their dodges to naturally iframe through attacks.
 
 3. While you’re in Sword Mode, all attacks have Mind’sEye, regardless of the Phial Type. Use this fact to prevent the bounce animation on certain parts of monsters.
 
-4. All SA attacks provide Super Armor while you’re doing them. If you’ve got several people around you, like pesky LS users, you can take SA andnot worry about tripping all the darn time.
+4. All SA attacks provide Super Armor while you’re doing them. If you’ve got several people around you, like pesky LS users, you can take SA and not worry about tripping all the darn time.
 
 5. If you’re pressing in a direction while you’re starting up a combo, you’ll move in that direction slightly. Use this fact to close in on monsters.
 
@@ -77,13 +77,13 @@ This guide will contain a comprehensive guide on Switch Axe controls, details on
 
 - Alchemy SA is like Striker Style, but has the DoubleSlash, if you really like that. Is very solid.
 
-- Energy Charge/Demon Riot is the best HA combo in thegame. Demon Riot boosts your Sword Mode capabilities and makes it so your Switch Gauge drains over time, rather than per attack. It also prevents reloading your Switch Gauge.
+- Energy Charge/Demon Riot is the best HA combo in the game. Demon Riot boosts your Sword Mode capabilities and makes it so your Switch Gauge drains over time, rather than per attack. It also prevents reloading your Switch Gauge.
 
 - Energy Charge ignores this restriction and recharges your Switch Gauge, while providing additional Affinity.
 
-- Tempest Axe boosts your Axe Mode capabilities, inparticular improving the Hack ‘n Slash whilst giving you an additional finisher that is faster, and does about the same damage.
+- Tempest Axe boosts your Axe Mode capabilities, in particular improving the Hack ‘n Slash whilst giving you an additional finisher that is faster, and does about the same damage.
 
-- Trance Slash is a lengthy damage art, which gets better if you have Demon Riot and/or Tempest Axe active, and is the most damaging HA inthe game.
+- Trance Slash is a lengthy damage art, which gets better if you have Demon Riot and/or Tempest Axe active, and is the most damaging HA in the game.
 
 - Deviant Boost of some weapons makes chaining togetherEnergy Charges while Demon Riot is active easier. Otherwise you can drop it while you’re fighting non-Hyper monsters.
 
@@ -95,7 +95,7 @@ This guide will contain a comprehensive guide on Switch Axe controls, details on
 
 - Evade Extender is really helpful for mobility regardingSA. You’ll be chasing after the monster with rolls most of the time, or sidestepping out of attacks. In the same vein, Evasion +1 can be used for certain attacks too.
 
-- For more fluid transitions between Sword and Axe Mode,try using the aforementioned Morph Attacks. You’ll cleanly switch between the two attack styles.
+- For more fluid transitions between Sword and Axe Mode, try using the aforementioned Morph Attacks. You’ll cleanly switch between the two attack styles.
 
 - With the reach of Axe Mode, you can even hit flyingmonsters with the upswing. Got a Rathalos above you? Knock ‘em down.
 

@@ -11,7 +11,7 @@ sectionLabel: "Overview"
 sectionOrder: 1
 locale: "en"
 pages: 20
-summary: "The Great Sword has a simple kit, yet mastering the weapon can take many hours of practice and actual hunting. Charge your attacks, then drop it all on the monster in a single go, or run in and out while performing simpl..."
+summary: "Slow, massive charged slashes built around monster openings."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -21,7 +21,7 @@ The Great Sword has a simple kit, yet mastering the weapon can take many hours o
 
 ### Purpose
 
-This guide is meant for new players of Monster HunterGenerations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-schoolgames, and wish to play as Great Sword. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
+This guide is meant for new players of Monster Hunter Generations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-school games, and wish to play as Great Sword. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
 
 ### Guide Contents
 
@@ -37,7 +37,7 @@ This guide will contain a comprehensive guide on GS controls, commentary on GS s
 
 - You can perform a guard by pressing and holding R.Guarding attacks with Great Sword will consume a bit of Sharpness, alongside the usual effects of Stamina loss, knockback, and chip damage, and so should be used sparingly.
 
-- Pressing the Sp. Attack Button lets you kick, whichcan lead into a Side Slap.
+- Pressing the Sp. Attack Button lets you kick, which can lead into a Side Slap.
 
 ### Hot Tips
 

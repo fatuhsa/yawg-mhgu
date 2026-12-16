@@ -121,7 +121,7 @@ const jsonLd = [
       return (
         <a
           href={sectionHref(sec.data.weaponSlug, sec.data.section, locale)}
-          class={`shrink-0 rounded-md px-3 py-2 sm:py-1.5 text-xs sm:text-sm transition-colors ${
+          class={`shrink-0 inline-flex items-center min-h-[44px] sm:min-h-0 rounded-md px-3 py-2 sm:py-1.5 text-xs sm:text-sm transition-colors ${
             active
               ? 'bg-background text-foreground font-semibold shadow-xs'
               : 'text-muted-foreground font-medium hover:text-foreground'

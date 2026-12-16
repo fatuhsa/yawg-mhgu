@@ -11,7 +11,7 @@ sectionLabel: "Resumen"
 sectionOrder: 1
 locale: "es"
 pages: 28
-summary: "¡Presencia el poder puro de una Bowgun con Heavy Bowgun! ¡Usa Siege para disparar más rápido! ¡Haz volar a los monstruos con la fuerza de un cañón! Si quieres sentir el poder, ¡juega Heavy Bowgun!"
+summary: "Cañón de gran potencia centrado en Siege Mode y munición Pierce."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

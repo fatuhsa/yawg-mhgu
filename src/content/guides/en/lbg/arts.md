@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "en"
 pages: 33
-summary: "Light Bowgun provides the power of Rapid Fire whilealso having the mobility of any self"
+summary: "Agile gunner firing Rapid Fire ammo, elements, and status shots."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -69,4 +69,4 @@ III 750 (1100 SP) 10
 
 Recoil is as follows: Minimum V. Low Low Some Average High V. High Maximum Charge Shot I (Charge 1) None None None None None None None Low Low High High Charge Shot I (Charge 2) None None None None None Low Low High High High High Charge Shot I (Charge 3) None None None Low Low High High High High High High Charge Shot II (Charge 1) None None None None None None None None Low Low High Charge Shot II (Charge 2) None None None None None None Low Low High High High Charge Shot II (Charge 3) None None None None Low Low High High High High High Charge Shot III (Charge 1) None None None None None None None None None Low Low Charge Shot III (Charge 2) None None None None None None None Low Low High High Charge Shot III (Charge 3) None None None None None None Low Low High High High Damage increases from 20% damage at Charge 1, 40%$ damage at Charge 2, and 30% * 2 = 60% damage at Charge 3. This HA benefits from Focus andNormal Up.
 
-This HA… isn’t bad all things considered. As longas you can deal with the recoil you can pump out some real good damage. It’s a shame you can’t loadmore while you’re under this HA’s effects, unlike Gunpowder Infusion from HBG.
+This HA… isn’t bad all things considered. As long as you can deal with the recoil you can pump out some real good damage. It’s a shame you can’t loadmore while you’re under this HA’s effects, unlike Gunpowder Infusion from HBG.

@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 20
-summary: "If you want to play a weapon that can pack a punch but also has good mobility, then Long Sword is for you. Long Sword has the power to empoweritself through its Spirit Combos and gracefully move around the enemy with Fad..."
+summary: "Fluid combos and Spirit Gauge counters with generous reach."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -73,7 +73,7 @@ Subs > Dubs With Spirit: R, R, R, R The essential, fastest way to level up your 
 
 GLORIOUS NIPPON STEEL, FOLDED OVER 1000 TIMES With Spirit: R, X, R, X, R, R The extended Spirit Roundslash Combo. This variantis useful if you don’t have enough Spirit Gauge for the full combo but the monster is downed.
 
-Baka Gaijin With Spirit: X, Left/Right + X + A, R, X, R, R A simple post Fade Slash combo. Try linking to thisfrom other combos!
+Baka Gaijin With Spirit: X, Left/Right + X + A, R, X, R, R A simple post Fade Slash combo. Try linking to this from other combos!
 
 ### Striker Style
 
@@ -95,7 +95,7 @@ Striker Style may remove some utility but grants you infinitely more power in th
 
 Omoe wa moe shindieru X, X, A, X, X + A A slightly more advanced way to charge Spirit quickly. This combo also applies to Guild. Fade Slashes can be useful, depending on your prediction skills.
 
-Moshi moshi motherfucker desu With Spirit, X, R, R, R, R The typical Spirit Roundslash Combo, but with X tostart up the combo. Useful for gapclosing. Be sure to stop the combo short if the monster’s gonna move.
+Moshi moshi motherfucker desu With Spirit, X, R, R, R, R The typical Spirit Roundslash Combo, but with X to start up the combo. Useful for gapclosing. Be sure to stop the combo short if the monster’s gonna move.
 
 ### Aerial Style
 
@@ -117,7 +117,7 @@ Moshi moshi motherfucker desu With Spirit, X, R, R, R, R The typical Spirit Roun
 
 - Post-Aerial Hop, R with Spirit with at least WhiteSpirit Gauge - Aerial Spirit Slash III (Replaces Spirit Slash III.)- 6% + 6% + 15% = 27% damage / 3 hits
 
-Aerial Style forces you to hop off of monsters to gain access to your Spirit Slashes again, which is more frustrating than you think in practice. Sure you can spam a lot of Spirit Slashes mid-air, but spamming doesn’t necessarily mean more damage. Furthermore,this is hampered by requiring you to get at least White Spirit Gauge before you can really ramp up your Spirit Gauge, but once you do you can maintain your Spirit Gauge relatively easily, so much so that you’ll sometimes need to before normal attacks to regain Spirit again.
+Aerial Style forces you to hop off of monsters to gain access to your Spirit Slashes again, which is more frustrating than you think in practice. Sure you can spam a lot of Spirit Slashes mid-air, but spamming doesn’t necessarily mean more damage. Furthermore, this is hampered by requiring you to get at least White Spirit Gauge before you can really ramp up your Spirit Gauge, but once you do you can maintain your Spirit Gauge relatively easily, so much so that you’ll sometimes need to before normal attacks to regain Spirit again.
 
 **Recommended Hunter Arts:**
 
@@ -185,7 +185,7 @@ Outside of Brave State:
 
 - After Brave Spirit Slash I or after Mid-Spirit Thrust,R with Spirit - Brave Spirit Slash II- 30% damage
 
-- After Brave Spirit Slash II, Spirit Rising Slash,or after Brave Counter, R with Spirit -Brave Spirit Slash III- 35% damage
+- After Brave Spirit Slash II, Spirit Rising Slash, or after Brave Counter, R with Spirit -Brave Spirit Slash III- 35% damage
 
 - After Brave Spirit Slash III, R B- rave ReckoningSlash - 35% + 60% = 95% damage / 2 hits
 
@@ -225,7 +225,7 @@ MUDA MUDA MUDA While in Brave State: R, then after landing the counter,X, (repea
 
 - To Charge the Alchemy Gauge quickly, use Spirit Slash II, III, and Roundslash.
 
-Alchemy Style really puts the restrictions on your moveset, but makes your basic combo really obvious, just mash X. Access to 3 HAs is good, butyou won’t be using SP Mode much, except on Absolute Readiness, since you want those HAs up ASAP.
+Alchemy Style really puts the restrictions on your moveset, but makes your basic combo really obvious, just mash X. Access to 3 HAs is good, but you won’t be using SP Mode much, except on Absolute Readiness, since you want those HAs up ASAP.
 
 **Recommended Hunter Arts:**
 
@@ -239,7 +239,7 @@ People Die When They Are Killed X, X, X (repeat) The typical Spirit charging com
 
 TL Note: ‘Keikaku’ Means ‘Plan’ X, A, X, A (repeat) An alternative combo that uses the Fade Slashes assignedto A.
 
-The style hierarchy is USE BRAVE ALSO DON’T FAIL THECOUNTER OTHERWISE YOU’LL DIE IN A POOL OF YOUR OWN TEARS WHILE EVERYONE ELSE IS LAUGHING AT YOU cough Anyway Brave > Striker/Bushido > Guild/Aerial/Alchemy,because Guard Points leading into 51 MV instant counters are a totally balanced gameplay mechanic when you combine them with immortality when you press Y. Striker because LS arts are great,Bushido because upkeeping Spirit is easy with the right monsters. Guild and Alchemy are slower paced than the other two, while Aerial really needs a good opening to get started.
+The style hierarchy is USE BRAVE ALSO DON’T FAIL THECOUNTER OTHERWISE YOU’LL DIE IN A POOL OF YOUR OWN TEARS WHILE EVERYONE ELSE IS LAUGHING AT YOU cough Anyway Brave > Striker/Bushido > Guild/Aerial/Alchemy, because Guard Points leading into 51 MV instant counters are a totally balanced gameplay mechanic when you combine them with immortality when you press Y. Striker because LS arts are great, Bushido because upkeeping Spirit is easy with the right monsters. Guild and Alchemy are slower paced than the other two, while Aerial really needs a good opening to get started.
 
 ### Wilds LS Mod (Community Mod)
 

@@ -11,19 +11,19 @@ sectionLabel: "Overview"
 sectionOrder: 1
 locale: "en"
 pages: 28
-summary: "Witness the sheer power of a Bowgun with Heavy Bowgun!Seige in order to fire shots faster! Blow away monsters with the force of a cannon! If you wantto feel the power, play Heavy Bowgun!"
+summary: "High-damage cannon built around Siege Mode and Pierce fire."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Intro
 
-Witness the sheer power of a Bowgun with Heavy Bowgun!Seige in order to fire shots faster! Blow away monsters with the force of a cannon! If you wantto feel the power, play Heavy Bowgun!
+Witness the sheer power of a Bowgun with Heavy Bowgun! Siege in order to fire shots faster! Blow away monsters with the force of a cannon! If you want to feel the power, play Heavy Bowgun!
 
 Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
 
 ### Purpose
 
-This guide is meant for new players of Monster HunterGenerations Ultimate (MHGU) or for players who haven’t played Gunner in the old-school games, and wish to play as Heavy Bowgun. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
+This guide is meant for new players of Monster Hunter Generations Ultimate (MHGU) or for players who haven’t played Gunner in the old-school games, and wish to play as Heavy Bowgun. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
 
 ### Guide Contents
 
@@ -41,7 +41,7 @@ This guide will contain a comprehensive guide on HBG controls, commentary on HBG
 
 - If a shot has a Green background on selection, that shot can be Sieged. Siege can be performed by pressing X + A or after a forward roll, X. When starting to Siege, you’ll automatically fully reload and you’ll gain increased capacity while you Seige. Whenever you fire, you’ll fire at a faster rate than normal, but recoil will still take effect, if applicable. Furthermore, you cannot move unless you cancel the Siege with B.
 
-- If the shot has a Blue background on selection, thenthat shot is an Internal shot. Internal shots cannot be crafted or otherwise replenished in any way. The type, load capacity, and the total amount of Internal shot will all differ dependingon the Bowgun you choose.
+- If the shot has a Blue background on selection, then that shot is an Internal shot. Internal shots cannot be crafted or otherwise replenished in any way. The type, load capacity, and the total amount of Internal shot will all differ dependingon the Bowgun you choose.
 
 ### Hot Tips
 
@@ -49,9 +49,9 @@ This guide will contain a comprehensive guide on HBG controls, commentary on HBG
 
 2. “Devi.” is how the shot will travel over time, with L/R referring to a Left and/or Right tendency, and “Mild” or “Severe” refers to how far the shot can travel off of its trajectory. Note that Deviation cannot go up and down, and that Deviationis somewhat random.
 
-3. “Recoil” is how much time you’ll take to recover after shots, which also differs on shot type. The higher the Recoil, the more time you’ll take torecover after shots, and you might even get knocked back a little bit.
+3. “Recoil” is how much time you’ll take to recover after shots, which also differs on shot type. The higher the Recoil, the more time you’ll take to recover after shots, and you might even get knocked back a little bit.
 
-4. Check the other pages of your HBG’s detailsin order to know what common ammo your HBG can load, and how much of it, as well as InternalAmmo and Siege capabilities.
+4. Check the other pages of your HBG’s detailsin order to know what common ammo your HBG can load, and how much of it, as well as Internal Ammo and Siege capabilities.
 
 5. Learn and stay in Critical Distance for your shots.Doing so will vastly improve your damage.
 
@@ -59,17 +59,17 @@ This guide will contain a comprehensive guide on HBG controls, commentary on HBG
 
 7. Bring combines for the type of shot you’ll be firing, as well as backup shots. You’ll never know what will happen in a hunt, so bringing combines for your selected shot type is the best strategy.
 
-8. Somewhat erroneously, people seem to think that recoil is reduced when Sieging. This is false. More accurately, Recoil isn’t reduced, butfire rate is increased, and the time taken to recover from recoil is reduced.
+8. Somewhat erroneously, people seem to think that recoil is reduced when Sieging. This is false. More accurately, Recoil isn’t reduced, but fire rate is increased, and the time taken to recover from recoil is reduced.
 
 ### Meta Stuff
 
 - Choose one specific shot you want to focus on for the hunt. The most common shot types are Normal S Lv. 2 and Pierce S Lv. 1, due to their no-frillsaction and good Siege capabilities.
 
-- Choose HBGs which Seige your selected shot type,or otherwise, choose an HBG with naturally-high capacities of the shot you want to use.
+- Choose HBGs which Seige your selected shot type, or otherwise, choose an HBG with naturally-high capacities of the shot you want to use.
 
 - Try to choose HBGs with either None Deviation or Mono-directionalDeviation. Mono-directional Deviation is easier to compensatefor than Bi-directional Deviation, since you can just aim in the opposite direction of your Deviation.
 
-- Keep in mind the basics of Recoil.To fire Recoillessly,your HBG must have a certain amount of Recoil. Normal Lv. 2s and other Normal shot types can usually be fired recoillessly, while Pierce Lv. 1 needs Avg. Recoil to fire recoillessly.Pierce Lv. 2 and Lv. 3 require Some Recoil.
+- Keep in mind the basics of Recoil.To fire Recoillessly, your HBG must have a certain amount of Recoil. Normal Lv. 2s and other Normal shot types can usually be fired recoillessly, while Pierce Lv. 1 needs Avg. Recoil to fire recoillessly.Pierce Lv. 2 and Lv. 3 require Some Recoil.
 
 - Keep your Recoil low for effective Sieging of shotswhich require a lower Recoil.
 
@@ -83,9 +83,9 @@ This guide will contain a comprehensive guide on HBG controls, commentary on HBG
 
 - Aerial HBG is a meme. Not only can you not preciselyaim in midair, but your slow-ass combined with your lower defense makes it super-risky to just spam the Aerial hop. And if you don’t do that, you may as well be playing some other style.
 
-- Alchemy HBG has a natural Reload Speed +1, and itcan also load more Alchemy S than other styles. You can’t Siege, like Striker HBG, but heyyou have a Barrel.
+- Alchemy HBG has a natural Reload Speed +1, and it can also load more Alchemy S than other styles. You can’t Siege, like Striker HBG, but heyyou have a Barrel.
 
-- HBG arts are worse than others. Super Nova is a gimmickyfixed-damage art which relies on you being at a specific distance and the monster staying still for the entirety of you charging the art. Guns Blazing is literally useless if youhave a set which already fires a shot recoillessly. Gunpowder Infusion boosts the powerof all your shots and can be stacked as long as you keep damaging the monster. Void Pierceris another gimmicky damage art which requires you be at melee range for a Gunner.
+- HBG arts are worse than others. Super Nova is a gimmickyfixed-damage art which relies on you being at a specific distance and the monster staying still for the entirety of you charging the art. Guns Blazing is literally useless if you have a set which already fires a shot recoillessly. Gunpowder Infusion boosts the powerof all your shots and can be stacked as long as you keep damaging the monster. Void Pierceris another gimmicky damage art which requires you be at melee range for a Gunner.
 
 ### Cool Stuff
 
@@ -101,6 +101,6 @@ This guide will contain a comprehensive guide on HBG controls, commentary on HBG
 
 - Try fiddling around with your control scheme to make Gunning easier for you. Unless you’re using Control Scheme Type 4, in which case you’re cursed as hell.
 
-- You can attach various Attachments to your HBG, butthere’s only two options. Mysterious right, considering that LBG has 3. Anyway you canuse Power Barrel, and why wouldn’t you, and Variable Zoom, if you want to use that.
+- You can attach various Attachments to your HBG, but there’s only two options. Mysterious right, considering that LBG has 3. Anyway you can use Power Barrel, and why wouldn’t you, and Variable Zoom, if you want to use that.
 
 - HBG’s hidden damage modifier is 1.48x, higher than LBG’s hidden damage modifier. This modifier applies only to the raw damage of your shots.

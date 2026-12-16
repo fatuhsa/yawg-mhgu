@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "en"
 pages: 31
-summary: "Special Thanks to: Bubbles"
+summary: "Blunt weapon that chains attacks into party-wide melody buffs."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -47,7 +47,7 @@ I 5 + 5 = 10% 30 * (1 + weaponRaw * 1.6 /100) 5 + 20 + 10 = 35 5 + 5 + 10 = 20
 
 II 5 + 5 = 10% 35 * (1 + weaponRaw * 1.6 /100) 10 + 20 + 10 = 40 10 + 10 + 10 = 30
 
-III 5+5+5+5= 38 * (1 + weaponRaw * 1.6 /100) 15 + 15 + 15 + 20 = 15 + 15 + 15 + 15 + 20% 65 10 = 55 Example of how to calculate the finisher damage: Say you had a weapon with 300 raw. So, for Sonic Smash III, the equation is -- 38 * (1 + 300 * 1.6/ 100). We evaluate multiplication and division from left to right, so now: 38 * (1 + 480 / 100) -> 38 * (1 + 4.8) -> 38 * (5.8) = 220.4. MonHun floors all damage,so your resulting output damage is 220.
+III 5+5+5+5= 38 * (1 + weaponRaw * 1.6 /100) 15 + 15 + 15 + 20 = 15 + 15 + 15 + 15 + 20% 65 10 = 55 Example of how to calculate the finisher damage: Say you had a weapon with 300 raw. So, for Sonic Smash III, the equation is -- 38 * (1 + 300 * 1.6/ 100). We evaluate multiplication and division from left to right, so now: 38 * (1 + 480 / 100) -> 38 * (1 + 4.8) -> 38 * (5.8) = 220.4. MonHun floors all damage, so your resulting output damage is 220.
 
 Sonic Smash is the only offensive HA HH has… so it’sthe best offensive one. It’s not necessarily good, but the large fixed damage can mean something if you’re fighting a monster with bad hitzones. If Sonic Waves is useful in the fight, you can use it there, too, but it’s not instant like Sonic Bombsare. Use it only if there’s a large opening where the monster is susceptible to Sonic Waves.
 
@@ -63,7 +63,7 @@ II 580 (896 SP) 90
 
 III 670 (1004 SP) 120
 
-This HA is only worth it if you miss attacks frequently,and if you do miss, like, one attack in your Melody combo, it’s not a dealbreaker, since you can just recast the previous Melody. And if you’re thinking of using this to sit in the corner and spam Melodies… the monster has other ideas.
+This HA is only worth it if you miss attacks frequently, and if you do miss, like, one attack in your Melody combo, it’s not a dealbreaker, since you can just recast the previous Melody. And if you’re thinking of using this to sit in the corner and spam Melodies… the monster has other ideas.
 
 ### Invigoration
 
@@ -75,6 +75,6 @@ I 420 (704 SP) 90 seconds
 
 II 500 (800 SP) 120
 
-III 580 (896 SP) 150 All recitals and encores now have a 38 MV attack,regardless of type done. The invincibility supposedly lasts until you begin Reciting, but thisis currently unproven.
+III 580 (896 SP) 150 All recitals and encores now have a 38 MV attack, regardless of type done. The invincibility supposedly lasts until you begin Reciting, but this is currently unproven.
 
 Invigoration is decent enough if you can really abuse the ability to both evade and attack at the same time. This also speeds up your Recital and Encoreanimations, making you cast Melodies faster. Also, this replaces all Recital and Encore animations, includingthe Valor Bravura and Virtuoso.

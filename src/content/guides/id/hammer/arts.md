@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "id"
 pages: 19
-summary: "Hammer adalah senjata yang lebih ofensif dari dua senjata bertipe Impact"
+summary: "Serangan tumpul lincah yang fokus menghajar kepala dan KO."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

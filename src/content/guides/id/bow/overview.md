@@ -11,7 +11,7 @@ sectionLabel: "Ringkasan"
 sectionOrder: 1
 locale: "id"
 pages: 25
-summary: "Bow memungkinkanmu menyerang dari jarak menengah dan memberikan efek phial! Charge untuk meningkatkan damage serta mengganti tipe shot sambil membidik weakspot monster!"
+summary: "Tembakan charge jarak menengah dengan coating dan Power Shot."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

@@ -11,7 +11,7 @@ sectionLabel: "Estilos y Controles"
 sectionOrder: 2
 locale: "es"
 pages: 24
-summary: "¡Carga tus phials y derriba a tus enemigos con la Charge Blade! La segunda de las dos armas transformables de MHGU."
+summary: "Carga phials en Sword, bloquea con Guard Points y estalla en Axe."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

@@ -3,7 +3,6 @@ import '@/styles/global.css';
 import searchEn from '@/data/search-index.json';
 import searchId from '@/data/search-index-id.json';
 import searchEs from '@/data/search-index-es.json';
-import { Badge } from '@/components/ui/badge';
 import { SearchModal, type SearchEntry } from '@/components/islands/SearchModal';
 import { TocSpy, type TocHeading } from '@/components/islands/TocSpy';
 import { MobileNav } from '@/components/islands/MobileNav';
@@ -167,10 +166,9 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
             languageLabel={t.language}
             localeLinks={localeLinks}
           />
-          <a href={homeHref} class="flex items-center gap-2 font-bold tracking-tight truncate">
+          <a href={homeHref} class="flex items-center gap-2 font-bold tracking-tight truncate min-h-[44px] sm:min-h-0">
             <img src="/favicon.svg" alt="" width="24" height="24" class="h-6 w-6 rounded-md shrink-0" />
             <span class="text-base">YAWG</span>
-            <Badge variant="secondary" className="text-[11px]">MHGU</Badge>
           </a>
         </div>
 

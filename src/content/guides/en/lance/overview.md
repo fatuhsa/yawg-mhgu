@@ -11,19 +11,19 @@ sectionLabel: "Overview"
 sectionOrder: 1
 locale: "en"
 pages: 20
-summary: "Lance has one of the strongest shields in the game, letting you perform blocks extremely effectively. Lance’s moveset is simple, yet effective,capable of precise strikes on a monster. Pros can take Lance to the highest l..."
+summary: "Unbreakable shield guards paired with relentless precision pokes."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Intro
 
-Lance has one of the strongest shields in the game, letting you perform blocks extremely effectively. Lance’s moveset is simple, yet effective,capable of precise strikes on a monster. Pros can take Lance to the highest levels of play through theability to chain in and out of Counter Thrust attacks, or you can even charge towards the monster to perform the powerful finisher. The one weakness that Lance has is a lack of Super Armor, which does leave it open to trips, but Lance can shrug off many hits despite this flaw.
+Lance has one of the strongest shields in the game, letting you perform blocks extremely effectively. Lance’s moveset is simple, yet effective, capable of precise strikes on a monster. Pros can take Lance to the highest levels of play through the ability to chain in and out of Counter Thrust attacks, or you can even charge towards the monster to perform the powerful finisher. The one weakness that Lance has is a lack of Super Armor, which does leave it open to trips, but Lance can shrug off many hits despite this flaw.
 
 Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
 
 ### Purpose
 
-This guide is meant for new players of Monster HunterGenerations Ultimate (MHGU) or for players who haven’t played Lance before. Note that his guide will not assume any prior knowledge, regardless of games played before in the Monster Hunterseries.
+This guide is meant for new players of Monster Hunter Generations Ultimate (MHGU) or for players who haven’t played Lance before. Note that his guide will not assume any prior knowledge, regardless of games played before in the Monster Hunterseries.
 
 ### Guide Contents
 
@@ -33,15 +33,15 @@ This guide will contain a comprehensive guide on Lance controls, commentary on L
 
 ### How Do I Play Lance?
 
-- Press X for a low thrust, A for a high thrust. You can interchange these attacks however you wish. High thrusts deal slightly more damage thanlow thrusts and obviously are pointed upwards.
+- Press X for a low thrust, A for a high thrust. You can interchange these attacks however you wish. High thrusts deal slightly more damage than low thrusts and obviously are pointed upwards.
 
 - Pressing and holding R will allow you to guard. Whileguarding, attacks that come from the direction you guard in will be mostly negated. Dependingon the attack’s strength, you might take a little bit of damage, lose more stamina when you guard, and be less likely to stand your ground on attacks.
 
-- Certain attacks are unguardable. Most typically, youcannot guard lasers or tornados without certain skills.
+- Certain attacks are unguardable. Most typically, you cannot guard lasers or tornados without certain skills.
 
 - As Lance, you can move around while you’re guarding.Doing so will move you around at a very slow rate, but will let you recover Stamina while guarding.
 
-- As a Lance user you have access to the backstep ratherthan forward rolling. You can also perform side steps if you press in the direction as you press B. You can perform up to 3 of these at once.
+- As a Lance user you have access to the backstep rather than forward rolling. You can also perform side steps if you press in the direction as you press B. You can perform up to 3 of these at once.
 
 ### Hot Tips
 
@@ -63,13 +63,13 @@ This guide will contain a comprehensive guide on Lance controls, commentary on L
 
 - Adept Lance lets you perform extremely powerful AdeptGuards, which follow up with a high-power attack that can be adjusted to hit in any direction.
 
-- Aerial Lance has Strong Thrusts when you thrust inmid-air, and lets you guard in mid-air as well.
+- Aerial Lance has Strong Thrusts when you thrust in mid-air, and lets you guard in mid-air as well.
 
-- Valor Lance has the unique Shield Smash which canchain into other Lance moves more easily than Guild.
+- Valor Lance has the unique Shield Smash which can chain into other Lance moves more easily than Guild.
 
-- Alchemy Lance which is like Striker but retains theStrong Thrusts and has no boost to the Charge Finisher.
+- Alchemy Lance which is like Striker but retains the Strong Thrusts and has no boost to the Charge Finisher.
 
-- In terms of HAs, Lance uses one or two Absolutes,then Enraged Guard due to the damage boost it can give you as well as the perfect guard it has too.
+- In terms of HAs, Lance uses one or two Absolutes, then Enraged Guard due to the damage boost it can give you as well as the perfect guard it has too.
 
 - Corkscrew Jab is a simple high-damage HA that launchesstraight ahead, and is used when you forego Absolute Evasion.
 
@@ -89,4 +89,4 @@ This guide will contain a comprehensive guide on Lance controls, commentary on L
 
 - The Block-Advance you can perform will let you guardhits while moving through them, so long as you have enough guard power and stamina to block the attack. Done right, you can act like a Charge Blade and lead right into a thrustcombo after shrugging off an attack.
 
-- While you’re Charge!-ing you cannot bounce and you trip the living hell out of hunters. Got a few Long Sword users tripping you to hell? Why notgive them a taste of their own medicine?
+- While you’re Charge!-ing you cannot bounce and you trip the living hell out of hunters. Got a few Long Sword users tripping you to hell? Why not give them a taste of their own medicine?

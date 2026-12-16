@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "id"
 pages: 21
-summary: "Sword and Shield adalah senjata yang cepat dan serbaguna, mampu melakukan sedikit dari kemampuan setiap jenis senjata lainnya. Senjata ini dapat melakukan block, forward roll, memiliki gapcloser, memiliki serangan kuat maupun lemah, dan bahkan bisa menghasilkan sedikit..."
+summary: "Pedang cepat nan lincah dengan item, oil, dan Hunter Art serbaguna."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

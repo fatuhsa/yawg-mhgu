@@ -11,19 +11,19 @@ sectionLabel: "Overview"
 sectionOrder: 1
 locale: "en"
 pages: 28
-summary: "Insect Glaive allows you to vault into the air whenever and wherever you wish! Utilize your Kinsect to collect Extracts in order to enhance your abilities!Attack with the power and speed of the infinite combo, and dance ..."
+summary: "Vaults into aerial combos while Kinsect extracts boost your stats."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Intro
 
-Insect Glaive allows you to vault into the air whenever and wherever you wish! Utilize your Kinsect to collect Extracts in order to enhance your abilities!Attack with the power and speed of the infinite combo, and dance around the monster with your mobility!
+Insect Glaive allows you to vault into the air whenever and wherever you wish! Utilize your Kinsect to collect Extracts in order to enhance your abilities! Attack with the power and speed of the infinite combo, and dance around the monster with your mobility!
 
 Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
 
 ### Purpose
 
-This guide is meant for new players of Monster HunterGenerations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-schoolgames, and wish to play as Insect Glaive. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
+This guide is meant for new players of Monster Hunter Generations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-school games, and wish to play as Insect Glaive. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
 
 ### Guide Contents
 
@@ -33,15 +33,15 @@ This guide will contain a comprehensive guide on Insect Glaive controls, details
 
 ### How Do I Play Insect Glaive?
 
-- In Guild Style, R+X and R+A control your Kinsect.R+X sends it out towards the direction you face, and R+A recalls your Kinsect. Knowing how toeffectively control your Kinsect and grab Extracts through the hunt will vastly improve your IG play.
+- In Guild Style, R+X and R+A control your Kinsect.R+X sends it out towards the direction you face, and R+A recalls your Kinsect. Knowing how to effectively control your Kinsect and grab Extracts through the hunt will vastly improve your IG play.
 
 - When the Kinsect collides with any monster, it’llcollect a particular Extract depending on which monster part your Kinsect hit with.
 
-- Red Extract is generally collected from parts usedby the monster to attack, like the head or claws. Red Extract not only improves your Attack,but it also lets you use faster and more powerful attacks. If you don’t have Red Extract, youshould try to get Red Extract.
+- Red Extract is generally collected from parts usedby the monster to attack, like the head or claws. Red Extract not only improves your Attack, but it also lets you use faster and more powerful attacks. If you don’t have Red Extract, you should try to get Red Extract.
 
 - White Extract is collected from parts used to move the monster, like the wings or legs. It speeds up your unsheathed movement, and is a base to boost the powers of Red and Orange Extract.
 
-- Orange Extract is collected from parts used for defense,such as the torso of the monster. It improves your defense slightly.
+- Orange Extract is collected from parts used for defense, such as the torso of the monster. It improves your defense slightly.
 
 - Having all three Extracts in your Extract Bar grantsyou a special buff, called Triple Up. It improves your attack and defense further and grants you Earplugs, but collecting extracts won’t increase the duration of Triple Up.
 
@@ -53,11 +53,11 @@ This guide will contain a comprehensive guide on Insect Glaive controls, details
 
 ### Hot Tips
 
-1. You should always have Red up no matter what.If RedExtract runs out you should always try to get Red Extract.
+1. You should always have Red up no matter what.If Red Extract runs out you should always try to get Red Extract.
 
 2. Red + White is preferred, and you can refresh their durations just by collecting more Red and White Extracts.
 
-3. To extend the duration of your Red Extract as muchas possible, don’t go for Triple Up actively. Once you get Triple Up, you can’t refresh the duration (unless you use Extract Hunter), so Triple Up should only be treated as a bonus.
+3. To extend the duration of your Red Extract as much as possible, don’t go for Triple Up actively. Once you get Triple Up, you can’t refresh the duration (unless you use Extract Hunter), so Triple Up should only be treated as a bonus.
 
 4. The infinite combo is very powerful, so if you get a chance to just stand there and extend your combo, go for it.
 
@@ -71,13 +71,13 @@ This guide will contain a comprehensive guide on Insect Glaive controls, details
 
 - Balanced Kinsects are okay if you have other peoplewith you, but you shouldn’t just use it willy-nilly, as the Extract Spread buffs are onlyminor at best. Alternatively, if your Affinity would be capped by the Speed Kinsects, you can usethis instead.
 
-- Vaulting should be used sparingly. IG may be the king of mounting, but you shouldn’t be spamming mounts. In some cases, especially in endgame,mounting makes you lose DPS. However, mounting can break some parts that are hard to break otherwise, and it will let you hit monsters who like to fly a lot.
+- Vaulting should be used sparingly. IG may be the king of mounting, but you shouldn’t be spamming mounts. In some cases, especially in endgame, mounting makes you lose DPS. However, mounting can break some parts that are hard to break otherwise, and it will let you hit monsters who like to fly a lot.
 
 - In general, the most-used style is Guild IG.Natural access to the infinite combo, two HA slots, and no fussy Kinsect controls is hard to beat.
 
 - Striker IG removes the infinite combo and the IG HAsaren’t anything particularly special or groundbreaking, aside from Extract Hunter.
 
-- Aerial IG is, admittedly, real fun to play with, andsomewhat solid to boot.
+- Aerial IG is, admittedly, real fun to play with, and somewhat solid to boot.
 
 - Adept IG only lets you send out your Kinsect oncebefore it runs out of Stamina and the Adept Dodge follow up attack is particularly janky when it concerns the Kinsect.
 

@@ -52,8 +52,17 @@ export function SearchModal({
         setOpen(true);
       }
     };
+    const onOpenEvent = () => setOpen(true);
+    if ((window as unknown as { __yawgOpenSearchPending?: boolean }).__yawgOpenSearchPending) {
+      (window as unknown as { __yawgOpenSearchPending?: boolean }).__yawgOpenSearchPending = false;
+      setOpen(true);
+    }
     window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+    window.addEventListener('yawg:open-search', onOpenEvent);
+    return () => {
+      window.removeEventListener('keydown', onKeyDown);
+      window.removeEventListener('yawg:open-search', onOpenEvent);
+    };
   }, [open]);
 
   const results = React.useMemo(() => {
@@ -102,14 +111,14 @@ export function SearchModal({
     <>
       <Button
         variant="outline"
-        size="sm"
+        size="icon"
         onClick={() => setOpen(true)}
         aria-label={labels.shortLabel}
-        className="h-9 px-2.5 sm:w-48 md:w-52 sm:px-3 justify-between text-muted-foreground font-normal"
+        className="h-11 w-11 sm:h-9 sm:w-48 md:w-52 sm:px-3 justify-center sm:justify-between rounded-md text-muted-foreground font-normal"
       >
         <span className="inline-flex items-center gap-2 truncate">
           <Search className="h-4 w-4 sm:h-3.5 sm:w-3.5 shrink-0" />
-          <span className="hidden sm:inline truncate">{labels.shortLabel}</span>
+          <span className="hidden sm:inline truncate text-xs">{labels.shortLabel}</span>
         </span>
         <kbd className="pointer-events-none hidden lg:inline-flex h-5 items-center gap-1 rounded border bg-muted px-1.5 font-mono text-[10px] font-medium text-muted-foreground">
           ⌘K

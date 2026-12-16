@@ -11,7 +11,7 @@ sectionLabel: "Forte & Kontrol"
 sectionOrder: 2
 locale: "id"
 pages: 0
-summary: "Senjata pilihan utama bagi para pecinta kucing garis keras maupun hipster meta — panduan Prowler (Ket) untuk Monster Hunter Generations Ultimate."
+summary: "Main sebagai Palico dengan Support Move, Boomerang, dan 8 Forte."
 styles: ["Charisma", "Fighting", "Protection", "Assist", "Healing", "Bombing", "Gathering", "Beast"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

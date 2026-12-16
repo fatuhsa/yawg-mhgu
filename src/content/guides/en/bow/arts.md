@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "en"
 pages: 25
-summary: "Bow lets you attack from mid"
+summary: "Mid-range charged shots with coatings, Power Shots, and mobility."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -27,7 +27,7 @@ Rank II 600 (920 SP) (10 * 3) + (10 * 3) + (20 * 5) = 160% / 11 hits
 
 Rank III 700 (1040 SP) (14 * 3) + (14 * 3) + (23 * 5) = 199% / 11 hits This HA has a Critical Distance. The first two shotsare fired in the direction your hunter was facing when the HA was activated, but the third can be aimedby holding the R button while you’re charging up.
 
-This being the sole damage HA for Bow, Triple Volleyis unfortunately not worth running most of the time. This is due to the high execution time, which forces you to stand in one place for quite a while. Unless you somehow manage to trip the monster as Bow,running this HA in solo play is questionable. It’s a bit better in multiplayer becauseyou can wait for your buddies to trip the monster then you unload this on the head, but then it’s taking up an HA slot for some other better art.
+This being the sole damage HA for Bow, Triple Volleyis unfortunately not worth running most of the time. This is due to the high execution time, which forces you to stand in one place for quite a while. Unless you somehow manage to trip the monster as Bow, running this HA in solo play is questionable. It’s a bit better in multiplayer because you can wait for your buddies to trip the monster then you unload this on the head, but then it’s taking up an HA slot for some other better art.
 
 ### Haste Rain
 
@@ -61,9 +61,9 @@ Charge Level Damage
 
 3 39% (13% * 3 hits)
 
-4 45% (15% * 3 hits) If you perform a Power Shot, then you’ll fire thenormal shot. All Elemental and Status damage is also negated on all altered shots for the duration of this HA. Blade Wire arrows cannot bounce back at you if deflected through special effects. The equipped coating is unequipped, and you cannot apply other coatings for the duration of this HA.
+4 45% (15% * 3 hits) If you perform a Power Shot, then you’ll fire the normal shot. All Elemental and Status damage is also negated on all altered shots for the duration of this HA. Blade Wire arrows cannot bounce back at you if deflected through special effects. The equipped coating is unequipped, and you cannot apply other coatings for the duration of this HA.
 
-Blade Wire sucks less than it did in Gen, because it actually has decent MVs. It prevents you from loading coatings though, and it works like Pierce,so it’s still sorta bad. Use some other weapon if you need tails.
+Blade Wire sucks less than it did in Gen, because it actually has decent MVs. It prevents you from loading coatings though, and it works like Pierce, so it’s still sorta bad. Use some other weapon if you need tails.
 
 ### Tactical Retreat
 
@@ -77,4 +77,4 @@ Rank II 500 (800 SP) Fires Level 2 shot. +20% Affinity.
 
 Rank III 670 (1004 SP) Fires Level 3 shot. +35% Affinity. The shot fired from this HA will automatically landin Critical Distance. Note that if you have Focusor Distraction, the shots fired from this HA may differ.
 
-The big thing to keep in mind when using this HA isthat, unlike Absolute Readiness, the initial hop backward does not have invincibility associated with it. So you’ll have to preemptively use it instead. Otherwise, this is exactly like an Absolute Evasion for Bow specifically. If you still prefer the instant pop-ability of Absolute Readiness though, you canuse that instead. If you don’t mind charging for a bit afterwards and your setup grants 100% Affinity already, you can just use the Rank I version constantly instead, fora faster charge time.
+The big thing to keep in mind when using this HA is that, unlike Absolute Readiness, the initial hop backward does not have invincibility associated with it. So you’ll have to preemptively use it instead. Otherwise, this is exactly like an Absolute Evasion for Bow specifically. If you still prefer the instant pop-ability of Absolute Readiness though, you can use that instead. If you don’t mind charging for a bit afterwards and your setup grants 100% Affinity already, you can just use the Rank I version constantly instead, fora faster charge time.

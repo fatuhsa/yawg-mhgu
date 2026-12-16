@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "id"
 pages: 20
-summary: "Lance memiliki salah satu shield terkuat di dalam game, memungkinkanmu melakukan block dengan sangat efektif. Moveset Lance sederhana namun efektif, mampu melancarkan serangan presisi ke monster. Pemain pro dapat membaw..."
+summary: "Perisai kokoh dipadukan tusukan presisi tanpa henti."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

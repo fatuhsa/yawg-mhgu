@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "es"
 pages: 28
-summary: "¡Insect Glaive te permite impulsarte por los aires cuando y donde quieras! ¡Utiliza tu Kinsect para recolectar Extracts y potenciar tus habilidades! Ataca con la fuerza y velocidad del combo infinito, y danza..."
+summary: "Salta a combos aéreos mientras tu Kinsect potencia tus estadísticas."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

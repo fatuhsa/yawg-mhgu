@@ -11,7 +11,7 @@ sectionLabel: "Support & Skills"
 sectionOrder: 3
 locale: "en"
 pages: 0
-summary: "The premiere weapon of choice for crazy cat ladies and meta hipsters alike — Prowler (Ket) guide for Monster Hunter Generations Ultimate."
+summary: "Play as a Palico using Support Moves, Boomerangs, and 8 Fortes."
 styles: ["Charisma", "Fighting", "Protection", "Assist", "Healing", "Bombing", "Gathering", "Beast"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

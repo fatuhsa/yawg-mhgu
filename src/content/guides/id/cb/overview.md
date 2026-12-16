@@ -11,7 +11,7 @@ sectionLabel: "Ringkasan"
 sectionOrder: 1
 locale: "id"
 pages: 24
-summary: "Isi penuh phial-mu dan jatuhkan musuhmu dengan Charge Blade! Yang kedua dari dua senjata switchy"
+summary: "Isi phial di Sword, tahan dengan Guard Point, ledakkan di Axe."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

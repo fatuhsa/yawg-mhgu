@@ -11,7 +11,7 @@ sectionLabel: "Estilos y Controles"
 sectionOrder: 2
 locale: "es"
 pages: 20
-summary: "Si quieres jugar con un arma que pegue fuerte pero que también tenga buena movilidad, entonces la Long Sword es para ti. La Long Sword tiene el poder de potenciarse a sí misma mediante sus Spirit Combos y moverse con elegancia alrededor del enemigo con Fade Slashes..."
+summary: "Combos fluidos y counters de Spirit Gauge con gran alcance."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

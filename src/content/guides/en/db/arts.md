@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "en"
 pages: 24
-summary: "Dual Blades are the fastest hitting weapon in thegame, and they can hit even harder with Demon Mode active. Filling up the Demon Gauge willlet you enter Archdemon Mode, which lets you have access to the faster Demon Mode..."
+summary: "Relentless multi-hit attacks powered by Demon and Archdemon Mode."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -29,7 +29,7 @@ II 750 (1100 SP) 4 (13 * 4) * 4 + 30 * 2 = 268% / 18 hits
 
 III 830 (1196 SP) 5 (13 * 4) * 5 + 30 * 2 = 320% / 22 hits
 
-Blood Wind is one of the more unique arts since higher levels just let you spin more. Often people will select lower levels of Blood Wind depending on themonster’s openings and how small or large they are. Since you’re forced to move forward if you don’t press any direction, it’s best to try to make readjustments or to find a place where you don’t move much even when you move forward.
+Blood Wind is one of the more unique arts since higher levels just let you spin more. Often people will select lower levels of Blood Wind depending on the monster’s openings and how small or large they are. Since you’re forced to move forward if you don’t press any direction, it’s best to try to make readjustments or to find a place where you don’t move much even when you move forward.
 
 ### Aerial Slam
 
@@ -57,7 +57,7 @@ II 1500 (2000 SP) 90 25% Damage/Element/Status of the preceding attack.
 
 III 1670 (2204 SP) 120 30% Damage/Element/Status of the preceding attack.
 
-The most expensive Hunter Art in the game, sharingits title with the ironically underwhelming Brimstone Slash. Due to this art’s properties, thislets you deal a lot more damage if you use elemental DBs, which you should nearly always do.This HA is extremely powerful despite the high charge time, so much so that Wolf’s Maw can even replaceReadiness on high-sharpness DBs.
+The most expensive Hunter Art in the game, sharingits title with the ironically underwhelming Brimstone Slash. Due to this art’s properties, this lets you deal a lot more damage if you use elemental DBs, which you should nearly always do.This HA is extremely powerful despite the high charge time, so much so that Wolf’s Maw can even replaceReadiness on high-sharpness DBs.
 
 ### Spiral Slice
 

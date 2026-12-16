@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 20
-summary: "The Great Sword has a simple kit, yet mastering the weapon can take many hours of practice and actual hunting. Charge your attacks, then drop it all on the monster in a single go, or run in and out while performing simpl..."
+summary: "Slow, massive charged slashes built around monster openings."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -83,7 +83,7 @@ The Fast Charge While unsheathed, Forward + B, X, Back + X (hold),release, Side 
 
 ### Striker Style
 
-3 Hunter Art slots (1 SP Art). Loses access to theStrong Charge, but cannot overcharge and gains another HA slot.
+3 Hunter Art slots (1 SP Art). Loses access to the Strong Charge, but cannot overcharge and gains another HA slot.
 
 - Cannot Strong Charge and perform associated attacks.
 
@@ -255,7 +255,7 @@ The Charging Dash While in Valor State, unsheathed: X (hold), A. This should be 
 
 ### Alchemy Style
 
-3 Hunter Art slots (3 SP Arts). Can use the AlchemyBarrel along with a new Side Slash.
+3 Hunter Art slots (3 SP Arts). Can use the Alchemy Barrel along with a new Side Slash.
 
 - Cannot perform Strong Charge.
 

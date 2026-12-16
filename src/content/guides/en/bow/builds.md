@@ -11,7 +11,7 @@ sectionLabel: "Weapons & Builds"
 sectionOrder: 4
 locale: "en"
 pages: 25
-summary: "Bow lets you attack from mid"
+summary: "Mid-range charged shots with coatings, Power Shots, and mobility."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -29,7 +29,7 @@ Charge Level Raw Modifier Element Mod. Poison Mod. Para/Sleep/Blast Mod.
 
 4 1.7 1.125 1.5 1.3
 
-What charge modifiers generally mean is that the higher your level of charge, the higher damage you’ll deal with the shot. This is really important because just spamming shots doesn’t deal much damage, and this also explains why we focus on the last level of charge of a Bow, instead of all ofthe other levels of charge.
+What charge modifiers generally mean is that the higher your level of charge, the higher damage you’ll deal with the shot. This is really important because just spamming shots doesn’t deal much damage, and this also explains why we focus on the last level of charge of a Bow, instead of all of the other levels of charge.
 
 Now, Critical Distance is something common to allGunners. Critical Distance prevents Gunners from sitting at the end of the map and sniping at monsters at the other end. Critical Distance is as follows:
 
@@ -43,7 +43,7 @@ Long Yellow 0.8
 
 Ex. Long Red 0.5
 
-Being in Critical Distance is very important for allGunner weapons, as it is a skill-free 50% damage boost. Constantly being in Critical Distance takestime, effort, and experience to learn but knowing when you’re hitting in Critical Distance goes a longway.
+Being in Critical Distance is very important for all Gunner weapons, as it is a skill-free 50% damage boost. Constantly being in Critical Distance takes time, effort, and experience to learn but knowing when you’re hitting in Critical Distance goes a long way.
 
 ### Standard Arrows
 
@@ -57,7 +57,7 @@ Rapid-type
 
 - Great at dealing both raw and elemental damage to specific monster spots.
 
-- Critical Distance is about 2-3 backsteps from themonster.
+- Critical Distance is about 2-3 backsteps from the monster.
 
 Shot Level Total Damage Status Damage
 
@@ -75,7 +75,7 @@ Pierce-type
 
 - Arrows that pierce through the monster’s body and are unaffected by gravity.
 
-- Higher levels means longer Critical Distance and morehits.
+- Higher levels means longer Critical Distance and more hits.
 
 - Great at dealing elemental damage at a greater distance than other arrow types, though is weaker at raw. Relies on good shot angles to be effective.
 
@@ -127,7 +127,7 @@ Heavy-type
 
 - Incredible at dealing raw damage and hitting hard-to-hit areas due to the nature of the shot, though is weak at dealing elemental or status damage due to the low hit count.
 
-- Critical Distance starts from the highest point ofthe arc and never stops.
+- Critical Distance starts from the highest point of the arc and never stops.
 
 - This arrow type is very different from other types to use, due to the gravity affecting the arc of the shot.
 
@@ -259,7 +259,7 @@ Poison Coating
 
 Paralysis Coating
 
-- When applied, deals Paralysis damage instead of thenormal alternate damage type on the Bow. Paralysis damage applied differs per shot type.
+- When applied, deals Paralysis damage instead of the normal alternate damage type on the Bow. Paralysis damage applied differs per shot type.
 
 - 20 Capacity.
 
@@ -283,7 +283,7 @@ Exhaust Coating
 
 - 20 Capacity.
 
-- +10 from combines (Mopeshroom + Empty Phial, 90% baserate). Regardless of hitzone, Exhaust damage dealt will alwaysbe 8 per arrow. KO damage can only be dealt to a large monster’s head (for small monsters, anywhere will work), and does depend on the monster’s KO hitzone. The only notable exception thatcomes to mind is (Furious) Rajang’s head hitzone, which is 50 rather than the usual 100.
+- +10 from combines (Mopeshroom + Empty Phial, 90% baserate). Regardless of hitzone, Exhaust damage dealt will always be 8 per arrow. KO damage can only be dealt to a large monster’s head (for small monsters, anywhere will work), and does depend on the monster’s KO hitzone. The only notable exception that comes to mind is (Furious) Rajang’s head hitzone, which is 50 rather than the usual 100.
 
 Blast Coating
 
@@ -291,7 +291,7 @@ Blast Coating
 
 - 20 Capacity.
 
-- +10 - 30 from combines (Bomb Arowana + Empty Phial, 90% base rate). Blast Coatings can be quite effective at dealing damage when you’re out of Power Phials. You can even have up to 50 total Blast Coatings, so long asyou have Mass Combiner. Just note that not many of the good late-game Bows will not pack Blast Coatingsnaturally.
+- +10 - 30 from combines (Bomb Arowana + Empty Phial, 90% base rate). Blast Coatings can be quite effective at dealing damage when you’re out of Power Phials. You can even have up to 50 total Blast Coatings, so long as you have Mass Combiner. Just note that not many of the good late-game Bows will not pack Blast Coatingsnaturally.
 
 Paint Coating
 
@@ -303,57 +303,57 @@ Paint Coating
 
 ## What Bow To Use?
 
-Generally you want to look at the monster’s hitzones and attack patterns and decide what type of shot is best to use. For most cases, Rapid or Heavy isbest, followed by Pierce in certain unique situations, and Spread is very rarely used, if at all. The monster’s elemental hitzones should then be considered, with higher priority given to shots that fire more arrows. Otherwise, sticking to high raw is great. As mentioned earlier in the guide, having more access to Power Phials is better, and having natural access to at least Power 2 Coatings is very important.Power 1 Coatings are nice. Elemental or Status Phials are less important and should be treated as bonuses.
+Generally you want to look at the monster’s hitzones and attack patterns and decide what type of shot is best to use. For most cases, Rapid or Heavy is best, followed by Pierce in certain unique situations, and Spread is very rarely used, if at all. The monster’s elemental hitzones should then be considered, with higher priority given to shots that fire more arrows. Otherwise, sticking to high raw is great. As mentioned earlier in the guide, having more access to Power Phials is better, and having natural access to at least Power 2 Coatings is very important.Power 1 Coatings are nice. Elemental or Status Phials are less important and should be treated as bonuses.
 
 ### Progression Recommendations
 
 **Low Rank (Hub 1-3*, Village 1-6*)**
 
-- **Petrified Bow:** The default Bow that you’re given at the start ofthe game packs Rapid-type arrows and access to Power 1 Phials, which should be good enoughfor most situations at that point.
+- **Petrified Bow:** The default Bow that you’re given at the start of the game packs Rapid-type arrows and access to Power 1 Phials, which should be good enoughfor most situations at that point.
 
 - **Hunter’s Stoutbow:** An alternate version of the starting Bows that you’regiven at the start of the game. This Bow packs Heavy arrows instead of Rapid, but also upgradesslightly faster at the beginning of the game, letting you have slightly higher raw. Italso packs Power 1 Phials.
 
 - **Blessed Rain:** Bow created from Mizutsune materials, packs Rapidarrows and Water damage to boot. At this point, the starting Bows will start to fall behinda bit, and Blessed Rain will start to outdamage them at this point. It’ll be more effectiveon monsters weaker to Water as well. Packs Power 1 Phials.
 
-- **Ashen Wrath:** The Glavenus Bow. Uses Rapid arrows and also has accompanying Fire damage, as well as Power 1 Phials. An overall solid Bow for late LowRank, it also upgrades fairly early on in High Rank as well, beating out other early High Rank options.
+- **Ashen Wrath:** The Glavenus Bow. Uses Rapid arrows and also has accompanying Fire damage, as well as Power 1 Phials. An overall solid Bow for late Low Rank, it also upgrades fairly early on in High Rank as well, beating out other early High Rank options.
 
 **High Rank (Hub 4-8*, Village 7-10*)**
 
-- **Ashen Wrath:** As mentioned previously, the Ashen Wrath upgrades fairly early on in comparison to other Bows in High Rank, reaching 200 raw and being thefirst Bow to do so when you gain access to Lavasioth. It also scales fairly well into G-Rank,despite it losing usage to the Teostra Bow in early G-Rank.
+- **Ashen Wrath:** As mentioned previously, the Ashen Wrath upgrades fairly early on in comparison to other Bows in High Rank, reaching 200 raw and being the first Bow to do so when you gain access to Lavasioth. It also scales fairly well into G-Rank, despite it losing usage to the Teostra Bow in early G-Rank.
 
 - **Blessed Rain:** Starts to fall a little behind **Ashen Wrath**, especially since Mizutsune weapons in general tend towards lesser raw. Still solid enough to use against Water-weak monsters, especially when it gains access to Power 2 Phials.
 
-- **Scylla Fist (GU only):** Sees a little bit of usage before **Ashen Wrath** gets to 200 raw, and its upgrades scale very well into G-Rank. I recommend building this Bow even ifyou don’t want to use it at this point in the game.
+- **Scylla Fist (GU only):** Sees a little bit of usage before **Ashen Wrath** gets to 200 raw, and its upgrades scale very well into G-Rank. I recommend building this Bow even if you don’t want to use it at this point in the game.
 
-- **Bow of Hope & Valor:** The Teostra Bow. Uses Rapid-type arrows, Power 2 phials,and has big Blast damage. It alone defined a new meme and for good reason -- in late High Rank, this has great stats, eclipsing all other Bows in late High Rank. However, it’s only really worth using when it reaches the first full upgrade as it is slightly underwhelming otherwise. It’s so good that it even scales through to G3.
+- **Bow of Hope & Valor:** The Teostra Bow. Uses Rapid-type arrows, Power 2 phials, and has big Blast damage. It alone defined a new meme and for good reason -- in late High Rank, this has great stats, eclipsing all other Bows in late High Rank. However, it’s only really worth using when it reaches the first full upgrade as it is slightly underwhelming otherwise. It’s so good that it even scales through to G3.
 
-- **Alatreon Bow:** This Bow used to be called the “Gold Standard” forPierce Bows all the way back in 3U. It still maintains that title here. With natural access to Power 2 and Power 1 phials, you can take this Bow to any Dread Rath and laugh at them. This is alsoused for a particular fight in G-Rank, so I recommend that you make this Bow even if youdon’t plan to fight the Dread Raths in High Rank.
+- **Alatreon Bow:** This Bow used to be called the “Gold Standard” forPierce Bows all the way back in 3U. It still maintains that title here. With natural access to Power 2 and Power 1 phials, you can take this Bow to any Dread Rath and laugh at them. This is also used for a particular fight in G-Rank, so I recommend that you make this Bow even if you don’t plan to fight the Dread Raths in High Rank.
 
 - **Beast Thunderbow:** Rajang’s Bow. Though not quite as powerful as Alatreon’sBow it still has a niche: Destroying Plesioth. This Bow is also quite useful for a certainfight late in G-Rank, so I’d advise building it now. Oh, and don’t upgrade it into the FuriousRajang version. Keep it at normal Rajang.
 
 **G-Rank (Hub G1-G4*)**
 
-- **Bow of Light & Courage:** The Teostra Bow still scales abnormally well into G3, mostly due to lack of other good options. You’ll have to put up with it until at least G2, where you can get Nerscylla materials to gain access to **Scylla Fist**’s better forms, and even thenit still competes. Once you get past G2 and gain access to Seltas Queen, you can drop this bow like a sack of hot rocks.
+- **Bow of Light & Courage:** The Teostra Bow still scales abnormally well into G3, mostly due to lack of other good options. You’ll have to put up with it until at least G2, where you can get Nerscylla materials to gain access to **Scylla Fist**’s better forms, and even then it still competes. Once you get past G2 and gain access to Seltas Queen, you can drop this bow like a sack of hot rocks.
 
 - **Alatreon Commandment:** The prime Dragon Pierce Bow of choice in G-Rank. Usedto fight off Lao Shan Lung and later in G-Rank, the Dread Raths.
 
 - **Scylla Weave:** A powerful Rapid-type Bow with access to Power 2 phials.The meta Bow of choice for Rapid-type Bows, it has natural Affinity in additionto being one of the first 300 raw Bows. You can use this throughout G3 and G4 in conjunction with Herald’s Battlebow to cover most monsters.
 
-- **Herald’s Battlebow:** The meta Heavy Bow of choice with natural access toPower 2 and Power 1 phials. I heavily recommend this Bow for fighting off G-Rank Astalos,as well as any other monster you can do with Rapid. With a little bit of practice, you canfind this Bow to be more powerful than **Scylla Weave**.
+- **Herald’s Battlebow:** The meta Heavy Bow of choice with natural access to Power 2 and Power 1 phials. I heavily recommend this Bow for fighting off G-Rank Astalos, as well as any other monster you can do with Rapid. With a little bit of practice, you canfind this Bow to be more powerful than **Scylla Weave**.
 
-- **Beastking Thunderbow:** Rajang’s Bow is still useful for fighting off Plesiothor other Thunder-weak monsters which Rapid isn’t as great. But even more important is thatthis Bow can successfully fight off Ahtal-Ka. Due to certain mechanics of the fight, PierceBow is actually useful on Ahtal-Ka. Build this Bow, get it as high as you can, and fightAhtal-Ka.
+- **Beastking Thunderbow:** Rajang’s Bow is still useful for fighting off Plesiothor other Thunder-weak monsters which Rapid isn’t as great. But even more important is that this Bow can successfully fight off Ahtal-Ka. Due to certain mechanics of the fight, PierceBow is actually useful on Ahtal-Ka. Build this Bow, get it as high as you can, and fightAhtal-Ka.
 
 ### Endgame Bow Recommendations
 
 **Non-Elemental:**
 
-- **Harbinger’s Battlebow:** The Heavy Bow of choice and also the current bestbow of the game with natural access to Power 2 and Power 1 phials. Has no slots and no affinity,but has a good 350 raw to compensate. Stick some Affinity onto this weapon as well as some practice with Heavy Bow and you’ll see faster times than with Rapid in somecases. It’s also really easy to make, only requiring some random ore materials.
+- **Harbinger’s Battlebow:** The Heavy Bow of choice and also the current bestbow of the game with natural access to Power 2 and Power 1 phials. Has no slots and no affinity, but has a good 350 raw to compensate. Stick some Affinity onto this weapon as well as some practice with Heavy Bow and you’ll see faster times than with Rapid in somecases. It’s also really easy to make, only requiring some random ore materials.
 
-- **Scylla Webdart:** The prime Rapid Bow of choice for most situations,has about average raw, natural Affinity, and access to Power 2 Phials. The lack of Power 1Phials means that this Bow may not have as much damage upkeep as other Bows, but is solved easilywith “Use Power Phial Lv 1”.
+- **Scylla Webdart:** The prime Rapid Bow of choice for most situations, has about average raw, natural Affinity, and access to Power 2 Phials. The lack of Power 1Phials means that this Bow may not have as much damage upkeep as other Bows, but is solved easilywith “Use Power Phial Lv 1”.
 
-- **Wepwawet:** Ahtal-Ka’s Bow. In line with other Ahtal-Ka weapons, it usually lacks something in order to compensate for its high Raw, and in the Bow’s case,it has relatively crappy shot types. You’ll need to have Load Up in order to gain access to theRapid 5 shot, but when you do, this Bow is an absolute house.
+- **Wepwawet:** Ahtal-Ka’s Bow. In line with other Ahtal-Ka weapons, it usually lacks something in order to compensate for its high Raw, and in the Bow’s case, it has relatively crappy shot types. You’ll need to have Load Up in order to gain access to theRapid 5 shot, but when you do, this Bow is an absolute house.
 
-- **Deadeye Tragedy:** Deadeye’s Bow features both Power 2 and Power 1 access,along with slightly lower Raw and half as much Affinity to compensate. Furthermore,Deviant boost is always nice to have. Consider this a good alternative to the Scylla Webdart, as long as you can stand farming Deadeye for 15 levels.
+- **Deadeye Tragedy:** Deadeye’s Bow features both Power 2 and Power 1 access, along with slightly lower Raw and half as much Affinity to compensate. Furthermore, Deviant boost is always nice to have. Consider this a good alternative to the Scylla Webdart, as long as you can stand farming Deadeye for 15 levels.
 
 - **Sacred Bow G:** The first Legend of Zelda Bow, introduced as a DLCweapon. Has decent raw and access to many phial types, as well as 3 slots. Requires LoadUp to gain access to the Rapid 5 shot, but is a good alternative to the Scylla Webdart. Just hope you have good luck in finding those 4 rare materials you need to max it out.
 
@@ -371,17 +371,17 @@ Generally you want to look at the monster’s hitzones and attack patterns and d
 
 - **Beastczar Thunderbow:** Rajang’s Bow in G-Rank remains useful, albeit nichein usage. Solid for the appropriate situations due to decent raw, good Thunder, and natural access to both Power 2 and Power 1 phials.
 
-- **Behemoth’s Bow:** Gammoth’s Bow is probably the best Ice Bow, thoughit’s Pierce. Most monsters aren’t particularly weak to Ice in this game, and those whoare have good raw weakspots. If you need to fight a Nibelsnarf or something though, I’dtake this Bow.
+- **Behemoth’s Bow:** Gammoth’s Bow is probably the best Ice Bow, though it’s Pierce. Most monsters aren’t particularly weak to Ice in this game, and those whoare have good raw weakspots. If you need to fight a Nibelsnarf or something though, I’dtake this Bow.
 
-- **Magnastar Wil:** One of two Dragon/Pierce Bows, this has access toPower 2 Phials and two slots to play with. About average Raw, though slightly lower Dragon. Goodin fighting both Lao Shan Lung and the Dread Raths, and a good alternative to Alatreon’sBow if you find farming him to be too volatile.
+- **Magnastar Wil:** One of two Dragon/Pierce Bows, this has access to Power 2 Phials and two slots to play with. About average Raw, though slightly lower Dragon. Goodin fighting both Lao Shan Lung and the Dread Raths, and a good alternative to Alatreon’sBow if you find farming him to be too volatile.
 
 - **Altheos Incanonis:** The other Dragon/Pierce Bow, this has access to bothPower 2 and Power 1 phials, increasing this Bow’s damage uptime, as well as a great 26 Dragon.Like Valstrax’s Bow, it’s great at fighting off pesky Laos and Dread Raths, though beinga bit better than Valstrax’s Bow due to the Power 1 access.
 
-- **Triumph and Testament:** White Fatalis’s Bow, the initial lack of phials canbe seen as troublesome as well as the slightly below-average Raw. The great 35 Dragon ithas compensates for that, so all you need is access to “Use All Power Phials” to let this Bowdo something useful.
+- **Triumph and Testament:** White Fatalis’s Bow, the initial lack of phials can be seen as troublesome as well as the slightly below-average Raw. The great 35 Dragon it has compensates for that, so all you need is access to “Use All Power Phials” to let this Bowdo something useful.
 
 ## What Skills Should I Use?
 
-We’ll go over skills and armor sets for progression in this section. Due to the nature of Gunning in G-Rank, I can’t formally mention any particular fullset, due to the near-universal higher quality of mixed sets at pretty much any point past late HighRank. I will provide some ideas, however.
+We’ll go over skills and armor sets for progression in this section. Due to the nature of Gunning in G-Rank, I can’t formally mention any particular fullset, due to the near-universal higher quality of mixed sets at pretty much any point past late High Rank. I will provide some ideas, however.
 
 ### Progression Armor Sets
 
@@ -389,7 +389,7 @@ We’ll go over skills and armor sets for progression in this section. Due to th
 
 - **BuJaBu:** The classic early-game progression set, it provides an early Attack Up (L) for Blademasters. Because you’re a Gunner though, you’ll only have Attack Up (M) until you get more slots on your weapon. Composed of alternating Bulldrome andJaggi armor pieces.
 
-- **Rathalos/Mosgharl:** Combining Rathalos and Mosgharl parts (the latterof which you can get by trading plants) will yield some form of Attack Up, Focus, and WeaknessExploit. Focus is really great, especially if you’re learning Bow, as it’ll speedup your hunts dramatically. You can make this set by using **Rathalos Cap/Helm**, **Rathalos Vest**, **Mosgharl Guards**, **Rathalos Coat**, and **Mosgharl Leggings** along with a decent slotted charms.
+- **Rathalos/Mosgharl:** Combining Rathalos and Mosgharl parts (the latterof which you can get by trading plants) will yield some form of Attack Up, Focus, and Weakness Exploit. Focus is really great, especially if you’re learning Bow, as it’ll speedup your hunts dramatically. You can make this set by using **Rathalos Cap/Helm**, **Rathalos Vest**, **Mosgharl Guards**, **Rathalos Coat**, and **Mosgharl Leggings** along with a decent slotted charms.
 
 **High Rank (Village 7-10*, Hub 4-8*)**
 
@@ -405,23 +405,23 @@ We’ll go over skills and armor sets for progression in this section. Due to th
 
 - **Esurient R:** The end of High Rank provides you with the legendaryHyper Deviljho, whose full armor set grants a crap-ton of slots and Normal/Rapid Up. Greatfor mixing or for use as a full-set.
 
-- **Hayasol Derivative:** Bow users benefit from a slightly-modified version of **Hayasol**, so long as they don’t mind giving up Focus. Simply replace the Razor Sharp forthe Shot Type Up skill of your choice.
+- **Hayasol Derivative:** Bow users benefit from a slightly-modified version of **Hayasol**, so long as they don’t mind giving up Focus. Simply replace the Razor Sharp for the Shot Type Up skill of your choice.
 
 **G-Rank (Hub G1-G4*)**
 
-- **Hayasol Derivative/Esurient R:** Unfortunately, due to the relative crappiness of early G-Rank full sets, I recommend that you stick to either these mixed sets or make new mixed sets of your own during this time. Commonly-used pieces are **True Chaos Brigandine**, forthe triple slots on the chest, **Volvidon Vest X** for the 4 points in FastCharge and one slot,or **Kut-Ku Leggings X** for the 6 points in Attack and two slots.
+- **Hayasol Derivative/Esurient R:** Unfortunately, due to the relative crappiness of early G-Rank full sets, I recommend that you stick to either these mixed sets or make new mixed sets of your own during this time. Commonly-used pieces are **True Chaos Brigandine**, for the triple slots on the chest, **Volvidon Vest X** for the 4 points in FastCharge and one slot, or **Kut-Ku Leggings X** for the 6 points in Attack and two slots.
 
 - **Rathalos X/Mosgharl X:** Pretty self-explanatory mixed set, it provides the bareboned basics of a Bow user. Slightly underwhelming though, due to the flat Attack boosts this late in the game, where things like Critical Eye are more valuable.
 
 ### Skill Recommendations
 
-- **Normal/Rapid Up, Heavy/Heavy Up, Pierce/Pierce Up,Pellet/Spread Up:** This skill should be in almost every Bow set. It’sa very good 10% increase in damage for Rapid-type, Heavy-type, and Pierce-type arrows, aswell as being a 30% increase in damage for Spread-type arrows. It’s a sizable damage boostfor essentially doing nothing.
+- **Normal/Rapid Up, Heavy/Heavy Up, Pierce/Pierce Up, Pellet/Spread Up:** This skill should be in almost every Bow set. It’sa very good 10% increase in damage for Rapid-type, Heavy-type, and Pierce-type arrows, as well as being a 30% increase in damage for Spread-type arrows. It’s a sizable damage boostfor essentially doing nothing.
 
 - **Weakness Exploit:** Though dependent on matchup, Weakness Exploit is asizable increase in damage. Because you’re a Gunner, you should be able to strike weakspots fairly comfortably on most monsters. Watch your Affinity, lest you overload and waste Affinity though.
 
-- **Focus:** Near-required on Guild, Striker, or Alchemy Bow, notreally required on the other styles of Bow. A -20% reduction in charge time is huge and it lets you exploit more openings than you normally would. It also decreases the amount of Staminaused for charging up a shot fully, so long as you fire soon after you charge up. Note thatif the fight or your hunting style has you holding a charge for a significant amount of time, then Focus will actually not be worth it.
+- **Focus:** Near-required on Guild, Striker, or Alchemy Bow, not really required on the other styles of Bow. A -20% reduction in charge time is huge and it lets you exploit more openings than you normally would. It also decreases the amount of Staminaused for charging up a shot fully, so long as you fire soon after you charge up. Note that if the fight or your hunting style has you holding a charge for a significant amount of time, then Focus will actually not be worth it.
 
-- **TrueShot Up:** On other Gunner weapons this would be a nice +20% damage on all Internal Shots. Since you’re Bow however, this is a great +20% damage onall of your Power Shots! Adept and Valor should prioritize this skill highly, as their playstyles practically revolve around shooting Power Shots. Other styles, less so because they can’t maximize this skill’s benefits.
+- **TrueShot Up:** On other Gunner weapons this would be a nice +20% damage on all Internal Shots. Since you’re Bow however, this is a great +20% damage on all of your Power Shots! Adept and Valor should prioritize this skill highly, as their playstyles practically revolve around shooting Power Shots. Other styles, less so because they can’t maximize this skill’s benefits.
 
 - **Critical Boost:** A skill that only gets better the more Affinity you have. Since you usually have Weakness Exploit already, this is a great 7.5% increase in damage by itself! Stack with Bows that have naturally high Affinity to maximize this skill’s effectiveness.
 
@@ -433,18 +433,18 @@ We’ll go over skills and armor sets for progression in this section. Due to th
 
 - **Evasion +1 & Evade Extender:** Nice to have if you’re going up against certain monsters that constantly are in your grill and you’re Guild. Though you really can’t beat Adept or Valor if you’re going up against those monsters.
 
-- **Load Up:** Very useful on certain Bows in order to enable a particularlystrong shot on that level. The Ahtal, Akantor, and Seregios Bows are the most prominentexamples of this. However, this shouldn’t be used on all Bows, because sometimes youjust won’t unlock a useful shot. For example, using Load Up on the Scylla Bow unlocks aSpread-type shot.
+- **Load Up:** Very useful on certain Bows in order to enable a particularlystrong shot on that level. The Ahtal, Akantor, and Seregios Bows are the most prominentexamples of this. However, this shouldn’t be used on all Bows, because sometimes you just won’t unlock a useful shot. For example, using Load Up on the Scylla Bow unlocks aSpread-type shot.
 
-- **Use Power Coat Lvl 1:** Specifically this level of the skill can be quite useful on some Bows who don’t have Power Coatings Lvl 1 naturally unlocked. It effectivelyadds an additional 70 phials of pure damage onto your Bow, which can really extend your time ofusefulness over the hunt.
+- **Use Power Coat Lvl 1:** Specifically this level of the skill can be quite useful on some Bows who don’t have Power Coatings Lvl 1 naturally unlocked. It effectivelyadds an additional 70 phials of pure damage onto your Bow, which can really extend your time of usefulness over the hunt.
 
 - **Challenger +1/2:** Very good on monsters which enrage a lot or are enraged for a long time, though the level 2 version of this skill is expensive.
 
 ## Final Thoughts
 
-Bow matchups in GU are mostly favorable, with a few standouts that really hate Gunners that stand within a few steps of the monster. Despite thepower behind Valor and Adept Bow, in longer hunts, Bow really suffers from a lack of damage upkeepwith the coating restrictions. So much so that Bow actually loses in the TA rankings to Prowler inElderfrost hunts, which is just… bad. The Bow HAs vary from good to bad but are otherwise solid with the exception of Blade Wire, which just sucks. Bow is a fine weapon to use in this game, but is sometimes slow.
+Bow matchups in GU are mostly favorable, with a few standouts that really hate Gunners that stand within a few steps of the monster. Despite the power behind Valor and Adept Bow, in longer hunts, Bow really suffers from a lack of damage upkeepwith the coating restrictions. So much so that Bow actually loses in the TA rankings to Prowler inElderfrost hunts, which is just… bad. The Bow HAs vary from good to bad but are otherwise solid with the exception of Blade Wire, which just sucks. Bow is a fine weapon to use in this game, but is sometimes slow.
 
 Looking for more guides? Great Sword Long Sword Sword and Shield Dual Blades Hammer Hunting Horn Latnce Gunlance Switch Axe Charge Blade Insect Glaive Light Bowgun Heavy Bowgun Prowler
 
-Or a damage calculator? Try Yet Another Damage CalculatorUnite! Love the guide? Then consider donating! YAWG and the Yet Another series of Guides and Tools will always be free to use.
+Or a damage calculator? Try Yet Another Damage Calculator Unite! Love the guide? Then consider donating! YAWG and the Yet Another series of Guides and Tools will always be free to use.
 
-Github Mirror for my guides, in case they’re takendown: https://github.com/Awesomeosity/YAWGs
+Github Mirror for my guides, in case they’re taken down: https://github.com/Awesomeosity/YAWGs

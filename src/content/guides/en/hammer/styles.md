@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 19
-summary: "Hammer is the more offensive of two Impact"
+summary: "Mobile blunt strikes focused on head sniping and monster KOs."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -69,7 +69,7 @@ Guild Style is the most popular and most reliable of all of Hammer’s Styles. M
 
 Gap-Closing Combo Hold R until first flash, release, X, X. This combo provides a measure of closing in on the monster’s head easily. This is your bread-and-butter combo for neutral play, so use it often.
 
-Downed Monster Combo A, X, X, Hold R, release, (repeat) This combo is best for small monsters. The initial A attack provides Super Armor, protecting you from pesky Long Sword users while making the combo faster,and the final charge attack allows you to loop the combo.
+Downed Monster Combo A, X, X, Hold R, release, (repeat) This combo is best for small monsters. The initial A attack provides Super Armor, protecting you from pesky Long Sword users while making the combo faster, and the final charge attack allows you to loop the combo.
 
 ### Striker Style
 
@@ -97,7 +97,7 @@ Extended Gap-Closing Combo Hold R until first flash, X, X, (repeat) This combo i
 
 ### Aerial Style
 
-1 Hunter Art slot (1 SP Art). Use the Aerial Hop tojump off of monsters and bash with the A attack to attack twice. Loses the Charge Lv. 3 variations.
+1 Hunter Art slot (1 SP Art). Use the Aerial Hop to jump off of monsters and bash with the A attack to attack twice. Loses the Charge Lv. 3 variations.
 
 - Cannot Charge Lv. 3 (Top Spin) or Charge Lv. 3 (OverheadSmash).
 
@@ -111,7 +111,7 @@ Extended Gap-Closing Combo Hold R until first flash, X, X, (repeat) This combo i
 
 - Post-Aerial Hop, R -Charge
 
-Aerial Style is quite solid ironically. It maintainsthe Golf Swing and loses Charge Lv. 3 altogether, which means you always have the Dash Attack to gapclose.Being Hammer however, you will be using a lot of Stamina, so keep an eye on it. Furthermore,if you want to use Aerial Double Down, be sure you’re hitting the monster, as if you miss you’ll have greater recovery frames when you hit the ground.
+Aerial Style is quite solid ironically. It maintainsthe Golf Swing and loses Charge Lv. 3 altogether, which means you always have the Dash Attack to gapclose.Being Hammer however, you will be using a lot of Stamina, so keep an eye on it. Furthermore, if you want to use Aerial Double Down, be sure you’re hitting the monster, as if you miss you’ll have greater recovery frames when you hit the ground.
 
 **Recommended Hunter Arts:**
 
@@ -153,7 +153,7 @@ Adept Style is quite solid since you don’t really lose much, only the Charge L
 
 - Absolute Readiness
 
-Strong Charge Strike: B, then after Adept Dodging an attack, Hold R untilsecond flash, release while idle, B (sideways) The typical Post-Adept Dodge attack. You should varyup the charge levels depending on how idle the monster is, or will be.
+Strong Charge Strike: B, then after Adept Dodging an attack, Hold R until second flash, release while idle, B (sideways) The typical Post-Adept Dodge attack. You should varyup the charge levels depending on how idle the monster is, or will be.
 
 ### Valor Style
 
@@ -207,7 +207,7 @@ Strong Charge Strike: B, then after Adept Dodging an attack, Hold R untilsecond 
 
 - Valor Jumping 3rd Charge 2 - 100% damage, 50 KO, 10Exhaust
 
-Valor Style puts a heavy focus on chaining together Charge Attacks in order to forcefully and quickly put the nails on a monster, and to KO them even faster.Thanks to the Valor Stance Hook, you can charge it up extremely quickly, and you can even neglect to charge the first two attacks in the chain to get to Lv. 3 quickly as well. It’s no wonder thatit’s the second-most popular style for Hammer.
+Valor Style puts a heavy focus on chaining together Charge Attacks in order to forcefully and quickly put the nails on a monster, and to KO them even faster.Thanks to the Valor Stance Hook, you can charge it up extremely quickly, and you can even neglect to charge the first two attacks in the chain to get to Lv. 3 quickly as well. It’s no wonder that it’s the second-most popular style for Hammer.
 
 **Recommended Hunter Arts:**
 
@@ -217,13 +217,13 @@ Valor Gauge Charge Y, then X. The main way you’ll charge up Valor. This attack
 
 Valor Gauge Quick Cancel Y, A, X. The faster, but slower way to charge up Valor. Ifyou’re stuck fighting a faster monster, try using this.
 
-Valor Charge Strong Chaining (While in Valor Mode): Hold R until flash, release,Hold R until flash, release, Hold R until flash,release while idle, B (sideways) The more powerful variant of Valor Charge Chaining. In practice you won’t usually get to perform this attack, but if you hold your charges this can be nice.
+Valor Charge Strong Chaining (While in Valor Mode): Hold R until flash, release, Hold R until flash, release, Hold R until flash, release while idle, B (sideways) The more powerful variant of Valor Charge Chaining. In practice you won’t usually get to perform this attack, but if you hold your charges this can be nice.
 
 Valor Charge Quick Chaining (While in Valor Mode): Hold R, release, Hold R, release, Hold R until flash, release while idle, B (sideways) If you really want to get to that 3rd attack fast, this is the way to do it.
 
 ### Alchemy Style
 
-3 Hunter Art slots (3 SP Arts). Charge the AlchemyBarrel to give you and your teammates useful items and increase your SP Level.
+3 Hunter Art slots (3 SP Arts). Charge the Alchemy Barrel to give you and your teammates useful items and increase your SP Level.
 
 - Cannot chain into a Charge from Golf Swing.
 
@@ -231,7 +231,7 @@ Valor Charge Quick Chaining (While in Valor Mode): Hold R, release, Hold R, rele
 
 - Charge the Alchemy Gauge quickly by performing Charge Attack Lv. 3 (Overhead Smash)
 
-- B (forward) + Y - Alchemy Barrel(can also access via the item bar normally) Alchemy Style is actually quite solid aside from the inability to extend your combo from Golf Swing. You retain the Golf Swing in comparison to Striker and you lose the pesky Top Spin, making the Overhead Smash quite accessible and more usable. Furthermoreyou can use the Alchemy Barrel to generate Alchemy Earplugs, giving you immunity tothe next monster roar. Recommended Hunter Arts:
+- B (forward) + Y - Alchemy Barrel(can also access via the item bar normally) Alchemy Style is actually quite solid aside from the inability to extend your combo from Golf Swing. You retain the Golf Swing in comparison to Striker and you lose the pesky Top Spin, making the Overhead Smash quite accessible and more usable. Furthermoreyou can use the Alchemy Barrel to generate Alchemy Earplugs, giving you immunity to the next monster roar. Recommended Hunter Arts:
 
 - Absolute Evasion (SP)
 
@@ -243,4 +243,4 @@ Alchemy Fast Charging Hold R until second flash, release. A pretty basic way to 
 
 Alchemy Single Combo Hold R until first flash, release towards monster,X, X. The Guild combo, but you can’t infinite it. Shame.
 
-The Style hierarchy is Guild > Valor > Adept/Aerial > Alchemy/Striker. Guild has the basics of Hammer on its side without any gimmicks, and so is used the most. Valor Hammer has the ability to chain together multiple charges, and so is effective for monsters with long periods of vulnerability. Adept and Aerial Hammer are effective within their nichebut are too gimmicky for normal use. Alchemy and Striker have the worthless 3rd HA slot, and so, theother styles are seen as upgrades to these ones.
+The Style hierarchy is Guild > Valor > Adept/Aerial > Alchemy/Striker. Guild has the basics of Hammer on its side without any gimmicks, and so is used the most. Valor Hammer has the ability to chain together multiple charges, and so is effective for monsters with long periods of vulnerability. Adept and Aerial Hammer are effective within their nichebut are too gimmicky for normal use. Alchemy and Striker have the worthless 3rd HA slot, and so, the other styles are seen as upgrades to these ones.

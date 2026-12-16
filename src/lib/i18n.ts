@@ -50,6 +50,8 @@ export interface UiStrings {
   heroEyebrow: string;
   heroTitle: string;
   heroDesc: string;
+  heroStats: string;
+  weaponsCount: (n: number) => string;
   badgeWeapons: string;
   badgeStyles: string;
   badgeBuilds: string;
@@ -98,6 +100,8 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     heroEyebrow: 'Monster Hunter Generations Ultimate',
     heroTitle: 'Yet Another Weapon Guide',
     heroDesc: 'Pick your weapon to learn the controls, best Hunting Styles, Hunter Arts, and gear builds from Low Rank to Endgame.',
+    heroStats: '14 weapons + Prowler · 6 styles · LR to Endgame',
+    weaponsCount: (n) => (n === 1 ? '1 weapon' : `${n} weapons`),
     badgeWeapons: '14 Weapons + Prowler',
     badgeStyles: '6 Hunting Styles',
     badgeBuilds: 'LR → Endgame Builds',
@@ -144,6 +148,8 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     heroEyebrow: 'Monster Hunter Generations Ultimate',
     heroTitle: 'Yet Another Weapon Guide',
     heroDesc: 'Pilih senjatamu untuk mempelajari kontrol, Hunting Style terbaik, Hunter Arts, serta progresi gear dari Low Rank sampai Endgame.',
+    heroStats: '14 senjata + Prowler · 6 style · LR hingga Endgame',
+    weaponsCount: (n) => `${n} senjata`,
     badgeWeapons: '14 Senjata + Prowler',
     badgeStyles: '6 Hunting Style',
     badgeBuilds: 'Build LR → Endgame',
@@ -190,6 +196,8 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     heroEyebrow: 'Monster Hunter Generations Ultimate',
     heroTitle: 'Yet Another Weapon Guide',
     heroDesc: 'Elige tu arma para aprender los controles, los mejores Hunting Styles, Hunter Arts y progresión de equipo desde Low Rank hasta Endgame.',
+    heroStats: '14 armas + Prowler · 6 styles · LR a Endgame',
+    weaponsCount: (n) => (n === 1 ? '1 arma' : `${n} armas`),
     badgeWeapons: '14 Armas + Prowler',
     badgeStyles: '6 Hunting Styles',
     badgeBuilds: 'Builds LR → Endgame',

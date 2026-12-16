@@ -11,7 +11,7 @@ sectionLabel: "Armas y Builds"
 sectionOrder: 4
 locale: "es"
 pages: 20
-summary: "La Lance tiene uno de los escudos más fuertes del juego, lo que te permite realizar bloqueos de forma sumamente efectiva. El conjunto de movimientos de la Lance es simple pero efectivo, capaz de asestar golpes precisos a un..."
+summary: "Escudo inquebrantable combinado con estocadas precisas constantes."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

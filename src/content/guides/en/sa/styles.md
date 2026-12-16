@@ -11,7 +11,7 @@ sectionLabel: "Styles & Controls"
 sectionOrder: 2
 locale: "en"
 pages: 21
-summary: "Switch the way you play with Switch Axe! Having twodistinct movesets and the ability to fluidly switch between the two of them, Switch Axe can be extremely fun to play and to master. Hack monsters down with the force beh..."
+summary: "Morphs between mobile Axe swings and phial-charged Sword combos."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -75,11 +75,11 @@ Cl-axe-ic Three-Stage Combo Axe Mode: X, X, X, (repeat) A standard Axe Mode comb
 
 Axe ‘n Slash Axe Mode:X, X, X, A (repeat), R An Axe Mode combo that leads into the Hack ‘n Slash.Vary up the amount of A attacks you do depending on your stamina and on the opening length.
 
-Axe You A Question Axe Mode:Forward X, X, R A simple gapclosing attack in Axe Mode that transitionsto Sword Mode.
+Axe You A Question Axe Mode: Forward X, X, R A simple gapclosing attack in Axe Mode that transitionsto Sword Mode.
 
 Sword Sword Mode:X (repeat) The simplest ‘combo’ you can do in Sword Mode. Prettymuch the bread-and-butter of Guild Sword Mode attacks.
 
-Elemental Discharge Canceling Sword Mode:A, X+A, A, X+A, (repeat) The most optimal DPS combo for Sword Mode. ElementalDischarge Cancelling takes up a lot of Switch Gauge, so be careful with it. Unless you have Demon Riot up.
+Elemental Discharge Canceling Sword Mode:A, X+A, A, X+A, (repeat) The most optimal DPS combo for Sword Mode. Elemental Discharge Cancelling takes up a lot of Switch Gauge, so be careful with it. Unless you have Demon Riot up.
 
 Elemental Discharging Sword Mode:A, A, X+A, X (repeat) A full Elemental Discharge combo. Useful for shortermonster downed opportunities.
 
@@ -103,11 +103,11 @@ Striker Style is the new-old style favored by many in GU, just that you can’t 
 
 - Demon Riot III
 
-X Gonna Give It To Ya Sword Mode:Forward X, X, Forward X, X, (repeat) A good way to move yourself and attack at the same time in Sword Mode.
+X Gonna Give It To Ya Sword Mode: Forward X, X, Forward X, X, (repeat) A good way to move yourself and attack at the same time in Sword Mode.
 
 ### Aerial Style
 
-1 Hunter Art slot (1 SP Art). Use the Aerial Hop tojump off of monsters and absolutely wallop them in Sword Mode. Axe Mode:
+1 Hunter Art slot (1 SP Art). Use the Aerial Hop to jump off of monsters and absolutely wallop them in Sword Mode. Axe Mode:
 
 - Cannot Morph to Sword from Down Swing.
 
@@ -119,7 +119,7 @@ X Gonna Give It To Ya Sword Mode:Forward X, X, Forward X, X, (repeat) A good way
 
 - Post-Aerial Hop -Aerial Upslash - 35% damage
 
-Aerial Style automatically attacks when you jump on the monster, as long as you’re in Sword Mode. It also lets you attack once more when you’re landing, and this includes performing an Elemental Thrust. Aerial Style Axe Mode doesn’t really let youdo much aside from the normal stuff you can do when jumping from a ledge, so this style really turns up the “Make Sword Mode Better” dial. Though I suppose that every style does that more or less.
+Aerial Style automatically attacks when you jump on the monster, as long as you’re in Sword Mode. It also lets you attack once more when you’re landing, and this includes performing an Elemental Thrust. Aerial Style Axe Mode doesn’t really let you do much aside from the normal stuff you can do when jumping from a ledge, so this style really turns up the “Make Sword Mode Better” dial. Though I suppose that every style does that more or less.
 
 **Recommended Hunter Arts:**
 
@@ -145,17 +145,17 @@ Aerial Ax-No Wait, Sword Axe Mode:B, R An easy way to immediately transition int
 
 - After Adept Slashes, R -Morph to Axe (Same as DownSwing.)
 
-Adept Style locks the Axe Finisher behind Adept Dodging,rather than Hack ‘n Slash, while it doesn’t do much to Sword Mode. That said, the Axe Finisheris an instant-ish 3 hits of 95 MV, but Sword’s Adept counterattack is two swings, totalling 50 MV,which uses up Phial Gauge. This style is probably the most Axe-beneficial style there is, so if you really like Axe Mode, then you should consider using this style.
+Adept Style locks the Axe Finisher behind Adept Dodging, rather than Hack ‘n Slash, while it doesn’t do much to Sword Mode. That said, the Axe Finisheris an instant-ish 3 hits of 95 MV, but Sword’s Adept counterattack is two swings, totalling 50 MV, which uses up Phial Gauge. This style is probably the most Axe-beneficial style there is, so if you really like Axe Mode, then you should consider using this style.
 
 **Recommended Hunter Arts:**
 
 - Tempest Axe III
 
-Adept Axe ‘n Sword Axe Mode:After Adept Dodge, X, R. A good way to immediately counterattack Post-AdeptDodge and transition to Sword Mode afterwards.
+Adept Axe ‘n Sword Axe Mode: After Adept Dodge, X, R. A good way to immediately counterattack Post-AdeptDodge and transition to Sword Mode afterwards.
 
 ### Valor Style
 
-1 Hunter Art slot (1 SP Art). Charge up the ValorGauge to unlock chaining Morph Attacks, and a Double Discharge attack in Sword Mode. In any State -
+1 Hunter Art slot (1 SP Art). Charge up the Valor Gauge to unlock chaining Morph Attacks, and a Double Discharge attack in Sword Mode. In any State -
 
 - Y - Valor Stance Outside of Valor State - Axe Mode:
 
@@ -191,7 +191,7 @@ Adept Axe ‘n Sword Axe Mode:After Adept Dodge, X, R. A good way to immediately
 
 - After Elemental Discharge -Elemental Double Discharge- 40% + 60% = 100% damage / 2 hits
 
-Valor Style grants you 3 ways to play, at least, while you’re in Valor Mode. The more obvious style is to keep on chaining Morph Attacks with R, letting yousave on phials while pumping out damage. The next most obvious style is Elemental Discharge spam,using the Double Discharge to inflict large amounts of damage in short bursts. The Double Dischargealso uses the phial energy of one Discharge, so you’ll save phials that way. The third and probably most boring way to play is Axe Mode, which is basically just like Axe Mode in otherstyles except you have faster Valor Steps than Sword??
+Valor Style grants you 3 ways to play, at least, while you’re in Valor Mode. The more obvious style is to keep on chaining Morph Attacks with R, letting yousave on phials while pumping out damage. The next most obvious style is Elemental Discharge spam, using the Double Discharge to inflict large amounts of damage in short bursts. The Double Dischargealso uses the phial energy of one Discharge, so you’ll save phials that way. The third and probably most boring way to play is Axe Mode, which is basically just like Axe Mode in other styles except you have faster Valor Steps than Sword??
 
 **Recommended Hunter Arts:**
 
@@ -239,7 +239,7 @@ Alchemy Style puts the Morph Attacks on X or A, dependingon which mode you’re 
 
 - Demon Riot III
 
-Gapclosing Sword Morph Axe Mode:Forward X, A, A An easy way to immediately transition from Axe Modeto Sword Mode while playing Alchemy SA.
+Gapclosing Sword Morph Axe Mode: Forward X, A, A An easy way to immediately transition from Axe Modeto Sword Mode while playing Alchemy SA.
 
 Alchemy Switchy Combo Sword Mode:A, X, A, A, (repeat) A combo which conserves the Switch Gauge while performing an infinite.
 

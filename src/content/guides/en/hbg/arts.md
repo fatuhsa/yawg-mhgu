@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "en"
 pages: 28
-summary: "Witness the sheer power of a Bowgun with Heavy Bowgun!Seige in order to fire shots faster! Blow away monsters with the force of a cannon! If you wantto feel the power, play Heavy Bowgun!"
+summary: "High-damage cannon built around Siege Mode and Pierce fire."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -43,7 +43,7 @@ II 750 (1100 SP) 60
 
 III 1000 (1400 SP) 90 Effects make it so that your Reload Speed and Recoilare V. Fast and Minimum -3, respectively.
 
-If only it wasn’t redundant as hell. If you’re firingshots with recoil you may as well not be firing them at all. Unless you’re using Status shots. In whichcase, why aren’t you using God’s instead?
+If only it wasn’t redundant as hell. If you’re firingshots with recoil you may as well not be firing them at all. Unless you’re using Status shots. In which case, why aren’t you using God’s instead?
 
 ### Gunpowder Infusion
 

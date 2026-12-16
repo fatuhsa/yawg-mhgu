@@ -11,7 +11,7 @@ sectionLabel: "Hunter Arts"
 sectionOrder: 3
 locale: "en"
 pages: 19
-summary: "Hammer is the more offensive of two Impact"
+summary: "Mobile blunt strikes focused on head sniping and monster KOs."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
@@ -29,7 +29,7 @@ II 920 (1304 SP) (20 * 3) + 15 + 125 = 200% / 5 hits 70 85
 
 III 1100 (1520 SP) (20 * 4) + 15 + 165 = 260% / 6 hits 85 110
 
-This is one of two damage arts for Hammer, and a quitesolid one too. Despite not being versatile, styles with 3 HA slots can definitely use this whenthe monster’s KO’d to make the most of their big openings. Styles without 3 HA slots can go withoutthis, as combo extensions via golf swing are more popular, and deal more KO if the monster’s just been tripped. As always, you can get knocked out of this art by monster attacks.
+This is one of two damage arts for Hammer, and a quitesolid one too. Despite not being versatile, styles with 3 HA slots can definitely use this when the monster’s KO’d to make the most of their big openings. Styles without 3 HA slots can go without this, as combo extensions via golf swing are more popular, and deal more KO if the monster’s just been tripped. As always, you can get knocked out of this art by monster attacks.
 
 ### Provoke
 
@@ -43,7 +43,7 @@ II 750 (1100 SP) 60 seconds Grants +20% Defense.
 
 III 830 (1196 SP) 60 seconds Grants +15 Attack. Yes it’s flat Attack. Swing deals 45% damage, 15 KO, and 15 Exhaust.
 
-Provoke is an art only really useful in multiplayer or when you’re playing with Palicos… which slightly defeats the main point of Hammer in the first place,which is to hog the aggro anyway to hit the head. The stat buffs don’t really make up for the HA slotusage either. Furthermore, the effect ends prematurely if you area transition. This is a pretty niche art, all considered. Remember that, like other HAs with casting times, if you’re affected by damage or roars, then you’ll lose the effect and lose the HA charge, so make sure you’re okay before casting this.
+Provoke is an art only really useful in multiplayer or when you’re playing with Palicos… which slightly defeats the main point of Hammer in the first place, which is to hog the aggro anyway to hit the head. The stat buffs don’t really make up for the HA slotusage either. Furthermore, the effect ends prematurely if you area transition. This is a pretty niche art, all considered. Remember that, like other HAs with casting times, if you’re affected by damage or roars, then you’ll lose the effect and lose the HA charge, so make sure you’re okay before casting this.
 
 ### Typhoon Trigger
 
@@ -83,4 +83,4 @@ II 750 (1100 SP) 100 seconds
 
 III 830 (1196 SP) 120 seconds Each shockwave deals 6% damage, 12 KO and 4 Exhaustdamage.
 
-Like the other buffing HAs, if you get interruptedduring the (fairly lengthy) cast time, you’ll lose the effect and the HA Charge. Otherwise, this HA is… okay?It helps you deal a lot of KO making stunning monsters easier to do, while the damage is negligible otherwise. Remember that increasing levels of charge attacks will increase the amount of shockwaves that are sent out upon attacking.
+Like the other buffing HAs, if you get interruptedduring the (fairly lengthy) cast time, you’ll lose the effect and the HA Charge. Otherwise, this HA is… okay? It helps you deal a lot of KO making stunning monsters easier to do, while the damage is negligible otherwise. Remember that increasing levels of charge attacks will increase the amount of shockwaves that are sent out upon attacking.

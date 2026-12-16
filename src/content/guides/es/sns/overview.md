@@ -11,7 +11,7 @@ sectionLabel: "Resumen"
 sectionOrder: 1
 locale: "es"
 pages: 21
-summary: "La Sword and Shield es un arma rápida y versátil, capaz de hacer un poco de todo lo que hacen otros tipos de armas. Tiene la capacidad de bloquear, rodar hacia adelante, acercarse rápido al objetivo, realizar ataques fuertes y débiles, e incluso infligir un poco..."
+summary: "Espada ágil con uso de objetos, oils y Hunter Arts versátiles."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---

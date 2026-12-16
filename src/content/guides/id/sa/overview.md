@@ -11,7 +11,7 @@ sectionLabel: "Ringkasan"
 sectionOrder: 1
 locale: "id"
 pages: 21
-summary: "Ubah caramu bermain dengan Switch Axe! Memiliki dua moveset berbeda dan kemampuan untuk berpindah dengan mulus di antara keduanya, Switch Axe sangat seru untuk dimainkan dan dikuasai. Tebas monster dengan kekuatan di bal..."
+summary: "Berubah mulus antara tebasan Axe lincah dan kombo Sword ber-phial."
 styles: ["Guild", "Striker", "Aerial", "Adept", "Valor", "Alchemy"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
