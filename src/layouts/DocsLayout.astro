@@ -19,6 +19,7 @@ import {
   type Locale,
 } from '@/lib/i18n';
 import { ChevronRight, ExternalLink } from 'lucide-react';
+import Analytics from '@vercel/analytics/astro';
 
 interface Props {
   title: string;
@@ -309,5 +310,6 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
         <TocSpy client:idle headings={tocHeadings} title={t.onThisPage} />
       </aside>
     </div>
+    <Analytics />
   </body>
 </html>
