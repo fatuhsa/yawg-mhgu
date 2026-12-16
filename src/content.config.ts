@@ -15,7 +15,7 @@ const guides = defineCollection({
     section: z.enum(['overview', 'styles', 'arts', 'builds']),
     sectionLabel: z.string(),
     sectionOrder: z.number(),
-    locale: z.enum(['en', 'id']),
+    locale: z.enum(['en', 'id', 'es']),
     pages: z.number(),
     summary: z.string(),
     styles: z.array(z.string()),
