@@ -15,7 +15,7 @@ summary: "Play as a Palico using Support Moves, Boomerangs, and 8 Fortes."
 styles: ["Charisma", "Fighting", "Protection", "Assist", "Healing", "Bombing", "Gathering", "Beast"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
-## SuppOwOrt Abiwibies
+## Supp Ow Ort Abiwibies
 
 This section will cover the shitty “support” abilities that Prowler have. We say “support” but really it’s “you need these to not suck”.
 
@@ -959,7 +959,7 @@ Universal
 
 Increases Attack by 20 whenever a large monster in the same area is enraged.
 
-Landmaster
+Land master
 
 3 Memory Slots.
 

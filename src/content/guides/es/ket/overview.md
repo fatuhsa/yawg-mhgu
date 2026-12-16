@@ -21,8 +21,6 @@ El “arma” predilecta tanto para las señoras locas de los gatos como para lo
 
 Los Kets apestan.
 
-Por favor, no intentes solicitar acceso de edición. Tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta a Awesomeosity#2516 en Discord. De ninguna manera contactarnos resultará en cambios en la guía.
-
 Si te tomas esta guía en serio, eres un tonto. Por favor, busca otras guías de Prowler más serias por ahí si quieres sets de verdad.
 
 ### Propósito

@@ -41,7 +41,7 @@ II 310 (572 SP) Loads all non-RF shots faster than in I.
 
 III 650 (980 SP) Loads all shots as fast as in II.
 
-It’s worth noting that a specific mechanic was changed in GU. Until the last shot you fire leaves the area by any means, you cannot switch shots. Knowingthat, Full House is pretty decent, despite the mechanics change. It’ll allow you to fire multipleshots of the same overall type in succession, like say… Pierce S.
+It’s worth noting that a specific mechanic was changed in GU. Until the last shot you fire leaves the area by any means, you cannot switch shots. Knowing that, Full House is pretty decent, despite the mechanics change. It’ll allow you to fire multiple shots of the same overall type in succession, like say… Pierce S.
 
 ### Rapid Fire Rain
 
@@ -55,11 +55,11 @@ II 500 (800 SP) 18
 
 III 650 (980 SP) 21 You fire in volleys of 3. 6% damage per shot.
 
-Oh, let’s see how many things are wrong with this HA. 1) You Seige 2) as LBG and 3) it takes a littlebit before you start shooting, and furthermore 4) you’re literally a peashooter with 6% damage per shot. Oh and let’s not forget that 5) you’re using a valuable HA slot for this. And also don’t forget that this shit 6) HAS CRITICAL DISTANCE.
+Oh, let’s see how many things are wrong with this HA. 1) You Seige 2) as LBG and 3) it takes a little bit before you start shooting, and furthermore 4) you’re literally a peashooter with 6% damage per shot. Oh and let’s not forget that 5) you’re using a valuable HA slot for this. And also don’t forget that this shit 6) HAS CRITICAL DISTANCE.
 
 ### Charge Shot
 
-Go all Megaman, and load a special shot into yourLBG. Once loaded, you can charge up your Normal S Lv. 1 to make it deal more damage. However, increasinglevels of charge will also make you recoil more. HA Rank To Charge Shots Loaded
+Go all Megaman, and load a special shot into your LBG. Once loaded, you can charge up your Normal S Lv. 1 to make it deal more damage. However, increasing levels of charge will also make you recoil more. HA Rank To Charge Shots Loaded
 
 I 300 (560 SP) 5
 
@@ -67,6 +67,6 @@ II 500 (800 SP) 10
 
 III 750 (1100 SP) 10
 
-Recoil is as follows: Minimum V. Low Low Some Average High V. High Maximum Charge Shot I (Charge 1) None None None None None None None Low Low High High Charge Shot I (Charge 2) None None None None None Low Low High High High High Charge Shot I (Charge 3) None None None Low Low High High High High High High Charge Shot II (Charge 1) None None None None None None None None Low Low High Charge Shot II (Charge 2) None None None None None None Low Low High High High Charge Shot II (Charge 3) None None None None Low Low High High High High High Charge Shot III (Charge 1) None None None None None None None None None Low Low Charge Shot III (Charge 2) None None None None None None None Low Low High High Charge Shot III (Charge 3) None None None None None None Low Low High High High Damage increases from 20% damage at Charge 1, 40%$ damage at Charge 2, and 30% * 2 = 60% damage at Charge 3. This HA benefits from Focus andNormal Up.
+Recoil is as follows: Minimum V. Low Low Some Average High V. High Maximum Charge Shot I (Charge 1) None None None None None None None Low Low High High Charge Shot I (Charge 2) None None None None None Low Low High High High High Charge Shot I (Charge 3) None None None Low Low High High High High High High Charge Shot II (Charge 1) None None None None None None None None Low Low High Charge Shot II (Charge 2) None None None None None None Low Low High High High Charge Shot II (Charge 3) None None None None Low Low High High High High High Charge Shot III (Charge 1) None None None None None None None None None Low Low Charge Shot III (Charge 2) None None None None None None None Low Low High High Charge Shot III (Charge 3) None None None None None None Low Low High High High Damage increases from 20% damage at Charge 1, 40%$ damage at Charge 2, and 30% * 2 = 60% damage at Charge 3. This HA benefits from Focus and Normal Up.
 
-This HA… isn’t bad all things considered. As long as you can deal with the recoil you can pump out some real good damage. It’s a shame you can’t loadmore while you’re under this HA’s effects, unlike Gunpowder Infusion from HBG.
+This HA… isn’t bad all things considered. As long as you can deal with the recoil you can pump out some real good damage. It’s a shame you can’t load more while you’re under this HA’s effects, unlike Gunpowder Infusion from HBG.

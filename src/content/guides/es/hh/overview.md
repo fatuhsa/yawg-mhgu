@@ -21,8 +21,6 @@ Agradecimientos especiales a: Bubbles#9188 por aportar comentarios sobre la guí
 
 ¡Hunting Horn! ¡La única arma con la capacidad de otorgar buffs a tus compañeros sin usar objetos ni armor skills, y la única arma que de verdad rockea! Literalmente. A pesar de sus ataques poco convencionales, su velocidad lenta y su bajo daño, ¡el potencial de HH para amplificar el daño de los buenos jugadores, aportar utilidad, causar Exhaust al monstruo y mucho más simplemente no tiene rival!
 
-Por favor, no intentes solicitar acceso de edición. Tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta con Awesomeosity#2516 en Discord. De ningún modo el contacto resultará en cambios a la guía.
-
 ### Propósito
 
 Esta guía está pensada para nuevos jugadores de Monster Hunter Generations Ultimate (MHGU) o para jugadores que no hayan jugado Blademaster en los juegos clásicos y quieran jugar con Hunting Horn. Ten en cuenta que esta guía no asume ningún conocimiento previo, sin importar qué juegos hayas jugado antes en la serie Monster Hunter.

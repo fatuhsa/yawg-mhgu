@@ -17,7 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Intro
 
-The Great Sword has a simple kit, yet mastering the weapon can take many hours of practice and actual hunting. Charge your attacks, then drop it all on the monster in a single go, or run in and out while performing simple unsheath attacks! Makeyour enemies feel the sheer force of a giant metal blade with Great Sword! Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
+The Great Sword has a simple kit, yet mastering the weapon can take many hours of practice and actual hunting.
+
+Charge your attacks, then drop it all on the monster in a single go, or run in and out while performing simple unsheath attacks! Make your enemies feel the sheer force of a giant metal blade with Great Sword!
 
 ### Purpose
 
@@ -31,9 +33,9 @@ This guide will contain a comprehensive guide on GS controls, commentary on GS s
 
 ### How Do I Play Great Sword?
 
-- Press and hold X to charge attacks. Release X to unleashyour stored energy and attack.
+- Press and hold X to charge attacks. Release X to unleash your stored energy and attack.
 
-- To perform a Strong Charge in some styles, perform a charge attack, then press X to Side Slap, then press Back + X to initiate the Strong Charge.There are other ways to get to Strong Charge too.
+- To perform a Strong Charge in some styles, perform a charge attack, then press X to Side Slap, then press Back + X to initiate the Strong Charge. There are other ways to get to Strong Charge too.
 
 - You can perform a guard by pressing and holding R.Guarding attacks with Great Sword will consume a bit of Sharpness, alongside the usual effects of Stamina loss, knockback, and chip damage, and so should be used sparingly.
 
@@ -47,7 +49,7 @@ This guide will contain a comprehensive guide on GS controls, commentary on GS s
 
 3. In some styles, you can overcharge your attack, resulting in a loss of damage. Try to time your charge attacks so that you’ll both hit the monster in the right place and unleash the largest charge attack you can without overcharging.
 
-4. For starting out with Great Sword, I suggest a simplehit-and-run playstyle, where you go in, perform a quick unsheathe attack, roll to the side, and sheathe. Despite this playstyle not utilizing GS’s full potential, this can be quite effective when you aren’t confident against a certain monster.
+4. For starting out with Great Sword, I suggest a simple hit-and-run playstyle, where you go in, perform a quick unsheathe attack, roll to the side, and sheathe. Despite this playstyle not utilizing GS’s full potential, this can be quite effective when you aren’t confident against a certain monster.
 
 5. A simple prediction technique for some monsters is abusing when they turn around, since that’s an easy timing that you can handle. This will be less effective if you have other players or cats around.
 
@@ -57,7 +59,7 @@ This guide will contain a comprehensive guide on GS controls, commentary on GS s
 
 - Great Sword works best when you can easily predict the monster, like where they’ll be or what attacks they can or will do.
 
-- Great Sword can use weapons with high Sharpness grades, but not necessarily long ones. With the power of Absolute Readiness you’ll be ableto upkeep most slivers of Sharpnesses easily.
+- Great Sword can use weapons with high Sharpness grades, but not necessarily long ones. With the power of Absolute Readiness you’ll be able to upkeep most slivers of Sharpnesses easily.
 
 - Great Sword favors raw immensely, so much so that any elemental GS is immediately less effective than raw GSes.
 
@@ -71,9 +73,9 @@ This guide will contain a comprehensive guide on GS controls, commentary on GS s
 
 - Alchemy GS… lets you perform two Side Slashes, the second being better than the first.
 
-- GS HAs are… okay.Ground Slash can do a lot of damage but can also knock up ally hunters.
+- GS HAs are… okay. Ground Slash can do a lot of damage but can also knock up ally hunters.
 
-- Lion’s Mawis the most useful of the bunch, empowering your next attack.
+- Lion’s Maw is the most useful of the bunch, empowering your next attack.
 
 - Brimstone Slash can get you carted if you use it wrong, and takes way too long to charge and to set up for.
 

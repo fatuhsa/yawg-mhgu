@@ -17,7 +17,7 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Pengantar
 
-Dual Blades adalah senjata dengan serangan tercepat di dalam game, dan serangannya bisa menjadi jauh lebih kuat saat Demon Mode aktif. Mengisi Demon Gauge akan membuatmu masuk ke Archdemon Mode, yang memberimu akses ke serangan Demon Mode yang lebih cepat tanpa perlu mengonsumsi Stamina. Tentu saja, DB sangat efektif saat kamu melawan monster yang lemah terhadap elemen tertentu, karena DB dapat menerapkan banyak Element hanya dalam beberapa serangan. Mohon jangan mencoba meminta akses edit. Permintaanmu akan diabaikan. Jika kamu memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Namun, menghubungi penulis tidak berarti panduan ini akan diubah.
+Dual Blades adalah senjata dengan serangan tercepat di dalam game, dan serangannya bisa menjadi jauh lebih kuat saat Demon Mode aktif. Mengisi Demon Gauge akan membuatmu masuk ke Archdemon Mode, yang memberimu akses ke serangan Demon Mode yang lebih cepat tanpa perlu mengonsumsi Stamina. Tentu saja, DB sangat efektif saat kamu melawan monster yang lemah terhadap elemen tertentu, karena DB dapat menerapkan banyak Element hanya dalam beberapa serangan.
 
 ### Tujuan
 

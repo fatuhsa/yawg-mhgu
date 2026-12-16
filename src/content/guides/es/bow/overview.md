@@ -17,9 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Introducción
 
-¡El Bow te permite atacar desde media distancia y aplicar efectos de phials! ¡Carga para aumentar tu daño y cambiar el tipo de disparo mientras apuntas con precisión a los puntos débiles de un monstruo! ¡Mantente móvil mientras cargas y rueda para esquivar muchos ataques!
+¡El Bow te permite atacar desde media distancia y aplicar efectos de phials!
 
-Por favor, no intentes solicitar acceso de edición. Tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta a Awesomeosity#2516 en Discord. Bajo ninguna circunstancia ese contacto resultará en cambios a la guía.
+¡Carga para aumentar tu daño y cambiar el tipo de disparo mientras apuntas con precisión a los puntos débiles de un monstruo! ¡Mantente móvil mientras cargas y rueda para esquivar muchos ataques!
 
 ### Propósito
 

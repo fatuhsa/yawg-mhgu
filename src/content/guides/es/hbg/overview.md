@@ -17,9 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Introducción
 
-¡Presencia el poder puro de una Bowgun con Heavy Bowgun! ¡Usa Siege para disparar más rápido! ¡Haz volar a los monstruos con la fuerza de un cañón! Si quieres sentir el poder, ¡juega Heavy Bowgun!
+¡Presencia el poder puro de una Bowgun con Heavy Bowgun!
 
-Por favor, no intentes solicitar acceso de edición. Tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta a Awesomeosity#2516 en Discord. De ningún modo el contacto resultará en cambios en la guía.
+¡Usa Siege para disparar más rápido! ¡Haz volar a los monstruos con la fuerza de un cañón! Si quieres sentir el poder, ¡juega Heavy Bowgun!
 
 ### Propósito
 

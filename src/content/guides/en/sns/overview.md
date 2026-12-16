@@ -17,11 +17,13 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Intro
 
-The Sword and Shield is a fast, versatile weapon, capable of a little bit of every other type of weapon. It has the ability to block, forward roll, has gapclosers, has both strong and weak attacks, and can even do a little bit of KO damage. The maindraw to Sword and Shield is the ability to use items whilst unsheathed, making this a perfect weapon for newcomers to the series. With the addition of oils, SnS play is a bit deeper for those who have already mastered SnS. Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
+The Sword and Shield is a fast, versatile weapon, capable of a little bit of every other type of weapon.
+
+It has the ability to block, forward roll, has gapclosers, has both strong and weak attacks, and can even do a little bit of KO damage. The main draw to Sword and Shield is the ability to use items whilst unsheathed, making this a perfect weapon for newcomers to the series. With the addition of oils, SnS play is a bit deeper for those who have already mastered SnS.
 
 ### Purpose
 
-This guide is meant for new players of Monster Hunter Generations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-school games, and wish to play as Sword and Shield. Note that this guide will not assume any priorknowledge, regardless of games played before in the Monster Hunter series.
+This guide is meant for new players of Monster Hunter Generations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-school games, and wish to play as Sword and Shield. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
 
 ### Guide Contents
 
@@ -35,9 +37,9 @@ This guide will contain a comprehensive guide on Sword and Shield controls, comm
 
 - X + A from idle is a leaping slash that takes you a little bit forward. Is effective when used to start attacking a monster.
 
-- Pressing and holding R will let you guard incomingattacks in the direction you’re facing. The SnS Guard is particularly weak, so this should be treated as an emergency use only.
+- Pressing and holding R will let you guard incoming attacks in the direction you’re facing. The SnS Guard is particularly weak, so this should be treated as an emergency use only.
 
-- Pressing R and Y at the same time will let you consumeany currently-selected item in your item bar without sheathing first. This lets you do stuff like heal, sharpen, lay down traps, or apply oils without the need to sheathe.
+- Pressing R and Y at the same time will let you consume any currently-selected item in your item bar without sheathing first. This lets you do stuff like heal, sharpen, lay down traps, or apply oils without the need to sheathe.
 
 - If you bring Oils, you may use them on your Sword and Shield to provide various effects.
 
@@ -45,11 +47,11 @@ This guide will contain a comprehensive guide on Sword and Shield controls, comm
 
 1. The leaping slash attack provides knockback resistance for a while after using it. So, you can perform things like knockback-less item use while doing so.
 
-2. Some styles have a Back + A Charged Slash attack.Make sure you release A when the flash occurs, otherwise you’ll just perform a short-range slash.
+2. Some styles have a Back + A Charged Slash attack. Make sure you release A when the flash occurs, otherwise you’ll just perform a short-range slash.
 
 3. Certain SnS attacks can knock your teammates around, so it’s advisable to not use them. Otherwise you might get angry teammates as well as an angry monster.
 
-4. Pressing X + A mid-combo will instantly make you perform the Roundslash.Use as a combo finisher.
+4. Pressing X + A mid-combo will instantly make you perform the Roundslash. Use as a combo finisher.
 
 ### Meta Stuff
 
@@ -59,7 +61,7 @@ This guide will contain a comprehensive guide on Sword and Shield controls, comm
 
 - SnS’s Oils should be selected partially based on the monster, but the Oils typically used are Affinity Oil and Mind’s Eye Oil, the former for obvious reasons, and the latter for its sharpness-restoration effect when combined with Chaos Oil.
 
-- Striker SnS is the most popular way to play SnS due to its access to 3 HA slots.The only thing you lose with Striker is the backstep charge attack to extend your combos, which isn’t really needed unless you’re fully locking down the monster. SnS has fantastic arts as well, which we’ll get to later.
+- Striker SnS is the most popular way to play SnS due to its access to 3 HA slots. The only thing you lose with Striker is the backstep charge attack to extend your combos, which isn’t really needed unless you’re fully locking down the monster. SnS has fantastic arts as well, which we’ll get to later.
 
 - Guild SnS has the full combo chaining capabilities of SnS but lacks the HA slot that Striker has.
 
@@ -73,11 +75,11 @@ This guide will contain a comprehensive guide on Sword and Shield controls, comm
 
 - All of SnS’s HA are fantastic, and you can’t go wrong with any of them… mostly. Sword Dance being a lengthy offensive HA is used less though it has the potential to deal lots of elemental damage when a monster is down.
 
-- Round Force is sometimes treated as a more offensiveversion of Absolute Evasion though I swear to god if you use the level 3 version online I will find you.
+- Round Force is sometimes treated as a more offensive version of Absolute Evasion though I swear to god if you use the level 3 version online I will find you.
 
-- Shoryugeki has the potential to deal a ton of KO damageeven without Stamina Oil applied. Just have to be accurate with it.
+- Shoryugeki has the potential to deal a ton of KO damage even without Stamina Oil applied. Just have to be accurate with it.
 
-- Finally, Chaos Oil applies the effects of all oils in the game at once and lets you stack regular oils on top of that. I hope you like to fight HyperSilver and Hyper Gold at the same time to unlock the level 3 version though.
+- Finally, Chaos Oil applies the effects of all oils in the game at once and lets you stack regular oils on top of that. I hope you like to fight Hyper Silver and Hyper Gold at the same time to unlock the level 3 version though.
 
 - Deviant Boost is really valuable since gameplay focuseson getting your fantastic HAs up and running, especially Chaos Oil. So much so that all of the best SnSs are Deviant-sourced. I hope you like grinding.
 
@@ -85,19 +87,19 @@ This guide will contain a comprehensive guide on Sword and Shield controls, comm
 
 - You can perform a leaping slash into a ledge to jump up it and attack, like you would when you’re going down a ledge using the leaping slash.
 
-- With Stamina Oil you can quickly rack up KO damagesince your attacks are fast and furious. Stacking it with Chaos Oil increase that KO and Staminadamage, letting you KO monsters even easier.
+- With Stamina Oil you can quickly rack up KO damage since your attacks are fast and furious. Stacking it with Chaos Oil increase that KO and Stamina damage, letting you KO monsters even easier.
 
 - Affinity Oil increases your Affinity by 30%, and stacking with Chaos Oil boosts your Affinity by 60%! Potent enough to drop even WE if you wanted to.
 
 - Destroyer Oil increases your stagger damage by 15% and stacking with Chaos Oil doubles the effect! Use on Astalos or any monster where you need to stagger them to weaken their attacks or effects.
 
-- Mind’s Eye Oil does what it says on the tin: Preventsyou from bouncing off of monsters. When Chaos Oil is stacked with this effect it instantly recovers 100 units of Sharpness, making these Oils a quicker Whetstone that doesn’t make you sheathe afterwards.
+- Mind’s Eye Oil does what it says on the tin: Prevents you from bouncing off of monsters. When Chaos Oil is stacked with this effect it instantly recovers 100 units of Sharpness, making these Oils a quicker Whetstone that doesn’t make you sheathe afterwards.
 
 - All Oils last for 120 seconds, but the duration can be increased by way of the armor skill “Item Use Up”, which will extend the duration to 180 seconds.
 
-- Most items when used via R + Y won’t make you sheathafterwards, except for Whetstones and other items that make you sheathe at the end of the animation.
+- Most items when used via R + Y won’t make you sheath afterwards, except for Whetstones and other items that make you sheathe at the end of the animation.
 
-- The Directional A-Button attacks involving your shieldwill knock around hunters. If you see a pesky LS user constantly tripping you, knock ‘em into the air.
+- The Directional A-Button attacks involving your shield will knock around hunters. If you see a pesky LS user constantly tripping you, knock ‘em into the air.
 
 - Attacks involving a sword have a slight sharpness modifier applied to them letting you bounce less.
 

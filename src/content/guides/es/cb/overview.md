@@ -17,9 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Introducción
 
-¡Carga tus phials y derriba a tus enemigos con la Charge Blade! La segunda de las dos armas transformables en MHGU, el estilo de juego de la Charge Blade te permite cargar Phials en Sword Mode y gastarlos en Axe Mode. Bloquea los ataques enemigos con el poder de tus Guard Points, carga tu escudo y haz volar por los aires a los monstruos con tus ataques de Axe Mode de Amped Elemental Discharge.
+¡Carga tus phials y derriba a tus enemigos con la Charge Blade!
 
-Por favor, no intentes solicitar acceso de edición; tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta a Awesomeosity#2516 en Discord. Bajo ninguna circunstancia ese contacto resultará en cambios a la guía.
+La segunda de las dos armas transformables en MHGU, el estilo de juego de la Charge Blade te permite cargar Phials en Sword Mode y gastarlos en Axe Mode. Bloquea los ataques enemigos con el poder de tus Guard Points, carga tu escudo y haz volar por los aires a los monstruos con tus ataques de Axe Mode de Amped Elemental Discharge.
 
 ### Propósito
 

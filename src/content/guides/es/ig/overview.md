@@ -17,9 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Introducción
 
-¡Insect Glaive te permite impulsarte por los aires cuando y donde quieras! ¡Utiliza tu Kinsect para recolectar Extracts y potenciar tus habilidades! Ataca con el poder y la velocidad del combo infinito, ¡y danza alrededor del monstruo con tu movilidad!
+¡Insect Glaive te permite impulsarte por los aires cuando y donde quieras!
 
-Por favor, no intentes solicitar acceso de edición; tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta a Awesomeosity#2516 en Discord. Bajo ninguna circunstancia ese contacto resultará en cambios a la guía.
+¡Utiliza tu Kinsect para recolectar Extracts y potenciar tus habilidades! Ataca con el poder y la velocidad del combo infinito, ¡y danza alrededor del monstruo con tu movilidad!
 
 ### Propósito
 

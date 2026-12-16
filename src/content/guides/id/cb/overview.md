@@ -17,9 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Pendahuluan
 
-Isi penuh Phial-mu dan jatuhkan musuhmu dengan Charge Blade! Sebagai senjata kedua dari dua senjata bergaya switchy-swappy di MHGU, gaya bermain Charge Blade memungkinkanmu mengisi Phial dalam Sword Mode dan mengeluarkannya dalam Axe Mode! Bertahanlah dari serangan musuh dengan kekuatan Guard Point-mu, isi daya perisaimu, dan hempaskan monster dengan serangan Axe Amped Elemental Discharge!
+Isi penuh Phial-mu dan jatuhkan musuhmu dengan Charge Blade!
 
-Mohon jangan mencoba meminta akses edit. Permintaanmu akan diabaikan. Jika kamu memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Namun, menghubungi penulis sama sekali tidak akan mengubah isi panduan ini.
+Sebagai senjata kedua dari dua senjata bergaya switchy-swappy di MHGU, gaya bermain Charge Blade memungkinkanmu mengisi Phial dalam Sword Mode dan mengeluarkannya dalam Axe Mode! Bertahanlah dari serangan musuh dengan kekuatan Guard Point-mu, isi daya perisaimu, dan hempaskan monster dengan serangan Axe Amped Elemental Discharge!
 
 ### Tujuan
 

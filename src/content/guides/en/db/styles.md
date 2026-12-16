@@ -19,7 +19,7 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 ### Guild Style
 
-Two Hunter Art slots (1 SP Art), go into Demon Modeand charge your guard to enter Archdemon Mode normally! Perform Whirling Dervishes to gapclosethe enemy and overwhelm them with an incredible amount of attacks. Normal Mode:
+Two Hunter Art slots (1 SP Art), go into Demon Mode and charge your guard to enter Archdemon Mode normally! Perform Whirling Dervishes to gapclose the enemy and overwhelm them with an incredible amount of attacks. Normal Mode:
 
 - X - Twice Slice I- 8% + 12% = 20% damage / 2 hits
 
@@ -31,7 +31,7 @@ Two Hunter Art slots (1 SP Art), go into Demon Modeand charge your guard to ente
 
 - After Dual Side Slashes, A -Spinning Slashes - 16% + 6% + 8% = 30% damage / 3 hits
 
-- X + A, or while sheathed, Forward + X, or after DualSide Slashes, X - Lunging Slashes - 7% * 4 = 28% damage / 4 hits
+- X + A, or while sheathed, Forward + X, or after Dual Side Slashes, X - Lunging Slashes - 7% * 4 = 28% damage / 4 hits
 
 - After Lunging Slashes or after a forward roll, X -Up Slash - 18% damage
 
@@ -91,7 +91,7 @@ Two Hunter Art slots (1 SP Art), go into Demon Modeand charge your guard to ente
 
 - After Arch Jumping Slashes, X - Demon Jumping Finisher- (16% * 2) + (10% * 2) + (7% * 2) = 66% damage / 6 hits
 
-Guild Style is the classic Dual Blades style with all of the enhancements it received in MH4U. It can charge up the Demon Gauge relatively quickly withWhirling Dervish and Demon Dances and can use Archdemon Mode to maneuver around the monster easily.This style does pale in comparison to the fancier styles, like Adept or Striker, but Guild DBsis solid for learning.
+Guild Style is the classic Dual Blades style with all of the enhancements it received in MH4U. It can charge up the Demon Gauge relatively quickly with Whirling Dervish and Demon Dances and can use Archdemon Mode to maneuver around the monster easily. This style does pale in comparison to the fancier styles, like Adept or Striker, but Guild DBsis solid for learning.
 
 **Recommended Hunter Arts:**
 
@@ -109,7 +109,7 @@ Archdemon Blitz While in Archdemon Mode - Sp. Attack Button, X, X,X Basically th
 
 Fast Hurricane Dance While in Archdemon Mode - X, X+A A simple and quick way to get to Hurricane Dance.
 
-Hurricane Dance Assault While in Archdemon Mode - Sp. Attack Button, X, X,X, A, A, X+A A longer combo string that pumps out damage and HurricaneDance. Useful if you don’t have MDJs up and the monster is down.
+Hurricane Dance Assault While in Archdemon Mode - Sp. Attack Button, X, X,X, A, A, X+A A longer combo string that pumps out damage and Hurricane Dance. Useful if you don’t have MDJs up and the monster is down.
 
 ### Striker Style
 
@@ -177,7 +177,7 @@ Easy Gapclose ‘n Hopping While in Demon or Archdemon Mode, X+A, X, X, X, B,the
 
 ### Adept Style
 
-1 Hunter Art slot (1 SP Art). Prevents you from usingDemon Dashes off of ledges but lets you Adept Dodge with Demon Dashes, counterattacking as you performthe dodge! Also lets you have two free dashes of invincibility beforehand! Normal Mode:
+1 Hunter Art slot (1 SP Art). Prevents you from using Demon Dashes off of ledges but lets you Adept Dodge with Demon Dashes, counterattacking as you perform the dodge! Also lets you have two free dashes of invincibility beforehand! Normal Mode:
 
 - B - Adept Dodge
 
@@ -187,7 +187,7 @@ Easy Gapclose ‘n Hopping While in Demon or Archdemon Mode, X+A, X, X, X, B,the
 
 - Post-Adept Dodge -Adept Demon Dodge(charges the Demon Gauge a little if performed) - 11% + 18% + (8% * 2) = 45% damage / 4 hits
 
-- After landing from Adept Demon Dodge -Adept DemonDashes Archdemon Mode:
+- After landing from Adept Demon Dodge -Adept Demon Dashes Archdemon Mode:
 
 - Cannot Arch Jumping Slashes.
 
@@ -207,7 +207,7 @@ EZ Modo Canceling While in Demon or Archdemon Mode: B, then Post-Adept Dodge, X 
 
 ### Valor Style
 
-1 Hunter Art slot (1 SP Art). No more Demon Gaugefor you, but automatically enters Archdemon Mode when the Valor Gauge is full! Pressing R lets you perform a dash with a Guard Point at the beginning that will restore sharpness if connected! In any mode:
+1 Hunter Art slot (1 SP Art). No more Demon Gauge for you, but automatically enters Archdemon Mode when the Valor Gauge is full! Pressing R lets you perform a dash with a Guard Point at the beginning that will restore sharpness if connected! In any mode:
 
 - Cannot enter Demon Mode.
 
@@ -227,13 +227,13 @@ EZ Modo Canceling While in Demon or Archdemon Mode: B, then Post-Adept Dodge, X 
 
 - X + A - Whirling Dervish
 
-- Demon Dash now has a Guard Point at the beginningof the attack.
+- Demon Dash now has a Guard Point at the beginning of the attack.
 
 - When an attack hits the Guard Point -Valor Guard Point (additionally restores Sharpness) - (10% * 2) + (7% * 2) = 34% damage / 4 hits
 
 - After Valor Sheath, X - Valor Whirling Dervish - (5% * 4) + (10% * 2) = 40% damage / 6 hits
 
-Valor Style places a focus on Archdemon Mode, since you gain its attacks when you fill the Valor Gauge. Instead of being able to refill the Demon Gaugehowever, you gain access to the Demon Run, which lets you restore Sharpness and counterattack at the same time, as well as the True Demon Dance, which deals more damage than the standard DemonDance. Use this if you don’t mind not having Demon Mode.
+Valor Style places a focus on Archdemon Mode, since you gain its attacks when you fill the Valor Gauge. Instead of being able to refill the Demon Gauge however, you gain access to the Demon Run, which lets you restore Sharpness and counterattack at the same time, as well as the True Demon Dance, which deals more damage than the standard Demon Dance. Use this if you don’t mind not having Demon Mode.
 
 **Recommended Hunter Arts:**
 
@@ -241,7 +241,7 @@ Valor Style places a focus on Archdemon Mode, since you gain its attacks when yo
 
 Valor Lunge ‘n Charge Y, X A simple and fast way to charge your Valor Gauge. This faster variant doesn’t net you as much gauge, but is faster and safer.
 
-Valor Dance ‘n Charge Y, X+A This variant performs the Hurricane Dance, which willgrant you a bunch of Valor Gauge. It’ll take a bit of time to do though.
+Valor Dance ‘n Charge Y, X+A This variant performs the Hurricane Dance, which will grant you a bunch of Valor Gauge. It’ll take a bit of time to do though.
 
 Counter Strikes While in Valor Mode: R, then after you counter, X,X, X After countering an attack, you can start off into the combo with freshly sharpened DBs.
 
@@ -249,7 +249,7 @@ True Demon Dance While in Valor Mode: X, X+A The power of the True Demon Dance i
 
 ### Alchemy Style
 
-3 Hunter Art slots (3 SP Arts). Removes the WhirlingDervish and puts the Hurricane Dance into your main combos for access to the Alchemy Barrel. Normal Mode:
+3 Hunter Art slots (3 SP Arts). Removes the Whirling Dervish and puts the Hurricane Dance into your main combos for access to the Alchemy Barrel. Normal Mode:
 
 - (No changes) Demon Mode:
 
@@ -271,7 +271,7 @@ True Demon Dance While in Valor Mode: X, X+A The power of the True Demon Dance i
 
 - To charge the Alchemy Gauge faster, perform Hurricane Dance.
 
-Alchemy Style’s main draw is the Alchemy Barrel. Thisstyle removes all forms of the Whirling Dervish making this style equivalent to the classic 3U DBs.If you can deal without the Whirling Dervish, this style is… okay? There’s definitely less freedom when it comes to performing attacks in Archdemon Mode since you basically want to avoid anything to do with the A button. I find it difficult to recommend this style to anyone that remotely values the Whirling Dervish nowadays.
+Alchemy Style’s main draw is the Alchemy Barrel. This style removes all forms of the Whirling Dervish making this style equivalent to the classic 3U DBs. If you can deal without the Whirling Dervish, this style is… okay? There’s definitely less freedom when it comes to performing attacks in Archdemon Mode since you basically want to avoid anything to do with the A button. I find it difficult to recommend this style to anyone that remotely values the Whirling Dervish nowadays.
 
 **Recommended Hunter Arts:**
 

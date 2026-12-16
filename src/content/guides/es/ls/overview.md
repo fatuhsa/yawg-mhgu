@@ -17,7 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Introducción
 
-Si quieres jugar con un arma que pegue fuerte pero que también tenga buena movilidad, entonces la Long Sword es para ti. ¡La Long Sword tiene el poder de potenciarse a sí misma mediante sus Spirit Combos y moverse con elegancia alrededor del enemigo con Fade Slashes! Además, seamos sinceros: quieres ser un weeb si quieres jugar con Long Sword. NO MIENTAS. TODOS LO SABEMOS. Es básicamente un requisito para jugar Long Sword. Por favor, no intentes solicitar acceso de edición. Tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, por favor contacta a Awesomeosity#2516 en Discord. De ninguna manera el contacto resultará en cambios en la guía.
+Si quieres jugar con un arma que pegue fuerte pero que también tenga buena movilidad, entonces la Long Sword es para ti.
+
+¡La Long Sword tiene el poder de potenciarse a sí misma mediante sus Spirit Combos y moverse con elegancia alrededor del enemigo con Fade Slashes! Además, seamos sinceros: quieres ser un weeb si quieres jugar con Long Sword. NO MIENTAS. TODOS LO SABEMOS. Es básicamente un requisito para jugar Long Sword.
 
 ### Propósito
 

@@ -17,9 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Introducción
 
-¡Cambia tu forma de jugar con Switch Axe! Con dos movesets distintos y la capacidad de alternar con fluidez entre ambos, la Switch Axe puede ser sumamente divertida de jugar y de dominar. ¡Taja a los monstruos con la fuerza detrás de Axe Mode, mientras los cortas con la utilidad y velocidad de Sword Mode! ¡Abusa del poder de Demon Riot y Energy Charge en GU para amplificar tu producción de daño! ¡Usa los largos frames de recuperación para esquivar ataques con precisión mediante iframes!
+¡Cambia tu forma de jugar con Switch Axe!
 
-Por favor, no intentes solicitar acceso de edición. Tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta a Awesomeosity#2516 en Discord. Bajo ninguna circunstancia ese contacto resultará en cambios en la guía.
+Con dos movesets distintos y la capacidad de alternar con fluidez entre ambos, la Switch Axe puede ser sumamente divertida de jugar y de dominar. ¡Taja a los monstruos con la fuerza detrás de Axe Mode, mientras los cortas con la utilidad y velocidad de Sword Mode! ¡Abusa del poder de Demon Riot y Energy Charge en GU para amplificar tu producción de daño! ¡Usa los largos frames de recuperación para esquivar ataques con precisión mediante iframes!
 
 ### Propósito
 

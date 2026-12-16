@@ -19,7 +19,7 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 ### Guild Style
 
-Two Hunter Art slots (1 SP Art). Use Fade Slashesto lead into Spirit Combos, extend your Spirit Combos, and more!
+Two Hunter Art slots (1 SP Art). Use Fade Slashes to lead into Spirit Combos, extend your Spirit Combos, and more!
 
 - X - Overhead Slash - 26% damage
 
@@ -55,35 +55,35 @@ Two Hunter Art slots (1 SP Art). Use Fade Slashesto lead into Spirit Combos, ext
 
 - While midair, X - Jumping Slash - 26% damage
 
-- While midair and no Spirit Gauge Color, R withoutSpirit - Jumping Slash I- 16% damage
+- While midair and no Spirit Gauge Color, R without Spirit - Jumping Slash I- 16% damage
 
 - While midair and no Spirit Gauge Color, R with Spirit- Jumping Spirit Slash I(Replaces Spirit Slash I.)- 30% damage
 
 - While midair and at least White Spirit Gauge active, R without Spirit - Jumping Slash II- 8% + 20% = 28% damage / 2 hits
 
-- While midair and at least White Spirit Gauge active, R with Spirit - Jumping Spirit Slash II (Replaces Spirit Slash II.)- 12% + 36% = 48% damage / 2 hits Guild Style’s main draw is the ability to Spirit Slash directly from Fade Slashes, as well as the abilityto increase Spirit Gauge color with Spirit Roundslashwithout any caveats. There’s a lot of ways to cheat out faster Spirit Combos with Guild, such as from off a ledge or after a Fade Slash, so experiment. Recommended Hunter Arts:
+- While midair and at least White Spirit Gauge active, R with Spirit - Jumping Spirit Slash II (Replaces Spirit Slash II.)- 12% + 36% = 48% damage / 2 hits Guild Style’s main draw is the ability to Spirit Slash directly from Fade Slashes, as well as the ability to increase Spirit Gauge color with Spirit Roundslash without any caveats. There’s a lot of ways to cheat out faster Spirit Combos with Guild, such as from off a ledge or after a Fade Slash, so experiment. Recommended Hunter Arts:
 
 - Absolute Readiness
 
 - Sakura Slash III
 
-Dragonball Z Power-Up Sequence X, X, A, (repeat) The basic way to charge up your Spirit Gauge. Didyou know that attacking softer parts increases your Spirit Gauge more?
+Dragonball Z Power-Up Sequence X, X, A, (repeat) The basic way to charge up your Spirit Gauge. Did you know that attacking softer parts increases your Spirit Gauge more?
 
 Subs > Dubs With Spirit: R, R, R, R The essential, fastest way to level up your Spirit Gauge. Remember that you can only do this with long enough openings.
 
-GLORIOUS NIPPON STEEL, FOLDED OVER 1000 TIMES With Spirit: R, X, R, X, R, R The extended Spirit Roundslash Combo. This variantis useful if you don’t have enough Spirit Gauge for the full combo but the monster is downed.
+GLORIOUS NIPPON STEEL, FOLDED OVER 1000 TIMES With Spirit: R, X, R, X, R, R The extended Spirit Roundslash Combo. This variant is useful if you don’t have enough Spirit Gauge for the full combo but the monster is downed.
 
 Baka Gaijin With Spirit: X, Left/Right + X + A, R, X, R, R A simple post Fade Slash combo. Try linking to this from other combos!
 
 ### Striker Style
 
-3 Hunter Art slots (1 SP Art). Can’t Side Fade Slashnor can you go into a Spirit Slash from a Fade Slash, but grants you an additional HA slot.
+3 Hunter Art slots (1 SP Art). Can’t Side Fade Slash nor can you go into a Spirit Slash from a Fade Slash, but grants you an additional HA slot.
 
 - Cannot Side Fade Slash, Left nor Right.
 
 - Cannot Rushing Slash nor Rushing Spirit Slash.
 
-Striker Style may remove some utility but grants you infinitely more power in the additional HA slot. With that slot you can run one of the other two noteworthy LS Arts. You also lose some mobility from the Side Fade Slashes, but the standard Fade Slashesshould suffice for most fights.
+Striker Style may remove some utility but grants you infinitely more power in the additional HA slot. With that slot you can run one of the other two noteworthy LS Arts. You also lose some mobility from the Side Fade Slashes, but the standard Fade Slashes should suffice for most fights.
 
 **Recommended Hunter Arts:**
 
@@ -99,7 +99,7 @@ Moshi moshi motherfucker desu With Spirit, X, R, R, R, R The typical Spirit Roun
 
 ### Aerial Style
 
-1 Hunter Art slot (1 SP Art). Removes your abilityto perform Spirit Slashes on the ground but in exchange lets you perform faster Spirit Combos starting in midair.
+1 Hunter Art slot (1 SP Art). Removes your ability to perform Spirit Slashes on the ground but in exchange lets you perform faster Spirit Combos starting in midair.
 
 - Cannot Round Slash on the ground.
 
@@ -113,9 +113,9 @@ Moshi moshi motherfucker desu With Spirit, X, R, R, R, R The typical Spirit Roun
 
 - Post-Aerial Hop, R without Spirit -Aerial Roundslash- 16% damage
 
-- Post-Aerial Hop, R with Spirit with no Spirit Gaugecolor - Aerial Spirit Slash I(Can initiate the normal Spirit Combo afterwards.) - 30% damage
+- Post-Aerial Hop, R with Spirit with no Spirit Gauge color - Aerial Spirit Slash I(Can initiate the normal Spirit Combo afterwards.) - 30% damage
 
-- Post-Aerial Hop, R with Spirit with at least WhiteSpirit Gauge - Aerial Spirit Slash III (Replaces Spirit Slash III.)- 6% + 6% + 15% = 27% damage / 3 hits
+- Post-Aerial Hop, R with Spirit with at least White Spirit Gauge - Aerial Spirit Slash III (Replaces Spirit Slash III.)- 6% + 6% + 15% = 27% damage / 3 hits
 
 Aerial Style forces you to hop off of monsters to gain access to your Spirit Slashes again, which is more frustrating than you think in practice. Sure you can spam a lot of Spirit Slashes mid-air, but spamming doesn’t necessarily mean more damage. Furthermore, this is hampered by requiring you to get at least White Spirit Gauge before you can really ramp up your Spirit Gauge, but once you do you can maintain your Spirit Gauge relatively easily, so much so that you’ll sometimes need to before normal attacks to regain Spirit again.
 
@@ -143,15 +143,15 @@ Nani The Fuck Is This After obtaining White Spirit Gauge, with Spirit: B,R, R Af
 
 - After Bushido Cut-In, R with Spirit -Spirit Reckoning- 30% + 80% = 110% damage / 2 hits
 
-Bushido Style can make it easy to get to and maintain high Spirit Gauge, so long as you dodge attacks quickly, and can aim the Spirit Reckoningattack. Note that the only part that counts towards levelling your Spirit Gauge is the second hit on Spirit Reckoning, so if you can’t land that, you can’t level your gauge.
+Bushido Style can make it easy to get to and maintain high Spirit Gauge, so long as you dodge attacks quickly, and can aim the Spirit Reckoning attack. Note that the only part that counts towards levelling your Spirit Gauge is the second hit on Spirit Reckoning, so if you can’t land that, you can’t level your gauge.
 
 **Recommended Hunter Arts:**
 
 - Absolute Readiness
 
-Your waifu is trash With Spirit: Post-Bushido Dodge, X, R The most common way you’ll level and maintain your Spirit Gauge. Remember, only the second hit of Spirit Reckoning counts towards your level up, somake sure that you’ll at least hit something with it.
+Your waifu is trash With Spirit: Post-Bushido Dodge, X, R The most common way you’ll level and maintain your Spirit Gauge. Remember, only the second hit of Spirit Reckoning counts towards your level up, so make sure that you’ll at least hit something with it.
 
-[Insert Waifu] Is Best Girl Post-Bushido Dodge, X, X, X, X, A A combo for charging up Spirit on Bushido LS. Thiscan lead into your typical combos.
+[Insert Waifu] Is Best Girl Post-Bushido Dodge, X, X, X, X, A A combo for charging up Spirit on Bushido LS. This can lead into your typical combos.
 
 ### Valor Style
 
@@ -173,13 +173,13 @@ Outside of Brave State:
 
 - Cannot Spirit Roundslash.
 
-- Cannot Rushing Slash or Rushing Spirit Slash afterBrave Fade Slash.
+- Cannot Rushing Slash or Rushing Spirit Slash after Brave Fade Slash.
 
 **While in Brave State:**
 
 - R with Spirit - Brave Spirit Slash I- 28% damage
 
-- Brave Spirit Slash I is enhanced, and gains a GuardPoint.
+- Brave Spirit Slash I is enhanced, and gains a Guard Point.
 
 - After landing the Guard Point -Brave Counter - 51% damage
 
@@ -187,7 +187,7 @@ Outside of Brave State:
 
 - After Brave Spirit Slash II, Spirit Rising Slash, or after Brave Counter, R with Spirit -Brave Spirit Slash III- 35% damage
 
-- After Brave Spirit Slash III, R B- rave ReckoningSlash - 35% + 60% = 95% damage / 2 hits
+- After Brave Spirit Slash III, R B- rave Reckoning Slash - 35% + 60% = 95% damage / 2 hits
 
 Brave Style literally lets you become a god while you’re in Brave State. Simply press R to attain true godhood and prevent yourself from taking any damage, so long as you can guard the attack normally. Oh, and some people may say that the GP lasts a short time but don’t listen to them. Just press R and it’ll be okay.
 
@@ -195,19 +195,19 @@ Brave Style literally lets you become a god while you’re in Brave State. Simpl
 
 - Absolute Readiness / Critical Juncture III
 
-THIS IS THE POWER OF MY STANDO Y, then X, X, X The basic Spirit charging combo for Brave LS. Chargesboth your Spirit Gauge and your Valor Gauge.
+THIS IS THE POWER OF MY STANDO Y, then X, X, X The basic Spirit charging combo for Brave LS. Charges both your Spirit Gauge and your Valor Gauge.
 
 STAR PLATINUM Y, then Left/Right + X + A, A, X, X A slightly different variant of the above which uses the Fade Slash to reposition yourself. Useful for those mobile boys.
 
 ORA ORA ORA With Spirit, Y, then R, R If you have Spirit but not Valor State, then execute this combo to charge it up faster.
 
-ZA WARUDO While in Brave State: R, then after landing the counter,R, R The typical post Brave GP combo. Landing it will giveyou faster access to the finisher, so you better land it.
+ZA WARUDO While in Brave State: R, then after landing the counter,R, R The typical post Brave GP combo. Landing it will give you faster access to the finisher, so you better land it.
 
 MUDA MUDA MUDA While in Brave State: R, then after landing the counter,X, (repeat) This combo is for countering consecutive attacks. You will have to interrupt your combo for this, so that attack better not come in at too fast of intervals.
 
 ### Alchemy Style
 
-3 Hunter Art slots (3 SP Arts). Moves Fade Slashesto the A button and makes you perform the infinite combo with X, and lets you use the Alchemy Barrel.
+3 Hunter Art slots (3 SP Arts). Moves Fade Slashes to the A button and makes you perform the infinite combo with X, and lets you use the Alchemy Barrel.
 
 - Cannot Fade Slashes.
 
@@ -239,7 +239,7 @@ People Die When They Are Killed X, X, X (repeat) The typical Spirit charging com
 
 TL Note: ‘Keikaku’ Means ‘Plan’ X, A, X, A (repeat) An alternative combo that uses the Fade Slashes assignedto A.
 
-The style hierarchy is USE BRAVE ALSO DON’T FAIL THECOUNTER OTHERWISE YOU’LL DIE IN A POOL OF YOUR OWN TEARS WHILE EVERYONE ELSE IS LAUGHING AT YOU cough Anyway Brave > Striker/Bushido > Guild/Aerial/Alchemy, because Guard Points leading into 51 MV instant counters are a totally balanced gameplay mechanic when you combine them with immortality when you press Y. Striker because LS arts are great, Bushido because upkeeping Spirit is easy with the right monsters. Guild and Alchemy are slower paced than the other two, while Aerial really needs a good opening to get started.
+The style hierarchy is USE BRAVE ALSO DON’T FAIL THE COUNTER OTHERWISE YOU’LL DIE IN A POOL OF YOUR OWN TEARS WHILE EVERYONE ELSE IS LAUGHING AT YOU cough Anyway Brave > Striker/Bushido > Guild/Aerial/Alchemy, because Guard Points leading into 51 MV instant counters are a totally balanced gameplay mechanic when you combine them with immortality when you press Y. Striker because LS arts are great, Bushido because upkeeping Spirit is easy with the right monsters. Guild and Alchemy are slower paced than the other two, while Aerial really needs a good opening to get started.
 
 ### Wilds LS Mod (Community Mod)
 

@@ -45,13 +45,13 @@ The best GSs to use are typically ones with high Sharpness ratings, but not nece
 
 - **Toad Bereaver:** The Hyper Tetsucabra GS has higher raw than the **Decider**,at the cost of negative Affinity. Otherwise, similar Sharpnesses.
 
-- **Feud Hornsword:** The Diablos GS is similar to the **Toad Bereaver**, but doesn’t have any of the Hyper Hunter requirements and provides an additional Defense bonus.And hey, it has a different design from its 4U incarnation!
+- **Feud Hornsword:** The Diablos GS is similar to the **Toad Bereaver**, but doesn’t have any of the Hyper Hunter requirements and provides an additional Defense bonus. And hey, it has a different design from its 4U incarnation!
 
 **G-Rank (Hub G1-G4*)**
 
 - **Elder Blade:** Natural White Sharpness and a great 260 raw at base, the Elder Blade is a great starting GS for anyone and everyone going into G-Rank.
 
-- **Dark of Night:** Upgraded fairly early on into G-Rank, it’s got a solid 240 raw, 35% natural Affinity, 2 slots, and natural White, gaining natural Purple when you getto G3.
+- **Dark of Night:** Upgraded fairly early on into G-Rank, it’s got a solid 240 raw, 35% natural Affinity, 2 slots, and natural White, gaining natural Purple when you get to G3.
 
 - **Millstone Bereaver:** Has an incredibly high raw of 300 when you get into G2, at the cost of negative Affinity and only a thin sliver of White Sharpness. Regardless, that raw is incredibly high for that point in the game.
 
@@ -65,7 +65,7 @@ The best GSs to use are typically ones with high Sharpness ratings, but not nece
 
 - **Avidya Great Sword:** The Nargacuga GS has less raw and less slots, but has some natural Affinity and natural Purple Sharpness. The best for Valor Combo GS play.
 
-- **Infernal Corleonis:** The Skeletal Nakarkos Great Sword finally takes itsplace among the champions of meta, with a monstrous 380 raw and a nice 24 Dragon, with -25%Affinity to compensate. You’ll need Sharpness +1 to get White Sharpness, but this GS is nice against anything weak to Dragon.
+- **Infernal Corleonis:** The Skeletal Nakarkos Great Sword finally takes its place among the champions of meta, with a monstrous 380 raw and a nice 24 Dragon, with -25%Affinity to compensate. You’ll need Sharpness +1 to get White Sharpness, but this GS is nice against anything weak to Dragon.
 
 - **Martyr:** Has less Sharpness than the Ahtal-Ka GS, but has slightly higher raw than it. Easy to make and use, too.
 
@@ -75,17 +75,17 @@ The best GSs to use are typically ones with high Sharpness ratings, but not nece
 
 **Elemental GS Recommendations:** Elemental GS will always lose to pure raw GS, but… if you really want to.
 
-- **Rathalos Flamesword:** The Rathalos GS has a high 330 raw and 44 Fire with natural White Sharpness. So basically it sacrifices the slots, Defense, and natural Purplefor a bit of Fire damage, compared to the Ahtal-Ka GS.
+- **Rathalos Flamesword:** The Rathalos GS has a high 330 raw and 44 Fire with natural White Sharpness. So basically it sacrifices the slots, Defense, and natural Purple for a bit of Fire damage, compared to the Ahtal-Ka GS.
 
-- **Thrash Schneider:** Thought you’d never see a Kecha weapon here, eh? Thisis the magic of Great Sword favoring raw above all else, which means you’ll see unconventional monsters in these weirder recommendations. This GS has 340 raw and 34 Water, making it work well with that sliver of White Sharpness it’s got.
+- **Thrash Schneider:** Thought you’d never see a Kecha weapon here, eh? This is the magic of Great Sword favoring raw above all else, which means you’ll see unconventional monsters in these weirder recommendations. This GS has 340 raw and 34 Water, making it work well with that sliver of White Sharpness it’s got.
 
 - **Lagia Supreme Thunder:** The Lagiacrus GS has 340 raw, cresting it above all of its Thunder-based comrades in terms of effectiveness and damage.
 
 - **Adamant Serpentblade:** The Giaprey GS has good enough raw, with 320, without sacrificing too much on the raw end. It also has 3 slots, if you want to have some set flexibility.
 
-**Status GS Recommendations:** Send in a screenshot of you actually inflicting a status on a monster with GS and you’ll get absolutely nothing of worth because Status GS sucks super-hard.
+**Status GS Recommendations:** Send in a screen shot of you actually inflicting a status on a monster with GS and you’ll get absolutely nothing of worth because Status GS sucks super-hard.
 
-- **High Sieglinde:** High raw, good Sharpness, the Rathian GS will makesure you don’t fail hard while you’re fruitlessly trying to inflict Poison on Kushala Daora.
+- **High Sieglinde:** High raw, good Sharpness, the Rathian GS will make sure you don’t fail hard while you’re fruitlessly trying to inflict Poison on Kushala Daora.
 
 - **Saffron Serpentroar:** Has an actually-good amount of raw with White Sharpness and some Para damage. So you can have a bigger version of that Deathgrip SnS while that Deathgrip SnS guy keeps on inflicting the Para while you… aren’t.
 
@@ -107,7 +107,7 @@ Great Sword is positively unique in terms of armor skills that it uses, compared
 
 - **Volvidon:** The Volvidon fullset grants Focus and Bio Researcher, which prevents you from being Soiled, among other effects. One of the earliest armor sets with which you can get Focus.
 
-- **Rathalos:** Rathalos’s set grants you Attack Up and Weakness Exploitby default, so you’ll lose the power of Focus, which may or may not be a deal breaker.
+- **Rathalos:** Rathalos’s set grants you Attack Up and Weakness Exploit by default, so you’ll lose the power of Focus, which may or may not be a deal breaker.
 
 - **Rathalos Mixset:** Composed of a **Rathalos Cap**, **Rathalos Mail**, **Mosgharl Vambraces**, **Rathalos Faulds**, and **Mosgharl Greaves** as well as a few decorations, the Rathalos Mixset provides Weakness Exploit and Focus normally.
 
@@ -121,7 +121,7 @@ Great Sword is positively unique in terms of armor skills that it uses, compared
 
 - **Rathalos Mixset S:** There’s a lot of ways you can mix up a set with both Focus and Weakness Exploit, as well as some form of Attack Up. You’ll usually have Attack Up (S) but if you’re lucky you have a triple-slot charm with which you can get at least Attack Up (M).
 
-- **Black S:** The totally-not-Fatalis armor set of Black is focused around boosting the damage of Great Sword, and this is the first instance of where it’s good enough to be used. This variant has Blightproof, Crit Draw, and Focus, so definitely pickthis up, as it’s your best set going into G-Rank.
+- **Black S:** The totally-not-Fatalis armor set of Black is focused around boosting the damage of Great Sword, and this is the first instance of where it’s good enough to be used. This variant has Blightproof, Crit Draw, and Focus, so definitely pick this up, as it’s your best set going into G-Rank.
 
 - **Diablos:** Diablos was historically a Great Sword-focused set, and it doesn’t change here. It lacks Focus in comparison to **Black S** but it also has the new skill Sheathe Sharpen, which will restore a bit of Sharpness sometimes when you sheathe while a monster’s enraged. It also has Challenger for an extra bit of damage.
 
@@ -145,13 +145,13 @@ Great Sword is positively unique in terms of armor skills that it uses, compared
 
 - **Critical Boost:** Increases your Critical Hit damage from 1.25x to 1.4xnormal raw whenever you Critically Hit. Combined with Crit Draw you can really bolster your damage output.
 
-- **Critical Eye:** Affinity booster, used to round out a set. More usefulon combo GS since you’ll have Crit Draw on hit-and-run.
+- **Critical Eye:** Affinity booster, used to round out a set. More useful on combo GS since you’ll have Crit Draw on hit-and-run.
 
 - **Challenger:** Challenger’s effect will kick in more often in G-Rank, due to how often the monster enrages. Some people prefer this to Critical Eye, though itis mostly a matter of preference. Note that G-Rank monsters do enrage frequently enough for this skill to be effective however.
 
 - **Quick Sheathe:** Increases your sheathing speed by 100%. Quick Sheathe is great for any hit-and-run GS player, since this makes dodging attacks after you attack easier, and activate draw skills more frequently.
 
-- **Punish Draw:** Deals a little KO and Exhaust damage on cut-type weaponswith Draw Attacks. Great Sword loves to hit the head, so if you’re persistent enough, you can KO monsters with Punish Draw. It even grants you a small boost in damage.
+- **Punish Draw:** Deals a little KO and Exhaust damage on cut-type weapons with Draw Attacks. Great Sword loves to hit the head, so if you’re persistent enough, you can KO monsters with Punish Draw. It even grants you a small boost in damage.
 
 - **Challenge Sheathe:** Each time you sheathe while a monster’s enraged, you have a chance to restore some sharpness each time. One of the less reliable skills, especially since it’s only a chance of sharpening, and Absolute Readiness accomplishes the same effect. If you can manage to get this though, it’s more of a boon for those thin-sharpness GSes.
 

@@ -17,7 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Pendahuluan
 
-Hammer adalah senjata yang lebih ofensif di antara dua senjata bertipe Impact dalam game ini, yang terutama menghasilkan damage berdasarkan hitzone yang berbeda dibandingkan kebanyakan senjata lain. Hammer memiliki kemampuan untuk membuat monster KO atau Stun dengan pukulan berulang ke kepala, dan penguasaan permainan Hammer akan membuatmu sangat efektif melawan monster yang kepalanya terbuka. Ditambah lagi, rasanya selalu memuaskan setiap kali mendaratkan golf swing, bukan?! Harap jangan mencoba meminta akses edit. Permintaanmu akan diabaikan. Jika kamu memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Bagaimanapun juga, menghubungi tidak akan berujung pada perubahan terhadap panduan ini.
+Hammer adalah senjata yang lebih ofensif di antara dua senjata bertipe Impact dalam game ini, yang terutama menghasilkan damage berdasarkan hitzone yang berbeda dibandingkan kebanyakan senjata lain.
+
+Hammer memiliki kemampuan untuk membuat monster KO atau Stun dengan pukulan berulang ke kepala, dan penguasaan permainan Hammer akan membuatmu sangat efektif melawan monster yang kepalanya terbuka. Ditambah lagi, rasanya selalu memuaskan setiap kali mendaratkan golf swing, bukan?!
 
 ### Tujuan
 

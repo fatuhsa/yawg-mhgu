@@ -159,7 +159,7 @@ Looking for more guides?
 
 Great Sword
 
-Long SwordSword and Shield
+Long Sword Sword and Shield
 
 Dual Blades
 

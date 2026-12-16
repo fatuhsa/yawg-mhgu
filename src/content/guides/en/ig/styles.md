@@ -23,7 +23,7 @@ Two Hunter Art slots (1 SP Art), infinite combo enabled.
 
 - R - Pheromone Shot
 
-- R + X - Send Kinsect- 20% damage, based off of Kinsect’sPower stat
+- R + X - Send Kinsect- 20% damage, based off of Kinsect’s Power stat
 
 - R + X (hold) - Charge Kinsect- 60% damage, based off of Kinsect’s Power stat
 
@@ -77,7 +77,7 @@ Guild Style is the classical powerhouse of all of the IG styles featuring everyt
 
 - Extract Hunter III
 
-All combos listed will assume Red Extract. Infinite Combo Idle X, X, A, X, X, A, repeat. The basic bread-and-butter combo that any IG usershould know. If the spinning confuses you, then just know that if you either perform two lunging attacks, or three round slashes, then you’ve gone too far in your combo.
+All combos listed will assume Red Extract. Infinite Combo Idle X, X, A, X, X, A, repeat. The basic bread-and-butter combo that any IG user should know. If the spinning confuses you, then just know that if you either perform two lunging attacks, or three round slashes, then you’ve gone too far in your combo.
 
 Gapclosing Start Forward A, X, A, X, X, A, repeat. A slight variant of the above, but with a gapcloser to start off.
 
@@ -87,7 +87,7 @@ Downed Monster Finisher X, X, A, A, Side B. A good way to end off the infinite c
 
 ### Striker Style
 
-3 Hunter Art slots (1 SP Art), forces Kinsect controlsto be based off of the A button. Loses the traditional Infinite Combo.
+3 Hunter Art slots (1 SP Art), forces Kinsect controls to be based off of the A button. Loses the traditional Infinite Combo.
 
 - Cannot perform the A button attacks via A.
 
@@ -107,7 +107,7 @@ Downed Monster Finisher X, X, A, A, Side B. A good way to end off the infinite c
 
 - Second Slam, Forward X -Long Swipes
 
-Striker Style is underwhelming as heck, since it loses the traditional infinite combo in exchange for a mediocre HA slot. Sure you can perform a ghetto versionof the infinite combo, but it moves you forward a bunch and takes longer to execute compared to the traditional one.
+Striker Style is underwhelming as heck, since it loses the traditional infinite combo in exchange for a mediocre HA slot. Sure you can perform a ghetto version of the infinite combo, but it moves you forward a bunch and takes longer to execute compared to the traditional one.
 
 **Recommended Hunter Arts:**
 
@@ -123,7 +123,7 @@ Ghetto Infinite Lunges: Forward X, Forward X, Forward X, repeat. An infinite com
 
 ### Aerial Style
 
-1 Hunter Art slot (1 SP Art). Use the Aerial Hop to jump off of monsters and swarm them with continual aerial-based assault. Improves the power and flexibilityof vaults.
+1 Hunter Art slot (1 SP Art). Use the Aerial Hop to jump off of monsters and swarm them with continual aerial-based assault. Improves the power and flexibility of vaults.
 
 - Cannot perform a standard Vault.
 
@@ -137,7 +137,7 @@ Ghetto Infinite Lunges: Forward X, Forward X, Forward X, repeat. An infinite com
 
 - Post-Aerial Hop, X -Aerial Spin Assault
 
-Aerial Style isn’t redundant on IG, surprisingly.The Lunging Vault lets you cover a bunch of distance in a short amount of time for both closing distance and getting away from things. Aerial Spin Assault lets you rack up a lot of damage and a lot of mounting damage. Aerial even keeps the infinite combo going on, so you don’t have to vault to do things.
+Aerial Style isn’t redundant on IG, surprisingly. The Lunging Vault lets you cover a bunch of distance in a short amount of time for both closing distance and getting away from things. Aerial Spin Assault lets you rack up a lot of damage and a lot of mounting damage. Aerial even keeps the infinite combo going on, so you don’t have to vault to do things.
 
 **Recommended Hunter Arts:**
 
@@ -147,9 +147,9 @@ Back Vault Assault X, Back + R + B, X. The easiest way to get to a backwards vau
 
 ### Adept Style
 
-1 Hunter Art slot (1 SP Art). Use the Adept Dodgeto roll through monster attacks and counter with a Kinsect-based attack.
+1 Hunter Art slot (1 SP Art). Use the Adept Dodge to roll through monster attacks and counter with a Kinsect-based attack.
 
-- Kinsect can only be sent out once, and Send Kinsectconsumes all Stamina of the Kinsect, no matter how much Stamina it has.
+- Kinsect can only be sent out once, and Send Kinsect consumes all Stamina of the Kinsect, no matter how much Stamina it has.
 
 - Kinsect instantly recovers all Stamina upon returning.
 
@@ -165,7 +165,7 @@ Back Vault Assault X, Back + R + B, X. The easiest way to get to a backwards vau
 
 - Cannot Triple Roundhouse.
 
-- After Double Down, X -Super Backflip Adept Style is weird since it enforces these limitations on your Kinsect, rather than yourself. It also happens to make your Kinsect’s Stamina stat completely useless, so that’s nice. Not. In the end, Adept is more like IG with limitations that you could justavoid by playing Guild Style. You do have the safety of the Adept Dodge, but if you want safety, you couldplay Valor instead. Something of note is that the Kinsect doesn’t homeonto the same part you hit, and instead attacks in a horizontal line ahead of where you attacked. This can mean that you grab extracts that you may not have intended to. Recommended Hunter Arts:
+- After Double Down, X -Super Backflip Adept Style is weird since it enforces these limitations on your Kinsect, rather than yourself. It also happens to make your Kinsect’s Stamina stat completely useless, so that’s nice. Not. In the end, Adept is more like IG with limitations that you could just avoid by playing Guild Style. You do have the safety of the Adept Dodge, but if you want safety, you could play Valor instead. Something of note is that the Kinsect doesn’t homeonto the same part you hit, and instead attacks in a horizontal line ahead of where you attacked. This can mean that you grab extracts that you may not have intended to. Recommended Hunter Arts:
 
 - Extract Hunter III
 
@@ -189,7 +189,7 @@ Back Vault Assault X, Back + R + B, X. The easiest way to get to a backwards vau
 
 - B - Valor Step
 
-- Kinsect will perform two diagonal strikes before going straight with Super Backflipor Valor Backflip or Jumping Strikes No Red Extract:
+- Kinsect will perform two diagonal strikes before going straight with Super Backflip or Valor Backflip or Jumping Strikes No Red Extract:
 
 - Kinsect will be sent out straight with Draw Slash
 
@@ -199,7 +199,7 @@ Back Vault Assault X, Back + R + B, X. The easiest way to get to a backwards vau
 
 - Kinsect will be recalled with Double Roundhouse
 
-Valor Style IG is effectively like Guild IG but without certain useless attacks in exchange for a modicum of safety via the Valor Sheath. The kinsect accompanying your attacks is a simple boost, and even without Valor State up, you can perform the infinite combo. Valor Style otherwise doesn’t affect the Kinsect at all. Also of note is that theKinsect’s damage can charge HAs even faster than you would normally, since it accompanies your attacks.
+Valor Style IG is effectively like Guild IG but without certain useless attacks in exchange for a modicum of safety via the Valor Sheath. The kinsect accompanying your attacks is a simple boost, and even without Valor State up, you can perform the infinite combo. Valor Style otherwise doesn’t affect the Kinsect at all. Also of note is that the Kinsect’s damage can charge HAs even faster than you would normally, since it accompanies your attacks.
 
 **Recommended Hunter Arts:**
 
@@ -229,7 +229,7 @@ Combined Extract Aggression: (While in Valor Mode) R + X, X, X, A, A, X, X, A,(r
 
 - Charge the Alchemy Gauge quickly by using Triple Roundhouse
 
-Alchemy Style loses out on the infinite combo but otherwise doesn’t screw with the Kinsect controlsor anything. It’s still quite underwhelming since it makes you use the slower attacks to build Alch Gauge, though.
+Alchemy Style loses out on the infinite combo but otherwise doesn’t screw with the Kinsect controls or anything. It’s still quite underwhelming since it makes you use the slower attacks to build Alch Gauge, though.
 
 **Recommended Hunter Arts:**
 

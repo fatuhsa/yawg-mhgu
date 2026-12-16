@@ -17,7 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Introducción
 
-Las Dual Blades son el arma que golpea más rápido en el juego, y pueden pegar aún más fuerte con Demon Mode activo. Llenar la Demon Gauge te permitirá entrar en Archdemon Mode, lo que te da acceso a los ataques más rápidos de Demon Mode sin la necesidad de consumir Stamina. Sobra decir que las DBs son extremadamente efectivas cuando luchas contra monstruos débiles a un elemento, ya que las DBs pueden aplicar una gran cantidad de Element con unos pocos golpes. Por favor, no intentes solicitar acceso de edición. Tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta a Awesomeosity#2516 en Discord. De ninguna manera el contacto resultará en cambios a la guía.
+Las Dual Blades son el arma que golpea más rápido en el juego, y pueden pegar aún más fuerte con Demon Mode activo.
+
+Llenar la Demon Gauge te permitirá entrar en Archdemon Mode, lo que te da acceso a los ataques más rápidos de Demon Mode sin la necesidad de consumir Stamina. Sobra decir que las DBs son extremadamente efectivas cuando luchas contra monstruos débiles a un elemento, ya que las DBs pueden aplicar una gran cantidad de Element con unos pocos golpes.
 
 ### Propósito
 

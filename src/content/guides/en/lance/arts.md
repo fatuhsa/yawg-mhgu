@@ -27,7 +27,7 @@ I 250 (500 SP)
 
 II 330 (596 SP)
 
-III 420 (704 SP) With higher ranks, distance travelled increases. Eachcharging hitbox has 10% damage, while the Finisher has 30% damage, Impact-type and 50% damage, Cut-type
+III 420 (704 SP) With higher ranks, distance travelled increases. Each charging hitbox has 10% damage, while the Finisher has 30% damage, Impact-type and 50% damage, Cut-type
 
 Shield Assault isn’t particularly useful as an actual damage HA, but it can see use as a defensive HA. Since you travel a lot of distance while guarding, this HA is useful for gapclosing or getting out of the way of an attack without automatically sheathing your weapon. It charges quickly too, lending to its usefulness.
 
@@ -47,7 +47,7 @@ Corkscrew Jab is the best Lance damage HA, since itexecutes quickly and deals a 
 
 ### Enraged Guard
 
-Your hunter begins a powerful guard. If an attackconnects with your guard, then your hunter will perfectly block it (so long as it’s guardable with your skill setup) without any loss in Stamina, Health, or knockback. Then, your hunter gains a damage buff based on how powerful the attack was that hit your hunter’s guard. HA Rank To Charge Duration
+Your hunter begins a powerful guard. If an attack connects with your guard, then your hunter will perfectly block it (so long as it’s guardable with your skill setup) without any loss in Stamina, Health, or knockback. Then, your hunter gains a damage buff based on how powerful the attack was that hit your hunter’s guard. HA Rank To Charge Duration
 
 I 670 (1004 SP) 60 seconds
 

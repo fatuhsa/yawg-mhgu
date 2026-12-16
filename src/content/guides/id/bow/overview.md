@@ -17,9 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Pendahuluan
 
-Bow memungkinkanmu menyerang dari jarak menengah dan memberikan efek phial! Charge untuk meningkatkan damage dan mengganti tipe shot sambil menembak tepat ke weakspot monster! Tetaplah bergerak saat melakukan charge, dan lakukan roll untuk menghindari berbagai serangan!
+Bow memungkinkanmu menyerang dari jarak menengah dan memberikan efek phial!
 
-Mohon jangan mencoba meminta akses edit. Permintaanmu akan diabaikan. Jika kamu memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Namun, menghubungi penulis sama sekali tidak akan mengubah isi panduan ini.
+Charge untuk meningkatkan damage dan mengganti tipe shot sambil menembak tepat ke weakspot monster! Tetaplah bergerak saat melakukan charge, dan lakukan roll untuk menghindari berbagai serangan!
 
 ### Tujuan
 

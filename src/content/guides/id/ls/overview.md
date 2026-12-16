@@ -17,7 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Pendahuluan
 
-Jika kamu ingin memainkan senjata yang memiliki daya hancur kuat sekaligus mobilitas yang bagus, maka Long Sword adalah pilihan yang tepat. Long Sword memiliki kekuatan untuk memperkuat dirinya melalui Spirit Combos dan bergerak anggun mengelilingi musuh dengan Fade Slashes! Selain itu, jujur saja, kamu pasti ingin jadi wibu kalau mau main Long Sword. JANGAN BOHONG. KITA SEMUA TAHU. Itu sudah seperti syarat wajib untuk memainkan Long Sword. Mohon jangan meminta akses edit. Permintaanmu akan diabaikan. Jika kamu memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Namun, menghubungi penulis sama sekali tidak akan mengubah isi panduan ini.
+Jika kamu ingin memainkan senjata yang memiliki daya hancur kuat sekaligus mobilitas yang bagus, maka Long Sword adalah pilihan yang tepat.
+
+Long Sword memiliki kekuatan untuk memperkuat dirinya melalui Spirit Combos dan bergerak anggun mengelilingi musuh dengan Fade Slashes! Selain itu, jujur saja, kamu pasti ingin jadi wibu kalau mau main Long Sword. JANGAN BOHONG. KITA SEMUA TAHU. Itu sudah seperti syarat wajib untuk memainkan Long Sword.
 
 ### Tujuan
 

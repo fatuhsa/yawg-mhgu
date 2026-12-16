@@ -17,7 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Pendahuluan
 
-Great Sword memiliki kit yang sederhana, namun menguasai senjata ini membutuhkan berjam-jam latihan dan perburuan sungguhan. Charge seranganmu, lalu lepaskan semuanya ke monster sekaligus, atau keluar-masuk sambil melakukan serangan unsheath sederhana! Buat musuhmu merasakan kekuatan murni dari bilah logam raksasa dengan Great Sword! Mohon jangan mencoba meminta akses edit. Permintaanmu akan diabaikan. Jika kamu memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Namun, menghubungi penulis sama sekali tidak akan mengubah isi panduan ini.
+Great Sword memiliki kit yang sederhana, namun menguasai senjata ini membutuhkan berjam-jam latihan dan perburuan sungguhan.
+
+Charge seranganmu, lalu lepaskan semuanya ke monster sekaligus, atau keluar-masuk sambil melakukan serangan unsheath sederhana! Buat musuhmu merasakan kekuatan murni dari bilah logam raksasa dengan Great Sword!
 
 ### Tujuan
 

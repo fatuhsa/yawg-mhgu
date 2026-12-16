@@ -21,8 +21,6 @@ The premiere “weapon” of choice for crazy cat ladies and meta hipsters alike
 
 Kets suck.
 
-Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
-
 If you take this guide seriously, you’re a dummy. Please look at other, more serious Prowler guides out there if you want actual sets.
 
 ### Purpose
@@ -69,7 +67,7 @@ You can reroll skills into other skills through the Palico Dojo. Note that you c
 
 ### Meta Stuff
 
-...Nothing of Prowlers is meta. Nothing. Taking Prowlers to even the remotely hard stuff means that you’re being carried. Being a Prowler is like telling an offensive joke and never supplying the punchline.
+...Nothing of Prowlers is meta. Nothing. Taking Prowlers to even the remotely hard stuff means that you’re being carried. Being a Prowler is like telling an offensive joke and never supplying the punch line.
 
 That said, the most meta Prowlers are Gathering-type and Assist-type, due to Boomerang spam which is the best way of playing them. Ideally, you’d want Crit-boosting skills (rest in fucking peppers Weakness Exploit cat legally) along with the two most valuable Boomerang abilities, Piercing and Big Boomerangs. Don’t forget Boomerang Pro.
 

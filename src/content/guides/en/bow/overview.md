@@ -17,9 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Intro
 
-Bow lets you attack from mid-range and apply phial effects! Charge in order to boost your damage and change your shot type while sniping away at a monster’s weakspots! Stay mobile while charging, and roll through many attacks!
+Bow lets you attack from mid-range and apply phial effects!
 
-Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
+Charge in order to boost your damage and change your shot type while sniping away at a monster’s weakspots! Stay mobile while charging, and roll through many attacks!
 
 ### Purpose
 
@@ -43,9 +43,9 @@ When controls are discussed, this will assume Type 1, with X to charge and R to 
 
 - Always try to fully charge your shots.
 
-- Power Shots can be performed with A after you fire a shot in Guild Style, and under different conditions in other styles. When used, Power Shotswill fire the shot type one level above your charge level, unless you don’t have access to it, in which case, the Power Shot will repeat the shot fired.
+- Power Shots can be performed with A after you fire a shot in Guild Style, and under different conditions in other styles. When used, Power Shots will fire the shot type one level above your charge level, unless you don’t have access to it, in which case, the Power Shot will repeat the shot fired.
 
-- Pressing A while you’re charging will fire an Arc Shot. Arc Shots will impact a specific area, and only differ for different Bows. Charging Arc Shotswill make them go farther away and increase their damage.
+- Pressing A while you’re charging will fire an Arc Shot. Arc Shots will impact a specific area, and only differ for different Bows. Charging Arc Shots will make them go farther away and increase their damage.
 
 - *Due to the Rapid Bow Bug, Heavy-type arrows, though different from the other shot types, are about as effective as Rapid type arrows on most matchups.
 
@@ -55,41 +55,41 @@ When controls are discussed, this will assume Type 1, with X to charge and R to 
 
 2. Try to learn and stay within Critical Distance for your attacks. Remember that Pierce has the longest Critical Distance, followed by Rapid, then by Heavy, then by Spread.
 
-3. Aim for the monster weakspot. Learn and remember monsterweakspots, so that you can adjust your shots. The difference between hitting a good weakspot and bad weakspots can save you quite a few coatings.
+3. Aim for the monster weakspot. Learn and remember monster weakspots, so that you can adjust your shots. The difference between hitting a good weakspot and bad weakspots can save you quite a few coatings.
 
 4. Take Coatings and Coating Combines for your Bow, so long as the Coatings can be used by your Bow. Power Coatings are the most valuable Coatings, followed by Elem. Coatings, then by Status-type Coatings.
 
-5. Abuse monster openings by using Power Shots.As long as you have the time and safety, Power Shots effectively double (or more) your damage output. Well-timed and aimed Power Shots can make a great difference.
+5. Abuse monster openings by using Power Shots. As long as you have the time and safety, Power Shots effectively double (or more) your damage output. Well-timed and aimed Power Shots can make a great difference.
 
-6. Watch your Stamina if you aren’t using Mega Dash Juices.Stamina management is key when playing Bow, as you can fail dodges if you don’t have enough Stamina. Remember that using a Power Shot or simply charging up a shot consumesStamina, so if you’re about to run out of Stamina, think about canceling your charge with Y or B.
+6. Watch your Stamina if you aren’t using Mega Dash Juices. Stamina management is key when playing Bow, as you can fail dodges if you don’t have enough Stamina. Remember that using a Power Shot or simply charging up a shot consumes Stamina, so if you’re about to run out of Stamina, think about canceling your charge with Y or B.
 
 ### Meta Stuff
 
 - Rapid-type arrows and Heavy-type arrows are usually about equal to each other. Following them up is the more niche but still usable Pierce-type arrow. Finally, Spread-type arrows bring up the rear.
 
-- Try to pick Bows with aRapid or Heavy-type shot on the final charge. Even better, if you’re running Valor Style, use a Bow which has the same shot type on Charge Levels 2 and 3.
+- Try to pick Bows with a Rapid or Heavy-type shot on the final charge. Even better, if you’re running Valor Style, use a Bow which has the same shot type on Charge Levels 2 and 3.
 
 - If your Bow cannot support Power Coatings, then that’susually an indicator of a bad Bow. Exceptions do exist, but are few and far between.
 
 - Try to always pick a Bow that supports at least PowerC. Lvl 2.If you want more damage uptime, try to find a Power C+ talisman with at least+10 points on there, so you can get “Use Power C Lvl. 1”.
 
-- Consider running Mega Dash Juicesif you don’t have Focus so you can store your charge while walking to dodge monster attacks.
+- Consider running Mega Dash Juices if you don’t have Focus so you can store your charge while walking to dodge monster attacks.
 
 - Style-wise, Valor tends to be most used. Valor Bow, when it fills the Valor Gauge, can fire two Power Shots in a row, with the second having a damage bonus.
 
-- Adept Bowis also good, since it lets you gain a large amount of charge post-dodge.
+- Adept Bow is also good, since it lets you gain a large amount of charge post-dodge.
 
 - Guild tends to be middle of the road with access to both Arc and Power Shots.
 
 - Striker and Alchemy are less used because of their lack of access to Power Shot. Aerial Bow, while fun, tends to be on the worse side because you can’t fire Charge 3 shots mid-air, only Charge 2.
 
-- Hunter Art-wise, Bow has okay HAs, with a few standouts.Haste Raintends to be the best due to it enhancing your charge speed and walking speed.
+- Hunter Art-wise, Bow has okay HAs, with a few standouts. Haste Rain tends to be the best due to it enhancing your charge speed and walking speed.
 
-- Tactical Retreatis like Absolute Readiness for Bow, since it also lets you charge a shot while you’re invincible.
+- Tactical Retreat is like Absolute Readiness for Bow, since it also lets you charge a shot while you’re invincible.
 
 - Triple Volley can dish out damage but it takes a while to execute and you’re vulnerable for the entire time you’re using it.
 
-- Blade Wire is pretty bad and works like Pierce-typearrows, but you can’t use phials with it. If you need to sever tails, I suggest using a Bowgunwith Slicing S or a Cut-type weapon instead.
+- Blade Wire is pretty bad and works like Pierce-type arrows, but you can’t use phials with it. If you need to sever tails, I suggest using a Bowgun with Slicing S or a Cut-type weapon instead.
 
 - If you must use Bow on certain bad matchups, consider Evasion +1 or Evade Extender in order to mitigate the monster’s attacks. Or… Adept and Valor.
 
@@ -103,7 +103,7 @@ When controls are discussed, this will assume Type 1, with X to charge and R to 
 
 - Once you start combining, nothing can interrupt you. Use this to combine extra phials while the monster roars.
 
-- Once you fire, you can’t readjust your shot for PowerShotting under most circumstances. Make sure you’ve got a good line of fire before you Power Shot, and keep in mind the monster’s stagger tendencies.
+- Once you fire, you can’t readjust your shot for Power Shotting under most circumstances. Make sure you’ve got a good line of fire before you Power Shot, and keep in mind the monster’s stagger tendencies.
 
 - Aiming with Bow is as easy as 1-2-3: First, move your hunter in the monster’s direction, then aim, then aim up and down to adjust for weakspots. Then fire!
 

@@ -17,9 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Pendahuluan
 
-Saksikan kekuatan murni Bowgun dengan Heavy Bowgun! Lakukan Siege untuk menembakkan peluru lebih cepat! Hempaskan monster dengan kekuatan layaknya meriam! Jika kamu ingin merasakan kekuatan sesungguhnya, mainkan Heavy Bowgun!
+Saksikan kekuatan murni Bowgun dengan Heavy Bowgun!
 
-Mohon jangan mencoba meminta akses edit. Permintaanmu akan diabaikan. Jika kamu memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Namun, menghubungi penulis sama sekali tidak akan mengubah isi panduan ini.
+Lakukan Siege untuk menembakkan peluru lebih cepat! Hempaskan monster dengan kekuatan layaknya meriam! Jika kamu ingin merasakan kekuatan sesungguhnya, mainkan Heavy Bowgun!
 
 ### Tujuan
 

@@ -61,7 +61,7 @@ Two Hunter Art slots (1 SP Art). Endlessly chain your attacks with the potent ba
 
 - While Guarding, Y - Use Item
 
-Guild Style features all of the classical Sword and Shield moves, including the bad ones which you never want to use. It also features the ability to chain into most other moves at any time, whether it’s with the Round Slash or with the Backstep Charge.This makes Guild SnS quite versatile and easy to use to boot.
+Guild Style features all of the classical Sword and Shield moves, including the bad ones which you never want to use. It also features the ability to chain into most other moves at any time, whether it’s with the Round Slash or with the Backstep Charge. This makes Guild SnS quite versatile and easy to use to boot.
 
 **Recommended Hunter Arts:**
 
@@ -81,7 +81,7 @@ Super Armored Item Use X + A, R + Y. This short combo will allow you to use item
 
 ### Striker Style
 
-Three Hunter Art slots (1 SP Art). Lose access to the backstep charge attack in exchange for an additional HA slot, as well as Super Armor wheneveryou use an item while unsheathed.
+Three Hunter Art slots (1 SP Art). Lose access to the backstep charge attack in exchange for an additional HA slot, as well as Super Armor whenever you use an item while unsheathed.
 
 - Cannot Backstep Charge.
 
@@ -99,7 +99,7 @@ Striker Style only loses the Backstep Charge, which removes your ability to infi
 
 ### Aerial Style
 
-One Hunter Art slot (1 SP Art). Loses access to theA-Button Sword-based attacks in exchange for the Aerial Hop to perform Aerial-based attacks wheneveryou jump on a monster.
+One Hunter Art slot (1 SP Art). Loses access to theA-Button Sword-based attacks in exchange for the Aerial Hop to perform Aerial-based attacks whenever you jump on a monster.
 
 - Cannot Strong Side Slash.
 
@@ -111,7 +111,7 @@ One Hunter Art slot (1 SP Art). Loses access to theA-Button Sword-based attacks 
 
 - After Aerial Rising Slash, X -Aerial Downward Slash- 20% damage
 
-Aerial Style is kinda underwhelming since it only lets you perform the ledge-based attacks after you Aerial Hop. Plus it makes you lose the Strong SwordAttacks, forcing you to perform the really-bad-to-use Shield-based attacks, which will knock other people around. So I guess you can only use the X button attacks on the ground.
+Aerial Style is kinda underwhelming since it only lets you perform the ledge-based attacks after you Aerial Hop. Plus it makes you lose the Strong Sword Attacks, forcing you to perform the really-bad-to-use Shield-based attacks, which will knock other people around. So I guess you can only use the X button attacks on the ground.
 
 **Recommended Hunter Arts:**
 
@@ -119,11 +119,11 @@ Aerial Style is kinda underwhelming since it only lets you perform the ledge-bas
 
 Hop ‘n Down B, then Post-Aerial Hop, X. Uh yeah, this combo is pretty basic. This is basically the only combo you can do after you hop off of monsters, but you can do it after you jump into the air with basically anything?
 
-Short Combo X + A, X, X, X, X, X + A. A slightly extended combo string ending in a RoundSlash.
+Short Combo X + A, X, X, X, X, X + A. A slightly extended combo string ending in a Round Slash.
 
 ### Adept Style
 
-One Hunter Art slot (1 SP Art). Dodge attacks to performan Insta-Evade and counterattack with jumping attacks! Can even dodge backwards with the backstep attack.
+One Hunter Art slot (1 SP Art). Dodge attacks to perform an Insta-Evade and counterattack with jumping attacks! Can even dodge backwards with the backstep attack.
 
 - Cannot Backstep Charge Attack.
 
@@ -149,11 +149,11 @@ Post-Dodge Distance Closing B, then after successfully dodging an attack, X + A,
 
 Post-Dodge Leaping Assault B, then after successfully dodging an attack, X, X. The basic Post-Adept Dodge combo for close-range monsters.
 
-Backstep Strike X + A, X, X, X, Back + A, then after successfullydodging an attack, X, (repeat from first X) This combo utilizes the Backstep Charge Adept Dodge, and generally makes you look cool as hell if you can pull it off.
+Backstep Strike X + A, X, X, X, Back + A, then after successfully dodging an attack, X, (repeat from first X) This combo utilizes the Backstep Charge Adept Dodge, and generally makes you look cool as hell if you can pull it off.
 
 ### Valor Style
 
-One Hunter Art slot (1 SP Art). Charge the Valor Gaugewith Valor Sheathe-based attacks to gain access to an enhanced backstep and combos from that backstep! In any state:
+One Hunter Art slot (1 SP Art). Charge the Valor Gauge with Valor Sheathe-based attacks to gain access to an enhanced backstep and combos from that backstep! In any state:
 
 - Cannot Round Slash.
 
@@ -171,9 +171,9 @@ One Hunter Art slot (1 SP Art). Charge the Valor Gaugewith Valor Sheathe-based a
 
 - After Valor Backflip Followup, A -Valor Round Slashes- 14% + 18% = 32% damage / 2 hits
 
-- After Valor Backflip Followup, X + A -Valor RushingSlashes - 20% + 10% + 10% = 40% damage / 3 hits, the first hit also deals 15 KO, 25 Exhaust
+- After Valor Backflip Followup, X + A -Valor Rushing Slashes - 20% + 10% + 10% = 40% damage / 3 hits, the first hit also deals 15 KO, 25 Exhaust
 
-Valor Style locks many of your stronger moves behind Valor State and prevents you from combo extending or finishing off your combos with the RoundSlash. Master the backflip however and you can leap all over the place by repositioning quickly, and follow up with strong attacks.
+Valor Style locks many of your stronger moves behind Valor State and prevents you from combo extending or finishing off your combos with the Round Slash. Master the backflip however and you can leap all over the place by repositioning quickly, and follow up with strong attacks.
 
 **Recommended Hunter Arts:**
 
@@ -201,9 +201,9 @@ Three Hunter Art slots (3 SP Arts). Lose many of the more annoying attacks to pe
 
 - After Side Slash, X or after Strong Side Slash, A - Round Slash - 24% damage
 
-- To charge the Alchemy Barrel quickly, performRound Slash.
+- To charge the Alchemy Barrel quickly, perform Round Slash.
 
-Alchemy Style is actually very solid on SnS, putting away the really crappy moves that toss around other people in exchange for Round Slash as a combofinisher. You also lack the combo extending capability of other styles but you can even use the Alchemy Barrel after X + A to prevent knockback while you’re shaking that barrel.
+Alchemy Style is actually very solid on SnS, putting away the really crappy moves that toss around other people in exchange for Round Slash as a combo finisher. You also lack the combo extending capability of other styles but you can even use the Alchemy Barrel after X + A to prevent knockback while you’re shaking that barrel.
 
 **Recommended Hunter Arts:**
 
@@ -213,8 +213,8 @@ Alchemy Style is actually very solid on SnS, putting away the really crappy move
 
 - Chaos Oil III
 
-X Spam: X + A, X, X, X, X. This combo is faster and less-damaging. Doesn’t chargethe Alchemy Barrel much though. A Spam: X + A, A, A, A, A. This combo is slower, but deal more damage and charges the Alchemy Barrel more quickly too.
+X Spam: X + A, X, X, X, X. This combo is faster and less-damaging. Doesn’t charge the Alchemy Barrel much though. A Spam: X + A, A, A, A, A. This combo is slower, but deal more damage and charges the Alchemy Barrel more quickly too.
 
 No-Knockback Barrel: With Alchemy Barrel selected in the Item Bar and unsheathed:X + A, R + Y. This uses the Super Armor granted by X+A to freely shake the barrel for a few seconds, which can be useful if you’re next to the monster for some reason.
 
-The style hierarchy goes Striker > Everything else.Kinda simple right? SnS arts are pretty damn great so having three of them really goes a long way. Guild and Alchemy are slight standouts among the rest with their basic gameplay, Guild having true combo extensions and Alchemy having faster combos and instant barrel-ing from unsheathed. Aerial, Adept, and Valor all have gimmicks tying down their gameplay, but is otherwise okay.
+The style hierarchy goes Striker > Everything else. Kinda simple right? SnS arts are pretty damn great so having three of them really goes a long way. Guild and Alchemy are slight standouts among the rest with their basic gameplay, Guild having true combo extensions and Alchemy having faster combos and instant barrel-ing from unsheathed. Aerial, Adept, and Valor all have gimmicks tying down their gameplay, but is otherwise okay.

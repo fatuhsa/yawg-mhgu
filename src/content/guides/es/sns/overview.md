@@ -17,7 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Introducción
 
-La Sword and Shield es un arma rápida y versátil, capaz de hacer un poco de todo lo que hacen otros tipos de armas. Tiene la capacidad de bloquear, rodar hacia adelante, acercarse rápido al objetivo, realizar ataques fuertes y débiles, e incluso infligir un poco de daño de KO. El atractivo principal de la Sword and Shield es la posibilidad de usar objetos sin tener que enfundar el arma, lo que la convierte en un arma perfecta para quienes recién llegan a la serie. Con la incorporación de los Oils, el estilo de juego de la SnS adquiere un poco más de profundidad para quienes ya la dominan. Por favor, no intentes solicitar acceso de edición; tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta a Awesomeosity#2516 en Discord. De ningún modo el contacto implicará cambios en la guía.
+La Sword and Shield es un arma rápida y versátil, capaz de hacer un poco de todo lo que hacen otros tipos de armas.
+
+Tiene la capacidad de bloquear, rodar hacia adelante, acercarse rápido al objetivo, realizar ataques fuertes y débiles, e incluso infligir un poco de daño de KO. El atractivo principal de la Sword and Shield es la posibilidad de usar objetos sin tener que enfundar el arma, lo que la convierte en un arma perfecta para quienes recién llegan a la serie. Con la incorporación de los Oils, el estilo de juego de la SnS adquiere un poco más de profundidad para quienes ya la dominan.
 
 ### Propósito
 

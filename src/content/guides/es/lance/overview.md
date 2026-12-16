@@ -17,9 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Introducción
 
-La Lance tiene uno de los escudos más fuertes del juego, lo que te permite realizar bloqueos de forma sumamente efectiva. El conjunto de movimientos de la Lance es simple pero efectivo, capaz de asestar golpes precisos sobre un monstruo. Los jugadores expertos pueden llevar la Lance a los niveles más altos de juego gracias a la capacidad de encadenar entradas y salidas de ataques Counter Thrust, o incluso puedes embestir hacia el monstruo para ejecutar el poderoso remate. La única debilidad que tiene la Lance es la falta de Super Armor, lo que la deja expuesta a ser interrumpida por tropiezos, pero la Lance puede soportar muchos golpes a pesar de este defecto.
+La Lance tiene uno de los escudos más fuertes del juego, lo que te permite realizar bloqueos de forma sumamente efectiva.
 
-Por favor, no intentes solicitar acceso de edición. Tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta a Awesomeosity#2516 en Discord. Bajo ninguna circunstancia ese contacto resultará en cambios a la guía.
+El conjunto de movimientos de la Lance es simple pero efectivo, capaz de asestar golpes precisos sobre un monstruo. Los jugadores expertos pueden llevar la Lance a los niveles más altos de juego gracias a la capacidad de encadenar entradas y salidas de ataques Counter Thrust, o incluso puedes embestir hacia el monstruo para ejecutar el poderoso remate. La única debilidad que tiene la Lance es la falta de Super Armor, lo que la deja expuesta a ser interrumpida por tropiezos, pero la Lance puede soportar muchos golpes a pesar de este defecto.
 
 ### Propósito
 

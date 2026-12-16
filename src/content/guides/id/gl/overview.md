@@ -21,8 +21,6 @@ Terima kasih khusus kepada: Kapu#1178 yang telah meninjau ulang dan memberikan m
 
 Satu-satunya senjata yang bisa menusuk dan meledakkan sekaligus, Gunlance! Kumpulkan heat dengan melakukan shelling, lalu kunci heat-mu menggunakan Wyvernsfire! Gunakan heat tersebut untuk menghasilkan damage lebih besar dengan tusukanmu! Gunakan berbagai jenis shell untuk tujuan yang berbeda-beda, dan tumbangkan monster dengan ledakan!
 
-Mohon jangan mencoba meminta akses edit. Permintaanmu akan diabaikan. Jika kamu memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Menghubungi penulis sama sekali tidak akan mengubah isi panduan ini.
-
 ### Tujuan
 
 Panduan ini ditujukan bagi pemain baru Monster Hunter Generations Ultimate (MHGU) atau bagi pemain yang belum pernah memainkan Blademaster di game-game Monster Hunter klasik dan ingin menggunakan Gunlance. Perlu dicatat bahwa panduan ini tidak mengasumsikan pengetahuan sebelumnya sama sekali, terlepas dari game apa pun yang pernah kamu mainkan sebelumnya di seri Monster Hunter.

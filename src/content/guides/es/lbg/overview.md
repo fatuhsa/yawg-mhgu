@@ -19,8 +19,6 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 Light Bowgun ofrece el poder del Rapid Fire mientras mantiene al mismo tiempo la movilidad de cualquier Gunner que se precie. ¡Aprovecha tu movilidad para llenar de agujeros al monstruo, así como la flexibilidad de la gran variedad de disparos disponibles en GU y la potente Internal Ammo que varía según cada Bowgun!
 
-Por favor, no intentes solicitar acceso de edición. Tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta a Awesomeosity#2516 en Discord. Bajo ninguna circunstancia ese contacto resultará en cambios a la guía.
-
 ### Propósito
 
 Esta guía está pensada para jugadores nuevos de Monster Hunter Generations Ultimate (MHGU) o para jugadores que no hayan jugado Gunner en los títulos de la vieja escuela y deseen jugar con LBG. Ten en cuenta que esta guía no asumirá ningún conocimiento previo, sin importar qué juegos hayas jugado antes en la serie Monster Hunter.

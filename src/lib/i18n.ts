@@ -45,6 +45,7 @@ export interface UiStrings {
   chooseStyle: string;
   showAll: string;
   oneByOne: string;
+  shortSectionLabels: Record<'overview' | 'styles' | 'arts' | 'builds', string>;
   previous: string;
   next: string;
   heroEyebrow: string;
@@ -75,6 +76,10 @@ export interface UiStrings {
   communityModsHeading: string;
   wildsLsModDesc: string;
   viewModRepo: string;
+  gameAssetsHeading: string;
+  mhgenDbTitle: string;
+  mhgenDbDesc: string;
+  viewAssetsRepo: string;
 }
 
 export const UI_STRINGS: Record<Locale, UiStrings> = {
@@ -93,8 +98,14 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     jumpToSection: 'Jump to section',
     sectionsCount: (n) => `${n} sections`,
     chooseStyle: 'Choose a Style',
-    showAll: 'Show All',
-    oneByOne: 'One by One',
+    showAll: 'Show all styles',
+    oneByOne: 'Single style',
+    shortSectionLabels: {
+      overview: 'Overview',
+      styles: 'Styles',
+      arts: 'Arts',
+      builds: 'Builds',
+    },
     previous: 'Previous',
     next: 'Next',
     heroEyebrow: 'Monster Hunter Generations Ultimate',
@@ -125,6 +136,10 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     communityModsHeading: 'Community Mods',
     wildsLsModDesc: "Ports Monster Hunter Wilds Long Sword moveset & Lingyue Boost Bracer to MHGU Recomp / Switch Forge across all 6 styles, built by zeta233 (based on Akumi-xu's MHW LS port).",
     viewModRepo: 'View Mod Repo',
+    gameAssetsHeading: 'In-Game Icons & Assets',
+    mhgenDbTitle: 'Gathering Hall Studios — MHGenDatabase (MHGUDB)',
+    mhgenDbDesc: 'Official Monster Hunter Generations Ultimate weapon and Palico icons sourced from the open-source MHGenDatabase project (MIT License). Original game icons and Monster Hunter IP belong to Capcom Co., Ltd.',
+    viewAssetsRepo: 'View MHGenDatabase',
   },
   id: {
     siteTagline: 'Panduan lengkap Yet Another Weapon Guide (YAWG) Monster Hunter Generations Ultimate (MHGU) dalam Bahasa Indonesia — kontrol, Hunting Style, Hunter Arts, dan build Low Rank hingga Endgame.',
@@ -141,8 +156,14 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     jumpToSection: 'Lompat ke bagian',
     sectionsCount: (n) => `${n} bagian`,
     chooseStyle: 'Pilih Style',
-    showAll: 'Tampilkan Semua',
-    oneByOne: 'Satu per Satu',
+    showAll: 'Lihat semua style',
+    oneByOne: 'Satu style',
+    shortSectionLabels: {
+      overview: 'Ringkasan',
+      styles: 'Style',
+      arts: 'Arts',
+      builds: 'Build',
+    },
     previous: 'Sebelumnya',
     next: 'Berikutnya',
     heroEyebrow: 'Monster Hunter Generations Ultimate',
@@ -173,6 +194,10 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     communityModsHeading: 'Mod Komunitas',
     wildsLsModDesc: 'Porting moveset Long Sword Monster Hunter Wilds & ekspansi Lingyue Boost Bracer untuk MHGU Recomp / Switch Forge di seluruh 6 style, karya zeta233 (berbasis port MHW LS oleh Akumi-xu).',
     viewModRepo: 'Buka Repo Mod',
+    gameAssetsHeading: 'Ikon & Aset In-Game',
+    mhgenDbTitle: 'Gathering Hall Studios — MHGenDatabase (MHGUDB)',
+    mhgenDbDesc: 'Ikon senjata dan Palico asli Monster Hunter Generations Ultimate bersumber dari proyek open-source MHGenDatabase (Lisensi MIT). Ikon game asli dan kekayaan intelektual Monster Hunter adalah milik Capcom Co., Ltd.',
+    viewAssetsRepo: 'Buka MHGenDatabase',
   },
   es: {
     siteTagline: 'Guía completa Yet Another Weapon Guide (YAWG) de Monster Hunter Generations Ultimate (MHGU) en español — controles, Hunting Styles, Hunter Arts y builds desde Low Rank hasta Endgame.',
@@ -189,8 +214,14 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     jumpToSection: 'Ir a una sección',
     sectionsCount: (n) => `${n} secciones`,
     chooseStyle: 'Elige un Style',
-    showAll: 'Ver Todos',
-    oneByOne: 'Uno por Uno',
+    showAll: 'Ver todos los styles',
+    oneByOne: 'Un style',
+    shortSectionLabels: {
+      overview: 'Resumen',
+      styles: 'Styles',
+      arts: 'Arts',
+      builds: 'Builds',
+    },
     previous: 'Anterior',
     next: 'Siguiente',
     heroEyebrow: 'Monster Hunter Generations Ultimate',
@@ -221,5 +252,9 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     communityModsHeading: 'Mods Comunitarios',
     wildsLsModDesc: 'Port del moveset de Long Sword de Monster Hunter Wilds y la expansión Lingyue Boost Bracer para MHGU Recomp / Switch Forge en los 6 styles, por zeta233 (basado en el port MHW LS de Akumi-xu).',
     viewModRepo: 'Ver Repo del Mod',
+    gameAssetsHeading: 'Iconos y Recursos del Juego',
+    mhgenDbTitle: 'Gathering Hall Studios — MHGenDatabase (MHGUDB)',
+    mhgenDbDesc: 'Iconos oficiales de armas y Palico de Monster Hunter Generations Ultimate obtenidos del proyecto de código abierto MHGenDatabase (Licencia MIT). Los iconos originales y la propiedad intelectual de Monster Hunter pertenecen a Capcom Co., Ltd.',
+    viewAssetsRepo: 'Ver MHGenDatabase',
   },
 };

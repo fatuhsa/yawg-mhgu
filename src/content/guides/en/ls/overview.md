@@ -17,7 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Intro
 
-If you want to play a weapon that can pack a punch but also has good mobility, then Long Sword is for you. Long Sword has the power to empower itself through its Spirit Combos and gracefully move around the enemy with Fade Slashes! Also, let’s be honest, you want to be a weeb if you want to play Long Sword. DON’T LIE. WE ALL KNOW. It’s basically a requirement to play Long Sword. Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
+If you want to play a weapon that can pack a punch but also has good mobility, then Long Sword is for you.
+
+Long Sword has the power to empower itself through its Spirit Combos and gracefully move around the enemy with Fade Slashes! Also, let’s be honest, you want to be a weeb if you want to play Long Sword. DON’T LIE. WE ALL KNOW. It’s basically a requirement to play Long Sword.
 
 ### Purpose
 
@@ -29,13 +31,13 @@ This guide will contain a comprehensive guide on Long Sword controls, commentary
 
 ## At A Glance
 
-How Do I PlayWeaboo BladeLong Sword?
+How Do I Play Weaboo Blade Long Sword?
 
 - Charge your Weaboo Gauge Spirit Gauge by attacking the monster. Charge up the Spirit Gauge fully to prevent it from draining over time quickly, and to gain a damage boost.
 
 - Scream out anime references every time you attack, and yell out famous anime quotes every time you use an HA. This grants you +0 attack, but grants you +50 cringe.
 
-- Consume Spirit Gauge by attacking with R, performingSpirit Slashes. These Spirit Slashes cannot bounce, and they deal a lot of damage.
+- Consume Spirit Gauge by attacking with R, performing Spirit Slashes. These Spirit Slashes cannot bounce, and they deal a lot of damage.
 
 - Make sure you set cringy af anime quotes as your HAshoutouts. This will definitely not be annoying to your fellow hunters.
 
@@ -55,41 +57,41 @@ How Do I PlayWeaboo BladeLong Sword?
 
 4. Definitely try to trip your teammates while using Long Sword, since you’re good at that sort of thing. In particular, Lance loves being tripped since they don’t have to guard attacks while they’re flinching from your attacks.
 
-5. If you’re in Red Spirit, you can refresh the durationof Red Spirit fully by landing a Spirit Roundslash. Definitely try to maintain Red Spiritwhen you have an opening.
+5. If you’re in Red Spirit, you can refresh the duration of Red Spirit fully by landing a Spirit Roundslash. Definitely try to maintain Red Spirit when you have an opening.
 
-6. I WASN’T TRYING TO TRIP YOU ON PURPOSE I SWEAR YOUJUST WALKED INTO MY LONG SWORD’S RANGE
+6. I WASN’T TRYING TO TRIP YOU ON PURPOSE I SWEAR YOU JUST WALKED INTO MY LONG SWORD’S RANGE
 
-7. Using Fade Slash to maneuver around attacks is quiteeffective. You can also use them as a combo finisher. What I’m trying to say is, use FadeSlashes. They’re more useful than you may think.
+7. Using Fade Slash to maneuver around attacks is quite effective. You can also use them as a combo finisher. What I’m trying to say is, use Fade Slashes. They’re more useful than you may think.
 
 8. WAIT PLEASE NO DON’T CHARGE ME ALL I’M DOING IS JOB MY AAAAAA
 
-9. If you’re playing in Multiplayer, stay the fuck awayfrom literally everyone else. Long Sword can’t really stop itself from tripping everyone else, and it’s notorious for tripping other people into making them cart. If the monster’s down, you should go find an isolated place to cut away at the monster.
+9. If you’re playing in Multiplayer, stay the fuck away from literally everyone else. Long Sword can’t really stop itself from tripping everyone else, and it’s notorious for tripping other people into making them cart. If the monster’s down, you should go find an isolated place to cut away at the monster.
 
 ### Meta Stuff
 
-- Long Sword favors raw above most other things, since the Spirit Gauge mechanic buffs raw in particular. Boosting your raw damage makes the raw multipliers more effective. Though you can still use Long Swords with a touch of elementaldamage too.
+- Long Sword favors raw above most other things, since the Spirit Gauge mechanic buffs raw in particular. Boosting your raw damage makes the raw multipliers more effective. Though you can still use Long Swords with a touch of elemental damage too.
 
-- Long Swords can use weapons with both a little bit of high Sharpness grade and with a good length of Sharpness. The meta weapons for Long Sworddo feature both, so you can’t go wrong with either.
+- Long Swords can use weapons with both a little bit of high Sharpness grade and with a good length of Sharpness. The meta weapons for Long Sword do feature both, so you can’t go wrong with either.
 
-- Brave LS is the LS style of choice for many weebs out there.Charging up the Brave Gauge will let you counterattack incoming attacks with a Guard Point when you use Spirit Slash I, and either directly lead into the other Spirit Attacks or into another counter when you cancel the attack with X.
+- Brave LS is the LS style of choice for many weebs out there. Charging up the Brave Gauge will let you counterattack incoming attacks with a Guard Point when you use Spirit Slash I, and either directly lead into the other Spirit Attacks or into another counter when you cancel the attack with X.
 
 - Bushido LS, along with Striker LS back up Brave LS. Bushido LS lets you maintain a high level of Spirit Gauge without needing a large opening. Dodge, then expend Spirit Gauge after attacking to instantly level your Spirit Gauge.
 
-- Striker LS removes the Side Fade Slashes for an extraHA slot, which is great since LS’s arts are great.
+- Striker LS removes the Side Fade Slashes for an extra HA slot, which is great since LS’s arts are great.
 
-- Guild LS lacks the fanciness of the other styles as well as 3 HA slots, but is relatively solid with the basic, versatile moveset. It also lets you performSpirit Slashes after Fade Slashes.
+- Guild LS lacks the fanciness of the other styles as well as 3 HA slots, but is relatively solid with the basic, versatile moveset. It also lets you perform Spirit Slashes after Fade Slashes.
 
-- Alchemy LS forces you to perform standard attackswith the X button and Side Fade Slashes with the A button, but also lets you use the Alchemy Barrel.
+- Alchemy LS forces you to perform standard attacks with the X button and Side Fade Slashes with the A button, but also lets you use the Alchemy Barrel.
 
-- Aerial LS is relatively solid as soon as you get pastthe requirement of needing to perform a full spirit combo to get to White Spirit. As soon as you do so you’ll perform a much faster version of the combo.
+- Aerial LS is relatively solid as soon as you get past the requirement of needing to perform a full spirit combo to get to White Spirit. As soon as you do so you’ll perform a much faster version of the combo.
 
-- The LS Hunter Arts are all fantastic, more or less.Sakura Slash lets you instantly gain a Spirit Level, making Spirit easy to upkeep.
+- The LS Hunter Arts are all fantastic, more or less. Sakura Slash lets you instantly gain a Spirit Level, making Spirit easy to upkeep.
 
 - Unhinged Spirit lets you spam Spirit Slashes all day, and Critical Juncture lets you instantly counter anything you want.
 
 - Devouring Demon is a straight damage buff, and ifit weren’t for the short duration and health drain over time, would be more useful.
 
-- Because of the usefulness of the Hunter Arts, DeviantBoost is quite effective.
+- Because of the usefulness of the Hunter Arts, Deviant Boost is quite effective.
 
 ### Cool Stuff
 
@@ -99,7 +101,7 @@ How Do I PlayWeaboo BladeLong Sword?
 
 - On some styles you can weave in X or A attacks into your Spirit combo, letting you gain a little bit of Spirit Gauge to potentially try to finish the combo.
 
-- Normally performing a Spirit Roundslash would forceyou to sheathe afterwards, but you can cancel this animation into Hunter Arts. Try SakuraSlash for a quick double boost of Spirit Gauge!
+- Normally performing a Spirit Roundslash would force you to sheathe afterwards, but you can cancel this animation into Hunter Arts. Try Sakura Slash for a quick double boost of Spirit Gauge!
 
 - If you decide to side roll out of an attack you’ll have extra-long recovery frames if you don’t attack afterwards. Who knows why, but this can ruin your Bushido play if you mistime a roll.
 

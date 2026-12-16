@@ -21,8 +21,6 @@ Agradecimiento especial a: Kapu#1178 por darle una revisión general y aportar c
 
 ¡La única arma que puede pinchar y explotar al mismo tiempo, Gunlance! Acumula calor haciendo Shelling y luego fija tu calor con Wyvernsfire. Usa ese calor para infligir más daño con tus estocadas (Thrusts). ¡Utiliza distintos tipos de Shell para diferentes propósitos y haz volar al monstruo con explosiones!
 
-Por favor, no intentes solicitar acceso de edición. Tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta con Awesomeosity#2516 en Discord. De ningún modo el contacto resultará en cambios en la guía.
-
 ### Propósito
 
 Esta guía está pensada para jugadores nuevos de Monster Hunter Generations Ultimate (MHGU) o para jugadores que no han jugado Blademaster en los juegos clásicos y desean jugar con Gunlance. Ten en cuenta que esta guía no asumirá ningún conocimiento previo, sin importar los juegos anteriores de la serie Monster Hunter que hayas jugado.

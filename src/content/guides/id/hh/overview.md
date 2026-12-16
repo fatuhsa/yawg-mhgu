@@ -21,8 +21,6 @@ Ucapan Terima Kasih Khusus kepada: Bubbles#9188 yang telah memberikan masukan un
 
 Hunting Horn! Satu-satunya senjata dengan kemampuan untuk memberi buff kepada rekan-rekanmu tanpa menggunakan item atau armor skill, dan satu-satunya senjata yang benar-benar mengguncang! Secara harfiah. Meskipun serangannya tidak biasa, kecepatannya lambat, dan damage-nya rendah, potensi HH untuk meningkatkan damage pemain yang andal, memberikan utilitas, membuat monster Exhaust, dan masih banyak lagi benar-benar tak tertandingi!
 
-Harap jangan mencoba meminta akses edit. Permintaanmu akan diabaikan. Jika kamu memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Bagaimanapun juga, menghubungi tidak akan berujung pada perubahan terhadap panduan ini.
-
 ### Tujuan
 
 Panduan ini ditujukan untuk pemain baru Monster Hunter Generations Ultimate (MHGU) atau untuk pemain yang belum pernah memainkan Blademaster di seri-seri klasik, dan ingin bermain menggunakan Hunting Horn. Perlu dicatat bahwa panduan ini tidak mengasumsikan pengetahuan awal apa pun, terlepas dari game yang pernah dimainkan sebelumnya dalam seri Monster Hunter.

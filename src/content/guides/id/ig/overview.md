@@ -17,9 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Pendahuluan
 
-Insect Glaive memungkinkanmu melakukan vault ke udara kapan pun dan di mana pun kamu mau! Manfaatkan Kinsect-mu untuk mengumpulkan Extract demi meningkatkan kemampuanmu! Serang dengan kekuatan dan kecepatan infinite combo, serta menarilah mengelilingi monster dengan mobilitasmu!
+Insect Glaive memungkinkanmu melakukan vault ke udara kapan pun dan di mana pun kamu mau!
 
-Mohon jangan mencoba meminta akses edit. Permintaanmu akan diabaikan. Jika kamu memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Namun, menghubungi penulis sama sekali tidak akan mengubah isi panduan ini.
+Manfaatkan Kinsect-mu untuk mengumpulkan Extract demi meningkatkan kemampuanmu! Serang dengan kekuatan dan kecepatan infinite combo, serta menarilah mengelilingi monster dengan mobilitasmu!
 
 ### Tujuan
 

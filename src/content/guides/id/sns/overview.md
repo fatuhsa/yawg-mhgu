@@ -17,7 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Pendahuluan
 
-Sword and Shield adalah senjata yang cepat dan serbaguna, mampu melakukan sedikit dari kemampuan setiap jenis senjata lainnya. Senjata ini memiliki kemampuan untuk melakukan block, forward roll, memiliki gapcloser, memiliki serangan kuat maupun lemah, dan bahkan bisa menghasilkan sedikit KO damage. Daya tarik utama Sword and Shield adalah kemampuannya menggunakan item saat senjata tidak disarungkan (unsheathed), menjadikannya senjata yang sempurna bagi pemula di seri ini. Dengan tambahan Oil, permainan SnS menjadi sedikit lebih mendalam bagi mereka yang sudah menguasai SnS. Harap jangan mencoba meminta akses edit. Permintaan Anda akan diabaikan. Jika Anda memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Namun, menghubungi saya tidak akan menghasilkan perubahan pada panduan ini.
+Sword and Shield adalah senjata yang cepat dan serbaguna, mampu melakukan sedikit dari kemampuan setiap jenis senjata lainnya.
+
+Senjata ini memiliki kemampuan untuk melakukan block, forward roll, memiliki gapcloser, memiliki serangan kuat maupun lemah, dan bahkan bisa menghasilkan sedikit KO damage. Daya tarik utama Sword and Shield adalah kemampuannya menggunakan item saat senjata tidak disarungkan (unsheathed), menjadikannya senjata yang sempurna bagi pemula di seri ini. Dengan tambahan Oil, permainan SnS menjadi sedikit lebih mendalam bagi mereka yang sudah menguasai SnS.
 
 ### Tujuan
 

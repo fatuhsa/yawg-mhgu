@@ -55,7 +55,7 @@ export function StyleTabs({
   }
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-3.5">
       {introHtml && (
         <div
           className="prose prose-neutral dark:prose-invert yawg-prose max-w-none break-words"
@@ -63,15 +63,20 @@ export function StyleTabs({
         />
       )}
 
-      <div className="flex items-center justify-between gap-3 pt-1">
-        <h2 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground">
+      <div className="flex items-center justify-between gap-3">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
           {headingLabel}
         </h2>
         <Button
-          variant={compareAll ? 'default' : 'outline'}
+          variant="outline"
           size="sm"
+          aria-pressed={compareAll}
           onClick={() => setCompareAll((v) => !v)}
-          className="h-9"
+          className={
+            compareAll
+              ? 'h-9 border-primary/50 bg-primary/15 text-primary hover:bg-primary/20 hover:text-primary'
+              : 'h-9 text-muted-foreground hover:text-foreground'
+          }
         >
           {compareAll ? (
             <>
@@ -88,13 +93,13 @@ export function StyleTabs({
       </div>
 
       {compareAll ? (
-        <div className="grid grid-cols-1 gap-5">
+        <div className="grid grid-cols-1 gap-4">
           {sections.map((sec) => (
-            <Card key={sec.id} id={sec.id} className="overflow-hidden">
-              <CardHeader className="border-b bg-muted/30 px-5 py-3.5">
+            <Card key={sec.id} id={sec.id} className="overflow-hidden border-border">
+              <CardHeader className="border-b border-border bg-muted/30 px-4 py-3 sm:px-5">
                 <div className="flex flex-wrap items-center gap-2.5">
                   <span className="h-4 w-1 rounded-full bg-primary shrink-0" aria-hidden="true" />
-                  <CardTitle className="text-base sm:text-lg font-bold tracking-tight text-foreground">
+                  <CardTitle className="text-base font-bold tracking-tight text-foreground">
                     {sec.title}
                   </CardTitle>
                   {sec.isMod && (
@@ -105,7 +110,7 @@ export function StyleTabs({
                   )}
                 </div>
               </CardHeader>
-              <CardContent className="px-5 py-5">
+              <CardContent className="px-4 py-4 sm:px-5">
                 <div
                   className="prose prose-neutral dark:prose-invert yawg-prose yawg-prose-card max-w-none break-words"
                   dangerouslySetInnerHTML={{ __html: sec.html }}
@@ -116,32 +121,34 @@ export function StyleTabs({
         </div>
       ) : (
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
-          <TabsList className="w-full justify-start flex-nowrap overflow-x-auto no-scrollbar sm:flex-wrap">
+          {/* Level 2 Style Switcher: Segmented Pill Bar with amber active highlight */}
+          <TabsList className="w-full justify-start flex-nowrap overflow-x-auto no-scrollbar sm:flex-wrap border border-border bg-muted/60 p-1 rounded-lg">
             {sections.map((sec) => (
-              <TabsTrigger key={sec.id} value={sec.id} className="shrink-0 gap-1.5 py-2 sm:py-1.5">
+              <TabsTrigger
+                key={sec.id}
+                value={sec.id}
+                className="shrink-0 min-h-[38px] sm:min-h-0 gap-1.5 rounded-md border border-transparent px-3 py-1.5 text-xs sm:text-sm font-medium text-muted-foreground transition-colors data-[state=active]:border-primary/40 data-[state=active]:bg-primary/15 data-[state=active]:text-primary data-[state=active]:font-semibold data-[state=active]:shadow-none"
+              >
                 {sec.isMod && <Sparkles className="h-3.5 w-3.5 text-primary" />}
                 {sec.label}
               </TabsTrigger>
             ))}
           </TabsList>
           {sections.map((sec) => (
-            <TabsContent key={sec.id} value={sec.id}>
-              <Card id={sec.id} className="overflow-hidden">
-                <CardHeader className="border-b bg-muted/30 px-5 py-3.5 sm:px-6 sm:py-4">
-                  <div className="flex flex-wrap items-center gap-2.5">
-                    <span className="h-4 w-1 rounded-full bg-primary shrink-0" aria-hidden="true" />
-                    <CardTitle className="text-lg sm:text-xl font-bold tracking-tight text-foreground">
-                      {sec.title}
-                    </CardTitle>
-                    {sec.isMod && (
+            <TabsContent key={sec.id} value={sec.id} className="mt-3">
+              <Card id={sec.id} className="overflow-hidden border-border">
+                {sec.isMod && (
+                  <CardHeader className="border-b border-border bg-muted/30 px-4 py-2.5 sm:px-5">
+                    <div className="flex flex-wrap items-center gap-2">
                       <Badge variant="secondary" className="gap-1 text-[11px]">
                         <Sparkles className="h-3 w-3 text-primary" />
                         Community Mod
                       </Badge>
-                    )}
-                  </div>
-                </CardHeader>
-                <CardContent className="px-5 py-5 sm:px-6 sm:py-6">
+                      <span className="text-xs font-medium text-muted-foreground">{sec.title}</span>
+                    </div>
+                  </CardHeader>
+                )}
+                <CardContent className="px-4 py-4 sm:px-6 sm:py-5">
                   <div
                     className="prose prose-neutral dark:prose-invert yawg-prose yawg-prose-card max-w-none break-words"
                     dangerouslySetInnerHTML={{ __html: sec.html }}

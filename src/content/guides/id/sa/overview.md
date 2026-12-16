@@ -17,9 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Pendahuluan
 
-Ubah caramu bermain dengan Switch Axe! Memiliki dua moveset berbeda dan kemampuan untuk berpindah dengan mulus di antara keduanya, Switch Axe sangat seru untuk dimainkan dan dikuasai. Tebas dan hancurkan monster dengan kekuatan besar di balik Axe Mode, sambil mencabik mereka dengan utilitas dan kecepatan Sword Mode! Manfaatkan kekuatan Demon Riot dan Energy Charge di GU untuk melipatgandakan output damage-mu! Gunakan recovery frame yang panjang untuk melakukan i-frame serangan dengan presisi!
+Ubah caramu bermain dengan Switch Axe!
 
-Mohon jangan mencoba meminta akses edit. Permintaanmu akan diabaikan. Jika kamu memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Namun, menghubungi penulis sama sekali tidak akan mengubah isi panduan ini.
+Memiliki dua moveset berbeda dan kemampuan untuk berpindah dengan mulus di antara keduanya, Switch Axe sangat seru untuk dimainkan dan dikuasai. Tebas dan hancurkan monster dengan kekuatan besar di balik Axe Mode, sambil mencabik mereka dengan utilitas dan kecepatan Sword Mode! Manfaatkan kekuatan Demon Riot dan Energy Charge di GU untuk melipatgandakan output damage-mu! Gunakan recovery frame yang panjang untuk melakukan i-frame serangan dengan presisi!
 
 ### Tujuan
 

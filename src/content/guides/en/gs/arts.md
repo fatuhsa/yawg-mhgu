@@ -41,7 +41,7 @@ II 350 (620 SP) 52% 1.2x Attack
 
 III 500 (800 SP) 66% 1.33x Attack
 
-Lion’s Maw is the best GS HA among the bunch, simplybecause it boosts your next attack’s damage. Obviously, since you’re GS, you can perform an unsheath Charge attack and take the most advantage of the move. But this also includes things like theKick, and that deals 1 fixed damage.
+Lion’s Maw is the best GS HA among the bunch, simply because it boosts your next attack’s damage. Obviously, since you’re GS, you can perform an unsheath Charge attack and take the most advantage of the move. But this also includes things like the Kick, and that deals 1 fixed damage.
 
 ### Brimstone Slash
 
@@ -65,7 +65,7 @@ Charge Level Damage Sharpness Modifier
 
 3 190% 1.3x If you unleashed the attack by taking damage, the damage received directly adds more damage per point of health lost, up to x50% for losing 50 health, and the damage taken is temporary damage.
 
-You can actually fucking die if you take a strong enough attack since this HA doesn’t prevent you from carting or increase your defense in any way. So the best way to use this art is to charge for all 10 seconds, or explode yourself with a Small Barrel Bomb.Unfortunately this HA also has that cripplingly-slow charge time attached to it. Yeah, too many restrictions.
+You can actually fucking die if you take a strong enough attack since this HA doesn’t prevent you from carting or increase your defense in any way. So the best way to use this art is to charge for all 10 seconds, or explode yourself with a Small Barrel Bomb. Unfortunately this HA also has that cripplingly-slow charge time attached to it. Yeah, too many restrictions.
 
 ### Moonbreaker
 

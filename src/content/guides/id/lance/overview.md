@@ -17,9 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Pendahuluan
 
-Lance memiliki salah satu shield terkuat di dalam game, memungkinkanmu melakukan block dengan sangat efektif. Moveset Lance sederhana namun efektif, mampu melancarkan serangan presisi ke arah monster. Pemain pro dapat membawa Lance ke level permainan tertinggi melalui kemampuan untuk merangkai masuk dan keluar dari serangan Counter Thrust, atau kamu bahkan bisa menerjang ke arah monster untuk melancarkan finisher yang sangat kuat. Satu-satunya kelemahan yang dimiliki Lance adalah kurangnya Super Armor, yang membuatnya rentan terkena trip, meskipun Lance tetap dapat menahan banyak serangan terlepas dari kekurangan ini.
+Lance memiliki salah satu shield terkuat di dalam game, memungkinkanmu melakukan block dengan sangat efektif.
 
-Mohon jangan mencoba meminta akses edit. Permintaanmu akan diabaikan. Jika kamu memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Menghubungi penulis sama sekali tidak akan menghasilkan perubahan pada panduan ini.
+Moveset Lance sederhana namun efektif, mampu melancarkan serangan presisi ke arah monster. Pemain pro dapat membawa Lance ke level permainan tertinggi melalui kemampuan untuk merangkai masuk dan keluar dari serangan Counter Thrust, atau kamu bahkan bisa menerjang ke arah monster untuk melancarkan finisher yang sangat kuat. Satu-satunya kelemahan yang dimiliki Lance adalah kurangnya Super Armor, yang membuatnya rentan terkena trip, meskipun Lance tetap dapat menahan banyak serangan terlepas dari kekurangan ini.
 
 ### Tujuan
 

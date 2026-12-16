@@ -19,7 +19,7 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 ### Blood Wind
 
-Spin around with your Dual Blades, hitting a widearea as you do so. Between each spin you may direct your spins with the Control Stick. After the last spin you perform, you execute a finishing attack.
+Spin around with your Dual Blades, hitting a wide area as you do so. Between each spin you may direct your spins with the Control Stick. After the last spin you perform, you execute a finishing attack.
 
 HA Rank To Charge Spins Total Damage
 
@@ -57,7 +57,7 @@ II 1500 (2000 SP) 90 25% Damage/Element/Status of the preceding attack.
 
 III 1670 (2204 SP) 120 30% Damage/Element/Status of the preceding attack.
 
-The most expensive Hunter Art in the game, sharingits title with the ironically underwhelming Brimstone Slash. Due to this art’s properties, this lets you deal a lot more damage if you use elemental DBs, which you should nearly always do.This HA is extremely powerful despite the high charge time, so much so that Wolf’s Maw can even replaceReadiness on high-sharpness DBs.
+The most expensive Hunter Art in the game, sharingits title with the ironically underwhelming Brimstone Slash. Due to this art’s properties, this lets you deal a lot more damage if you use elemental DBs, which you should nearly always do. This HA is extremely powerful despite the high charge time, so much so that Wolf’s Maw can even replace Readiness on high-sharpness DBs.
 
 ### Spiral Slice
 
@@ -69,4 +69,4 @@ II 590 (908 SP) 4 + (10 * 2) * 2 + 35 * 2 = 114% / 7 hits
 
 III 700 (1040 SP) 4 + (10 * 2) * 3 + 40 * 2 = 144% / 9 hits Hitzone value must be 40 or above, otherwise you won’t perform the rend nor the finisher portions of the attack.
 
-Needless to say, this HA is really great for focusingdamage on the monster’s weakspot. However, there can be a few difficulties with using this HA.For example, the monster can still move while you’re drilling into it. If the weakspot moves then you won’tcontinue rending the monster, and you’ll look kinda stupid. Then if you aren’t accurate with the hop you won’t make contact with the weakspot and you’ll just fly past it. But if you are accurate youcan guarantee that the monster will flinch from this attack.
+Needless to say, this HA is really great for focusingdamage on the monster’s weakspot. However, there can be a few difficulties with using this HA. For example, the monster can still move while you’re drilling into it. If the weakspot moves then you won’tcontinue rending the monster, and you’ll look kinda stupid. Then if you aren’t accurate with the hop you won’t make contact with the weakspot and you’ll just fly past it. But if you are accurate you can guarantee that the monster will flinch from this attack.

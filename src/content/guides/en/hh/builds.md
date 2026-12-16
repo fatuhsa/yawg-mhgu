@@ -19,7 +19,7 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 This section will have a listing of every song in the game, their note combo(s), effects, and durations.
 
-An important note of how Melodies work: When you initiallycast a Melody, you begin a timer with duration tied to the Melody. This initial durationcan be increased with the effects of Horn Maestro. Performing a Melody with the same effects will, ifapplicable, begin the 2nd tier effects, as well as refill the timer with a duration connected to the 2nd tier, but cannot exceed the duration of when the Melody was first cast. The 2nd duration can also be affected by Horn Maestro.
+An important note of how Melodies work: When you initially cast a Melody, you begin a timer with duration tied to the Melody. This initial duration can be increased with the effects of Horn Maestro. Performing a Melody with the same effects will, ifapplicable, begin the 2nd tier effects, as well as refill the timer with a duration connected to the 2nd tier, but cannot exceed the duration of when the Melody was first cast. The 2nd duration can also be affected by Horn Maestro.
 
 In simpler terms, you can imagine that when you first cast a Melody, you can imagine a bottle full of water, which drains over time, and the size of it depends on the Melody. When the bottle runs out of water, the Melody’s effects end. Casting a song with the same effect will refill the bottle, but cannot overfill the bottle. Both the size of the bottle and the amount refilled are affected by Horn Maestro.
 
@@ -221,7 +221,7 @@ On Repeat +180 +240
 
 ## What HH To Use?
 
-Your choice of HH will depend on both normal statsas well as the songset. Beyond that, choosing an HH with high raw is generally valued over those with high elemental damage, though there are exceptions to the rule. Generally, choose HHs withAttack Up Songs.
+Your choice of HH will depend on both normal stats as well as the songset. Beyond that, choosing an HH with high raw is generally valued over those with high elemental damage, though there are exceptions to the rule. Generally, choose HHs with Attack Up Songs.
 
 ### Progression Recommendations
 
@@ -253,7 +253,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Max Health +30 (2, 3, 1)
 
-- Wind Pressure Reduced (3, 3, 2) Nargacuga’s HH gains Blue Sharpness earlier than other weapons, letting you get it with Low Rank Gore Magala. The songs here are similar to PetrifiedHorn, except that the Red Note is in Note 2’s position, rather than Note 3, making theAttack Up Song easier to access.
+- Wind Pressure Reduced (3, 3, 2) Nargacuga’s HH gains Blue Sharpness earlier than other weapons, letting you get it with Low Rank Gore Magala. The songs here are similar to Petrified Horn, except that the Red Note is in Note 2’s position, rather than Note 3, making the Attack Up Song easier to access.
 
 - **Hunter’s Horn**
 
@@ -277,7 +277,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Hearing Protection (S) (2, 2, 3, 1)
 
-- Bind Res (2, 2, 2) The Tigrex HH is an alright alternative to the NargacugaHH, but it’s more useful in High Rank, where it gains Purple Notes with HR Blangonga. At that point its usefulness skyrockets with the potent combo of Attack Up +15% and HG Earplugs.
+- Bind Res (2, 2, 2) The Tigrex HH is an alright alternative to the Nargacuga HH, but it’s more useful in High Rank, where it gains Purple Notes with HR Blangonga. At that point its usefulness skyrockets with the potent combo of Attack Up +15% and HG Earplugs.
 
 - **Hell Horn**
 
@@ -285,7 +285,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Fire Res +5 + Fireblight Reduced (3, 2, 1)
 
-- High-Frequency Waves Emitted (3, 3, 3) An alright Glavenus Horn which eventually upgradesfairly early on into High Rank, giving it Attack Up (L) and Finale, which will maintain your songs well.
+- High-Frequency Waves Emitted (3, 3, 3) An alright Glavenus Horn which eventually upgrades fairly early on into High Rank, giving it Attack Up (L) and Finale, which will maintain your songs well.
 
 **High Rank (Village 7-10*, Hub 4-7*)**
 
@@ -297,7 +297,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Max Health +50 (3, 2, 3, 1)
 
-- Wind Pressure Reduced (2, 2, 3) A generally solid horn with good songs and which is easy to upgrade. It gains Blue Sharpness on Level 2 and has generally good raw throughoutthe ranks.
+- Wind Pressure Reduced (2, 2, 3) A generally solid horn with good songs and which is easy to upgrade. It gains Blue Sharpness on Level 2 and has generally good raw throughout the ranks.
 
 - **Striped Dragonga**
 
@@ -309,7 +309,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Hearing Protection (S) (2, 2, 3, 1)
 
-- Bind Res (2, 2, 2) Once you get High Rank Blangonga, the Tigrex Horn’s notes upgrade, making this quite the versatile Horn for both utility in terms of the HearingProtection and the Attack Up (L) song.
+- Bind Res (2, 2, 2) Once you get High Rank Blangonga, the Tigrex Horn’s notes upgrade, making this quite the versatile Horn for both utility in terms of the Hearing Protection and the Attack Up (L) song.
 
 - **Hell Horn**
 
@@ -317,7 +317,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Negate Knockback (2, 3, 2, 1)
 
-- Finale (3, 2, 3) Can upgrade early on in High Rank with Monster Keenbones, a capture reward from Yian Kut-Ku as well as other monsters. The Finale songisn’t too useful on its own, but it can be used in conjunction with the Attack Up +15% Melodyin order to make the extension of it shorter and faster to perform.
+- Finale (3, 2, 3) Can upgrade early on in High Rank with Monster Keenbones, a capture reward from Yian Kut-Ku as well as other monsters. The Finale song isn’t too useful on its own, but it can be used in conjunction with the Attack Up +15% Melody in order to make the extension of it shorter and faster to perform.
 
 - **Hidden Harmonic**
 
@@ -339,7 +339,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Hearing Protection (S) (2, 2, 3, 1)
 
-- Bind Res (2, 2, 2) The Hunter’s Horn high raw and decent Sharpness makethis another early High Rank progression option. It’s also fairly easy to upgradeand has a whole cadre of useful utility songs as well as the always-useful Attack Up Melody.
+- Bind Res (2, 2, 2) The Hunter’s Horn high raw and decent Sharpness make this another early High Rank progression option. It’s also fairly easy to upgrade and has a whole cadre of useful utility songs as well as the always-useful Attack Up Melody.
 
 - **Emerald Flap**
 
@@ -351,7 +351,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Negate Stamina Use (L) (1, 2, 3, 2)
 
-- Wind Pressure Negated (3, 3, 2) Upgrading into High Rank makes the Astalos HH’s songsway more useful all of a sudden. It provides both Attack and Defense Up Melodies, as wellas the useful Wind Pressure Negation and the Negate Stamina Use (L) Melody for those DBor Bow users.
+- Wind Pressure Negated (3, 3, 2) Upgrading into High Rank makes the Astalos HH’s songs way more useful all of a sudden. It provides both Attack and Defense Up Melodies, as well as the useful Wind Pressure Negation and the Negate Stamina Use (L) Melody for those DBor Bow users.
 
 **G-Rank (Hub G1-G4*)**
 
@@ -365,7 +365,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Wind Pressure Reduced (2, 2, 3)
 
-- Health Rec. (M) + Ant. (3, 2, 1, 2) It’s got high Raw and natural White, and Elder istypically recommended for progression. However, for HH, the songset isn’t particularly great.Only get if you want to focus on raw and provide more defensive Melodies.
+- Health Rec. (M) + Ant. (3, 2, 1, 2) It’s got high Raw and natural White, and Elder is typically recommended for progression. However, for HH, the songset isn’t particularly great. Only get if you want to focus on raw and provide more defensive Melodies.
 
 - **Zurogong Secundo**
 
@@ -375,7 +375,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Attack +10% (3, 1, 2)
 
-- Fire Res +7 + Fireblight Immune (3, The Arzuros HH, despite having much less potentialthan the Elder Horn, has 3 Attack +10% songs in its kit, letting you upkeep that Melody extremelyefficiently. It’s a good choice for early G if you want to maintain the Attack Up Song.
+- Fire Res +7 + Fireblight Immune (3, The Arzuros HH, despite having much less potential than the Elder Horn, has 3 Attack +10% songs in its kit, letting you upkeep that Melody extremelyefficiently. It’s a good choice for early G if you want to maintain the Attack Up Song.
 
 - **Sandcrier**
 
@@ -383,7 +383,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Health Recovery (S) (1, 3, 1)
 
-- Recovery Speed Up (L) (3, 3, 2, 1) If you wait until the G1 Urgent, you’ll finally have access to the Barroth Horn, which has a really high raw but no White Sharpness and negative Affinity. It does have a decent songset, with Attack +15% as well as Recovery Speed Up (L) and HealthRecovery (S), which can be useful.
+- Recovery Speed Up (L) (3, 3, 2, 1) If you wait until the G1 Urgent, you’ll finally have access to the Barroth Horn, which has a really high raw but no White Sharpness and negative Affinity. It does have a decent songset, with Attack +15% as well as Recovery Speed Up (L) and Health Recovery (S), which can be useful.
 
 - **Cry in the Night**
 
@@ -401,7 +401,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Health Recovery (S) (1, 2, 1)
 
-- Recovery Speed Up (L) (2, 2, 3, 1) The Yukumo Spirit Flute is the first HH where youcan finally marry decent Raw, high Sharpness, and an Attack Up (L) song all in one package. And it’s fairly easy to get too.
+- Recovery Speed Up (L) (2, 2, 3, 1) The Yukumo Spirit Flute is the first HH where you can finally marry decent Raw, high Sharpness, and an Attack Up (L) song all in one package. And it’s fairly easy to get too.
 
 - **Glavenus Horn**
 
@@ -459,7 +459,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Fire Res +7 + Fireblight Immune (3, 2, 1)
 
-- High-Frequency Waves Emitted (3, 3, 3) High raw, some Affinity, and 3 Attack Up (S) Melodiesin this songset, but you’ll need Sharpness +2 in order to get the Purple Sharpness.Very useful for solo play due to the ease of upkeep on the Attack Melodies.
+- High-Frequency Waves Emitted (3, 3, 3) High raw, some Affinity, and 3 Attack Up (S) Melodies in this songset, but you’ll need Sharpness +2 in order to get the Purple Sharpness. Very useful for solo play due to the ease of upkeep on the Attack Melodies.
 
 - **Heavy Bone Horn**
 
@@ -489,7 +489,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Max Health +50 (2, 3, 2, 1)
 
-- Wind Pressure Reduced (3, 3, 2) Has a lot of natural Purple as well as a maxed Sharpnessbar, so this HH will let you forego the usual Sharpness skills. It also has the classicLarge buff songset for big buffs to both Attack and Defense. Best used in multiplayer.
+- Wind Pressure Reduced (3, 3, 2) Has a lot of natural Purple as well as a maxed Sharpness bar, so this HH will let you forego the usual Sharpness skills. It also has the classic Large buff songset for big buffs to both Attack and Defense. Best used in multiplayer.
 
 - **Fatalis Menace**
 
@@ -501,7 +501,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Hearing Protection (S) (2, 2, 3, 1)
 
-- Bind Res (2, 2, 2) FATALISMAN’S A MENACE TO SOCIETY AND MUST BE STOPPED In all seriousness, the Fatalis Menace does requireSharpness +2, but it has the same songs as the Grimclaw HH and has 3 slots, as well as a bitof Dragon. Use in multiplayer.
+- Bind Res (2, 2, 2) FATALISMAN’S A MENACE TO SOCIETY AND MUST BE STOPPED In all seriousness, the Fatalis Menace does require Sharpness +2, but it has the same songs as the Grimclaw HH and has 3 slots, as well as a bit of Dragon. Use in multiplayer.
 
 - **Elderfrost Mythmaker**
 
@@ -511,7 +511,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Bind Res (2, 2, 2)
 
-- Abnormal Status Attack +10% (2, 3, 3, 1) One of the two choices for Negate Abnormal Stat. songs, useful in fights where negating status also negates any threat from the monster. NeedsSharpness +2 for access to White Sharpness, but has massive raw and good Ice damage.
+- Abnormal Status Attack +10% (2, 3, 3, 1) One of the two choices for Negate Abnormal Stat. songs, useful in fights where negating status also negates any threat from the monster. Needs Sharpness +2 for access to White Sharpness, but has massive raw and good Ice damage.
 
 - **Menat Sekhem**
 
@@ -535,7 +535,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Fire Res +7 + Fireblight Immune (3, 2, 1)
 
-- High-Frequency Waves Emitted (3, 3, 3) The Agnaktor HH has low Raw, but has a massive amountof Fire and Affinity to swing around. Sharpness is optional due to the presence of White Sharpness, but if you want Purple, you can get it with Sharpness +1. It also has the tripleAttack Up (S) songset.
+- High-Frequency Waves Emitted (3, 3, 3) The Agnaktor HH has low Raw, but has a massive amount of Fire and Affinity to swing around. Sharpness is optional due to the presence of White Sharpness, but if you want Purple, you can get it with Sharpness +1. It also has the triple Attack Up (S) songset.
 
 - **Sublime Bell**
 
@@ -543,7 +543,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Affinity +15 + Health Rec. (S) (3, 2, 1, 2)
 
-- HG Earplugs Effect Activated (2, 2, 3, 1) The Mizutsune HH has a similarly high amount of Waterand has access to Purple Sharpness with Sharpness +1, but is optional. The Affinity Up song is an alternative to Attack Up songs, and it also has HG Earplugs off the bat, instead ofrequiring you to perform the song twice.
+- HG Earplugs Effect Activated (2, 2, 3, 1) The Mizutsune HH has a similarly high amount of Water and has access to Purple Sharpness with Sharpness +1, but is optional. The Affinity Up song is an alternative to Attack Up songs, and it also has HG Earplugs off the bat, instead of requiring you to perform the song twice.
 
 **Status HH Recommendations:** Uh, this is even worse. You’d better be sure about this.
 
@@ -557,7 +557,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Fire Res +7 + Fireblight Immune (3, 2, 1)
 
-- High-Frequency Waves Emitted (3, 3, 3) Has good Affinity and good enough Poison, with a lotof White Sharpness and access to Purple Sharpness with Sharpness +1. Also has the triple Attack Up (S) songset.
+- High-Frequency Waves Emitted (3, 3, 3) Has good Affinity and good enough Poison, with a lot of White Sharpness and access to Purple Sharpness with Sharpness +1. Also has the triple Attack Up (S) songset.
 
 - **Baleful Haar**
 
@@ -569,7 +569,7 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Hearing Protection (S) (3, 3, 2, 1)
 
-- Bind Res (3, 3, 3) Good raw, okay Para… but terrible Sharpness. Doesn’teven get Purple with Sharpness +2, so stick with Sharpness +1 for this HH. Has a weakersongset variant of the typical Grimclaw Gong.
+- Bind Res (3, 3, 3) Good raw, okay Para… but terrible Sharpness. Doesn’teven get Purple with Sharpness +2, so stick with Sharpness +1 for this HH. Has a weaker songset variant of the typical Grimclaw Gong.
 
 - **Cloaked Albtraum**
 
@@ -585,11 +585,11 @@ Your choice of HH will depend on both normal statsas well as the songset. Beyond
 
 - Negate Knockback (2, 3, 2, 1)
 
-- Finale (3, 2, 3) Has both Attack Up +15% and the Finale Melody, making this a fine multiplayer HH for extending other HH user’s songs indefinitely. Doesn’tneed the typical Sharpness skills because it has natural Purple and a maxed Sharpnessbar.
+- Finale (3, 2, 3) Has both Attack Up +15% and the Finale Melody, making this a fine multiplayer HH for extending other HH user’s songs indefinitely. Doesn’tneed the typical Sharpness skills because it has natural Purple and a maxed Sharpness bar.
 
 ## What Skills Should I Use?
 
-As HH, you can use the typical Blademaster skillset.Sharpness +2 is more useful on some weapons than others, and you can also forego Razor Sharp ona majority of HHs. Readiness should be able to maintain your Sharpness easily. You can also opt to take Horn Maestro or the combo skill Flying Pub Soul to boost the duration of your songs, but is generally discouraged due to the Double Note system.
+As HH, you can use the typical Blademaster skillset. Sharpness +2 is more useful on some weapons than others, and you can also forego Razor Sharp ona majority of HHs. Readiness should be able to maintain your Sharpness easily. You can also opt to take Horn Maestro or the combo skill Flying Pub Soul to boost the duration of your songs, but is generally discouraged due to the Double Note system.
 
 ### Progression Armor Sets
 
@@ -597,25 +597,25 @@ As HH, you can use the typical Blademaster skillset.Sharpness +2 is more useful 
 
 - **BuJaBu:** The classic. **Bulldrome Cap**, **Jaggi Mail**, **Bulldrome Vambraces**, **Jaggi Faulds**, **Bulldrome Greaves** as well as some Attack Jwls will net you Attack Up (L) early game.
 
-- **Ceanataur:** Due to HH’s non-use of Razor Sharp, you don’t needthis set, but if you want extra defense or if you want to loosen up the Sharpness restrictions on some HHs this set should do nicely.
+- **Ceanataur:** Due to HH’s non-use of Razor Sharp, you don’t need this set, but if you want extra defense or if you want to loosen up the Sharpness restrictions on some HHs this set should do nicely.
 
-- **Rathalos:** Rathalos’s set grants you Attack Up and Weakness Exploitwhich makes this a good set to transition into High Rank.
+- **Rathalos:** Rathalos’s set grants you Attack Up and Weakness Exploit which makes this a good set to transition into High Rank.
 
-- **Rathalos Mixset:** This set is comprised of **Rathalos Cap**, **Rathalos Mail**,**Ceanataur Vambraces**, **Rathalos Faulds**, and **Bnahabra Boots**, and sacrifices some Attackpoints for Razor Sharp, which may or may not be useful for you depending on your HH.
+- **Rathalos Mixset:** This set is comprised of **Rathalos Cap**, **Rathalos Mail**,**Ceanataur Vambraces**, **Rathalos Faulds**, and **Bnahabra Boots**, and sacrifices some Attack points for Razor Sharp, which may or may not be useful for you depending on your HH.
 
 **High Rank (Village 7-10*, Hub 4-7*)**
 
-- **BuJaBu S:** Like High Rank BuJa but with all the parts replacedwith their High Rank equivalents. The main draw here is the higher defense, so only make this if you didn’t make Rathalos’s set from Low Rank for some reason.
+- **BuJaBu S:** Like High Rank Bu Ja but with all the parts replacedwith their High Rank equivalents. The main draw here is the higher defense, so only make this if you didn’t make Rathalos’s set from Low Rank for some reason.
 
 - **Ceanataur S:** Has Razor Sharp and more points in Expert compared to LR Ceanataur. Not necessary to progression, but if you want High Rank defense for less Armor Sphere investment, this is okay.
 
 - **Rathalos S:** High Rank Rathalos is more of the same, with more points in Attack than LR. Great for progressing into G-Rank.
 
-- **Rathalos Mixset S:** Just replace all of the parts from the Low Rank versionwith their High Rank equivalents and you can get this, which is also solid for going into G-Rank, especially since your G-Rank Progression weapons will initially have low-ass Sharpness.
+- **Rathalos Mixset S:** Just replace all of the parts from the Low Rank version with their High Rank equivalents and you can get this, which is also solid for going into G-Rank, especially since your G-Rank Progression weapons will initially have low-ass Sharpness.
 
-- **Silver Sol:** A variant of Rathalos’s set, provides Weakness Exploitand Critical Boost. If you like pain, then you can farm for this, but I don’t see much point.
+- **Silver Sol:** A variant of Rathalos’s set, provides Weakness Exploit and Critical Boost. If you like pain, then you can farm for this, but I don’t see much point.
 
-- **Hayasol:** The Gen Meta set, if you can withstand 100% completionof Low Rank Village, is quite solid for G-Rank Progression. I’ve heard stories about peoplegetting to HR Break with this set alone, so if you’re a completionist, you should make this.
+- **Hayasol:** The Gen Meta set, if you can withstand 100% completionof Low Rank Village, is quite solid for G-Rank Progression. I’ve heard stories about people getting to HR Break with this set alone, so if you’re a completionist, you should make this.
 
 **G-Rank (Hub G1-G4*)**
 
@@ -625,7 +625,7 @@ As HH, you can use the typical Blademaster skillset.Sharpness +2 is more useful 
 
 - **Rathalos Mixset X:** This mixset sacrifices the points in Earplugs for Razor Sharp, which can be useful for some HHs. This is made of **Rathalos Helm X**, **Rathalos Mail X**, **Rathalos Vambraces X**, **Vaik Faulds X**, and **Bnahabra Boots X**.
 
-- **Jho Ceana:** The Jho Ceana set, made up of **Esurient XR** and CeanataurXR armor parts alternating, provides Sharpness +2 and Razor Sharp at base, which makes it somewhat useful for HH. I do recommend mixing for sets with just Sharpness +2 or even without other Sharpness skills though.
+- **Jho Ceana:** The Jho Ceana set, made up of **Esurient XR** and Ceanataur XR armor parts alternating, provides Sharpness +2 and Razor Sharp at base, which makes it somewhat useful for HH. I do recommend mixing for sets with just Sharpness +2 or even without other Sharpness skills though.
 
 ### Skill Recommendations
 
@@ -637,15 +637,15 @@ As HH, you can use the typical Blademaster skillset.Sharpness +2 is more useful 
 
 - **Critical Eye:** This skill is more useful when you’re rounding out a set, than as anything you should focus on. Weakness Exploit and the natural Affinity factorsin more heavily than the Affinity you can get from this.
 
-- **Challenger +2:** G-Rank Monsters enrage a lot, which makes this skilluseful. Also good for rounding out a set.
+- **Challenger +2:** G-Rank Monsters enrage a lot, which makes this skill useful. Also good for rounding out a set.
 
 - **Razor Sharp:** Only situationally useful. Absolute Readiness and the speed at which HH hits at is low enough to make Razor Sharp not as useful on HH than other Blademaster weapons, but some HHs can use this.
 
-- **Horn Maestro / Flying Pub Soul:** Increases the duration and duration recovery of your Melodies. The Double Note system exists, so Horn Maestro isn’t nearly as useful in this game as it was in previous games, so it can be ignored. If you have 5 slots spare somehowthan you can get this. Flying Pub Soul is the same, except it adds a negligible +10% KO to your attacks.
+- **Horn Maestro / Flying Pub Soul:** Increases the duration and duration recovery of your Melodies. The Double Note system exists, so Horn Maestro isn’t nearly as useful in this game as it was in previous games, so it can be ignored. If you have 5 slots spare somehow than you can get this. Flying Pub Soul is the same, except it adds a negligible +10% KO to your attacks.
 
 ## Final Thoughts
 
-HH still lags behind the rest of the groups when it comes to kill speed, presumably due to its ‘supportive’ capabilities. Furthermore, it’s a shamethat the HH HAs are so mediocre, and the styles merely ‘okay’ at best. Despite this, a good HH usercan take advantage of the weird hitboxes while simultaneously upkeeping the party’s buffs, and so a good HH user is still a valuable part of the team. Looking for more guides? Great Sword Long Sword Sword and Shield Dual Blades Hammer Lance Gunlance Switch Axe Charge Blade Insect Glaive Light Bowgun Heavy Bowgun Bow Prowler
+HH still lags behind the rest of the groups when it comes to kill speed, presumably due to its ‘supportive’ capabilities. Furthermore, it’s a shamethat the HH HAs are so mediocre, and the styles merely ‘okay’ at best. Despite this, a good HH user can take advantage of the weird hitboxes while simultaneously upkeeping the party’s buffs, and so a good HH user is still a valuable part of the team. Looking for more guides? Great Sword Long Sword Sword and Shield Dual Blades Hammer Lance Gunlance Switch Axe Charge Blade Insect Glaive Light Bowgun Heavy Bowgun Bow Prowler
 
 Or a damage calculator? Try Yet Another Damage Calculator Unite! Love the guide? Then consider donating! YAWG and the Yet Another series of Guides and Tools will always be free to use.
 

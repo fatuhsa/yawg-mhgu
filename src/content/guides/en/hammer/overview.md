@@ -17,11 +17,13 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Intro
 
-Hammer is the more offensive of two Impact-type weaponsin the game, mainly dealing damage based on different hitzones than most other weapons. Hammer has the ability to KO or Stun monsters with repeated strikes to the head, and mastery of Hammer play will see you be extremely effective on monsters with exposed heads. Plus, it just feels great every time you land a golf swing, right?! Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
+Hammer is the more offensive of two Impact-type weapons in the game, mainly dealing damage based on different hitzones than most other weapons.
+
+Hammer has the ability to KO or Stun monsters with repeated strikes to the head, and mastery of Hammer play will see you be extremely effective on monsters with exposed heads. Plus, it just feels great every time you land a golf swing, right?!
 
 ### Purpose
 
-This guide is meant for new players of Monster Hunter Generations Ultimate (MHGU) or for people who wanna bash monster’s skulls in with Hammerfor the first time. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
+This guide is meant for new players of Monster Hunter Generations Ultimate (MHGU) or for people who wanna bash monster’s skulls in with Hammer for the first time. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
 
 ### Guide Contents
 
@@ -31,7 +33,7 @@ This guide will contain a comprehensive guide on Hammer controls, commentary on 
 
 ### How Do I Play Hammer?
 
-- Press and hold R to charge. Charging takes up Staminawhile you’re charging, and different levels of charge will be different moves. Furthermore, the moves will be different if you’re moving or if you’re idle when you release R.
+- Press and hold R to charge. Charging takes up Stamina while you’re charging, and different levels of charge will be different moves. Furthermore, the moves will be different if you’re moving or if you’re idle when you release R.
 
 - From idle, X will deal more damage, and more Exhaust, but A will give you super armor for the entirety of your combo and deals more KO. Choose based on whether or not you’ll be tripped when you’re mid-combo.
 
@@ -63,7 +65,7 @@ This guide will contain a comprehensive guide on Hammer controls, commentary on 
 
 - In practice, Charge 3 Attacks are especially rare, except when used from a ledge. If you’re charging to Charge 3, then it’s usually in your best interest to cancel yourself.
 
-- Counting KO Values can let you attack more than you normally would. Strong predictions, as well as knowledge of the monster’s KO thresholds andcurrent KO modifier, will benefit advanced players, though you’ll tend to get a feel for when monsters will be KO’d after a while of playing Hammer.
+- Counting KO Values can let you attack more than you normally would. Strong predictions, as well as knowledge of the monster’s KO thresholds and current KO modifier, will benefit advanced players, though you’ll tend to get a feel for when monsters will be KO’d after a while of playing Hammer.
 
 - Counting stagger and exhaust values are much in the same vein as keeping track of KO values, but is more difficult than KO. The formerrelies on knowing how much damage you’re dealing and the latter relies on knowing your Exhaustdamage of each of your moves.
 
@@ -77,17 +79,17 @@ This guide will contain a comprehensive guide on Hammer controls, commentary on 
 
 - Alchemy’s ability to generate Earplugs and to not use the Spin Attack is surprisingly decent.
 
-- None of Hammer’s arts particularly stand out.Most setups just use Absolute Evasion and Absolute Readiness for the most part.
+- None of Hammer’s arts particularly stand out. Most setups just use Absolute Evasion and Absolute Readiness for the most part.
 
 - Spinning Meteor deals damage and Exhaust decentlyenough, and Typhoon Trigger is more focused on KOs.
 
 - Provoke is only useful in multiplayer, and only gives you a slight buff to your Attack and Defense otherwise.
 
-- Impact Press’s shockwaves are cool, but the effectis only slight.
+- Impact Press’s shockwaves are cool, but the effect is only slight.
 
-- Earplugs and HG Earplugs are both useful since they let you ignore roars. Roars usually keep the monster’s head still, which means you can slam the monster’s head more than you usually would. Remember to check if the monster you’re huntingneeds what grade of Earplugs, or even if you need them at all.
+- Earplugs and HG Earplugs are both useful since they let you ignore roars. Roars usually keep the monster’s head still, which means you can slam the monster’s head more than you usually would. Remember to check if the monster you’re hunting needs what grade of Earplugs, or even if you need them at all.
 
-- Razor Sharp isn’t really needed on Hammer.Use Sharpness+1/2 depending on what you need instead.
+- Razor Sharp isn’t really needed on Hammer. Use Sharpness+1/2 depending on what you need instead.
 
 - Focus isn’t really needed either, as you need to keep control over what charge attack you use.
 

@@ -19,7 +19,7 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 ### Guild Style
 
-Two Hunter Art slots (1 SP Art). Allows you to performboth hit and run tactics as well as the charged combo attacks!
+Two Hunter Art slots (1 SP Art). Allows you to perform both hit and run tactics as well as the charged combo attacks!
 
 - X - Vertical Slash - 48% damage
 
@@ -73,9 +73,9 @@ Guild Style is the classic Great Sword style, notorious for being hard to master
 
 - Absolute Readiness
 
-The Basics While sheathed, X, Side + B, Y. The simplest hit-and-run technique for GS. It’s okayto use this a lot at first, before you get used to monster timings.
+The Basics While sheathed, X, Side + B, Y. The simplest hit-and-run technique for GS. It’s okay to use this a lot at first, before you get used to monster timings.
 
-The Simple Charge While sheathed, X (hold), release, Side + B, Y. The classic GS bread-and-butter technique. Rememberto vary up the charge levels based on the opening you’re given.
+The Simple Charge While sheathed, X (hold), release, Side + B, Y. The classic GS bread-and-butter technique. Remember to vary up the charge levels based on the opening you’re given.
 
 The Works While sheathed, X (hold), release, X, Back + X (hold),release, X, Side + B, Y. This variation includes the Strong Charge, and should be used for a downed monster.
 
@@ -105,7 +105,7 @@ The Kicking Mule While Guarding, X, X, X (hold), release. A simpler combo simila
 
 ### Aerial Style
 
-1 Hunter Art slot (1 SP Art). Slam and jam monsterswith repeated Charge attacks from the air, and even perform a slight jumping attack when unsheathing!
+1 Hunter Art slot (1 SP Art). Slam and jam monsters with repeated Charge attacks from the air, and even perform a slight jumping attack when unsheathing!
 
 - Cannot Side Slap after a Kick.
 
@@ -139,11 +139,11 @@ Aerial Style lets you perform faster charges while you’re midair, and makes yo
 
 The Slam ‘n Jam While Sheathed, Forward + X, B, then Post-Aerial Hop, X (hold), release, A. That small leap forward is pretty useful, especially since you don’t want to maneuver around with the awkward Aerial Hop. Use it wherever you can.
 
-The Three-peat B, then Post-Aerial Hop, X (hold), release, X, (repeat) This one-two-three combo lets you Aerial Hop, AerialCharge, and Aerial Side Slash. Useful if the monster’s down.
+The Three-peat B, then Post-Aerial Hop, X (hold), release, X, (repeat) This one-two-three combo lets you Aerial Hop, Aerial Charge, and Aerial Side Slash. Useful if the monster’s down.
 
 ### Adept Style
 
-1 Hunter Art slot (1 SP Art). Use the Adept Dodgeto dodge attacks, then counter with a chargeable rising slash, which can lead to a charge attack which charges faster than normal!
+1 Hunter Art slot (1 SP Art). Use the Adept Dodge to dodge attacks, then counter with a chargeable rising slash, which can lead to a charge attack which charges faster than normal!
 
 - Cannot Strong Charge.
 
@@ -167,11 +167,11 @@ Adept Style can let you pump out a lot of damage in a short amount of time, and 
 
 - Absolute Readiness
 
-The Ultra Post-Adept Dodge, X (hold), release, X (hold), release,X. Pray to god that you can land this full combo, otherwise you might just look very stupid. This is the standard that you should try to perform, but remember the basic rule about charging: Timing is everything. Don’t charge too long, or you might endup missing.
+The Ultra Post-Adept Dodge, X (hold), release, X (hold), release,X. Pray to god that you can land this full combo, otherwise you might just look very stupid. This is the standard that you should try to perform, but remember the basic rule about charging: Timing is everything. Don’t charge too long, or you might end up missing.
 
 ### Valor Style
 
-1 Hunter Art slot (1 SP Art). Fill the Valor Gaugeto enhance your charge attacks and allow yourself to move during them! In any state:
+1 Hunter Art slot (1 SP Art). Fill the Valor Gauge to enhance your charge attacks and allow yourself to move during them! In any state:
 
 - Cannot Strong Charge.
 
@@ -229,7 +229,7 @@ The Ultra Post-Adept Dodge, X (hold), release, X (hold), release,X. Pray to god 
 
 - Valor Charge Dash Lv. 3- 112% damage, +30% Sharpness, +200% Element
 
-- After any Valor Charge Attack, A - Valor FinisherSide Slash (Level and damage dealt depends on Valor Charge performed.)
+- After any Valor Charge Attack, A - Valor Finisher Side Slash (Level and damage dealt depends on Valor Charge performed.)
 
 - Valor Finisher Side Slash Lv. 0- 48% damage
 
@@ -265,7 +265,7 @@ The Charging Dash While in Valor State, unsheathed: X (hold), A. This should be 
 
 - To charge the Alchemy Gauge quickly, perform Charge attacks and Alchemy Side Slash.
 
-Alchemy Style lets you use an Alchemy Barrel alongsidethe typical Striker GS fare, except you can Overcharge. Granted, this means you don’t lose much in comparison to the other styles, and you actually gain an attack. However, Alchemy Side Slashis super slow, and it has a crap ton of recovery frames where you can’t do anything. I suggest treatingthis like Striker GS, except you can Overcharge.
+Alchemy Style lets you use an Alchemy Barrel alongsidethe typical Striker GS fare, except you can Overcharge. Granted, this means you don’t lose much in comparison to the other styles, and you actually gain an attack. However, Alchemy Side Slash is super slow, and it has a crap ton of recovery frames where you can’t do anything. I suggest treatingthis like Striker GS, except you can Overcharge.
 
 **Recommended Hunter Arts:**
 

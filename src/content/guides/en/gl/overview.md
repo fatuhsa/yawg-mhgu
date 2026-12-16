@@ -21,8 +21,6 @@ Special Thanks to: Kapu#1178 for giving it a once-over and providing feedback be
 
 The only weapon that can poke and boom at the same time, Gunlance! Build up heat by shelling, then lock your heat by Wyvernsfire! Use that heat to deal more damage with your thrusts! Use different shell types for different purposes, and blow down the monster with explosions!
 
-Please do not attempt to request edit access. Your request will be ignored. If you have feedback or comments on this guide, please contact Awesomeosity#2516 on Discord. By no means will contact result in changes to the guide.
-
 ### Purpose
 
 This guide is meant for new players of Monster Hunter Generations Ultimate (MHGU) or for players who haven’t played Blademaster in the old-school games, and wish to play as Gunlance. Note that this guide will not assume any prior knowledge, regardless of games played before in the Monster Hunter series.
@@ -39,9 +37,9 @@ This guide will contain a comprehensive guide on GL controls, commentary on GL s
 
 - You must shell in order to increase the Heat Gauge, which you see in the top-left. Each color of the gauge corresponds to a different amount of raw boost, Yellow being none, Orange 15%, and Red 20%.
 
-- Making the Heat Gauge fill completely will completelyempty the Heat Gauge and force you to overheat, preventing the Heat Gauge from moving.
+- Making the Heat Gauge fill completely will completely empty the Heat Gauge and force you to overheat, preventing the Heat Gauge from moving.
 
-- Time and attacks with thrusts will reduce your Heatby small amounts.
+- Time and attacks with thrusts will reduce your Heat by small amounts.
 
 - To lock the Heat Gauge safely, perform Wyvernsfire with R + X + A. Performing this will lock your Heat Gauge while your Gunlance cools down, but it also reduces your heat by a small amount when performed.
 
@@ -65,7 +63,7 @@ This guide will contain a comprehensive guide on GL controls, commentary on GL s
 
 6. Normal: Has a standard explosion radius as well asa standard Heat Gauge. Best at Full Bursts. Loads 5 shots.
 
-7. Long: Has an increased range and the Red portion of the Gauge is extended. Good at both Full Bursts and Charged Shots, but deals more damagewith WyvernsFire. Loads 3 shots.
+7. Long: Has an increased range and the Red portion of the Gauge is extended. Good at both Full Bursts and Charged Shots, but deals more damage with Wyverns Fire. Loads 3 shots.
 
 8. Wide: Spreads out over a wider area and the Orange potion of the Gauge is extended. Good at Charged Shots, but is weak at Full Bursts. Loads2 shots.
 
@@ -91,9 +89,9 @@ This guide will contain a comprehensive guide on GL controls, commentary on GL s
 
 - Alchemy Gunlance lets you Wyvernsfire more often and doesn’t let you perform Upswing mid-combo in exchange for the Alchemy Barrel.
 
-- The Gunlance HAs are hit and miss.On the one hand you have Dragon’s Breath, which maxes your Heat Gauge and locks it there for a few minutes, and is fantastic, as well as Blast Dash which gives Gunlance some much-needed mobility.
+- The Gunlance HAs are hit and miss. On the one hand you have Dragon’s Breath, which maxes your Heat Gauge and locks it there for a few minutes, and is fantastic, as well as Blast Dash which gives Gunlance some much-needed mobility.
 
-- On the other hand you have the mediocre Dragon Blastwhich deals fixed damage while you stay still as well as the sadly disappointing AA Flares, which is basically a shell combo.
+- On the other hand you have the mediocre Dragon Blast which deals fixed damage while you stay still as well as the sadly disappointing AA Flares, which is basically a shell combo.
 
 ### Cool Stuff
 
@@ -107,6 +105,6 @@ This guide will contain a comprehensive guide on GL controls, commentary on GL s
 
 - Some attacks that reload shells while doing so have higher damage if you load shells successfully.
 
-- You can backstep further as with Lance by pressingBack on the Control Stick at the same time you hop back.
+- You can backstep further as with Lance by pressing Back on the Control Stick at the same time you hop back.
 
 - Like Lance, you can unsheathe into a guard by pressingR + X + A. Especially useful on Adept styles since you can gapclose by dashing in and immediately Adept Guard an attack.

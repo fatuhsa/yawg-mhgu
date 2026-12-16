@@ -1,5 +1,6 @@
 ---
 import DocsLayout from '@/layouts/DocsLayout.astro';
+import WeaponIcon from '@/components/WeaponIcon.astro';
 import manifest from '../../data/yawg-manifest.json';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -7,7 +8,7 @@ import { Separator } from '@/components/ui/separator';
 import { buttonVariants } from '@/components/ui/button';
 import { sectionHref } from '@/lib/guides';
 import { SITE_URL, UI_STRINGS, localePath, type Locale } from '@/lib/i18n';
-import { ExternalLink, BookOpen, Code2, FileText, Calculator, Award, Sparkles } from 'lucide-react';
+import { ExternalLink, BookOpen, Code2, FileText, Calculator, Award, Sparkles, Image } from 'lucide-react';
 
 interface Props {
   locale: Locale;
@@ -19,6 +20,7 @@ const t = UI_STRINGS[locale];
 const headings = [
   { depth: 2, slug: 'web-project', text: t.aboutSiteHeading },
   { depth: 2, slug: 'original-author', text: t.originalGuidesHeading },
+  { depth: 2, slug: 'game-assets', text: t.gameAssetsHeading },
   { depth: 2, slug: 'community-mods', text: t.communityModsHeading },
   { depth: 2, slug: 'source-documents', text: t.allSourcesHeading },
 ];
@@ -157,6 +159,37 @@ const jsonLd = {
       </div>
     </section>
 
+    <section id="game-assets" class="space-y-3.5 scroll-mt-20">
+      <div class="flex items-center gap-2">
+        <Image className="h-5 w-5 text-primary" />
+        <h2 class="text-xl sm:text-2xl font-semibold tracking-tight">{t.gameAssetsHeading}</h2>
+      </div>
+
+      <Card>
+        <CardHeader className="p-4 sm:p-5 pb-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <CardTitle className="text-base">{t.mhgenDbTitle}</CardTitle>
+            <Badge variant="secondary" className="text-[11px]">MIT</Badge>
+            <Badge variant="outline" className="text-[11px]">© Capcom</Badge>
+          </div>
+          <CardDescription className="text-sm leading-relaxed">
+            {t.mhgenDbDesc}
+          </CardDescription>
+        </CardHeader>
+        <CardContent className="p-4 sm:p-5 pt-0">
+          <a
+            href="https://github.com/gatheringhallstudios/MHGenDatabase"
+            target="_blank"
+            rel="noopener noreferrer"
+            class={buttonVariants({ variant: 'outline', size: 'sm' })}
+          >
+            {t.viewAssetsRepo}
+            <ExternalLink className="h-3.5 w-3.5" />
+          </a>
+        </CardContent>
+      </Card>
+    </section>
+
     <section id="community-mods" class="space-y-3.5 scroll-mt-20">
       <div class="flex items-center gap-2">
         <Sparkles className="h-5 w-5 text-primary" />
@@ -209,7 +242,10 @@ const jsonLd = {
           return (
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 hover:bg-accent/30 transition-colors">
               <div class="min-w-0 space-y-1">
-                <div class="flex flex-wrap items-center gap-2">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded border bg-muted/60 dark:bg-secondary/80">
+                    <WeaponIcon weaponSlug={slugLower} class="h-[18px] w-[18px]" />
+                  </span>
                   <span class="font-medium text-sm sm:text-base text-foreground">{g.title}</span>
                   <Badge variant="outline" className="text-[11px]">
                     {isKet ? t.eightFortes : t.all6Styles}

@@ -1,13 +1,14 @@
 ---
 import { render } from 'astro:content';
 import DocsLayout from '@/layouts/DocsLayout.astro';
+import WeaponIcon from '@/components/WeaponIcon.astro';
 import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { StyleTabs } from '@/components/islands/StyleTabs';
-import { sectionHref, splitStylesHtml, wrapTablesHtml, type GuideEntry } from '@/lib/guides';
+import { sectionHref, splitStylesHtml, processGuideHtml, type GuideEntry } from '@/lib/guides';
 import { SITE_URL, UI_STRINGS, localePath, type Locale } from '@/lib/i18n';
-import { ChevronLeft, ChevronRight, List } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ChevronDown, List } from 'lucide-react';
 
 interface Props {
   guide: GuideEntry;
@@ -31,7 +32,7 @@ const categoryVariant =
 const isStylesPage = guide.data.section === 'styles';
 const rawRenderedHtml = guide.rendered?.html ?? '';
 const stylesParsed = isStylesPage ? splitStylesHtml(rawRenderedHtml) : null;
-const articleHtml = !isStylesPage && rawRenderedHtml ? wrapTablesHtml(rawRenderedHtml) : '';
+const articleHtml = !isStylesPage && rawRenderedHtml ? processGuideHtml(rawRenderedHtml, guide.data.section) : '';
 const jumpHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
 
 const pageUrl = `${SITE_URL}${sectionHref(guide.data.weaponSlug, guide.data.section, locale)}`;
@@ -95,59 +96,88 @@ const jsonLd = [
   ogType="article"
   jsonLd={jsonLd}
 >
-  <nav class="mb-3 flex items-center gap-1.5 text-xs text-muted-foreground" aria-label="Breadcrumb">
-    <a href={localePath(locale, '/')} class="hover:text-foreground transition-colors">{t.allWeapons}</a>
-    <span>/</span>
+  <nav class="mb-0.5 flex items-center gap-1 text-xs text-muted-foreground" aria-label="Breadcrumb">
+    <a
+      href={localePath(locale, '/')}
+      class="inline-flex min-h-[44px] sm:min-h-0 items-center -ml-2 px-2 py-1 rounded-md hover:text-foreground transition-colors"
+    >
+      {t.allWeapons}
+    </a>
+    <span aria-hidden="true">/</span>
     <span class="text-foreground font-medium truncate">{guide.data.weapon}</span>
   </nav>
 
-  <header class="space-y-2 pb-5 sm:pb-6">
-    <div class="flex flex-wrap items-center gap-2">
-      <Badge variant={categoryVariant}>{guide.data.category}</Badge>
-      <Badge variant="outline" className="font-mono">{guide.data.abbr}</Badge>
-      <span class="text-xs font-medium text-muted-foreground">·</span>
-      <span class="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-        {guide.data.sectionLabel}
+  <header class="pb-3 sm:pb-4">
+    <div class="flex items-center gap-3">
+      <span class="flex h-10 w-10 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-lg border bg-muted/60 dark:bg-secondary/80">
+        <WeaponIcon weaponSlug={guide.data.weaponSlug} class="h-7 w-7" eager={true} />
       </span>
+      <div class="min-w-0 flex-1">
+        <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+          <h1 class="text-[1.75rem] sm:text-[2.25rem] font-bold tracking-[-0.025em] leading-[1.12] text-foreground">
+            {guide.data.weapon}
+          </h1>
+          <Badge variant={categoryVariant} className="text-[11px] font-medium">
+            {guide.data.category}
+          </Badge>
+        </div>
+      </div>
     </div>
-    <h1 class="text-2xl sm:text-[2.25rem] font-bold tracking-[-0.025em] leading-[1.15] text-foreground">
-      {guide.data.weapon}
-    </h1>
   </header>
 
-  <div class="mb-6 flex items-center gap-1 overflow-x-auto no-scrollbar rounded-lg border bg-muted/50 p-1">
-    {weaponSections.map((sec) => {
-      const active = sec.data.section === guide.data.section;
-      return (
-        <a
-          href={sectionHref(sec.data.weaponSlug, sec.data.section, locale)}
-          class={`shrink-0 inline-flex items-center min-h-[44px] sm:min-h-0 rounded-md px-3 py-2 sm:py-1.5 text-xs sm:text-sm transition-colors ${
-            active
-              ? 'bg-background text-foreground font-semibold shadow-xs'
-              : 'text-muted-foreground font-medium hover:text-foreground'
-          }`}
-        >
-          {sec.data.sectionLabel}
-        </a>
-      );
-    })}
+  <!-- Level 1 Page Navigation: Sticky Underline Tabs (distinct from Level 2 segmented Style pills) -->
+  <div class="sticky top-14 z-30 -mx-4 px-4 sm:mx-0 sm:px-0 mb-4 sm:mb-5 bg-background/95 backdrop-blur-md">
+    <div class="relative border-b border-border">
+      <nav
+        aria-label="Guide sections"
+        data-section-tabs
+        class="flex items-center gap-1 overflow-x-auto no-scrollbar -mb-px"
+      >
+        {weaponSections.map((sec) => {
+          const active = sec.data.section === guide.data.section;
+          const shortLabel = t.shortSectionLabels[sec.data.section];
+          return (
+            <a
+              href={sectionHref(sec.data.weaponSlug, sec.data.section, locale)}
+              aria-current={active ? 'page' : undefined}
+              data-active-tab={active ? 'true' : undefined}
+              class={`shrink-0 inline-flex items-center min-h-[44px] px-3 sm:px-3.5 text-sm border-b-2 transition-colors ${
+                active
+                  ? 'border-primary text-foreground font-semibold'
+                  : 'border-transparent text-muted-foreground font-medium hover:text-foreground hover:border-border'
+              }`}
+            >
+              <span class="sm:hidden">{shortLabel}</span>
+              <span class="hidden sm:inline">{sec.data.sectionLabel}</span>
+            </a>
+          );
+        })}
+      </nav>
+      <div
+        class="pointer-events-none absolute inset-y-0 right-0 w-6 bg-gradient-to-l from-background to-transparent sm:hidden"
+        aria-hidden="true"
+      />
+    </div>
   </div>
 
   {!isStylesPage && jumpHeadings.length > 2 && (
-    <details class="xl:hidden mb-6 rounded-xl border bg-card px-4 py-3 text-sm">
-      <summary class="flex cursor-pointer items-center justify-between font-medium list-none select-none">
-        <span class="inline-flex items-center gap-2">
-          <List className="h-4 w-4 text-primary" />
-          {t.jumpToSection}
+    <details class="xl:hidden group mb-5 rounded-lg border border-border bg-card/80 text-sm">
+      <summary class="flex min-h-[44px] cursor-pointer items-center justify-between gap-2 px-3.5 py-2 font-medium list-none select-none">
+        <span class="inline-flex items-center gap-2 text-foreground">
+          <List className="h-4 w-4 text-primary shrink-0" />
+          <span>{t.jumpToSection}</span>
         </span>
-        <span class="text-xs text-muted-foreground">{t.sectionsCount(jumpHeadings.length)}</span>
+        <span class="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
+          <span>{t.sectionsCount(jumpHeadings.length)}</span>
+          <ChevronDown className="h-4 w-4 transition-transform duration-150 group-open:rotate-180" />
+        </span>
       </summary>
-      <ul class="mt-3 space-y-1.5 border-t pt-3 text-xs sm:text-sm">
+      <ul class="space-y-0.5 border-t border-border px-3.5 py-2.5 text-xs sm:text-sm">
         {jumpHeadings.map((h) => (
           <li class={h.depth === 3 ? 'pl-4' : ''}>
             <a
               href={`#${h.slug}`}
-              class="block py-1 text-muted-foreground hover:text-primary transition-colors"
+              class="flex min-h-[38px] items-center py-1 text-muted-foreground hover:text-primary transition-colors"
             >
               {h.text}
             </a>
@@ -207,4 +237,11 @@ const jsonLd = [
       <div />
     )}
   </nav>
+
+  <script is:inline>
+    const activeTab = document.querySelector('[data-section-tabs] [data-active-tab="true"]');
+    if (activeTab && typeof activeTab.scrollIntoView === 'function') {
+      activeTab.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'instant' });
+    }
+  </script>
 </DocsLayout>

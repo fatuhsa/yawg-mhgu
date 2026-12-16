@@ -21,8 +21,6 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 Ket itu payah.
 
-Mohon jangan mencoba meminta akses edit. Permintaanmu akan diabaikan. Jika kamu memiliki masukan atau komentar mengenai panduan ini, silakan hubungi Awesomeosity#2516 di Discord. Menghubungi tidak akan pernah berujung pada perubahan apa pun pada panduan ini.
-
 Jika kamu menganggap panduan ini serius, kamu bodoh. Silakan cari panduan Prowler lain yang lebih serius di luar sana jika kamu menginginkan set yang benar-benar layak.
 
 ### Tujuan

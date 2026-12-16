@@ -15,7 +15,7 @@ summary: "Play as a Palico using Support Moves, Boomerangs, and 8 Fortes."
 styles: ["Charisma", "Fighting", "Protection", "Assist", "Healing", "Bombing", "Gathering", "Beast"]
 sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
-## ContrOwOs
+## Contr Ow Os
 
 ### Basic Controls
 

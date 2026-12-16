@@ -17,7 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Introducción
 
-Hammer es la más ofensiva de las dos armas de tipo Impact en el juego, infligiendo daño principalmente en hitzones distintas a las de la mayoría de las demás armas. Hammer tiene la capacidad de causar KO o Stun a los monstruos con golpes repetidos en la cabeza, y dominar el juego con Hammer te hará extremadamente efectivo contra monstruos con cabezas expuestas. Además, se siente genial cada vez que aciertas un golf swing, ¿verdad? Por favor, no intentes solicitar acceso de edición. Tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta con Awesomeosity#2516 en Discord. De ningún modo el contacto resultará en cambios a la guía.
+Hammer es la más ofensiva de las dos armas de tipo Impact en el juego, infligiendo daño principalmente en hitzones distintas a las de la mayoría de las demás armas.
+
+Hammer tiene la capacidad de causar KO o Stun a los monstruos con golpes repetidos en la cabeza, y dominar el juego con Hammer te hará extremadamente efectivo contra monstruos con cabezas expuestas. Además, se siente genial cada vez que aciertas un golf swing, ¿verdad?
 
 ### Propósito
 

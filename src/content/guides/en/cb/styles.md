@@ -19,7 +19,7 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 ### Guild Style
 
-Two Hunter Art slots (1 SP Art). Has the power toShield Thrust and Quick Charge, as well as perform SAEDs and Ultras whenever you want to. Sword Mode:
+Two Hunter Art slots (1 SP Art). Has the power to Shield Thrust and Quick Charge, as well as perform SAEDs and Ultras whenever you want to. Sword Mode:
 
 - X - Forward Slice - 14% damage
 
@@ -41,11 +41,11 @@ Two Hunter Art slots (1 SP Art). Has the power toShield Thrust and Quick Charge,
 
 - R (hold) - Guard
 
-- R + A - Charge Phials(If background on phials is Yellow, loads 3 phials. If the background on phials is Red, load 5 phials. With Load Up, the amountcharged is 5 and 10, respectively.)
+- R + A - Charge Phials(If background on phials is Yellow, loads 3 phials. If the background on phials is Red, load 5 phials. With Load Up, the amount charged is 5 and 10, respectively.)
 
-- After Charge Phials, X -Upward Slice (If Phials wereCharged, applies a Mini Phial Burst.)
+- After Charge Phials, X -Upward Slice (If Phials were Charged, applies a Mini Phial Burst.)
 
-- After Charge Phials while Phials can be Charged (hasa Red or Yellow background), A - Amped Elemental Discharge (ITransitions to Axe Modeimmediately, consumes 1 phial if able, applies one Elemental Discharge.)- 20% damage
+- After Charge Phials while Phials can be Charged (hasa Red or Yellow background), A - Amped Elemental Discharge (ITransitions to Axe Mode immediately, consumes 1 phial if able, applies one Elemental Discharge.)- 20% damage
 
 - R + X - Morph to Axe Attack (Has a GP at the beginning of the attack.) - 42% damage
 
@@ -105,7 +105,7 @@ Full Chain Super Axe Mode, with at least 3 Phials charged: Forward + A, A, A, Ba
 
 ### Striker Style
 
-3 Hunter Art slots (1 SP Art). Removes the abilityto Shield Thrust but gains more damage in Axe Mode when Shield is Charged. Sword Mode:
+3 Hunter Art slots (1 SP Art). Removes the ability to Shield Thrust but gains more damage in Axe Mode when Shield is Charged. Sword Mode:
 
 - Cannot Shield Thrust.
 
@@ -113,7 +113,7 @@ Full Chain Super Axe Mode, with at least 3 Phials charged: Forward + A, A, A, Ba
 
 - Red Shield grants +20% damage rather than +15%.
 
-Striker Style is favored for the extra boost that Red Shield grants, as well as removing Yellow Shield’s combo path entirely, which was a mistake in the first place. This does mean you’ll have to perform the SAED cancellation each and every time you want to (re)charge your Shield, but in practice this doesn’t mean much. The GP on the Draw Slash attackis also nice, since it lets you gapclose safely and effectively.
+Striker Style is favored for the extra boost that Red Shield grants, as well as removing Yellow Shield’s combo path entirely, which was a mistake in the first place. This does mean you’ll have to perform the SAED cancellation each and every time you want to (re)charge your Shield, but in practice this doesn’t mean much. The GP on the Draw Slash attack is also nice, since it lets you gapclose safely and effectively.
 
 **Recommended Hunter Arts:**
 
@@ -125,13 +125,13 @@ Striker Style is favored for the extra boost that Red Shield grants, as well as 
 
 Roundslash Spam Sword Mode:X + A, X, X, (repeat) side + B, X Gapcloses, then proceeds to spam round slashes. Good for quickly charging up your phials, while providing protection through GPs.
 
-Axe Gapcloser Axe Mode: Forward + X, A, A, Back + X (if Shield Chargeactive) A slightly extended combo Axe Combo that starts with an approach option that ends in a Super.
+Axe Gapcloser Axe Mode: Forward + X, A, A, Back + X (if Shield Charge active) A slightly extended combo Axe Combo that starts with an approach option that ends in a Super.
 
-Axe Infinite Axe Mode: Forward + X, (repeat) X, X A phialless option to deal damage in Axe Mode. There’snot gonna be many cases where this is used, though.
+Axe Infinite Axe Mode: Forward + X, (repeat) X, X A phial less option to deal damage in Axe Mode. There’snot gonna be many cases where this is used, though.
 
 ### Aerial Style
 
-1 Hunter Art slot (1 SP Art). Prevents you from ChargeSlashing on the ground, but lets you perform Aerial Charge Slashes, and in Axe Mode, lets you performAerial AEDs, which are more effective than standard AEDs. Sword Mode:
+1 Hunter Art slot (1 SP Art). Prevents you from Charge Slashing on the ground, but lets you perform Aerial Charge Slashes, and in Axe Mode, lets you perform Aerial AEDs, which are more effective than standard AEDs. Sword Mode:
 
 - Cannot Charge Slash, only Uncharged Slashes on the ground.
 
@@ -165,7 +165,7 @@ Aerial AED Axe Mode: Forward + X, B, then Post-Aerial Hop, A Uses a gapclose the
 
 ### Adept Style
 
-1 Hunter Art slot (1 SP Art). Use the power of bothAdept Guards and Adept Evades to quickly charge and use up your phials! Sword Mode:
+1 Hunter Art slot (1 SP Art). Use the power of both Adept Guards and Adept Evades to quickly charge and use up your phials! Sword Mode:
 
 - Cannot Quick Charge.
 
@@ -189,7 +189,7 @@ Aerial AED Axe Mode: Forward + X, B, then Post-Aerial Hop, A Uses a gapclose the
 
 - Post-Adept Dodge, R -Morph to Sword
 
-Adept Style rewards masters of both Adept styles by letting you not only quickly charge, but also quickly counterattack in Axe Mode, as well as performingeven faster Charge Slashes after you Adept Guard.
+Adept Style rewards masters of both Adept styles by letting you not only quickly charge, but also quickly counterattack in Axe Mode, as well as performing even faster Charge Slashes after you Adept Guard.
 
 **Recommended Hunter Arts:**
 
@@ -205,7 +205,7 @@ Post Dodge Discharges Axe Mode, or Sheathed with Phials Charged:Post-Adept Dodge
 
 ### Valor Style
 
-1 Hunter Art slot (1 SP Art). Removes your Guard Pointswhile outside of Valor State and makes it more difficult to execute Morph Attacks, but once in Valor State, has GPs when you dash and lets you perform an Infinite AED combo. In any state:
+1 Hunter Art slot (1 SP Art). Removes your Guard Points while outside of Valor State and makes it more difficult to execute Morph Attacks, but once in Valor State, has GPs when you dash and lets you perform an Infinite AED combo. In any state:
 
 - Y - Valor Sheathe Sword Mode:
 
@@ -235,9 +235,9 @@ Post Dodge Discharges Axe Mode, or Sheathed with Phials Charged:Post-Adept Dodge
 
 - Cannot Super AED after AED II. While in Valor State:
 
-- Gains a special Blue Shield that has the same damageboost as a standard Red Shield, but doesn’t apply Guard +1 normally. On GPs, it retains the Guard +1 effect. Also doesn’t perform a Mini Phial Discharge when Guard Pointing. Sword Mode:
+- Gains a special Blue Shield that has the same damage boost as a standard Red Shield, but doesn’t apply Guard +1 normally. On GPs, it retains the Guard +1 effect. Also doesn’t perform a Mini Phial Discharge when Guard Pointing. Sword Mode:
 
-- When performing an Upward Slice after Charge Phialswith Phials ready to be charged, apply a standard phial explosion instead of a mini explosion.
+- When performing an Upward Slice after Charge Phials with Phials ready to be charged, apply a standard phial explosion instead of a mini explosion.
 
 - B - Valor Step (Has GPs on each Valor Step.)
 
@@ -251,13 +251,13 @@ Post Dodge Discharges Axe Mode, or Sheathed with Phials Charged:Post-Adept Dodge
 
 - B - Valor Step
 
-- After AED II, A -Valor AED III(Applies two PhialDischarges over two swings.) - 15% + 70% = 85% damage / 2 hits
+- After AED II, A -Valor AED III(Applies two Phial Discharges over two swings.) - 15% + 70% = 85% damage / 2 hits
 
 - After Valor AED III, A -AED II
 
 - X + A - Valor Ultra AED (Has the same properties as the standard Ultra, but doesn’t consume Blue Shield. Can also be cancelled into the Super in the same way. Deals more damage.)- 25% + 90% = 115% damage / 2 hits
 
-- If not using a phial - 20% + 55% = 75% damage / 2 hits Valor Style really puts your all into the fancy new dash GPs, which allow you to be ultra-aggressive. The instant-Charge Slash from Shield Thrust while in Valor State speeds up your phial acquisition, while the infinite AED combo in Axe Mode consumesthem all for efficient and effective damage. You can even Ultra spam to really pump out a little bit of damage. Recommended Hunter Arts:
+- If not using a phial - 20% + 55% = 75% damage / 2 hits Valor Style really puts your all into the fancy new dash GPs, which allow you to be ultra-aggressive. The instant-Charge Slash from Shield Thrust while in Valor State speeds up your phial acquisition, while the infinite AED combo in Axe Mode consumes them all for efficient and effective damage. You can even Ultra spam to really pump out a little bit of damage. Recommended Hunter Arts:
 
 - Absolute Readiness
 
@@ -273,7 +273,7 @@ Valor Ultra Axe Axe Mode, Valor State, with Phials Charged:A, A, A, X + A An Ult
 
 ### Alchemy Style
 
-3 Hunter Art slots (3 SP Arts). No more Shield Thrustsand Ultras, but you have the Alchemy Barrel, which is just as good, right? Sword Mode:
+3 Hunter Art slots (3 SP Arts). No more Shield Thrusts and Ultras, but you have the Alchemy Barrel, which is just as good, right? Sword Mode:
 
 - Cannot Shield Thrust.
 
@@ -291,7 +291,7 @@ Valor Ultra Axe Axe Mode, Valor State, with Phials Charged:A, A, A, X + A An Ult
 
 - After AED II, X -Downswing
 
-- To charge the Alchemy Barrel quickly, useSuper AED.
+- To charge the Alchemy Barrel quickly, use Super AED.
 
 Alchemy Style is alright to be honest. It gets ridof the Shield Thrust and the pesky Ultra, which people didn’t want to do anyway. You can treat this as Striker CB-lite though, with a barrel.
 
@@ -307,4 +307,4 @@ Chained Charges X + A, (repeat) A, X An infinite loop that charges phials quickl
 
 Super Quick Shield Charge X + A, X + A An extremely quick combo that instantly charges your shield.
 
-The style hierarchy goes Striker > Aerial > Valor > Guild/Adept/Alchemy. Striker’s 5% boost really makes a good difference, and the Dash Slash GP is really handy. Every other style is more or less solid. Aerial is a standout among the fodder since it has the 90% damage SAED, but will need a specific set to work well. Valor CB has the fancy dash GPs and can Ultra whenever without the fear of losing Red Shield. Guild should only be used if youmiss the Shield Bash, Adept if you don’t want to play Valor, and Alchemy if you don’t want to play Striker.
+The style hierarchy goes Striker > Aerial > Valor > Guild/Adept/Alchemy. Striker’s 5% boost really makes a good difference, and the Dash Slash GP is really handy. Every other style is more or less solid. Aerial is a standout among the fodder since it has the 90% damage SAED, but will need a specific set to work well. Valor CB has the fancy dash GPs and can Ultra whenever without the fear of losing Red Shield. Guild should only be used if you miss the Shield Bash, Adept if you don’t want to play Valor, and Alchemy if you don’t want to play Striker.

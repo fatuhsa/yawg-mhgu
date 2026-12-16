@@ -19,7 +19,7 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 ### Guild Style
 
-Two Hunter Art slots (1 SP Art). Has the power ofSiege and the flexibility of un-siege gameplay.
+Two Hunter Art slots (1 SP Art). Has the power of Siege and the flexibility of un-siege gameplay.
 
 - X - Reload (Only performed if the currently loaded shot is not fully loaded.)
 
@@ -41,7 +41,7 @@ Two Hunter Art slots (1 SP Art). Has the power ofSiege and the flexibility of un
 
 - In midair, A - Jumping Shot
 
-Guild Style is your basic HBG gameplay, where youcan play with or without Siege. In general, Siege is normally not used since it basically amputates your ability to dodge things, and monsters can outmaneuver you with basically any attack.
+Guild Style is your basic HBG gameplay, where you can play with or without Siege. In general, Siege is normally not used since it basically amputates your ability to dodge things, and monsters can outmaneuver you with basically any attack.
 
 **Recommended Hunter Arts:**
 
@@ -69,7 +69,7 @@ Striker Style is often quoted to have ‘all the negatives of Limiter Removal bu
 
 1 Hunter Art slot (1 SP Art). Use the Aerial Hop to jump off of monsters and rapidly fire Seigable ammunition!
 
-- Can roll out of Siege. Forward rolling out of Siegedoes not make you Aerial Hop.
+- Can roll out of Siege. Forward rolling out of Siege does not make you Aerial Hop.
 
 - B - Aerial Hop
 
@@ -81,7 +81,7 @@ Striker Style is often quoted to have ‘all the negatives of Limiter Removal bu
 
 - Post-Aerial Hop, X + A -Aerial Downward Shot
 
-- Post-Aerial Hop with Siegable shot selected, X + A- Aerial Siege Fire(Consumes shots as normal. Fires 3 shots at a time, or stops if you hitthe ground early.)
+- Post-Aerial Hop with Siegable shot selected, X + A- Aerial Siege Fire(Consumes shots as normal. Fires 3 shots at a time, or stops if you hit the ground early.)
 
 - Post-Aerial Hop and after hitting the ground, X -Siege (Points in the direction of the monster, or in any direction if you input on the Control Stick.)
 
@@ -93,7 +93,7 @@ Aerial Style is a meme. You can’t precisely aim your shots, which kills your d
 
 ### Adept Style
 
-1 Hunter Art slot (1 SP Art). Use the Adept Dodgeto Power Run or to Power Load, and Siege afterwards.
+1 Hunter Art slot (1 SP Art). Use the Adept Dodge to Power Run or to Power Load, and Siege afterwards.
 
 - Can roll out of Siege.
 
@@ -105,7 +105,7 @@ Aerial Style is a meme. You can’t precisely aim your shots, which kills your d
 
 - After Power Load, X -Siege
 
-Adept Style is like mini-Valor if Valor HBG is toohard for you. :( It provides plenty of protection, so long as you time the Adept Dodge right. If you fail, you’lltake extra time to recover.
+Adept Style is like mini-Valor if Valor HBG is too hard for you. :( It provides plenty of protection, so long as you time the Adept Dodge right. If you fail, you’lltake extra time to recover.
 
 **Recommended Hunter Arts:**
 
@@ -143,7 +143,7 @@ Valor Style breaks the game.
 
 ### Alchemy Style
 
-3 Hunter Art slots (3 SP Arts). No Siege, but youcan use the Alchemy Barrel!
+3 Hunter Art slots (3 SP Arts). No Siege, but you can use the Alchemy Barrel!
 
 - Cannot Siege.
 
@@ -167,4 +167,4 @@ Alchemy Style is basically a better Striker Style, simply due to the barrel and 
 
 - Gunpowder Infusion / Mass Combiner
 
-Do I have to say it? Valor Style basically overshadowseverything else, to an extreme degree. It is no stretch to say that Valor HBG itself is the best weapon/stylecombination, end of. If you decide to not use Valor HBG, then you do have options in the formof Adept HBG, which is Valor HBG lite, Striker HBG for classic Siegeless gameplay, and Guild if you don’t like any of the above. Alchemy is an okay alternative to Striker if you want a barrel, while Aerial has the same flaws of all the other Gunner Aerial styles.
+Do I have to say it? Valor Style basically overshadowseverything else, to an extreme degree. It is no stretch to say that Valor HBG itself is the best weapon/style combination, end of. If you decide to not use Valor HBG, then you do have options in the form of Adept HBG, which is Valor HBG lite, Striker HBG for classic Siege less gameplay, and Guild if you don’t like any of the above. Alchemy is an okay alternative to Striker if you want a barrel, while Aerial has the same flaws of all the other Gunner Aerial styles.

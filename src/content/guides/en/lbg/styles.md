@@ -19,7 +19,7 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 ### Guild Style
 
-Two Hunter Art slots (1 SP Art). Learn the basicsof LBG with this versatile style, which can backstep, Rapid Fire, as well as perform other actions.
+Two Hunter Art slots (1 SP Art). Learn the basics of LBG with this versatile style, which can backstep, Rapid Fire, as well as perform other actions.
 
 - X - Reload (Only performed if the currently loaded shot is not fully loaded.)
 
@@ -43,7 +43,7 @@ Two Hunter Art slots (1 SP Art). Learn the basicsof LBG with this versatile styl
 
 - Performing a Jumping Shot with a Rapid Fire-able shot ype loaded will let you Rapid Fire from mid-air, until you either fire all the shots of the volley or hit the ground.
 
-Guild Style is the basic LBG style, able to performup to two steps in a row. ...There’s not much else to say aside from that is there?
+Guild Style is the basic LBG style, able to perform up to two steps in a row. ...There’s not much else to say aside from that is there?
 
 **Recommended Hunter Arts:**
 
@@ -53,7 +53,7 @@ Guild Style is the basic LBG style, able to performup to two steps in a row. ...
 
 ### Striker Style
 
-3 Hunter Art slots (1 SP Art). Prevents you from performingsteps but grants you a 3rd HA slot.
+3 Hunter Art slots (1 SP Art). Prevents you from performing steps but grants you a 3rd HA slot.
 
 - Cannot Backstep or Sidestep.
 
@@ -69,7 +69,7 @@ Striker Style replaces one of your mobility tools for an additional HA slot, whi
 
 ### Aerial Style
 
-1 Hunter Art slot (1 SP Art). Hopping off of the monsterwill automatically power up your shots, and let you shoot forwards or downwards.
+1 Hunter Art slot (1 SP Art). Hopping off of the monster will automatically power up your shots, and let you shoot forwards or downwards.
 
 - Can only perform one Step.
 
@@ -81,13 +81,13 @@ Striker Style replaces one of your mobility tools for an additional HA slot, whi
 
 - Performing a Jumping Shot will cause the shot to hit at Critical Distance automatically.
 
-- Performing Aerial Downward Shot with a Rapid Fire-ableshot type loaded will also move you forward with each shot. Aerial Style powers up your damage as long as you keep hopping off of the monster. However, you can’t aim your shots that well in midair which means… you can’t hit soft spots easily. Recommended Hunter Arts:
+- Performing Aerial Downward Shot with a Rapid Fire-able shot type loaded will also move you forward with each shot. Aerial Style powers up your damage as long as you keep hopping off of the monster. However, you can’t aim your shots that well in midair which means… you can’t hit soft spots easily. Recommended Hunter Arts:
 
 - Absolute Readiness
 
 ### Adept Style
 
-1 Hunter Art slot (1 SP Art). Adept Dodge to powerup your shots or perform a Power Run to quickly cover distances.
+1 Hunter Art slot (1 SP Art). Adept Dodge to power up your shots or perform a Power Run to quickly cover distances.
 
 - Cannot Backstep or Sidestep.
 
@@ -125,7 +125,7 @@ Adept Style is the best LBG style simply due to the power boost it gets from Ade
 
 - On performing the third step in a step combo - Valor Buster (fires 3 Valor S in quick succession)
 
-Valor Style is gimmicky. The Valor S fired don’t have much effect and can’t be fired precisely. If you’re using Valor LBG, then you should focus on the fixedreload time that Valor Load offers. If you’re playing Valor LBG, you either 1) think Adept LBG is too hard :( or 2) you have the reaction time of a snail on acid.
+Valor Style is gimmicky. The Valor S fired don’t have much effect and can’t be fired precisely. If you’re using Valor LBG, then you should focus on the fixed reload time that Valor Load offers. If you’re playing Valor LBG, you either 1) think Adept LBG is too hard :( or 2) you have the reaction time of a snail on acid.
 
 **Recommended Hunter Arts:**
 
@@ -133,15 +133,15 @@ Valor Style is gimmicky. The Valor S fired don’t have much effect and can’t 
 
 ### Alchemy Style
 
-3 Hunter Art slots (3 SP Arts). Use the Alchemy Barrelwith the classic firepower of LBG!
+3 Hunter Art slots (3 SP Arts). Use the Alchemy Barrel with the classic firepower of LBG!
 
 - In midair when zero shots are loaded, A - Jumping Reload Swing
 
 - To charge the Alchemy Barrel faster, land shots in Critical Distance.
 
-- In the Alchemy Barrel, Alchemy S replaces AlchemyWhetstones. When loaded, Alchemy S is Rapid Fired automatically, and charges HAs faster.
+- In the Alchemy Barrel, Alchemy S replaces Alchemy Whetstones. When loaded, Alchemy S is Rapid Fired automatically, and charges HAs faster.
 
-Alchemy Style is… the exact same as Guild LBG. Whosaw that one coming? I didn’t. Use Alchemy S to charge your HAs faster! Use Alchemy Earplugs to negatethe effects of monster roars! And more...
+Alchemy Style is… the exact same as Guild LBG. Whosaw that one coming? I didn’t. Use Alchemy S to charge your HAs faster! Use Alchemy Earplugs to negate the effects of monster roars! And more...
 
 **Recommended Hunter Arts:**
 
@@ -151,4 +151,4 @@ Alchemy Style is… the exact same as Guild LBG. Whosaw that one coming? I didn�
 
 - Full House III (SP) / Full House II (SP)
 
-The Style Hierarchy goes from Adept > Striker > Guild/Alchemy> Valor/Aerial. Adept’s ability to Power Load and reposition quickly via Power Run is not tobe underestimated, and provides a level of safety for Gunners, compensating for their lower Defense.Striker is useful due to the HA slots providing utility, and so can be used effectively in multiplayer. Guild and Alchemy are basically the same, but don't have the HA slots or the dodging capabilitiesof the former two. Aerial and Valor are gimmicky at best.
+The Style Hierarchy goes from Adept > Striker > Guild/Alchemy> Valor/Aerial. Adept’s ability to Power Load and reposition quickly via Power Run is not tobe underestimated, and provides a level of safety for Gunners, compensating for their lower Defense. Striker is useful due to the HA slots providing utility, and so can be used effectively in multiplayer. Guild and Alchemy are basically the same, but don't have the HA slots or the dodging capabilities of the former two. Aerial and Valor are gimmicky at best.

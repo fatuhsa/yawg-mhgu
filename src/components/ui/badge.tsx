@@ -10,9 +10,9 @@ const badgeVariants = cva(
         default: 'border-transparent bg-primary text-primary-foreground',
         secondary: 'border-transparent bg-secondary text-secondary-foreground',
         outline: 'border-border text-muted-foreground bg-card',
-        blademaster: 'border-rose-500/30 bg-rose-500/10 text-rose-600 dark:text-rose-400',
-        gunner: 'border-sky-500/30 bg-sky-500/10 text-sky-600 dark:text-sky-400',
-        prowler: 'border-purple-500/30 bg-purple-500/10 text-purple-600 dark:text-purple-400',
+        blademaster: 'border-border bg-secondary text-secondary-foreground',
+        gunner: 'border-border bg-secondary text-secondary-foreground',
+        prowler: 'border-border bg-secondary text-secondary-foreground',
       },
     },
     defaultVariants: {

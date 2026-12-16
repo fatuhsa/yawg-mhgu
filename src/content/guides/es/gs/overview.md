@@ -17,7 +17,9 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 ---
 ## Introducción
 
-La Great Sword tiene un kit sencillo, aunque dominar el arma puede llevar muchas horas de práctica y cacería real. Carga tus ataques y descárgalos todos sobre el monstruo de un solo golpe, ¡o entra y sal realizando ataques simples al desenfundar! ¡Haz que tus enemigos sientan la fuerza bruta de una hoja metálica gigante con la Great Sword! Por favor, no intentes solicitar acceso de edición; tu solicitud será ignorada. Si tienes comentarios o sugerencias sobre esta guía, contacta a Awesomeosity#2516 en Discord. Bajo ninguna circunstancia ese contacto resultará en cambios a la guía.
+La Great Sword tiene un kit sencillo, aunque dominar el arma puede llevar muchas horas de práctica y cacería real.
+
+Carga tus ataques y descárgalos todos sobre el monstruo de un solo golpe, ¡o entra y sal realizando ataques simples al desenfundar! ¡Haz que tus enemigos sientan la fuerza bruta de una hoja metálica gigante con la Great Sword!
 
 ### Propósito
 

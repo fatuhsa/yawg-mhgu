@@ -19,7 +19,7 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 ### Guild Style
 
-Two Hunter Art slots (1 SP Art). Has the utility ofFlourish, the power of the infinite combo, and the strength of dual Absolutes.
+Two Hunter Art slots (1 SP Art). Has the utility of Flourish, the power of the infinite combo, and the strength of dual Absolutes.
 
 - X - Right Swing (Note 1) - 27% damage, 15 KO, 15 Exhaust
 
@@ -67,7 +67,7 @@ Guild Style is the classic style which is generally solid for most situations. P
 
 - Absolute Readiness
 
-Combos for HH will usually depend on your songsetas well as your currently-cast Melodies. The combos listed should be used after your Melodies havebeen cast.
+Combos for HH will usually depend on your songset as well as your currently-cast Melodies. The combos listed should be used after your Melodies havebeen cast.
 
 Allegro X, A, X, A, (repeat) The go-to combo for smacking around downed monsters. This will let you easily rack up KO and Exhaust damage.
 
@@ -79,7 +79,7 @@ Staccato Forward + A, A, (repeat) A combo good for racking up several notes in a
 
 Pianissimo X + A, R, R A combo good for backing away from the monster, then Reciting a Melody.
 
-Fortissimo Forward + X, R, Left + R A combo good for approaching while Reciting a Melodyat the same time.
+Fortissimo Forward + X, R, Left + R A combo good for approaching while Reciting a Melody at the same time.
 
 ### Striker Style
 
@@ -97,7 +97,7 @@ Fortissimo Forward + X, R, Left + R A combo good for approaching while Reciting 
 
 - X + A - Sweep ‘n Slam (Note 3)
 
-Striker Style has the same moveset as FU, while also having the Recital mechanic of the modern games. This leads to bad times. Not only are you stuckin recovery after performing Sweep ‘n Slam, but you don’t have Flourish to pump out the notesthat are more awkward to get. All this for an extra HA slot… with which you can do… what exactly?
+Striker Style has the same moveset as FU, while also having the Recital mechanic of the modern games. This leads to bad times. Not only are you stuckin recovery after performing Sweep ‘n Slam, but you don’t have Flourish to pump out the notes that are more awkward to get. All this for an extra HA slot… with which you can do… what exactly?
 
 **Recommended Hunter Arts:**
 
@@ -123,7 +123,7 @@ Slur A, A, A A quick way to smack the monster’s tail to help sever it.
 
 - After Aerial Flourish and upon landing, R -Aerial Recital (leads into other Encores as normal)
 
-Aerial Style removes your ability to perform Flourishesin exchange for a faster Flourish with which you can do any two combinations of notes, rather than starting the first with Note 2. You also get a very quick Aerial Recital, which doesn’t attack butstarts the Recital animation sooner. It’s usefulif you can jump on the monster frequently, so if you really want to go in hard, you can get an HH with Negate Stamina Use.
+Aerial Style removes your ability to perform Flourishesin exchange for a faster Flourish with which you can do any two combinations of notes, rather than starting the first with Note 2. You also get a very quick Aerial Recital, which doesn’t attack but starts the Recital animation sooner. It’s useful if you can jump on the monster frequently, so if you really want to go in hard, you can get an HH with Negate Stamina Use.
 
 **Recommended Hunter Arts:**
 
@@ -145,7 +145,7 @@ Sharp Key Signature Forward + X, X, B, then Post-Aerial Hop, (any two note combi
 
 - Post-Adept Dodge, R -Adept Recital(has iframes before the Melody is played)
 
-Adept Style is like Aerial Style in terms of which moves are removed, but it lets you perform an enhanced Flourish post-Adept Dodge. The combo is quitelengthy, but you can dodge between the attacks you perform, allowing you to continue to combo. However, you can only perform a Recital when you finish the Forward Slam section of the combo.
+Adept Style is like Aerial Style in terms of which moves are removed, but it lets you perform an enhanced Flourish post-Adept Dodge. The combo is quite lengthy, but you can dodge between the attacks you perform, allowing you to continue to combo. However, you can only perform a Recital when you finish the Forward Slam section of the combo.
 
 **Recommended Hunter Arts:**
 
@@ -155,7 +155,7 @@ Common Time B, then Post-Adept Dodge, (any 3 note combinations),R, R The basic P
 
 ### Valor Style
 
-1 Hunter Art slot (1 SP Art). Charge the Valor Gaugeto perform Valor Steps and a special Valor Bravura, which both damages and casts Melodies fasterthan normal! In any state:
+1 Hunter Art slot (1 SP Art). Charge the Valor Gauge to perform Valor Steps and a special Valor Bravura, which both damages and casts Melodies faster than normal! In any state:
 
 - Cannot Flourish.
 
@@ -193,11 +193,11 @@ Valor Style can be quite potent, but is otherwise similar to Guild in execution,
 
 Tie Y, then X, X One of many combos that charge up Valor Gauge while setting up Melodies to recite. This one sets up Self-Improvement well.
 
-Accent Y, then A, X This combo will let you start off with a Flourishto load up two notes while charging Valor.
+Accent Y, then A, X This combo will let you start off with a Flourish to load up two notes while charging Valor.
 
-Glissando Y, then R, R A more convenient way to use the Valor Bravura. Donote that regularly Reciting from idle will not perform the Bravura.
+Glissando Y, then R, R A more convenient way to use the Valor Bravura. Do note that regularly Reciting from idle will not perform the Bravura.
 
-Tuplet While in Valor State: Forward + X, B, R, R A way to perform the Valor Bravura without using ValorStance. Convenient if you want to use the Bravura for damage too.
+Tuplet While in Valor State: Forward + X, B, R, R A way to perform the Valor Bravura without using Valor Stance. Convenient if you want to use the Bravura for damage too.
 
 ### Alchemy Style
 
@@ -215,7 +215,7 @@ Tuplet While in Valor State: Forward + X, B, R, R A way to perform the Valor Bra
 
 - After a forward roll, R + Y -Alchemy Barrel
 
-- To charge the Alchemy Barrel faster, performSweep ‘n Slam.
+- To charge the Alchemy Barrel faster, perform Sweep ‘n Slam.
 
 Alchemy Style seems to be a better executed Striker Style, being more similar to Adept or Aerial in terms of moveset restrictions. The only significant thing removed is the ability to perform Back Slam from idle, which reduces your ability to maneuver away from the monster. Seems to be an otherwise solid style choice, if you want to double down on “Support”ing your allies.
 
