@@ -1,0 +1,148 @@
+---
+import { render } from 'astro:content';
+import DocsLayout from '@/layouts/DocsLayout.astro';
+import { Badge } from '@/components/ui/badge';
+import { Card } from '@/components/ui/card';
+import { Separator } from '@/components/ui/separator';
+import { StyleTabs } from '@/components/islands/StyleTabs';
+import { sectionHref, splitStylesHtml, type GuideEntry } from '@/lib/guides';
+import { ChevronLeft, ChevronRight, List } from 'lucide-react';
+
+interface Props {
+  guide: GuideEntry;
+  weaponSections: GuideEntry[];
+  prev: GuideEntry | null;
+  next: GuideEntry | null;
+}
+
+const { guide, weaponSections, prev, next } = Astro.props;
+const { Content, headings } = await render(guide);
+
+const categoryVariant =
+  guide.data.category === 'Blademaster'
+    ? 'blademaster'
+    : guide.data.category === 'Gunner'
+      ? 'gunner'
+      : 'prowler';
+
+const isStylesPage = guide.data.section === 'styles';
+const renderedHtml = isStylesPage ? guide.rendered?.html ?? '' : '';
+const stylesParsed = isStylesPage ? splitStylesHtml(renderedHtml) : null;
+const jumpHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
+---
+
+<DocsLayout
+  title={guide.data.title}
+  description={guide.data.summary}
+  currentWeapon={guide.data.weaponSlug}
+  currentSection={guide.data.section}
+  headings={headings}
+>
+  <nav class="mb-3 flex items-center gap-1.5 text-xs text-muted-foreground" aria-label="Breadcrumb">
+    <a href="/" class="hover:text-foreground transition-colors">All Weapons</a>
+    <span>/</span>
+    <span class="text-foreground font-medium truncate">{guide.data.weapon}</span>
+  </nav>
+
+  <header class="space-y-2.5 pb-4 sm:pb-5">
+    <div class="flex flex-wrap items-center gap-2">
+      <Badge variant={categoryVariant}>{guide.data.category}</Badge>
+      <Badge variant="outline" className="font-mono">{guide.data.abbr}</Badge>
+    </div>
+    <h1 class="text-2xl sm:text-4xl font-bold tracking-tight leading-tight">
+      {guide.data.weapon}
+    </h1>
+  </header>
+
+  <!-- Mobile-first swipeable section tabs -->
+  <div class="mb-5 flex items-center gap-1 overflow-x-auto no-scrollbar rounded-lg border bg-muted/50 p-1">
+    {weaponSections.map((sec) => {
+      const active = sec.data.section === guide.data.section;
+      return (
+        <a
+          href={sectionHref(sec.data.weaponSlug, sec.data.section)}
+          class={`shrink-0 rounded-md px-3 py-2 sm:py-1.5 text-xs sm:text-sm font-medium transition-colors ${
+            active
+              ? 'bg-background text-foreground shadow-xs'
+              : 'text-muted-foreground hover:text-foreground'
+          }`}
+        >
+          {sec.data.sectionLabel}
+        </a>
+      );
+    })}
+  </div>
+
+  <!-- Mobile / Tablet quick section jump -->
+  {!isStylesPage && jumpHeadings.length > 2 && (
+    <details class="xl:hidden mb-6 rounded-xl border bg-card px-4 py-3 text-sm">
+      <summary class="flex cursor-pointer items-center justify-between font-medium list-none select-none">
+        <span class="inline-flex items-center gap-2">
+          <List className="h-4 w-4 text-primary" />
+          Jump to section
+        </span>
+        <span class="text-xs text-muted-foreground">{jumpHeadings.length} sections</span>
+      </summary>
+      <ul class="mt-3 space-y-1.5 border-t pt-3 text-xs sm:text-sm">
+        {jumpHeadings.map((h) => (
+          <li class={h.depth === 3 ? 'pl-4' : ''}>
+            <a
+              href={`#${h.slug}`}
+              class="block py-1 text-muted-foreground hover:text-primary transition-colors"
+            >
+              {h.text}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )}
+
+  {isStylesPage && stylesParsed && stylesParsed.sections.length > 0 ? (
+    <StyleTabs
+      client:visible
+      introHtml={stylesParsed.introHtml}
+      sections={stylesParsed.sections}
+    />
+  ) : (
+    <article class="prose prose-neutral dark:prose-invert max-w-none break-words prose-headings:scroll-mt-20 prose-h2:border-b prose-h2:pb-2 prose-h3:text-primary prose-p:leading-relaxed">
+      <Content />
+    </article>
+  )}
+
+  <Separator className="my-8 sm:my-10" />
+
+  <nav class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4" aria-label="Pagination">
+    {prev ? (
+      <a href={sectionHref(prev.data.weaponSlug, prev.data.section)} class="group block">
+        <Card className="p-4 transition-colors group-hover:border-primary/50 group-hover:bg-accent/40">
+          <div class="flex items-center gap-1 text-xs uppercase tracking-wider text-muted-foreground">
+            <ChevronLeft className="h-3.5 w-3.5" />
+            Previous
+          </div>
+          <div class="mt-1 font-semibold text-sm text-primary">
+            {prev.data.weapon} — {prev.data.sectionLabel}
+          </div>
+        </Card>
+      </a>
+    ) : (
+      <div class="hidden sm:block" />
+    )}
+
+    {next ? (
+      <a href={sectionHref(next.data.weaponSlug, next.data.section)} class="group block sm:text-right">
+        <Card className="p-4 transition-colors group-hover:border-primary/50 group-hover:bg-accent/40">
+          <div class="flex items-center sm:justify-end gap-1 text-xs uppercase tracking-wider text-muted-foreground">
+            Next
+            <ChevronRight className="h-3.5 w-3.5" />
+          </div>
+          <div class="mt-1 font-semibold text-sm text-primary">
+            {next.data.weapon} — {next.data.sectionLabel}
+          </div>
+        </Card>
+      </a>
+    ) : (
+      <div />
+    )}
+  </nav>
+</DocsLayout>

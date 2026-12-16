@@ -1,0 +1,188 @@
+---
+import DocsLayout from '@/layouts/DocsLayout.astro';
+import manifest from '../../data/yawg-manifest.json';
+import { Badge } from '@/components/ui/badge';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Separator } from '@/components/ui/separator';
+import { buttonVariants } from '@/components/ui/button';
+import { ExternalLink, BookOpen, Code2, FileText, Calculator, Award } from 'lucide-react';
+
+const headings = [
+  { depth: 2, slug: 'web-project', text: 'About This Website' },
+  { depth: 2, slug: 'original-author', text: 'Original Guides & Tools' },
+  { depth: 2, slug: 'source-documents', text: 'All 15 Source Guides' },
+];
+
+function githubBlobUrl(rawFile: string) {
+  const filename = rawFile.split('/').pop() ?? rawFile;
+  return `${manifest.sourceRepo}/blob/main/${encodeURIComponent(filename)}`;
+}
+---
+
+<DocsLayout
+  title="Credits & Sources"
+  description="Credits for the YAWG MHGU website and original community weapon guides by Awesomeosity."
+  currentWeapon="credits"
+  currentSection="credits"
+  headings={headings}
+>
+  <nav class="mb-3 flex items-center gap-1.5 text-xs text-muted-foreground" aria-label="Breadcrumb">
+    <a href="/" class="hover:text-foreground transition-colors">All Weapons</a>
+    <span>/</span>
+    <span class="text-foreground font-medium">Credits</span>
+  </nav>
+
+  <header class="space-y-2.5 pb-5">
+    <h1 class="text-2xl sm:text-4xl font-bold tracking-tight">Credits &amp; Sources</h1>
+    <p class="text-sm sm:text-base text-muted-foreground leading-relaxed">
+      Built to make <strong class="text-foreground">Awesomeosity's</strong> MHGU weapon guides fast and easy to read on any screen.
+    </p>
+  </header>
+
+  <Separator className="mb-7" />
+
+  <div class="space-y-9">
+    <!-- About This Website -->
+    <section id="web-project" class="space-y-3.5 scroll-mt-20">
+      <div class="flex items-center gap-2">
+        <Code2 className="h-5 w-5 text-primary" />
+        <h2 class="text-xl sm:text-2xl font-semibold tracking-tight">About This Website</h2>
+      </div>
+
+      <Card>
+        <CardHeader className="p-4 sm:p-5 pb-3">
+          <CardTitle className="text-base sm:text-lg">YAWG MHGU Web</CardTitle>
+          <CardDescription className="text-sm leading-relaxed">
+            Community-friendly web edition of the Yet Another Weapon Guide series, maintained on GitHub.
+          </CardDescription>
+        </CardHeader>
+        <CardContent className="p-4 sm:p-5 pt-0 flex flex-wrap gap-2.5">
+          <a
+            href="https://github.com/fatuhsa/yawg-mhgu"
+            target="_blank"
+            rel="noopener noreferrer"
+            class={buttonVariants({ variant: 'default', size: 'sm' })}
+          >
+            <Code2 className="h-4 w-4" />
+            github.com/fatuhsa/yawg-mhgu
+            <ExternalLink className="h-3.5 w-3.5" />
+          </a>
+          <a href="/" class={buttonVariants({ variant: 'outline', size: 'sm' })}>
+            <BookOpen className="h-4 w-4" />
+            Browse All Weapons
+          </a>
+        </CardContent>
+      </Card>
+    </section>
+
+    <!-- Original Guides & Tools -->
+    <section id="original-author" class="space-y-3.5 scroll-mt-20">
+      <div class="flex items-center gap-2">
+        <Award className="h-5 w-5 text-primary" />
+        <h2 class="text-xl sm:text-2xl font-semibold tracking-tight">Original Guides &amp; Tools</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+        <Card className="flex flex-col justify-between">
+          <CardHeader className="p-4 sm:p-5 pb-3">
+            <CardTitle className="text-base">Awesomeosity</CardTitle>
+            <CardDescription className="text-sm leading-relaxed">
+              Creator and author of the <em>Yet Another Weapon Guide</em> series for Monster Hunter Generations Ultimate.
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="p-4 sm:p-5 pt-0">
+            <a
+              href={manifest.sourceRepo}
+              target="_blank"
+              rel="noopener noreferrer"
+              class={buttonVariants({ variant: 'outline', size: 'sm' })}
+            >
+              Original Mirror
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+          </CardContent>
+        </Card>
+
+        <Card className="flex flex-col justify-between">
+          <CardHeader className="p-4 sm:p-5 pb-3">
+            <CardTitle className="text-base flex items-center gap-2">
+              <Calculator className="h-4 w-4 text-primary" />
+              Damage Calculator (YADC)
+            </CardTitle>
+            <CardDescription className="text-sm leading-relaxed">
+              Official companion damage &amp; set calculator by Awesomeosity for MHGU.
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="p-4 sm:p-5 pt-0">
+            <a
+              href="https://awesomeosity.github.io/YADC_Web/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class={buttonVariants({ variant: 'outline', size: 'sm' })}
+            >
+              Open Calculator
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+          </CardContent>
+        </Card>
+      </div>
+    </section>
+
+    <!-- All 15 Source Guides (Mobile-first Card List) -->
+    <section id="source-documents" class="space-y-3.5 scroll-mt-20">
+      <div class="flex items-center gap-2">
+        <FileText className="h-5 w-5 text-primary" />
+        <h2 class="text-xl sm:text-2xl font-semibold tracking-tight">All 15 Source Guides</h2>
+      </div>
+      <p class="text-sm text-muted-foreground">
+        Every guide below comes from{' '}
+        <a
+          href={manifest.sourceRepo}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-primary underline underline-offset-4"
+        >
+          Awesomeosity/YAWGs
+        </a>
+        . Tap any weapon to read it here or open the original file.
+      </p>
+
+      <div class="divide-y rounded-xl border bg-card">
+        {manifest.guides.map((g) => {
+          const slugLower = g.slug.toLowerCase();
+          const isKet = slugLower === 'ket';
+          return (
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 hover:bg-accent/30 transition-colors">
+              <div class="min-w-0 space-y-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-medium text-sm sm:text-base text-foreground">{g.title}</span>
+                  <Badge variant="outline" className="text-[11px]">
+                    {isKet ? '8 Fortes' : 'All 6 Styles'}
+                  </Badge>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 shrink-0">
+                <a
+                  href={`/guides/${slugLower}`}
+                  class={buttonVariants({ variant: 'secondary', size: 'sm', className: 'flex-1 sm:flex-initial' })}
+                >
+                  Read Guide
+                </a>
+                <a
+                  href={githubBlobUrl(g.rawFile)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class={buttonVariants({ variant: 'outline', size: 'sm', className: 'flex-1 sm:flex-initial' })}
+                >
+                  Original File
+                  <ExternalLink className="h-3 w-3" />
+                </a>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  </div>
+</DocsLayout>

@@ -1,0 +1,32 @@
+---
+import GuideArticle from '@/components/GuideArticle.astro';
+import { getOrderedGuides } from '@/lib/guides';
+
+export async function getStaticPaths() {
+  const all = await getOrderedGuides('en');
+  return all
+    .map((guide, index) => ({ guide, index }))
+    .filter(({ guide }) => guide.data.section !== 'overview')
+    .map(({ guide, index }) => ({
+      params: {
+        weapon: guide.data.weaponSlug,
+        section: guide.data.section,
+      },
+      props: {
+        guide,
+        weaponSections: all.filter((g) => g.data.weaponSlug === guide.data.weaponSlug),
+        prev: index > 0 ? all[index - 1] : null,
+        next: index < all.length - 1 ? all[index + 1] : null,
+      },
+    }));
+}
+
+const { guide, weaponSections, prev, next } = Astro.props;
+---
+
+<GuideArticle
+  guide={guide}
+  weaponSections={weaponSections}
+  prev={prev}
+  next={next}
+/>

@@ -1,0 +1,407 @@
+{
+  "sourceRepo": "https://github.com/Awesomeosity/YAWGs",
+  "author": "Awesomeosity",
+  "game": "Monster Hunter Generations Ultimate (MHGU)",
+  "totalGuides": 15,
+  "guides": [
+    {
+      "slug": "Bow",
+      "title": "Yet Another Weapon Guide - Bow",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - Bow.pdf",
+      "textFile": "data/yawg-text/Bow.txt",
+      "pages": 25,
+      "lines": 1136,
+      "chars": 53339,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "CB",
+      "title": "Yet Another Weapon Guide - Charge Blade",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - CB.pdf",
+      "textFile": "data/yawg-text/CB.txt",
+      "pages": 24,
+      "lines": 1094,
+      "chars": 49830,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "DB",
+      "title": "Yet Another Weapon Guide - Dual Blades",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - DB.pdf",
+      "textFile": "data/yawg-text/DB.txt",
+      "pages": 24,
+      "lines": 1105,
+      "chars": 52726,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "GL",
+      "title": "Yet Another Weapon Guide - Gunlance",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - GL.pdf",
+      "textFile": "data/yawg-text/GL.txt",
+      "pages": 24,
+      "lines": 1110,
+      "chars": 46254,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "GS",
+      "title": "Yet Another Weapon Guide - Great Sword",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - GS.pdf",
+      "textFile": "data/yawg-text/GS.txt",
+      "pages": 20,
+      "lines": 910,
+      "chars": 40123,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "HBG",
+      "title": "Yet Another Weapon Guide - Heavy Bowgun",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - HBG.pdf",
+      "textFile": "data/yawg-text/HBG.txt",
+      "pages": 28,
+      "lines": 1316,
+      "chars": 56574,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "HH",
+      "title": "Yet Another Weapon Guide - Hunting Horn",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - HH.pdf",
+      "textFile": "data/yawg-text/HH.txt",
+      "pages": 31,
+      "lines": 1458,
+      "chars": 70551,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "Hammer",
+      "title": "Yet Another Weapon Guide - Hammer",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - Hammer.pdf",
+      "textFile": "data/yawg-text/Hammer.txt",
+      "pages": 19,
+      "lines": 872,
+      "chars": 42529,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "IG",
+      "title": "Yet Another Weapon Guide - Insect Glaive",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - IG.pdf",
+      "textFile": "data/yawg-text/IG.txt",
+      "pages": 28,
+      "lines": 1301,
+      "chars": 55800,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "Ket",
+      "title": "Yet Another Weapon Guide - Ket",
+      "format": "docx",
+      "rawFile": "data/yawg-raw/Yet Another _Weapon_ Guide - Ket.docx",
+      "textFile": "data/yawg-text/Ket.txt",
+      "pages": null,
+      "lines": 798,
+      "chars": 33067,
+      "stylesCovered": [
+        "Aerial",
+        "Adept"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "LBG",
+      "title": "Yet Another Weapon Guide - Light Bowgun",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - LBG.pdf",
+      "textFile": "data/yawg-text/LBG.txt",
+      "pages": 33,
+      "lines": 1581,
+      "chars": 68012,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "LS",
+      "title": "Yet Another Weapon Guide - Long Sword",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - LS.pdf",
+      "textFile": "data/yawg-text/LS.txt",
+      "pages": 20,
+      "lines": 921,
+      "chars": 41484,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "Lance",
+      "title": "Yet Another Weapon Guide - Lance",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - Lance.pdf",
+      "textFile": "data/yawg-text/Lance.txt",
+      "pages": 20,
+      "lines": 896,
+      "chars": 42086,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "SA",
+      "title": "Yet Another Weapon Guide - Switch Axe",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - SA.pdf",
+      "textFile": "data/yawg-text/SA.txt",
+      "pages": 21,
+      "lines": 977,
+      "chars": 45298,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    },
+    {
+      "slug": "SnS",
+      "title": "Yet Another Weapon Guide - Sword and Shield",
+      "format": "pdf",
+      "rawFile": "data/yawg-raw/Yet Another Weapon Guide - SnS.pdf",
+      "textFile": "data/yawg-text/SnS.txt",
+      "pages": 21,
+      "lines": 956,
+      "chars": 43811,
+      "stylesCovered": [
+        "Guild",
+        "Striker",
+        "Aerial",
+        "Adept",
+        "Valor",
+        "Alchemy"
+      ],
+      "sectionsFound": [
+        "Intro",
+        "At A Glance",
+        "Controls",
+        "Hunter Art",
+        "Progression",
+        "Endgame",
+        "Skill"
+      ]
+    }
+  ]
+}
