@@ -65,7 +65,9 @@ Dua slot Hunter Art (1 SP Art). Memungkinkanmu melakukan taktik hit-and-run seka
 
 - Saat di udara, X - Jumping Slash - 48% damage, menghasilkan Mounting damage
 
-Guild Style adalah style klasik Great Sword yang terkenal mudah dipelajari tetapi sulit dikuasai. Penguasaan Great Sword dapat menghajar monster mana pun, dan rasanya sangat memuaskan saat berhasil mendaratkan combo full charge, bukan?! Gunakan style ini jika kamu mampu mendaratkan Strong Charge pada monster secara konsisten dan sering. Hunter Arts yang Direkomendasikan:
+Guild Style adalah style klasik Great Sword yang terkenal mudah dipelajari tetapi sulit dikuasai. Penguasaan Great Sword dapat menghajar monster mana pun, dan rasanya sangat memuaskan saat berhasil mendaratkan combo full charge, bukan?! Gunakan style ini jika kamu mampu mendaratkan Strong Charge pada monster secara konsisten dan sering.
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Evasion / Lion’s Maw III
 
@@ -87,7 +89,9 @@ The Fast Charge: Saat senjata terhunus, Forward + B, X, Back + X (tahan), lepask
 
 - Tidak bisa Overcharge.
 
-Striker Style adalah bentuk Great Sword yang sedikit disederhanakan karena menghapus Strong Charge, tetapi mencegahmu mengalami overcharge, yang membuat timing serangan Charge sedikit lebih ringan. Paling cocok digunakan dengan gaya bermain hit-and-run karena tidak adanya Strong Charge. Hunter Arts yang Direkomendasikan:
+Striker Style adalah bentuk Great Sword yang sedikit disederhanakan karena menghapus Strong Charge, tetapi mencegahmu mengalami overcharge, yang membuat timing serangan Charge sedikit lebih ringan. Paling cocok digunakan dengan gaya bermain hit-and-run karena tidak adanya Strong Charge.
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Evasion
 
@@ -127,7 +131,9 @@ The Kicking Mule: Saat melakukan Guard, X, X, X (tahan), lepaskan. Combo yang le
 
 - Setelah serangan Aerial Charge apa pun, A - Aerial Side Slash (Tidak menghasilkan mounting damage.) - 60% damage, +20% Sharpness
 
-Aerial Style memungkinkanmu melakukan charge lebih cepat saat di udara, dan membuat penutupan jarak dari posisi tersarung lebih kuat berkat tambahan Aerial Slash. Namun, mengarahkan Aerial Charge ini cukup sulit, dan kamu tidak bisa melakukan Charge di darat... Hunter Arts yang Direkomendasikan:
+Aerial Style memungkinkanmu melakukan charge lebih cepat saat di udara, dan membuat penutupan jarak dari posisi tersarung lebih kuat berkat tambahan Aerial Slash. Namun, mengarahkan Aerial Charge ini cukup sulit, dan kamu tidak bisa melakukan Charge di darat...
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -155,7 +161,9 @@ The Three-peat: B, lalu setelah Aerial Hop, X (tahan), lepaskan, X, (ulangi). Co
 
 - Setelah serangan Adept Upswing Charge apa pun, X (tahan) - Adept Strong Charge (Memiliki atribut yang sama dengan Strong Charge, men-charge lebih cepat dari normal.)
 
-Adept Style memungkinkanmu mengeluarkan banyak damage dalam waktu singkat, dan memiliki combo dasar yang sama dengan Striker GS, tetapi tanpa kekebalan terhadap Overcharge. Namun, jika kamu tidak bisa mendaratkan Strong Charge setelah dodge, agak sulit membenarkan pemakaian style ini dibanding Striker, sehingga monster yang lincah sulit dilawan. Hunter Arts yang Direkomendasikan:
+Adept Style memungkinkanmu mengeluarkan banyak damage dalam waktu singkat, dan memiliki combo dasar yang sama dengan Striker GS, tetapi tanpa kekebalan terhadap Overcharge. Namun, jika kamu tidak bisa mendaratkan Strong Charge setelah dodge, agak sulit membenarkan pemakaian style ini dibanding Striker, sehingga monster yang lincah sulit dilawan.
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -231,7 +239,9 @@ The Ultra: Setelah Adept Dodge, X (tahan), lepaskan, X (tahan), lepaskan, X. Ber
 
 - Valor Finisher Side Slash Lv. 3 - 80% damage, +30% Sharpness
 
-Valor Style adalah style yang sangat perkasa, dengan kemampuan mengisi Valor Gauge secara mudah lewat serangan Valor Stance Charge. Begitu terisi penuh, kemampuanmu melakukan serangan charge meningkat drastis, dengan sheathed charge yang terisi sangat cepat sementara unsheathed charge memungkinkanmu bermanuver dengan bergerak maju saat melepaskan charge. Hunter Arts yang Direkomendasikan:
+Valor Style adalah style yang sangat perkasa, dengan kemampuan mengisi Valor Gauge secara mudah lewat serangan Valor Stance Charge. Begitu terisi penuh, kemampuanmu melakukan serangan charge meningkat drastis, dengan sheathed charge yang terisi sangat cepat sementara unsheathed charge memungkinkanmu bermanuver dengan bergerak maju saat melepaskan charge.
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -255,7 +265,9 @@ The Charging Dash: Saat berada dalam Valor State, posisi terhunus: X (tahan), A.
 
 - Untuk mengisi Alchemy Gauge dengan cepat, lakukan serangan Charge dan Alchemy Side Slash.
 
-Alchemy Style memungkinkanmu memakai Alchemy Barrel di samping perlengkapan khas Striker GS, hanya saja kamu masih bisa mengalami Overcharge. Memang, artinya kamu tidak kehilangan banyak hal dibanding style lain, dan kamu bahkan mendapat satu serangan tambahan. Namun, Alchemy Side Slash sangat lambat dan memiliki segudang frame pemulihan di mana kamu tidak bisa melakukan apa-apa. Saya sarankan memperlakukannya seperti Striker GS, kecuali kamu bisa Overcharge. Hunter Arts yang Direkomendasikan:
+Alchemy Style memungkinkanmu memakai Alchemy Barrel di samping perlengkapan khas Striker GS, hanya saja kamu masih bisa mengalami Overcharge. Memang, artinya kamu tidak kehilangan banyak hal dibanding style lain, dan kamu bahkan mendapat satu serangan tambahan. Namun, Alchemy Side Slash sangat lambat dan memiliki segudang frame pemulihan di mana kamu tidak bisa melakukan apa-apa. Saya sarankan memperlakukannya seperti Striker GS, kecuali kamu bisa Overcharge.
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Evasion (SP)
 

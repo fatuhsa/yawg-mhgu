@@ -59,7 +59,9 @@ Dos ranuras de Hunter Art (1 SP Art). Fácil acceso a algunos de los movimientos
 
 - Si recarga - 40% damage
 
-Guild Style permite un fácil acceso al Slam, lo que te permite hacer Full Burst en cualquier momento con normalidad, así como ejecutar Upswing para extender ligeramente tus combos. Recuerda usar Shells para extender tus combos de Thrust una vez que tu calor sea alto. Hunter Arts recomendadas:
+Guild Style permite un fácil acceso al Slam, lo que te permite hacer Full Burst en cualquier momento con normalidad, así como ejecutar Upswing para extender ligeramente tus combos. Recuerda usar Shells para extender tus combos de Thrust una vez que tu calor sea alto.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion
 
@@ -89,7 +91,9 @@ Full Burst Reload: X, X, X, A, B, A. Una forma sencilla de realizar un Full Burs
 
 - Después de Striker 3rd Thrust, X + A - Wyvernsfire
 
-Striker Style es perfectamente válido para el juego básico, perdiendo únicamente el Slam en comparación con otros estilos. Esto dificulta hacer Full Burst, pero si llevas Blast Dash aún puedes hacer Full Burst de esa manera. Striker es útil para cadenas largas de combos intercaladas con Shelling ocasional, así como para usar las dos Absolute HAs para mejorar la movilidad, haciendo que Striker sea significativamente más móvil que otros estilos de GL. Hunter Arts recomendadas:
+Striker Style es perfectamente válido para el juego básico, perdiendo únicamente el Slam en comparación con otros estilos. Esto dificulta hacer Full Burst, pero si llevas Blast Dash aún puedes hacer Full Burst de esa manera. Striker es útil para cadenas largas de combos intercaladas con Shelling ocasional, así como para usar las dos Absolute HAs para mejorar la movilidad, haciendo que Striker sea significativamente más móvil que otros estilos de GL.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion / Blast Dash III
 
@@ -121,7 +125,9 @@ Super Heat Charger: Forward + R + A, (repetir) A, A, R + A. Usa Shells para acum
 
 - Si recarga - 40% damage
 
-Aerial Style te permite abusar de Full Bursts con facilidad, e incluso te permite ejecutar un combo aéreo de Shelling hacia Slam. Favorece los tipos de Shell Normal por encima de los demás. Ah, y el Shelling no inflige daño de Mount. Hunter Arts recomendadas:
+Aerial Style te permite abusar de Full Bursts con facilidad, e incluso te permite ejecutar un combo aéreo de Shelling hacia Slam. Favorece los tipos de Shell Normal por encima de los demás. Ah, y el Shelling no inflige daño de Mount.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -145,7 +151,9 @@ Aerial Full Combo: Forward + X, X, X, X, B, luego después de Aerial Hop, A, X, 
 
 - Después de Adept Reload Swing, X - Adept Slam - 50% damage
 
-Adept Style tiene uno de los movimientos más fuertes de Gunlance a costa de no poder recargar Shells rápidamente de forma normal, lo cual no está nada mal. Recuerda que puedes cambiar la dirección en la que contraatacas presionando hacia esa dirección con el Control Stick, y esto aplica tanto para el Adept Reload Swing como para el Adept Slam. Hunter Arts recomendadas:
+Adept Style tiene uno de los movimientos más fuertes de Gunlance a costa de no poder recargar Shells rápidamente de forma normal, lo cual no está nada mal. Recuerda que puedes cambiar la dirección en la que contraatacas presionando hacia esa dirección con el Control Stick, y esto aplica tanto para el Adept Reload Swing como para el Adept Slam.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -183,7 +191,7 @@ Fuera de Valor State:
 
 - Si recarga - 36% damage
 
-En Valor State:
+**En Valor State:**
 
 - Wyvernsfire se ejecuta mucho más rápido si no se realiza desde Valor Sheathe.
 
@@ -203,7 +211,9 @@ En Valor State:
 
 - Después de Slam, A - Valor Full Burst (El daño aumenta con cada Shell disparada.)
 
-Valor Style se centra en el daño de Shell, lo cual sin duda es único, pero no se traduce bien en la práctica y ciertamente no hace que Gunlance sea buena. Sin embargo, es muy divertido y la Valor Gauge se carga rápido mediante Shelling y Wyvernsfire. Hunter Arts recomendadas:
+Valor Style se centra en el daño de Shell, lo cual sin duda es único, pero no se traduce bien en la práctica y ciertamente no hace que Gunlance sea buena. Sin embargo, es muy divertido y la Valor Gauge se carga rápido mediante Shelling y Wyvernsfire.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -237,7 +247,9 @@ Valor Load Up ‘n Burst: En Valor State: Y, luego X, X, A. Una variante del com
 
 - Para cargar el Alchemy Barrel más rápido, usa Slam.
 
-Alchemy Style está bastante bien, ya que elimina los Charged Shots, que de por sí eran lentos, y el Upswing a mitad de combo, lo cual es decepcionante pero aceptable. El Wyvernsfire más rápido es tanto bueno como malo: bueno si quieres abusar de él por "daño", pero malo si quieres mantener y fijar un calor alto en tu Gunlance. Hunter Arts recomendadas:
+Alchemy Style está bastante bien, ya que elimina los Charged Shots, que de por sí eran lentos, y el Upswing a mitad de combo, lo cual es decepcionante pero aceptable. El Wyvernsfire más rápido es tanto bueno como malo: bueno si quieres abusar de él por "daño", pero malo si quieres mantener y fijar un calor alto en tu Gunlance.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion (SP) / Dragon’s Breath III
 

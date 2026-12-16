@@ -21,13 +21,13 @@ Las SnS se centran en el elemento ante todo debido a su cantidad de golpes, solo
 
 ### Recomendaciones de progresión
 
-Low Rank (Village 1-6*, Hub 1-3*)
+**Low Rank (Village 1-6*, Hub 1-3*)**
 
 - **Petrified Sword:** Raw decente y Green Sharpness en cuanto subes esta SnS a nivel 4; además sirve para defenderte mientras sales a recolectar materiales en general al inicio del juego.
 
-- **Velocidrome Bite:** Fabricada con materiales de Velocidrome y con bastante Green Sharpness ya desde Village 2*, lo que la hace genial para usarla temprano en el juego. También tiene un raw decente, así que la usarás durante Village 2* y 3* antes de subir la Petrified Sword al nivel adecuado.
+- **Velocidrome Bite:** Fabricada con materiales de Velocidrome y con bastante Green Sharpness ya desde Village 2*, lo que la hace genial para usarla temprano en el juego. También tiene un raw decente, así que la usarás durante Village 2* y 3* antes de subir la **Petrified Sword** al nivel adecuado.
 
-- **Hidden Edge:** La SnS de Nargacuga tiene una tonelada de Green Sharpness, raw decente y gran Affinity para usarla cuando la Petrified Sword queda bloqueada temporalmente en cuanto a mejoras, y además sigue siendo buena más adelante por el momento en que puedes mejorarla.
+- **Hidden Edge:** La SnS de Nargacuga tiene una tonelada de Green Sharpness, raw decente y gran Affinity para usarla cuando la **Petrified Sword** queda bloqueada temporalmente en cuanto a mejoras, y además sigue siendo buena más adelante por el momento en que puedes mejorarla.
 
 - **Djinn:** Una sólida SnS de Fire que puedes conseguir al derrotar por primera vez a un Rathalos. Tiene una longitud decente de Green Sharpness con raw sólido y una gran cantidad de Fire, con 24 al forjarla por primera vez. Se mantiene vigente al principio de High Rank, aunque se mejora más tarde que la SnS de Glavenus, lo que hace a esta SnS ligeramente menos usable hasta que llegas a Rathian de High Rank.
 
@@ -39,13 +39,13 @@ Low Rank (Village 1-6*, Hub 1-3*)
 
 - **Sucher-Ankh:** Probablemente la única SnS de Dragon a la que tendrás acceso en este punto y tampoco está nada mal. Raw y Dragon decentes, buena longitud de Green Sharpness y algo de Affinity también.
 
-High Rank (Village 7-10*, Hub 4-7*)
+**High Rank (Village 7-10*, Hub 4-7*)**
 
 - **Obsidian Sword:** Al ser una SnS centrada en el raw, esta SnS tiene bastante daño raw respaldándola, y cuando la mejoras con materiales de High Rank gana un poco de Blue Sharpness, que sigue aumentando con el nivel. Buena para abrirte paso por los primeros tramos de High Rank.
 
-- **Hidden Edge:** La SnS de Nargacuga gana un poco de White Sharpness natural cuando la mejoras más adelante en High Rank, lo que la hace más útil que la Obsidian Sword hacia el final de High Rank.
+- **Hidden Edge:** La SnS de Nargacuga gana un poco de White Sharpness natural cuando la mejoras más adelante en High Rank, lo que la hace más útil que la **Obsidian Sword** hacia el final de High Rank.
 
-- **Burning Prominar:** La SnS de Glavenus finalmente empieza a escalar mejor que Djinn en este punto, sobre todo porque probablemente no tengas los recursos para mejorarla a Daze Eye, que requiere Hyper Hunter tickets para mejorarse. Cuando consigues esta, gana Blue y una gran cantidad de raw, lo cual es bastante respetable para este punto del juego.
+- **Burning Prominar:** La SnS de Glavenus finalmente empieza a escalar mejor que **Djinn** en este punto, sobre todo porque probablemente no tengas los recursos para mejorarla a **Daze Eye**, que requiere Hyper Hunter tickets para mejorarse. Cuando consigues esta, gana Blue y una gran cantidad de raw, lo cual es bastante respetable para este punto del juego.
 
 - **Hana no Nagoriwo:** La SnS de Mizutsune es la opción más sólida entre las SnS de Water a las que tienes acceso a estas alturas de High Rank, ya que tiene un toque de Blue Sharpness y una cantidad sólida de raw —170— con un poco de Affinity y 28 de Water.
 
@@ -55,11 +55,11 @@ High Rank (Village 7-10*, Hub 4-7*)
 
 - **Silverwing Swiftblade:** La SnS de Valstrax tiene una tonelada de White Sharpness, lo que ayuda muchísimo a mantener la Sharpness. Es una de las pocas SnS que puedes hacer antes en el juego y que sigue siendo buena en Endgame, además de ser una de las dos mejores SnS de Dragon.
 
-G-Rank (Hub G1-G4*)
+**G-Rank (Hub G1-G4*)**
 
 - **Elder Sword:** Con un toque de White Sharpness y 260 de raw, nunca te puedes equivocar con la serie de armas Elder al progresar por G-Rank.
 
-- **Daze Eye:** Mejorar desde Djinn usando materiales Hyper te da esta SnS de Rathalos. Cuando la mejoras con materiales de Rathalos de G-Rank en G3, obtendrás una SnS muy sólida con raw firme, alto Fire y White Sharpness natural.
+- **Daze Eye:** Mejorar desde **Djinn** usando materiales Hyper te da esta SnS de Rathalos. Cuando la mejoras con materiales de Rathalos de G-Rank en G3, obtendrás una SnS muy sólida con raw firme, alto Fire y White Sharpness natural.
 
 - **Dual Crustacio:** La SnS de Hermitaur/Ceanataur por fin tiene su momento bajo los reflectores, ya que las otras SnS de Water requieren HR Break para ser útiles. Incluso puedes mejorar esta SnS al máximo antes de HR Break, porque su requisito más tardío, Hyper Ceanataur, es de G3. Tiene Purple natural, algo de Defense, unos sólidos 310 de raw y un Water promedio de 31.
 
@@ -69,7 +69,7 @@ G-Rank (Hub G1-G4*)
 
 - **Dragonstar Alcor:** Tiene una cantidad sólida de raw de 280, Dragon de 42, y 2 ranuras la convierten en una gran arma de Dragon. Ah, y el White infinito tampoco viene nada mal.
 
-Recomendaciones de SnS de Endgame (incluye Deviants)
+**Recomendaciones de SnS de Endgame (incluye Deviants)**
 
 - **Firewaltz Edge:** El poder de Deviant Boost, alto Fire, raw sólido y Purple con Sharpness +2 hacen que esta sea la SnS de Fire predilecta. Espero que puedas soportar cazar a Dreadking durante 15 niveles, igual que con otras armas de esta lista.
 
@@ -87,7 +87,7 @@ Recomendaciones de SnS de Endgame (incluye Deviants)
 
 - **Magnastar Akri:** La alternativa a la SnS de Alatreon, la SnS de Valstrax, tiene un raw promedio de 300 y 44 de Dragon. Además, tiene una tonelada de White, algo común entre las armas de Valstrax, y dos ranuras para dar flexibilidad al set. Úsala en cacerías más largas.
 
-Recomendaciones de SnS de Endgame excluyendo Deviants
+**Recomendaciones de SnS de Endgame excluyendo Deviants**
 
 Lo entiendo: no quieres cazar Deviants por la razón que sea. Está bien. Aquí tienes algunas recomendaciones (de menor rango) para ustedes.
 
@@ -95,7 +95,7 @@ Lo entiendo: no quieres cazar Deviants por la razón que sea. Está bien. Aquí 
 
 - **Agamemnon:** Una SnS de mineral con Sharpness comparable a la de Mizutsune. Sus 330 de raw sumados a 34 de Water —solo uno menos que la de Mizu— la convierten en una verdadera bestia.
 
-Recomendaciones de SnS de Status
+**Recomendaciones de SnS de Status**
 
 Una SnS de Status suele ser el camino a seguir si realmente necesitas ir de Status en este juego, ya que a las DBs de Status les nerfearon sus valores de Status.
 
@@ -117,19 +117,19 @@ En cuanto a skills recomendadas, la SnS prácticamente necesita Razor Sharp todo
 
 ### Sets de armadura de progresión
 
-Low Rank (Village 1-6*, Hub 1-3*)
+**Low Rank (Village 1-6*, Hub 1-3*)**
 
-- **BuJaBu:** La opción clásica recomendada de progresión; usa Bulldrome Cap, Jaggi Mail, Bulldrome Vambraces, Jaggi Faulds y Bulldrome Greaves, y engarza joyas para Attack adicional y conseguir Attack Up (L) muy temprano en el juego.
+- **BuJaBu:** La opción clásica recomendada de progresión; usa **Bulldrome Cap**, **Jaggi Mail**, **Bulldrome Vambraces**, **Jaggi Faulds** y **Bulldrome Greaves**, y engarza joyas para Attack adicional y conseguir Attack Up (L) muy temprano en el juego.
 
-- **Ceanataur:** El set de armadura de Ceanataur, con su conjunto de skills de Critical Eye y Razor Sharp, ayuda muchísimo a la SnS, tanto que probablemente deberías reemplazar tu set BuJaBu por este. Ten en cuenta que tan temprano en el juego Critical Eye tendrá menos impacto que BuJaBu.
+- **Ceanataur:** El set de armadura de Ceanataur, con su conjunto de skills de Critical Eye y Razor Sharp, ayuda muchísimo a la SnS, tanto que probablemente deberías reemplazar tu set **BuJaBu** por este. Ten en cuenta que tan temprano en el juego Critical Eye tendrá menos impacto que **BuJaBu**.
 
-- **Rathalos:** El set de armadura de Rathalos incluye tanto Attack Up como Weakness Exploit, y se le pueden engarzar joyas para aún más Attack. Esto convierte a este set en una mejora respecto a BuJaBu y, debido al punto de la progresión en que aparece, se puede usar para hacer la transición a High Rank fácilmente.
+- **Rathalos:** El set de armadura de Rathalos incluye tanto Attack Up como Weakness Exploit, y se le pueden engarzar joyas para aún más Attack. Esto convierte a este set en una mejora respecto a **BuJaBu** y, debido al punto de la progresión en que aparece, se puede usar para hacer la transición a High Rank fácilmente.
 
-- **Rathalos Mixset:** Al usar Rathalos Cap, Rathalos Mail, Ceanataur Vambraces, Rathalos Faulds y Bnahabra Boost, puedes intercambiar unos pocos puntos de Attack por puntos en Razor Sharp, lo que hace que este set sea mucho más útil para SnS. Definitivamente lo recomiendo si te puedes permitir esa Defense.
+- **Rathalos Mixset:** Al usar **Rathalos Cap**, **Rathalos Mail**, **Ceanataur Vambraces**, **Rathalos Faulds** y **Bnahabra Boots**, puedes intercambiar unos pocos puntos de Attack por puntos en Razor Sharp, lo que hace que este set sea mucho más útil para SnS. Definitivamente lo recomiendo si te puedes permitir esa Defense.
 
-High Rank (Village 7-10*, Hub 4-7*)
+**High Rank (Village 7-10*, Hub 4-7*)**
 
-- **BuJaBu S:** Básicamente lo mismo que el BuJaBu estándar, excepto para High Rank. Realmente solo deberías hacerlo si te urge mucho la Defense y te saltaste el set de Rathalos.
+- **BuJaBu S:** Básicamente lo mismo que el **BuJaBu** estándar, excepto para High Rank. Realmente solo deberías hacerlo si te urge mucho la Defense y te saltaste el set de Rathalos.
 
 - **Ceanataur S:** El set de Ceanataur en High Rank es más de lo mismo respecto al de Ceanataur de Low Rank. Más Critical Eye mientras que Razor Sharp sigue igual. Consíguelo sin duda para SnS.
 
@@ -139,17 +139,17 @@ High Rank (Village 7-10*, Hub 4-7*)
 
 - **Silver Sol:** Silver Sol es un buen set si quieres sufrir peleando contra Silver Rathalos, y funciona como un set alternativo para progresar hasta G-Rank. Con Weakness Exploit y Critical Boost incluidos, este set puede pegar fortísimo siempre que puedas golpear puntos débiles de forma consistente, algo que la SnS no siempre puede hacer.
 
-- **Hayasol:** El legendario set meta de Gen hace su regreso como un set de final de High Rank, capaz de llevar a quienes estén dispuestos a farmear la Hayabusa Feather hasta el HR Break, siempre que el usuario tenga la habilidad suficiente.
+- **Hayasol:** El legendario set meta de Gen hace su regreso como un set de final de High Rank, capaz de llevar a quienes estén dispuestos a farmear la **Hayabusa Feather** hasta el HR Break, siempre que el usuario tenga la habilidad suficiente.
 
-G-Rank (Hub G1-G4*)
+**G-Rank (Hub G1-G4*)**
 
 - **Ceanataur X/GX/XR:** Todas las variantes del set de armadura de Ceanataur pueden ser útiles para una progresión relativamente temprana de armaduras en SnS, ya que todas incluyen Razor Sharp. Dependiendo de la variante, cambia el método para aumentar la Affinity: GX aporta Repeat Offender, X aporta más puntos de Critical Eye y XR aporta puntos en Handicraft y Razor Sharp, aunque está disponible más adelante.
 
 - **Rathalos X:** Rathalos X aporta Attack, Weakness Exploit y algunos puntos en Earplugs, lo que lo convierte en un set de progresión fácil de hacer y fácil de usar, perfecto para enfrentar a Ahtal-Ka.
 
-- **Rathalos Mixset X:** Esta variación del clásico mixset de Rathalos aporta Razor Sharp a cambio de los puntos en Hearing, los cuales no son necesariamente necesarios en SnS. Para armarlo, simplemente usa Rathalos Helm X, Rathalos Mail X, Rathalos Vambraces X, Vaik Faulds X y Bnahabra Boots X, junto con algunas decoraciones adecuadas.
+- **Rathalos Mixset X:** Esta variación del clásico mixset de Rathalos aporta Razor Sharp a cambio de los puntos en Hearing, los cuales no son necesariamente necesarios en SnS. Para armarlo, simplemente usa **Rathalos Helm X**, **Rathalos Mail X**, **Rathalos Vambraces X**, **Vaik Faulds X** y **Bnahabra Boots X**, junto con algunas decoraciones adecuadas.
 
-- **Jho Ceana:** Por sí solo, Jho Ceana aporta Sharpness +2 y Razor Sharp, y cuenta con muchas ranuras de armadura, lo que te permite personalizar muy bien este set. Para armarlo, simplemente combina Esurient XR y Ceanataur XR alternándolas.
+- **Jho Ceana:** Por sí solo, Jho Ceana aporta Sharpness +2 y Razor Sharp, y cuenta con muchas ranuras de armadura, lo que te permite personalizar muy bien este set. Para armarlo, simplemente combina **Esurient XR** y **Ceanataur XR** alternándolas.
 
 ### Recomendaciones de Skills
 

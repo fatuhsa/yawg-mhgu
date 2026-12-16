@@ -59,7 +59,9 @@ Dua slot Hunter Art (1 SP Art), akses tak terbatas ke Charge Attack.
 
 - Lepaskan Charge Lv. 1 di udara - Jumping Charge Lv.3 - 80% damage, 40 KO, 10 Exhaust
 
-Guild Style adalah Style Hammer yang paling populer dan paling dapat diandalkan. Sebagian besar waktu kamu akan menunggu tepat di luar jangkauan monster di dekat kepalanya dan menanti momen yang tepat untuk melakukan gapcloser ke kepala serta memulai combo. Meskipun moveset-nya kecil, Guild juga dapat memperpanjang combo-nya dengan menyambung ke serangan charge lain, umumnya Charge Lv. 1. Rekomendasi Hunter Arts:
+Guild Style adalah Style Hammer yang paling populer dan paling dapat diandalkan. Sebagian besar waktu kamu akan menunggu tepat di luar jangkauan monster di dekat kepalanya dan menanti momen yang tepat untuk melakukan gapcloser ke kepala serta memulai combo. Meskipun moveset-nya kecil, Guild juga dapat memperpanjang combo-nya dengan menyambung ke serangan charge lain, umumnya Charge Lv. 1.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Evasion
 
@@ -81,7 +83,9 @@ Downed Monster Combo A, X, X, Tahan R, lepaskan, (ulangi). Combo ini paling coco
 
 - Weak Smash, X - Striker Power Pound - 60% damage, 40 KO, 10 Exhaust
 
-Striker Style kehilangan golf swing, yang jelas merupakan bagian terbaik dari Hammer. Style ini mendapat tambahan satu slot HA, tetapi HA milik Hammer juga tidak ada yang terlalu spesial dan auto-Focus untuk mengisi charge lebih cepat tidak benar-benar sepadan. Jika kamu ingin menggunakan Overhead Smash, gunakan Alchemy saja. Rekomendasi Hunter Arts:
+Striker Style kehilangan golf swing, yang jelas merupakan bagian terbaik dari Hammer. Style ini mendapat tambahan satu slot HA, tetapi HA milik Hammer juga tidak ada yang terlalu spesial dan auto-Focus untuk mengisi charge lebih cepat tidak benar-benar sepadan. Jika kamu ingin menggunakan Overhead Smash, gunakan Alchemy saja.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Evasion
 
@@ -107,7 +111,9 @@ Extended Gap-Closing Combo Tahan R hingga kilatan pertama, X, X, (ulangi). Combo
 
 - Setelah Aerial Hop, R - Charge
 
-Aerial Style ironisnya cukup solid. Style ini tetap mempertahankan Golf Swing dan menghilangkan Charge Lv. 3 sepenuhnya, yang berarti kamu selalu memiliki Dash Attack untuk melakukan gapclose. Namun karena ini Hammer, kamu akan menggunakan banyak Stamina, jadi terus awasi Stamina-mu. Selain itu, jika kamu ingin menggunakan Aerial Double Down, pastikan kamu mengenai monster, karena jika meleset kamu akan memiliki recovery frame yang lebih lama saat mendarat di tanah. Rekomendasi Hunter Arts:
+Aerial Style ironisnya cukup solid. Style ini tetap mempertahankan Golf Swing dan menghilangkan Charge Lv. 3 sepenuhnya, yang berarti kamu selalu memiliki Dash Attack untuk melakukan gapclose. Namun karena ini Hammer, kamu akan menggunakan banyak Stamina, jadi terus awasi Stamina-mu. Selain itu, jika kamu ingin menggunakan Aerial Double Down, pastikan kamu mengenai monster, karena jika meleset kamu akan memiliki recovery frame yang lebih lama saat mendarat di tanah.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -141,7 +147,9 @@ Hop Spam B, lalu setelah berhasil melakukan Aerial Hop, A, B (ke samping), Tahan
 
 - Adept Strong Charge hingga kilatan kedua, lepaskan di udara - Adept Jumping Charge Lv. 3 - 90% damage, 45 KO, 10 Exhaust
 
-Adept Style cukup solid karena kamu sebenarnya tidak kehilangan banyak hal, hanya Rushing Uppercut milik Charge Lv. 2. Kamu tetap mempertahankan kemampuan gapclosing dari Charge Lv. 1 dan Charge Lv. 2 juga menjadi Charge Lv. 1 yang sedikit lebih kuat sehingga kamu tidak benar-benar lumpuh dalam hal mendekati monster. Kamu juga mendapatkan kemampuan untuk melakukan Strong Charge setelah Adept Dodge, dan jika kamu memanfaatkannya dengan baik, kamu benar-benar bisa menghajar monster habis-habisan. Rekomendasi Hunter Arts:
+Adept Style cukup solid karena kamu sebenarnya tidak kehilangan banyak hal, hanya Rushing Uppercut milik Charge Lv. 2. Kamu tetap mempertahankan kemampuan gapclosing dari Charge Lv. 1 dan Charge Lv. 2 juga menjadi Charge Lv. 1 yang sedikit lebih kuat sehingga kamu tidak benar-benar lumpuh dalam hal mendekati monster. Kamu juga mendapatkan kemampuan untuk melakukan Strong Charge setelah Adept Dodge, dan jika kamu memanfaatkannya dengan baik, kamu benar-benar bisa menghajar monster habis-habisan.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -201,7 +209,9 @@ Saat Valor State aktif:
 
 - Valor Jumping 3rd Charge 2 - 100% damage, 50 KO, 10 Exhaust
 
-Valor Style sangat berfokus pada merangkai Charge Attack secara beruntun untuk menghajar monster dengan keras dan cepat, serta membuat mereka KO lebih cepat lagi. Berkat Valor Stance Hook, kamu bisa mengisinya dengan sangat cepat, dan kamu bahkan bisa melewati proses charge pada dua serangan pertama dalam rangkaian untuk mencapai Lv. 3 dengan cepat. Tidak mengherankan jika style ini menjadi style paling populer kedua untuk Hammer. Rekomendasi Hunter Arts:
+Valor Style sangat berfokus pada merangkai Charge Attack secara beruntun untuk menghajar monster dengan keras dan cepat, serta membuat mereka KO lebih cepat lagi. Berkat Valor Stance Hook, kamu bisa mengisinya dengan sangat cepat, dan kamu bahkan bisa melewati proses charge pada dua serangan pertama dalam rangkaian untuk mencapai Lv. 3 dengan cepat. Tidak mengherankan jika style ini menjadi style paling populer kedua untuk Hammer.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -225,7 +235,9 @@ Valor Charge Quick Chaining (Saat dalam Valor Mode): Tahan R, lepaskan, Tahan R,
 
 - B (maju) + Y - Alchemy Barrel (juga dapat diakses melalui item bar seperti biasa)
 
-Alchemy Style sebenarnya cukup solid terlepas dari ketidakmampuannya memperpanjang combo dari Golf Swing. Kamu tetap mempertahankan Golf Swing dibandingkan dengan Striker dan kehilangan Top Spin yang mengganggu, sehingga Overhead Smash menjadi jauh lebih mudah diakses dan lebih layak dipakai. Selain itu, kamu dapat menggunakan Alchemy Barrel untuk menghasilkan Alchemy Earplugs, yang memberimu kekebalan terhadap raungan monster berikutnya. Rekomendasi Hunter Arts:
+Alchemy Style sebenarnya cukup solid terlepas dari ketidakmampuannya memperpanjang combo dari Golf Swing. Kamu tetap mempertahankan Golf Swing dibandingkan dengan Striker dan kehilangan Top Spin yang mengganggu, sehingga Overhead Smash menjadi jauh lebih mudah diakses dan lebih layak dipakai. Selain itu, kamu dapat menggunakan Alchemy Barrel untuk menghasilkan Alchemy Earplugs, yang memberimu kekebalan terhadap raungan monster berikutnya.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Evasion (SP)
 

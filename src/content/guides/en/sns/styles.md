@@ -61,7 +61,9 @@ Two Hunter Art slots (1 SP Art). Endlessly chain yourattacks with the potent bac
 
 - While Guarding, Y - Use Item
 
-Guild Style features all of the classical Sword and Shield moves, including the bad ones which you never want to use. It also features the ability tochain into most other moves at any time, whether it’s with the Round Slash or with the Backstep Charge.This makes Guild SnS quite versatile and easy to use to boot. Recommended Hunter Arts:
+Guild Style features all of the classical Sword and Shield moves, including the bad ones which you never want to use. It also features the ability tochain into most other moves at any time, whether it’s with the Round Slash or with the Backstep Charge.This makes Guild SnS quite versatile and easy to use to boot.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -85,7 +87,9 @@ Three Hunter Art slots (1 SP Art). Lose access tothe backstep charge attack in e
 
 - Has natural Super Armor when using items while unsheathed.
 
-Striker Style only loses the Backstep Charge, whichremoves your ability to infinitely extend your combo, but gains infinitely more use in the form of that 3rd HA Slot. With it you can run one more of SnS’s fantastic arts, which is usually going to be Round Force. Be honest, you weren’treally using that combo extend capability were you? Recommended Hunter Arts:
+Striker Style only loses the Backstep Charge, whichremoves your ability to infinitely extend your combo, but gains infinitely more use in the form of that 3rd HA Slot. With it you can run one more of SnS’s fantastic arts, which is usually going to be Round Force. Be honest, you weren’treally using that combo extend capability were you?
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -107,7 +111,9 @@ One Hunter Art slot (1 SP Art). Loses access to theA-Button Sword-based attacks 
 
 - After Aerial Rising Slash, X -Aerial Downward Slash- 20% damage
 
-Aerial Style is kinda underwhelming since it only lets you perform the ledge-based attacks after you Aerial Hop. Plus it makes you lose the Strong SwordAttacks, forcing you to perform the really-bad-to-use Shield-based attacks, which will knock other people around. So I guess you can only use the X button attacks on the ground. Recommended Hunter Arts:
+Aerial Style is kinda underwhelming since it only lets you perform the ledge-based attacks after you Aerial Hop. Plus it makes you lose the Strong SwordAttacks, forcing you to perform the really-bad-to-use Shield-based attacks, which will knock other people around. So I guess you can only use the X button attacks on the ground.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -133,7 +139,9 @@ One Hunter Art slot (1 SP Art). Dodge attacks to performan Insta-Evade and count
 
 - Post-Adept Dodge from the Backstep Charge, X -Adept Backstep Counter - 42% damage
 
-Adept Style removes more moves compared to Aerial Style somehow and puts your power behind more midair-based attacks. Sure I guess you don’tneed to hop off of the monster anymore or use a ledge, but sometimes dodging attacks isn’t really viable or recommended. You can perform really cool moves with the Backstep Charge Adept Evade though, letting you perform attacks from that if you manage to master it. Recommended Hunter Arts:
+Adept Style removes more moves compared to Aerial Style somehow and puts your power behind more midair-based attacks. Sure I guess you don’tneed to hop off of the monster anymore or use a ledge, but sometimes dodging attacks isn’t really viable or recommended. You can perform really cool moves with the Backstep Charge Adept Evade though, letting you perform attacks from that if you manage to master it.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -165,7 +173,9 @@ One Hunter Art slot (1 SP Art). Charge the Valor Gaugewith Valor Sheathe-based a
 
 - After Valor Backflip Followup, X + A -Valor RushingSlashes - 20% + 10% + 10% = 40% damage / 3 hits, the first hit also deals 15 KO, 25 Exhaust
 
-Valor Style locks many of your stronger moves behind Valor State and prevents you from combo extending or finishing off your combos with the RoundSlash. Master the backflip however and you can leap all over the place by repositioning quickly, and follow up with strong attacks. Recommended Hunter Arts:
+Valor Style locks many of your stronger moves behind Valor State and prevents you from combo extending or finishing off your combos with the RoundSlash. Master the backflip however and you can leap all over the place by repositioning quickly, and follow up with strong attacks.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness Valor Charge ‘n Rush Y, X, X, X, X. This combo quickly charges the Valor Gauge and leads into the normal combo.
 
@@ -193,7 +203,9 @@ Three Hunter Art slots (3 SP Arts). Lose many of themore annoying attacks to per
 
 - To charge the Alchemy Barrel quickly, performRound Slash.
 
-Alchemy Style is actually very solid on SnS, putting away the really crappy moves that toss around other people in exchange for Round Slash as a combofinisher. You also lack the combo extending capability of other styles but you can even use the Alchemy Barrel after X + A to prevent knockback while you’re shaking that barrel. Recommended Hunter Arts:
+Alchemy Style is actually very solid on SnS, putting away the really crappy moves that toss around other people in exchange for Round Slash as a combofinisher. You also lack the combo extending capability of other styles but you can even use the Alchemy Barrel after X + A to prevent knockback while you’re shaking that barrel.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness (SP)
 

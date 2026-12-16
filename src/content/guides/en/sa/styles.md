@@ -63,7 +63,9 @@ Two Hunter Art slots (1 SP Art), unlimited accessto the two finishers and Morph 
 
 - Midair X - Jumping Down Slash- 30% damage
 
-Guild Style is the typical SA style featuring unlimited and full access to both moves. Guild SA itself is underwhelming due to all of the fancy additions to the other styles, namely HA slots for Striker and Alchemy and the lack of loss of moves on Adept and Aerial. You can use this style if you want to try out the pure SA experience, but other than that? Not really. Recommended Hunter Arts:
+Guild Style is the typical SA style featuring unlimited and full access to both moves. Guild SA itself is underwhelming due to all of the fancy additions to the other styles, namely HA slots for Striker and Alchemy and the lack of loss of moves on Adept and Aerial. You can use this style if you want to try out the pure SA experience, but other than that? Not really.
+
+**Recommended Hunter Arts:**
 
 - Energy Charge II/III
 
@@ -91,7 +93,9 @@ Elemental Discharging Sword Mode:A, A, X+A, X (repeat) A full Elemental Discharg
 
 - After Side Slash, A - Striker Side Slash - 29% damage
 
-Striker Style is the new-old style favored by many in GU, just that you can’t perform A spam as well as you can in Guild Style and you can’t use the Hack‘n Finisher like you can there too. The key thinghere is the HA slots, which let you use the trifecta ofSA HAs: Energy Charge, Demon Riot, and Absolute Readiness. Recommended Hunter Arts:
+Striker Style is the new-old style favored by many in GU, just that you can’t perform A spam as well as you can in Guild Style and you can’t use the Hack‘n Finisher like you can there too. The key thinghere is the HA slots, which let you use the trifecta ofSA HAs: Energy Charge, Demon Riot, and Absolute Readiness.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -115,7 +119,9 @@ X Gonna Give It To Ya Sword Mode:Forward X, X, Forward X, X, (repeat) A good way
 
 - Post-Aerial Hop -Aerial Upslash - 35% damage
 
-Aerial Style automatically attacks when you jump on the monster, as long as you’re in Sword Mode. It also lets you attack once more when you’re landing, and this includes performing an Elemental Thrust. Aerial Style Axe Mode doesn’t really let youdo much aside from the normal stuff you can do when jumping from a ledge, so this style really turns up the “Make Sword Mode Better” dial. Though I suppose that every style does that more or less. Recommended Hunter Arts:
+Aerial Style automatically attacks when you jump on the monster, as long as you’re in Sword Mode. It also lets you attack once more when you’re landing, and this includes performing an Elemental Thrust. Aerial Style Axe Mode doesn’t really let youdo much aside from the normal stuff you can do when jumping from a ledge, so this style really turns up the “Make Sword Mode Better” dial. Though I suppose that every style does that more or less.
+
+**Recommended Hunter Arts:**
 
 - Energy Charge II
 
@@ -139,7 +145,9 @@ Aerial Ax-No Wait, Sword Axe Mode:B, R An easy way to immediately transition int
 
 - After Adept Slashes, R -Morph to Axe (Same as DownSwing.)
 
-Adept Style locks the Axe Finisher behind Adept Dodging,rather than Hack ‘n Slash, while it doesn’t do much to Sword Mode. That said, the Axe Finisheris an instant-ish 3 hits of 95 MV, but Sword’s Adept counterattack is two swings, totalling 50 MV,which uses up Phial Gauge. This style is probably the most Axe-beneficial style there is, so if you really like Axe Mode, then you should consider using this style. Recommended Hunter Arts:
+Adept Style locks the Axe Finisher behind Adept Dodging,rather than Hack ‘n Slash, while it doesn’t do much to Sword Mode. That said, the Axe Finisheris an instant-ish 3 hits of 95 MV, but Sword’s Adept counterattack is two swings, totalling 50 MV,which uses up Phial Gauge. This style is probably the most Axe-beneficial style there is, so if you really like Axe Mode, then you should consider using this style.
+
+**Recommended Hunter Arts:**
 
 - Tempest Axe III
 
@@ -183,7 +191,9 @@ Adept Axe ‘n Sword Axe Mode:After Adept Dodge, X, R. A good way to immediately
 
 - After Elemental Discharge -Elemental Double Discharge- 40% + 60% = 100% damage / 2 hits
 
-Valor Style grants you 3 ways to play, at least, while you’re in Valor Mode. The more obvious style is to keep on chaining Morph Attacks with R, letting yousave on phials while pumping out damage. The next most obvious style is Elemental Discharge spam,using the Double Discharge to inflict large amounts of damage in short bursts. The Double Dischargealso uses the phial energy of one Discharge, so you’ll save phials that way. The third and probably most boring way to play is Axe Mode, which is basically just like Axe Mode in otherstyles except you have faster Valor Steps than Sword?? Recommended Hunter Arts:
+Valor Style grants you 3 ways to play, at least, while you’re in Valor Mode. The more obvious style is to keep on chaining Morph Attacks with R, letting yousave on phials while pumping out damage. The next most obvious style is Elemental Discharge spam,using the Double Discharge to inflict large amounts of damage in short bursts. The Double Dischargealso uses the phial energy of one Discharge, so you’ll save phials that way. The third and probably most boring way to play is Axe Mode, which is basically just like Axe Mode in otherstyles except you have faster Valor Steps than Sword??
+
+**Recommended Hunter Arts:**
 
 - Energy Charge III
 
@@ -219,7 +229,9 @@ Putting the ‘Switch’ in ‘Switch Sword Axe’ In Valor State: R, R, R, (rep
 
 - Charge the Alchemy Gauge quickly by using Double Slash.
 
-Alchemy Style puts the Morph Attacks on X or A, dependingon which mode you’re in currently. Switch and use Axe Mode with X, and Sword Mode with A. Youcan perform one attack with the opposite mode’s button, but when you do it twice you’ll switch. Because of this, you cannot perform the infinite X attack, but you do have infinite A. Usage of this style or Striker Style will mainly depend on which infinite you need. Infinite X can weave in the gapcloserattack by using the Forward + X, while infinite A has the Double Slash. It’s up to you which stylewould fit best in which fight. Recommended Hunter Arts:
+Alchemy Style puts the Morph Attacks on X or A, dependingon which mode you’re in currently. Switch and use Axe Mode with X, and Sword Mode with A. Youcan perform one attack with the opposite mode’s button, but when you do it twice you’ll switch. Because of this, you cannot perform the infinite X attack, but you do have infinite A. Usage of this style or Striker Style will mainly depend on which infinite you need. Infinite X can weave in the gapcloserattack by using the Forward + X, while infinite A has the Double Slash. It’s up to you which stylewould fit best in which fight.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness (SP)
 

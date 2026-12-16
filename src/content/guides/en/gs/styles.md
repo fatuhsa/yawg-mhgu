@@ -65,7 +65,9 @@ Two Hunter Art slots (1 SP Art). Allows you to performboth hit and run tactics a
 
 - While in midair, X - Jumping Slash - 48% damage, deals Mounting damage
 
-Guild Style is the classic Great Sword style, notorious for being hard to master, but easy to learn. Mastery of Great Sword can put the beatings on any monster, and it’s satisfying to pull off a fully charged combo, isn’t it?! Use if you can pull off the Strong Charge on monsters consistently and frequently. Recommended Hunter Arts:
+Guild Style is the classic Great Sword style, notorious for being hard to master, but easy to learn. Mastery of Great Sword can put the beatings on any monster, and it’s satisfying to pull off a fully charged combo, isn’t it?! Use if you can pull off the Strong Charge on monsters consistently and frequently.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion / Lion’s Maw III
 
@@ -87,7 +89,9 @@ The Fast Charge While unsheathed, Forward + B, X, Back + X (hold),release, Side 
 
 - Cannot Overcharge.
 
-Striker Style is a slightly reduced form of Great Sword which removes Strong Charge, but prevents you from overcharging, which can lighten up the timing of those Charge attacks a little bit. Best used with a hit-and-run playstyle, due to the lack of Strong Charge. Recommended Hunter Arts:
+Striker Style is a slightly reduced form of Great Sword which removes Strong Charge, but prevents you from overcharging, which can lighten up the timing of those Charge attacks a little bit. Best used with a hit-and-run playstyle, due to the lack of Strong Charge.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion
 
@@ -127,7 +131,9 @@ The Kicking Mule While Guarding, X, X, X (hold), release. A simpler combo simila
 
 - After any Aerial Charge attack, A - Aerial Side Slash (Doesn’t deal mounting damage.) - 60% damage, +20% Sharpness
 
-Aerial Style lets you perform faster charges while you’re midair, and makes your gapclosing from sheathe more powerful with the addition of the Aerial Slash. It’s hard to aim these Aerial Charges though, and you can’t Charge on the ground... Recommended Hunter Arts:
+Aerial Style lets you perform faster charges while you’re midair, and makes your gapclosing from sheathe more powerful with the addition of the Aerial Slash. It’s hard to aim these Aerial Charges though, and you can’t Charge on the ground...
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -155,7 +161,9 @@ The Three-peat B, then Post-Aerial Hop, X (hold), release, X, (repeat) This one-
 
 - After any Adept Upswing Charge attack, X (hold) - Adept Strong Charge (Shares the same attributes as Strong Charge, charges faster than normal.)
 
-Adept Style can let you pump out a lot of damage in a short amount of time, and has the same basic combos as Striker GS, but without the Overcharge immunity. However, if you can’t land the Strong Charge post-dodge then it’s somewhat hard to justify the use of this over Striker, making those mobile monsters hard to fight. Recommended Hunter Arts:
+Adept Style can let you pump out a lot of damage in a short amount of time, and has the same basic combos as Striker GS, but without the Overcharge immunity. However, if you can’t land the Strong Charge post-dodge then it’s somewhat hard to justify the use of this over Striker, making those mobile monsters hard to fight.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -231,7 +239,9 @@ The Ultra Post-Adept Dodge, X (hold), release, X (hold), release,X. Pray to god 
 
 - Valor Finisher Side Slash Lv. 3- 80% damage, +30% Sharpness
 
-Valor Style is a powerhouse, with the ability to easily charge up the Valor Gauge with the Valor Stance Charge attacks. Once you fill it up, your ability to perform charge attacks vastly increases, with the sheathed charge charging up quickly while the unsheathed charge can let you maneuver around by letting you move forward when you unleash the charge. Recommended Hunter Arts:
+Valor Style is a powerhouse, with the ability to easily charge up the Valor Gauge with the Valor Stance Charge attacks. Once you fill it up, your ability to perform charge attacks vastly increases, with the sheathed charge charging up quickly while the unsheathed charge can let you maneuver around by letting you move forward when you unleash the charge.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -255,7 +265,9 @@ The Charging Dash While in Valor State, unsheathed: X (hold), A. This should be 
 
 - To charge the Alchemy Gauge quickly, perform Charge attacks and Alchemy Side Slash.
 
-Alchemy Style lets you use an Alchemy Barrel alongsidethe typical Striker GS fare, except you can Overcharge. Granted, this means you don’t lose much in comparison to the other styles, and you actually gain an attack. However, Alchemy Side Slashis super slow, and it has a crap ton of recovery frames where you can’t do anything. I suggest treatingthis like Striker GS, except you can Overcharge. Recommended Hunter Arts:
+Alchemy Style lets you use an Alchemy Barrel alongsidethe typical Striker GS fare, except you can Overcharge. Granted, this means you don’t lose much in comparison to the other styles, and you actually gain an attack. However, Alchemy Side Slashis super slow, and it has a crap ton of recovery frames where you can’t do anything. I suggest treatingthis like Striker GS, except you can Overcharge.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion (SP)
 

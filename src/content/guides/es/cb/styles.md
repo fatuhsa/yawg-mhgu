@@ -87,7 +87,9 @@ Dos ranuras de Hunter Art (1 SP Art). Tiene el poder de ejecutar Shield Thrust y
 
 - En el aire, R - Jumping Morph to Sword Attack (Cambia a Sword Mode inmediatamente.) - 22% damage
 
-Guild Style es el estilo clásico de CB que ya conoces y adoras… salvo que vengas de 4U. Aquí, los GPs no te permiten lanzar un Super al instante, y en su lugar solo te dejan continuar con la animación. Aun así, Guild CB conserva todos los tecnicismos de la CB original, solo que esta vez está más equilibrado. Hunter Arts recomendadas:
+Guild Style es el estilo clásico de CB que ya conoces y adoras… salvo que vengas de 4U. Aquí, los GPs no te permiten lanzar un Super al instante, y en su lugar solo te dejan continuar con la animación. Aun así, Guild CB conserva todos los tecnicismos de la CB original, solo que esta vez está más equilibrado.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -121,7 +123,9 @@ Guild Style es el estilo clásico de CB que ya conoces y adoras… salvo que ven
 
 - Red Shield otorga +20% damage en lugar de +15%.
 
-Striker Style es el favorito por el impulso adicional que otorga Red Shield, además de eliminar por completo la ruta de combo de Yellow Shield, que para empezar fue un error. Esto significa que tendrás que realizar la cancelación de SAED cada vez que quieras cargar o recargar tu Shield, pero en la práctica esto no supone gran diferencia. El GP en el ataque Draw Slash también es muy bueno, ya que te permite acortar distancia de forma segura y eficaz. Hunter Arts recomendadas:
+Striker Style es el favorito por el impulso adicional que otorga Red Shield, además de eliminar por completo la ruta de combo de Yellow Shield, que para empezar fue un error. Esto significa que tendrás que realizar la cancelación de SAED cada vez que quieras cargar o recargar tu Shield, pero en la práctica esto no supone gran diferencia. El GP en el ataque Draw Slash también es muy bueno, ya que te permite acortar distancia de forma segura y eficaz.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion
 
@@ -163,7 +167,9 @@ Striker Style es el favorito por el impulso adicional que otorga Red Shield, ade
 
 - Tras Aerial Hop, R - Morph to Sword
 
-El Super AED de Aerial Style realmente puede machacar a los monstruos, ya que el golpe por sí solo inflige 90% damage, frente al 75% damage normal. El problema es cargar con frecuencia, debido a que el Super devora tus phials. Algunas personas tienen sets dedicados para Aerial CB, lo que demuestra su verdadera utilidad en comparación con Aerial Style en otras armas. Hunter Arts recomendadas:
+El Super AED de Aerial Style realmente puede machacar a los monstruos, ya que el golpe por sí solo inflige 90% damage, frente al 75% damage normal. El problema es cargar con frecuencia, debido a que el Super devora tus phials. Algunas personas tienen sets dedicados para Aerial CB, lo que demuestra su verdadera utilidad en comparación con Aerial Style en otras armas.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness / Ripper Shield III
 
@@ -201,7 +207,9 @@ El Super AED de Aerial Style realmente puede machacar a los monstruos, ya que el
 
 - Tras Adept Dodge, R - Morph to Sword
 
-Adept Style recompensa a quienes dominan ambos estilos Adept permitiéndote no solo cargar rápidamente, sino también contraatacar rápido en Axe Mode, así como ejecutar Charge Slashes aún más rápidos después de hacer un Adept Guard. Hunter Arts recomendadas:
+Adept Style recompensa a quienes dominan ambos estilos Adept permitiéndote no solo cargar rápidamente, sino también contraatacar rápido en Axe Mode, así como ejecutar Charge Slashes aún más rápidos después de hacer un Adept Guard.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -287,7 +295,9 @@ Adept Style recompensa a quienes dominan ambos estilos Adept permitiéndote no s
 
 - Si no usa ningún phial - 20% + 55% = 75% damage / 2 hits
 
-Valor Style apuesta todo por los llamativos y nuevos dash GPs, que te permiten ser ultra agresivo. El Charge Slash instantáneo desde Shield Thrust estando en Valor State acelera la obtención de phials, mientras que el combo infinito de AED en Axe Mode los consume todos para infligir daño eficiente y efectivo. Incluso puedes encadenar Ultras para exprimir un poco más de daño. Hunter Arts recomendadas:
+Valor Style apuesta todo por los llamativos y nuevos dash GPs, que te permiten ser ultra agresivo. El Charge Slash instantáneo desde Shield Thrust estando en Valor State acelera la obtención de phials, mientras que el combo infinito de AED en Axe Mode los consume todos para infligir daño eficiente y efectivo. Incluso puedes encadenar Ultras para exprimir un poco más de daño.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -327,7 +337,9 @@ Valor Style apuesta todo por los llamativos y nuevos dash GPs, que te permiten s
 
 - Para cargar el Alchemy Barrel rápidamente, usa Super AED.
 
-La verdad es que Alchemy Style está bastante bien. Se deshace del Shield Thrust y del molesto Ultra, que la gente de todos modos no quería hacer. Sin embargo, puedes tratar esto como un Striker CB ligero, pero con un barril. Hunter Arts recomendadas:
+La verdad es que Alchemy Style está bastante bien. Se deshace del Shield Thrust y del molesto Ultra, que la gente de todos modos no quería hacer. Sin embargo, puedes tratar esto como un Striker CB ligero, pero con un barril.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion (SP) / Energy Blade III
 

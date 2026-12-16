@@ -59,7 +59,9 @@ Two Hunter Art slots (1 SP Art). Easy access to someof Gunlance’s stronger and
 
 - If reloading - 40% damage
 
-Guild Style allows easy access to the slam, allowing you to Full Burst anytime normally, as well as perform Upswing to slightly extend your combos. Rememberto use shells to extend your thrust combos, once your Heat is high. Recommended Hunter Arts:
+Guild Style allows easy access to the slam, allowing you to Full Burst anytime normally, as well as perform Upswing to slightly extend your combos. Rememberto use shells to extend your thrust combos, once your Heat is high.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion
 
@@ -87,7 +89,9 @@ Full Burst Reload X, X, X, A, B, A A simple way to perform a Full Burst and imme
 
 - After Striker 3rd Thrust, X + A - Wyvernsfire
 
-Striker Style is perfectly okay for basic play, only losing the slam as compared to other styles. This makes Full Bursting difficult, but if you run BlastDash you can still Full Burst that way. Striker isuseful for long combo strings interspersed with occasional shelling, as well as using the two Absolute HAs for enhanced mobility, letting Striker be significantly more mobile than other GL styles. Recommended Hunter Arts:
+Striker Style is perfectly okay for basic play, only losing the slam as compared to other styles. This makes Full Bursting difficult, but if you run BlastDash you can still Full Burst that way. Striker isuseful for long combo strings interspersed with occasional shelling, as well as using the two Absolute HAs for enhanced mobility, letting Striker be significantly more mobile than other GL styles.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion / Blast Dash III
 
@@ -119,7 +123,9 @@ Super Heat Charger Forward + R + A, (repeat) A, A, R + A Uses shells to build up
 
 - If reloading - 40% damage
 
-Aerial Style can easily let you spam Full Bursts,and even lets you perform a mid-air shelling to slam combo. Favors Normal shelling types above others.Oh, and shelling doesn’t deal mounting damage. Recommended Hunter Arts:
+Aerial Style can easily let you spam Full Bursts,and even lets you perform a mid-air shelling to slam combo. Favors Normal shelling types above others.Oh, and shelling doesn’t deal mounting damage.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -143,7 +149,9 @@ Aerial Full Combo Forward + X, X, X, X, B, then Post-Aerial Hop, A,X, A A combo 
 
 - After Adept Reload Swing, X -Adept Slam - 50% damage
 
-Adept Style has one of the strongest moves Gunlance has at the cost of not being able to quickly reload shells normally, which isn’t bad at all. Rememberthat you can change the direction with which you counter attack by pressing on that direction with the Control Stick, and this goes for both the Reload Swing and the Slam. Recommended Hunter Arts:
+Adept Style has one of the strongest moves Gunlance has at the cost of not being able to quickly reload shells normally, which isn’t bad at all. Rememberthat you can change the direction with which you counter attack by pressing on that direction with the Control Stick, and this goes for both the Reload Swing and the Slam.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -197,7 +205,9 @@ Adept Guard Wyvernsfire Post-Adept Guard, X, X, X + A Instead of using a Full Bu
 
 - After Slam, A - Valor Full Burst(Damage increases with each shell fired.)
 
-Valor Style focuses on shell damage, which is certainly unique, but doesn’t translate well in practice, and certainly does not make Gunlance good. Itis really fun though, and the Valor Gauge charges quickly from shelling and Wyvernsfire. Recommended Hunter Arts:
+Valor Style focuses on shell damage, which is certainly unique, but doesn’t translate well in practice, and certainly does not make Gunlance good. Itis really fun though, and the Valor Gauge charges quickly from shelling and Wyvernsfire.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -231,7 +241,9 @@ Valor Load Up ‘n Burst In Valor State: Y, then X, X, A A variant of the above 
 
 - To charge the Alchemy Barrel faster, useSlam.
 
-Alchemy Style is alright, since it removes the Charged Shots, which were already slow, and the upswing mid-combo, which is disappointing but okay. The faster Wyvernsfire both is good and bad, good if you want to spam it for “damage” but bad if you want to maintain and lock high heat on your Gunlance. Recommended Hunter Arts:
+Alchemy Style is alright, since it removes the Charged Shots, which were already slow, and the upswing mid-combo, which is disappointing but okay. The faster Wyvernsfire both is good and bad, good if you want to spam it for “damage” but bad if you want to maintain and lock high heat on your Gunlance.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion (SP) / Dragon’s Breath III
 

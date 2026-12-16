@@ -63,7 +63,9 @@ Dos ranuras de Hunter Art (1 SP Art). ¡Usa Fade Slashes para iniciar Spirit Com
 
 - En el aire y con al menos White Spirit Gauge activa, R con Spirit - Jumping Spirit Slash II (Reemplaza a Spirit Slash II.) - 12% + 36% = 48% damage / 2 hits
 
-El principal atractivo de Guild Style es la capacidad de hacer Spirit Slash directamente desde Fade Slashes, así como la capacidad de aumentar el color de la Spirit Gauge con Spirit Roundslash sin ningún inconveniente. Hay muchas maneras de sacar Spirit Combos más rápidos con Guild, como saltando desde un desnivel o después de un Fade Slash, así que experimenta. Hunter Arts recomendadas:
+El principal atractivo de Guild Style es la capacidad de hacer Spirit Slash directamente desde Fade Slashes, así como la capacidad de aumentar el color de la Spirit Gauge con Spirit Roundslash sin ningún inconveniente. Hay muchas maneras de sacar Spirit Combos más rápidos con Guild, como saltando desde un desnivel o después de un Fade Slash, así que experimenta.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -85,7 +87,9 @@ Baka Gaijin: Con Spirit: X, Izquierda/Derecha + X + A, R, X, R, R. Un combo senc
 
 - No puedes hacer Rushing Slash ni Rushing Spirit Slash.
 
-Striker Style puede quitar algo de utilidad, pero te otorga muchísimo más poder con la ranura adicional de HA. Con esa ranura puedes llevar una de las otras dos Arts destacables de LS. También pierdes algo de movilidad por los Side Fade Slashes, pero los Fade Slashes estándar deberían bastar para la mayoría de los combates. Hunter Arts recomendadas:
+Striker Style puede quitar algo de utilidad, pero te otorga muchísimo más poder con la ranura adicional de HA. Con esa ranura puedes llevar una de las otras dos Arts destacables de LS. También pierdes algo de movilidad por los Side Fade Slashes, pero los Fade Slashes estándar deberían bastar para la mayoría de los combates.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -117,7 +121,9 @@ Moshi moshi motherfucker desu: Con Spirit, X, R, R, R, R. El combo típico de Sp
 
 - Después de Aerial Hop, R con Spirit y al menos White Spirit Gauge - Aerial Spirit Slash III (Reemplaza a Spirit Slash III.) - 6% + 6% + 15% = 27% damage / 3 hits
 
-Aerial Style te obliga a saltar sobre los monstruos para volver a tener acceso a tus Spirit Slashes, lo cual es más frustrante de lo que piensas en la práctica. Claro que puedes spamear muchos Spirit Slashes en el aire, pero spamear no significa necesariamente más daño. Además, esto se ve limitado por requerir que consigas al menos White Spirit Gauge antes de poder acelerar realmente tu Spirit Gauge, pero una vez que lo haces puedes mantener tu Spirit Gauge con relativa facilidad, tanto que a veces necesitarás volver a usar ataques normales para recuperar Spirit de nuevo. Hunter Arts recomendadas:
+Aerial Style te obliga a saltar sobre los monstruos para volver a tener acceso a tus Spirit Slashes, lo cual es más frustrante de lo que piensas en la práctica. Claro que puedes spamear muchos Spirit Slashes en el aire, pero spamear no significa necesariamente más daño. Además, esto se ve limitado por requerir que consigas al menos White Spirit Gauge antes de poder acelerar realmente tu Spirit Gauge, pero una vez que lo haces puedes mantener tu Spirit Gauge con relativa facilidad, tanto que a veces necesitarás volver a usar ataques normales para recuperar Spirit de nuevo.
+
+**Hunter Arts recomendadas:**
 
 - Sakura Slash III / Absolute Readiness
 
@@ -141,7 +147,9 @@ Nani The Fuck Is This: Después de obtener White Spirit Gauge, con Spirit: B, R,
 
 - Después de Bushido Cut-In, R con Spirit - Spirit Reckoning - 30% + 80% = 110% damage / 2 hits
 
-Bushido Style puede facilitar mucho alcanzar y mantener una Spirit Gauge alta, siempre y cuando esquives ataques rápidamente y puedas apuntar el ataque de Spirit Reckoning. Ten en cuenta que la única parte que cuenta para subir de nivel tu Spirit Gauge es el segundo golpe de Spirit Reckoning, así que si no logras conectar ese golpe, no podrás subir el nivel de tu barra. Hunter Arts recomendadas:
+Bushido Style puede facilitar mucho alcanzar y mantener una Spirit Gauge alta, siempre y cuando esquives ataques rápidamente y puedas apuntar el ataque de Spirit Reckoning. Ten en cuenta que la única parte que cuenta para subir de nivel tu Spirit Gauge es el segundo golpe de Spirit Reckoning, así que si no logras conectar ese golpe, no podrás subir el nivel de tu barra.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -171,7 +179,7 @@ Fuera de Brave State:
 
 - No puedes hacer Rushing Slash ni Rushing Spirit Slash después de Brave Fade Slash.
 
-Mientras estás en Brave State:
+**Mientras estás en Brave State:**
 
 - R con Spirit - Brave Spirit Slash I - 28% damage
 
@@ -185,7 +193,9 @@ Mientras estás en Brave State:
 
 - Después de Brave Spirit Slash III, R - Brave Reckoning Slash - 35% + 60% = 95% damage / 2 hits
 
-Brave Style literalmente te permite convertirte en un dios mientras estás en Brave State. Simplemente presiona R para alcanzar la verdadera divinidad y evitar recibir daño alguno, siempre que puedas bloquear el ataque normalmente. Ah, y algunas personas pueden decir que el GP dura poco tiempo, pero no les hagas caso. Solo presiona R y todo estará bien. Hunter Arts recomendadas:
+Brave Style literalmente te permite convertirte en un dios mientras estás en Brave State. Simplemente presiona R para alcanzar la verdadera divinidad y evitar recibir daño alguno, siempre que puedas bloquear el ataque normalmente. Ah, y algunas personas pueden decir que el GP dura poco tiempo, pero no les hagas caso. Solo presiona R y todo estará bien.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness / Critical Juncture III
 
@@ -219,7 +229,9 @@ MUDA MUDA MUDA: Mientras estás en Brave State: R, luego tras conectar el contra
 
 - Para cargar la Alchemy Gauge rápidamente, usa Spirit Slash II, III y Roundslash.
 
-Alchemy Style realmente impone restricciones a tu moveset, pero hace que tu combo básico sea muy obvio: solo machaca X. Tener acceso a 3 HAs está bien, pero no usarás mucho SP Mode, salvo en Absolute Readiness, ya que quieres tener esas HAs listas lo antes posible. Hunter Arts recomendadas:
+Alchemy Style realmente impone restricciones a tu moveset, pero hace que tu combo básico sea muy obvio: solo machaca X. Tener acceso a 3 HAs está bien, pero no usarás mucho SP Mode, salvo en Absolute Readiness, ya que quieres tener esas HAs listas lo antes posible.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness (SP)
 

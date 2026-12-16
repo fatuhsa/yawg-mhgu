@@ -43,7 +43,9 @@ Dua slot Hunter Art (1 SP Art). Pelajari dasar-dasar LBG dengan style serbaguna 
 
 - Melakukan Jumping Shot dengan tipe shot yang bisa di-Rapid Fire terisi akan membuatmu melakukan Rapid Fire dari udara, hingga kamu menembakkan seluruh rentetan tembakan atau menyentuh tanah.
 
-Guild Style adalah style dasar LBG, yang mampu melakukan hingga dua step berturut-turut. ...Sebenarnya tidak banyak lagi yang bisa dikatakan selain itu, bukan? Hunter Arts yang Direkomendasikan:
+Guild Style adalah style dasar LBG, yang mampu melakukan hingga dua step berturut-turut. ...Sebenarnya tidak banyak lagi yang bisa dikatakan selain itu, bukan?
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Evasion
 
@@ -55,7 +57,9 @@ Guild Style adalah style dasar LBG, yang mampu melakukan hingga dua step berturu
 
 - Tidak dapat melakukan Backstep atau Sidestep.
 
-Striker Style menukar salah satu alat mobilitasmu dengan slot HA tambahan, yang sebenarnya tidak seburuk kedengarannya. Alih-alih melakukan step, kamu akan berguling (roll). Hunter Arts yang Direkomendasikan:
+Striker Style menukar salah satu alat mobilitasmu dengan slot HA tambahan, yang sebenarnya tidak seburuk kedengarannya. Alih-alih melakukan step, kamu akan berguling (roll).
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Evasion
 
@@ -95,7 +99,9 @@ Striker Style menukar salah satu alat mobilitasmu dengan slot HA tambahan, yang 
 
 - Setelah Adept Reload atau setelah Adept Dodge, A - Fire Shot
 
-Adept Style adalah style LBG terbaik semata-mata karena peningkatan kekuatan yang didapat dari Adept Reload. Jika dilakukan secara rutin, kamu juga dapat berpindah posisi dengan cepat dan mempertahankan peningkatan damage secara terus-menerus. Hunter Arts yang Direkomendasikan:
+Adept Style adalah style LBG terbaik semata-mata karena peningkatan kekuatan yang didapat dari Adept Reload. Jika dilakukan secara rutin, kamu juga dapat berpindah posisi dengan cepat dan mempertahankan peningkatan damage secara terus-menerus.
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -119,7 +125,9 @@ Adept Style adalah style LBG terbaik semata-mata karena peningkatan kekuatan yan
 
 - Saat melakukan step ketiga dalam combo step - Valor Buster (menembakkan 3 Valor S secara beruntun dengan cepat)
 
-Valor Style bersifat gimmicky. Valor S yang ditembakkan tidak memiliki banyak efek dan tidak dapat ditembakkan secara presisi. Jika kamu menggunakan Valor LBG, sebaiknya fokuslah pada waktu reload tetap yang ditawarkan Valor Load. Jika kamu memainkan Valor LBG, kemungkinan kamu 1) menganggap Adept LBG terlalu sulit :( atau 2) memiliki waktu reaksi seperti siput yang lagi teler. Hunter Arts yang Direkomendasikan:
+Valor Style bersifat gimmicky. Valor S yang ditembakkan tidak memiliki banyak efek dan tidak dapat ditembakkan secara presisi. Jika kamu menggunakan Valor LBG, sebaiknya fokuslah pada waktu reload tetap yang ditawarkan Valor Load. Jika kamu memainkan Valor LBG, kemungkinan kamu 1) menganggap Adept LBG terlalu sulit :( atau 2) memiliki waktu reaksi seperti siput yang lagi teler.
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -133,7 +141,9 @@ Valor Style bersifat gimmicky. Valor S yang ditembakkan tidak memiliki banyak ef
 
 - Di dalam Alchemy Barrel, Alchemy S menggantikan Alchemy Whetstones. Saat dimuat, Alchemy S otomatis ditembakkan secara Rapid Fire, dan mengisi HA lebih cepat.
 
-Alchemy Style… persis sama dengan Guild LBG. Siapa yang menyangka? Aku sih tidak. Gunakan Alchemy S untuk mengisi HA-mu lebih cepat! Gunakan Alchemy Earplugs untuk meniadakan efek roar monster! Dan lainnya... Hunter Arts yang Direkomendasikan:
+Alchemy Style… persis sama dengan Guild LBG. Siapa yang menyangka? Aku sih tidak. Gunakan Alchemy S untuk mengisi HA-mu lebih cepat! Gunakan Alchemy Earplugs untuk meniadakan efek roar monster! Dan lainnya...
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Evasion (SP)
 

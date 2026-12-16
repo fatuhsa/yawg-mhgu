@@ -315,77 +315,77 @@ Jika kamu berencana menggunakan lolValor sama sekali, kamu sebaiknya memilih HBG
 
 ### Rekomendasi Progresi
 
-Low Rank (Village 1-6*, Hub 1-3*)
+**Low Rank (Village 1-6*, Hub 1-3*)**
 
-- Petrified Cannon HBG paling dasar; kemungkinan besar kamu akan membuangnya secepat kilat begitu mendapatkan akses ke Meteor Bazooka. Berguna untuk pertahanan diri.
+- **Petrified Cannon:** HBG paling dasar; kemungkinan besar kamu akan membuangnya secepat kilat begitu mendapatkan akses ke **Meteor Bazooka**. Berguna untuk pertahanan diri.
 
-- Meteor Bazooka Satu-satunya alasan nyata kamu akan memakainya adalah agar sedikit lebih baik di titik permainan yang sedikit lebih awal dibandingkan Petrified Cannon, karena ini merupakan HBG yang cukup layak untuk digunakan di tahap permainan ini.
+- **Meteor Bazooka:** Satu-satunya alasan nyata kamu akan memakainya adalah agar sedikit lebih baik di titik permainan yang sedikit lebih awal dibandingkan **Petrified Cannon**, karena ini merupakan HBG yang cukup layak untuk digunakan di tahap permainan ini.
 
-- Hidden Gambit Hidden Gambit memiliki recoil Some bawaan, yang berarti kamu bisa memanfaatkan kapasitas 4 pada P2 yang dimilikinya, dan kamu bisa men-Siege P1 jika benar-benar ingin melakukannya.
+- **Hidden Gambit:** Hidden Gambit memiliki recoil Some bawaan, yang berarti kamu bisa memanfaatkan kapasitas 4 pada P2 yang dimilikinya, dan kamu bisa men-Siege P1 jika benar-benar ingin melakukannya.
 
-- Bite Blaster Memiliki kapasitas bawaan yang sangat bagus untuk Normal 2 dan bahkan bisa men-Siege peluru tersebut. Juga memiliki Some Recoil bawaan, namun lebih ditujukan untuk Pellet S yang bisa ditembakkan HBG ini.
+- **Bite Blaster:** Memiliki kapasitas bawaan yang sangat bagus untuk Normal 2 dan bahkan bisa men-Siege peluru tersebut. Juga memiliki Some Recoil bawaan, namun lebih ditujukan untuk Pellet S yang bisa ditembakkan HBG ini.
 
-- Cirrus Blaster HBG Mizutsune ini sangat solid karena memiliki kapasitas bagus di semua level Pierce dan memiliki recoil Some bawaan yang dapat dimanfaatkan untuk menembakkan semua peluru tersebut tanpa recoil.
+- **Cirrus Blaster:** HBG Mizutsune ini sangat solid karena memiliki kapasitas bagus di semua level Pierce dan memiliki recoil Some bawaan yang dapat dimanfaatkan untuk menembakkan semua peluru tersebut tanpa recoil.
 
-- Sayyad Cannon HBG Seregios memiliki kualitas unik berupa kemampuan mengisi satu butir peluru dari jenis ammo yang dipilih secara otomatis setiap kali kamu berguling. Dengan mempertimbangkan hal ini, senjata ini sempurna untuk gameplay tanpa Siege karena kamu mungkin akan sering berguling untuk mengejar atau menjauhi monster.
+- **Sayyad Cannon:** HBG Seregios memiliki kualitas unik berupa kemampuan mengisi satu butir peluru dari jenis ammo yang dipilih secara otomatis setiap kali kamu berguling. Dengan mempertimbangkan hal ini, senjata ini sempurna untuk gameplay tanpa Siege karena kamu mungkin akan sering berguling untuk mengejar atau menjauhi monster.
 
-- Daora’s Delphinidae HBG Kushala Daora memiliki kapasitas P1 yang rendah, tetapi dengan Siege, hal itu tidak menjadi masalah.
+- **Daora’s Delphinidae:** HBG Kushala Daora memiliki kapasitas P1 yang rendah, tetapi dengan Siege, hal itu tidak menjadi masalah.
 
-High Rank (Village 7-10*, Hub 4-7*)
+**High Rank (Village 7-10*, Hub 4-7*)**
 
-- Sayyad Cannon / Seditious Cannon HBG Seregios tetap menjadi pilihan bagus untuk gameplay tanpa Siege hingga awal High Rank karena upgrade-nya terbuka cukup awal. Kamu tetap harus ingat bahwa ini adalah HBG murni untuk Normal kecuali kamu bisa mendapatkan Recoil Down, yang langka di awal permainan. Seditious Cannon pada dasarnya adalah peningkatan langsung (straight upgrade).
+- **Sayyad Cannon / Seditious Cannon:** HBG Seregios tetap menjadi pilihan bagus untuk gameplay tanpa Siege hingga awal High Rank karena upgrade-nya terbuka cukup awal. Kamu tetap harus ingat bahwa ini adalah HBG murni untuk Normal kecuali kamu bisa mendapatkan Recoil Down, yang langka di awal permainan. Seditious Cannon pada dasarnya adalah peningkatan langsung (straight upgrade).
 
-- Hidden Gambit HBG Nargacuga masih cukup hebat, terutama saat kamu meng-upgrade-nya, karena itu akan memberimu kapasitas yang sedikit lebih tinggi pada Pierce S Lv. 1.
+- **Hidden Gambit:** HBG Nargacuga masih cukup hebat, terutama saat kamu meng-upgrade-nya, karena itu akan memberimu kapasitas yang sedikit lebih tinggi pada Pierce S Lv. 1.
 
-- Bite Blaster Yap, masih bagus. Kapasitas Normal 2 bagus, kapasitas Pellet bagus (jika kamu benar-benar menginginkannya), dan masih punya Some recoil bawaan itu.
+- **Bite Blaster:** Yap, masih bagus. Kapasitas Normal 2 bagus, kapasitas Pellet bagus (jika kamu benar-benar menginginkannya), dan masih punya Some recoil bawaan itu.
 
-- Cirrus Blaster Cerita yang sama. Some Recoil bawaan, kapasitas Pierce bagus, benar-benar HBG tanpa Siege yang hebat.
+- **Cirrus Blaster:** Cerita yang sama. Some Recoil bawaan, kapasitas Pierce bagus, benar-benar HBG tanpa Siege yang hebat.
 
-- Queen’s Longfire HBG Rathian benar-benar membawaku kembali ke 3U, di mana senjata ini adalah HBG Normal pilihan utama, terutama saat kamu memasang Limiter Removal. Senjata ini masih bagus di sini, dengan kapasitas Normal yang sangat tinggi, tetapi tanpa Siege pada Normal 2. Pilihan hebat untuk gameplay Normal tanpa Siege.
+- **Queen’s Longfire:** HBG Rathian benar-benar membawaku kembali ke 3U, di mana senjata ini adalah HBG Normal pilihan utama, terutama saat kamu memasang Limiter Removal. Senjata ini masih bagus di sini, dengan kapasitas Normal yang sangat tinggi, tetapi tanpa Siege pada Normal 2. Pilihan hebat untuk gameplay Normal tanpa Siege.
 
-- Guerrera Cannon V. Fast Reload Speed akan membuatmu me-reload secepat kilat, dan kapasitas Pierce yang bagus mendukung gameplay Pierce 1 yang apik. Avg. Recoil memang agak menyebalkan tetapi itu tidak masalah untuk Pierce 1.
+- **Guerrera Cannon:** V. Fast Reload Speed akan membuatmu me-reload secepat kilat, dan kapasitas Pierce yang bagus mendukung gameplay Pierce 1 yang apik. Avg. Recoil memang agak menyebalkan tetapi itu tidak masalah untuk Pierce 1.
 
-- Le Désastre HBG Shagaru Magala adalah HBG yang bagus untuk gameplay berbasis Normal, baik untuk gameplay tanpa Siege maupun memeValor, karena memiliki kapasitas Normal yang tinggi dan juga bisa men-Siege Normal tersebut.
+- **Le Désastre:** HBG Shagaru Magala adalah HBG yang bagus untuk gameplay berbasis Normal, baik untuk gameplay tanpa Siege maupun memeValor, karena memiliki kapasitas Normal yang tinggi dan juga bisa men-Siege Normal tersebut.
 
-- Akantor Cannon Pilihan Normal alternatif; ini hanya kehilangan sedikit raw, mendapatkan sedikit Affinity, dan tidak kehilangan banyak dari sisi Normal-nya.
+- **Akantor Cannon:** Pilihan Normal alternatif; ini hanya kehilangan sedikit raw, mendapatkan sedikit Affinity, dan tidak kehilangan banyak dari sisi Normal-nya.
 
-- Daora Grande Satu-satunya pilihan Siege Pierce untuk akhir High Rank. HBG Daora ini cukup bertenaga, dan bahkan memiliki Slicing S yang sangat dipuja para pengguna meme Valor.
+- **Daora Grande:** Satu-satunya pilihan Siege Pierce untuk akhir High Rank. HBG Daora ini cukup bertenaga, dan bahkan memiliki Slicing S yang sangat dipuja para pengguna meme Valor.
 
-G-Rank (Hub G1-G4*)
+**G-Rank (Hub G1-G4*)**
 
-- Elder Cannon Raw tinggi dan kapasitas Normal tinggi. Senjata ini tidak akan memenangkan penghargaan apa pun, tetapi akan menggendongmu melewati bagian-bagian awal G-Rank.
+- **Elder Cannon:** Raw tinggi dan kapasitas Normal tinggi. Senjata ini tidak akan memenangkan penghargaan apa pun, tetapi akan menggendongmu melewati bagian-bagian awal G-Rank.
 
-- Baleful Night HBG Nargacuga tetap menjadi pilihan kuat baik untuk gameplay tanpa Siege maupun lolValor, karena memiliki akses P1 bawaan dan Some Recoil.
+- **Baleful Night:** HBG Nargacuga tetap menjadi pilihan kuat baik untuk gameplay tanpa Siege maupun lolValor, karena memiliki akses P1 bawaan dan Some Recoil.
 
-- Biting Blast HBG Najarala pada dasarnya masih dihargai karena kualitas yang dimilikinya di High Rank. Kapasitas Normal bagus, bisa di-Siege, Some Recoil bawaan, dan 2 slot.
+- **Biting Blast:** HBG Najarala pada dasarnya masih dihargai karena kualitas yang dimilikinya di High Rank. Kapasitas Normal bagus, bisa di-Siege, Some Recoil bawaan, dan 2 slot.
 
-- Queen’s Farflier Yap, punya kapasitas Normal yang sangat banyak. Hebat untuk gameplay tanpa Siege.
+- **Queen’s Farflier:** Yap, punya kapasitas Normal yang sangat banyak. Hebat untuk gameplay tanpa Siege.
 
-- Mountainous Roar Raw tinggi, Some Recoil bawaan, kapasitas Pierce bagus; ini hebat untuk rotasi (cycling) Pierce dan gameplay tanpa Siege.
+- **Mountainous Roar:** Raw tinggi, Some Recoil bawaan, kapasitas Pierce bagus; ini hebat untuk rotasi (cycling) Pierce dan gameplay tanpa Siege.
 
-- Thorn Cannon Pada dasarnya memiliki semua yang dimiliki HBG Nargacuga kecuali Some Recoil, yang membatasi senjata ini hanya pada Pierce S Lv. 1 tanpa satu level Recoil Down. Tapi hei, ini juga pembunuh Nibelsnarf yang bagus.
+- **Thorn Cannon:** Pada dasarnya memiliki semua yang dimiliki HBG Nargacuga kecuali Some Recoil, yang membatasi senjata ini hanya pada Pierce S Lv. 1 tanpa satu level Recoil Down. Tapi hei, ini juga pembunuh Nibelsnarf yang bagus.
 
 ### Rekomendasi HBG Endgame
 
-- Orcus Quarcus Belakangan ini, Orcus Quarcus telah mengambil alih meta HBG. Senjata ini mengorbankan 10 raw demi satu slot tambahan dan akses ke kedua level Para S, serta mampu men-Siege Para S Lv. 2. Dengan itu, kamu bisa memicu paralysis dengan relatif mudah bersama Valor Load untuk mengisi Valor Gauge dengan sangat gampang, dengan bayaran sedikit pengurangan damage.
+- **Orcus Quarcus:** Belakangan ini, Orcus Quarcus telah mengambil alih meta HBG. Senjata ini mengorbankan 10 raw demi satu slot tambahan dan akses ke kedua level Para S, serta mampu men-Siege Para S Lv. 2. Dengan itu, kamu bisa memicu paralysis dengan relatif mudah bersama Valor Load untuk mengisi Valor Gauge dengan sangat gampang, dengan bayaran sedikit pengurangan damage.
 
-- Daora’s Ceti Yang dulunya merupakan opsi kompetitif di level permainan tertinggi kini berubah menjadi opsi yang sekadar sangat solid. Kurangnya utilitas membuatnya agak turun belakangan ini, namun tetap menjadi yang paling tinggi damage-nya di antara Holy Trinity dari Valor HBG. Daora’s Ceti memiliki Slicing S untuk mengisi Valor Gauge dengan cepat dan akses ke Pierce S Lv. 1 tanpa recoil. Ditambah lagi, senjata ini punya raw sangat tinggi dan sedikit Affinity bawaan.
+- **Daora’s Ceti:** Yang dulunya merupakan opsi kompetitif di level permainan tertinggi kini berubah menjadi opsi yang sekadar sangat solid. Kurangnya utilitas membuatnya agak turun belakangan ini, namun tetap menjadi yang paling tinggi damage-nya di antara Holy Trinity dari Valor HBG. Daora’s Ceti memiliki Slicing S untuk mengisi Valor Gauge dengan cepat dan akses ke Pierce S Lv. 1 tanpa recoil. Ditambah lagi, senjata ini punya raw sangat tinggi dan sedikit Affinity bawaan.
 
-- Diablastazooka Bagian ketiga dari Holy Trinity; HBG Diablos memiliki kemampuan untuk men-Siege baik Pierce 1 maupun Pierce 2. V. Slow Reload Speed tidak berpengaruh karena kamu bakal sangat sering melakukan Siege, dan -30% Affinity-nya, yah orang-orang antara meniadakannya atau memanfaatkannya dengan set Bitter Affinity sesekali. Kamu harus mengambil Recoil Down +1 agar Siege Pierce 2-nya bisa berjalan tanpa recoil.
+- **Diablastazooka:** Bagian ketiga dari Holy Trinity; HBG Diablos memiliki kemampuan untuk men-Siege baik Pierce 1 maupun Pierce 2. V. Slow Reload Speed tidak berpengaruh karena kamu bakal sangat sering melakukan Siege, dan -30% Affinity-nya, yah orang-orang antara meniadakannya atau memanfaatkannya dengan set Bitter Affinity sesekali. Kamu harus mengambil Recoil Down +1 agar Siege Pierce 2-nya bisa berjalan tanpa recoil.
 
-- Le Déluge HBG Shagaru Magala adalah pilihan utama untuk Normal HBG, baik Siege maupun non-Siege. Raw bagus, Affinity tinggi, serta Reload Speed dan Recoil yang baik.
+- **Le Déluge:** HBG Shagaru Magala adalah pilihan utama untuk Normal HBG, baik Siege maupun non-Siege. Raw bagus, Affinity tinggi, serta Reload Speed dan Recoil yang baik.
 
-- Akantor Descent Memiliki Affinity yang sedikit lebih tinggi dibandingkan HBG Shagaru dan tetap memiliki kemampuan Siege. L Mild Deviation-nya mudah dikompensasi.
+- **Akantor Descent:** Memiliki Affinity yang sedikit lebih tinggi dibandingkan HBG Shagaru dan tetap memiliki kemampuan Siege. L Mild Deviation-nya mudah dikompensasi.
 
-- Mountainous Torrent HBG Mizutsune memiliki kapasitas Pierce yang cukup banyak untuk semua level Pierce, dan memiliki Some Recoil untuk menembakkannya tanpa recoil. Senjata ini juga memiliki segudang Water S dan P.Water S untuk perburuan tertentu juga.
+- **Mountainous Torrent:** HBG Mizutsune memiliki kapasitas Pierce yang cukup banyak untuk semua level Pierce, dan memiliki Some Recoil untuk menembakkannya tanpa recoil. Senjata ini juga memiliki segudang Water S dan P.Water S untuk perburuan tertentu juga.
 
-Rekomendasi Elemental HBG
+**Rekomendasi Elemental HBG**
 
-- Yukumo Auragun Ya, ini memang pilihan yang aneh untuk P.Flaming S. Senjata ini punya raw lumayan dan tiga slot… dan satu-satunya pilihan lain adalah HBG Agnaktor… yang memiliki V.Slow Reload Speed. Terima kasih?
+- **Yukumo Auragun:** Ya, ini memang pilihan yang aneh untuk P.Flaming S. Senjata ini punya raw lumayan dan tiga slot… dan satu-satunya pilihan lain adalah HBG Agnaktor… yang memiliki V.Slow Reload Speed. Terima kasih?
 
-- Wyvern Crasher HBG Astalos membawa banyak sekali Thunder S dan sebenarnya cukup solid di sisi raw-nya juga. Kamu pasti tidak akan kehabisan Thunder S jika memakai senjata ini.
+- **Wyvern Crasher:** HBG Astalos membawa banyak sekali Thunder S dan sebenarnya cukup solid di sisi raw-nya juga. Kamu pasti tidak akan kehabisan Thunder S jika memakai senjata ini.
 
-- Valía Cannon Raw tinggi, Affinity tinggi, V. Fast Reload Speed, dan akses ke kedua level P.Freeze. Ini adalah HBG yang solid, andai saja bukan karena Avg. Recoil yang menghalangimu menggunakan level Pierce lainnya.
+- **Valía Cannon:** Raw tinggi, Affinity tinggi, V. Fast Reload Speed, dan akses ke kedua level P.Freeze. Ini adalah HBG yang solid, andai saja bukan karena Avg. Recoil yang menghalangimu menggunakan level Pierce lainnya.
 
 ## Skill Apa yang Sebaiknya Digunakan?
 
@@ -393,71 +393,73 @@ Karena kamu adalah seorang Gunner, kamu tidak bisa memakai set progresi Blademas
 
 ### Armor Set Progresi
 
-Low Rank (Village 1-6*, Hub 1-3*)
+**Low Rank (Village 1-6*, Hub 1-3*)**
 
-- BuJaBu Bahkan Gunner pun memanfaatkan BuJaBu, tetapi mereka hanya bisa mendapatkan Attack Up (M) maksimal alih-alih Attack Up (L) tanpa slot tambahan yang tersedia.
+- **BuJaBu:** Bahkan Gunner pun memanfaatkan BuJaBu, tetapi mereka hanya bisa mendapatkan Attack Up (M) maksimal alih-alih Attack Up (L) tanpa slot tambahan yang tersedia.
 
-- Ceanataur Efek Ammo Saver milik Ceanataur lumayan untuk menghemat peluru. Memang bukan Razor Sharp, tetapi ini bisa menghemat beberapa tembakan, terutama di awal permainan saat kamu belum punya banyak bahan combine.
+- **Ceanataur:** Efek Ammo Saver milik Ceanataur lumayan untuk menghemat peluru. Memang bukan Razor Sharp, tetapi ini bisa menghemat beberapa tembakan, terutama di awal permainan saat kamu belum punya banyak bahan combine.
 
-- Rathalos Set Rathalos murni akan memberimu Attack Up (M) dan Weakness Exploit yang sangat bagus karena kamu toh selalu membidik shot weakspot, dan Attack Up (M) sangat bagus untuk Nargacuga LBG karena raw bawaannya lebih rendah dibandingkan rekan-rekannya.
+- **Rathalos:** Set Rathalos murni akan memberimu Attack Up (M) dan Weakness Exploit yang sangat bagus karena kamu toh selalu membidik shot weakspot, dan Attack Up (M) sangat bagus untuk Nargacuga LBG karena raw bawaannya lebih rendah dibandingkan rekan-rekannya.
 
-High Rank (Village 7-10*, Hub 4-7*)
+**High Rank (Village 7-10*, Hub 4-7*)**
 
-- Ceanataur S Ceanataur HR hanya memiliki lebih banyak poin di Expert dibandingkan versi Low Rank, sehingga bagus jika kamu benar-benar menginginkan Defense High Rank tersebut.
+- **Ceanataur S:** Ceanataur HR hanya memiliki lebih banyak poin di Expert dibandingkan versi Low Rank, sehingga bagus jika kamu benar-benar menginginkan Defense High Rank tersebut.
 
-- Malfestio S Memiliki Weakness Exploit secara bawaan, sehingga kamu bisa memiliki Defense yang lebih layak tanpa mengorbankan terlalu banyak damage.
+- **Malfestio S:** Memiliki Weakness Exploit secara bawaan, sehingga kamu bisa memiliki Defense yang lebih layak tanpa mengorbankan terlalu banyak damage.
 
-- Rathalos S Rathalos S memberikan lebih banyak poin Attack dibandingkan Rathalos LR dan tetap memberikan Weakness Exploit. Bukan pilihan buruk jika kamu ingin melaju ke G-Rank, tetapi kamu masih memiliki lebih banyak pilihan lain.
+- **Rathalos S:** Rathalos S memberikan lebih banyak poin Attack dibandingkan Rathalos LR dan tetap memberikan Weakness Exploit. Bukan pilihan buruk jika kamu ingin melaju ke G-Rank, tetapi kamu masih memiliki lebih banyak pilihan lain.
 
-- Rathalos / Glavenus Mix S Set ini membutuhkan Rathalos dari kepala hingga pinggang, dan Glavenus Leggings S. Pasang gem untuk skill yang sesuai, sampai kamu mendapatkan Attack Up (S), Weakness Exploit, dan Shot Booster. Hal utama dari set ini adalah kamu bisa mendapatkan Shot Booster dengan relatif mudah, sekaligus dibekali skill peningkat damage.
+- **Rathalos / Glavenus Mix S:** Set ini membutuhkan Rathalos dari kepala hingga pinggang, dan **Glavenus Leggings S**. Pasang gem untuk skill yang sesuai, sampai kamu mendapatkan Attack Up (S), Weakness Exploit, dan Shot Booster. Hal utama dari set ini adalah kamu bisa mendapatkan Shot Booster dengan relatif mudah, sekaligus dibekali skill peningkat damage.
 
-- Rathalos / Lagi Mix S Kamu membutuhkan setidaknya charm dua slot, atau sumber slot eksternal lainnya untuk set ini, tetapi set ini memberikan setidaknya Weakness Exploit dan Pierce/Pierce Up. Jika kamu punya charm 3-slot, kamu bisa mendapatkan Attack Up (S) sebagai tambahan. Set ini terdiri dari Rath S/Rath S/Lagi S/Rath S/Lagi S, dengan pemasangan gem yang sesuai.
+- **Rathalos / Lagi Mix S:** Kamu membutuhkan setidaknya charm dua slot, atau sumber slot eksternal lainnya untuk set ini, tetapi set ini memberikan setidaknya Weakness Exploit dan Pierce/Pierce Up. Jika kamu punya charm 3-slot, kamu bisa mendapatkan Attack Up (S) sebagai tambahan. Set ini terdiri dari **Rath S/Rath S/Lagi S/Rath S/Lagi S**, dengan pemasangan gem yang sesuai.
 
-- Silver Sol Full Silver Sol memberikan Weakness Exploit dan Critical Boost, bagus untuk meningkatkan damage-mu lebih jauh lagi pada weakspot. Bagus jika kamu sedang malas repot membuat mixed set di awal G-Rank.
+- **Silver Sol:** Full Silver Sol memberikan Weakness Exploit dan Critical Boost, bagus untuk meningkatkan damage-mu lebih jauh lagi pada weakspot. Bagus jika kamu sedang malas repot membuat mixed set di awal G-Rank.
 
-- Hayasol Variant Hayasol Variant mengacu pada salah satu varian yang didasarkan pada mixset Blademaster terkenal, Hayasol. Terdiri terutama dari Hayabusa Feather, berbagai bagian Silver Sol, serta kemungkinan bagian Lodestar atau bahkan Vaik; biasanya kamu mengganti salah satu skill—biasanya Razor Sharp—dengan shot type up pilihanmu. Jika memakai Pierce, ganti Critical Eye dengan Shot Booster.
+- **Hayasol Variant:** **Hayasol** Variant mengacu pada salah satu varian yang didasarkan pada mixset Blademaster terkenal, **Hayasol**. Terdiri terutama dari **Hayabusa Feather**, berbagai bagian **Silver Sol**, serta kemungkinan bagian Lodestar atau bahkan Vaik; biasanya kamu mengganti salah satu skill—biasanya Razor Sharp—dengan shot type up pilihanmu. Jika memakai Pierce, ganti Critical Eye dengan Shot Booster.
 
-- Esurient R Esurient R memiliki banyak slot tetapi hanya punya akses ke Normal/Rapid Up. Ini sangat bagus jika kamu, misalnya, membuat set LBG yang berfokus pada RF Normal.
+- **Esurient R:** Esurient R memiliki banyak slot tetapi hanya punya akses ke Normal/Rapid Up. Ini sangat bagus jika kamu, misalnya, membuat set LBG yang berfokus pada RF Normal.
 
-G-Rank (Hub G1-G4*) Aku sangat tidak menganjurkan pemakaian full set di G-Rank, karena sebagian besar set tidak memberikan susunan skill yang tepat sesuai kebutuhanmu. Gunakan Mixset sebagai gantinya. Yang tercantum berikut adalah set yang tergolong bagus atau menonjol yang bisa menjadi lebih baik lagi dengan charm yang bagus.
+**G-Rank (Hub G1-G4*)**
 
-- Rathalos X Rathalos X memiliki Attack Up (L) dan Weakness Exploit secara bawaan, tetapi entah kenapa memiliki Hearing +6. Padahal kamu adalah Gunner yang hampir tidak punya kegunaan untuk skill ini.
+Aku sangat tidak menganjurkan pemakaian full set di G-Rank, karena sebagian besar set tidak memberikan susunan skill yang tepat sesuai kebutuhanmu. Gunakan Mixset sebagai gantinya. Yang tercantum berikut adalah set yang tergolong bagus atau menonjol yang bisa menjadi lebih baik lagi dengan charm yang bagus.
 
-- Rathalos / Lagi Mix X Sama seperti di High Rank, hanya saja bagian-bagiannya diganti dengan versi G-Rank. Kamu memiliki cukup slot di set ini untuk mendapatkan Pierce/Pierce dan Weakness Exploit langsung dari pemasangan gem pada armor-nya secara alami, jadi manfaatkan bonus charm untuk mendapatkan lebih banyak poin Attack, kalau tidak ada yang lain.
+- **Rathalos X:** Rathalos X memiliki Attack Up (L) dan Weakness Exploit secara bawaan, tetapi entah kenapa memiliki Hearing +6. Padahal kamu adalah Gunner yang hampir tidak punya kegunaan untuk skill ini.
 
-- Esurient XR Esurient XR memiliki banyak poin Normal/Rapid Up di seluruh potongan armor-nya, memberimu 22 poin pada Normal/Rapid Up. Jelas sekali, kamu ingin mencampurkan ini ke dalam set yang berfokus pada Normal.
+- **Rathalos / Lagi Mix X:** Sama seperti di High Rank, hanya saja bagian-bagiannya diganti dengan versi G-Rank. Kamu memiliki cukup slot di set ini untuk mendapatkan Pierce/Pierce dan Weakness Exploit langsung dari pemasangan gem pada armor-nya secara alami, jadi manfaatkan bonus charm untuk mendapatkan lebih banyak poin Attack, kalau tidak ada yang lain.
+
+- **Esurient XR:** Esurient XR memiliki banyak poin Normal/Rapid Up di seluruh potongan armor-nya, memberimu 22 poin pada Normal/Rapid Up. Jelas sekali, kamu ingin mencampurkan ini ke dalam set yang berfokus pada Normal.
 
 ### Rekomendasi Skill
 
-- Evade Extender Wajib jika kamu berencana tidak memakai Valor HBG sama sekali. Evade Extender benar-benar memudahkan bermain HBG karena mempermudah penentuan posisi, pengejaran, penghindaran, dan lainnya.
+- **Evade Extender:** Wajib jika kamu berencana tidak memakai Valor HBG sama sekali. Evade Extender benar-benar memudahkan bermain HBG karena mempermudah penentuan posisi, pengejaran, penghindaran, dan lainnya.
 
-- Normal/Rapid Up, Pierce/Pierce Up, Pellet/Spread Up Skill peningkat damage esensialmu di G-Rank. Meningkatkan damage-mu sebesar 10%, atau 30% jika menggunakan Pellet S, selama kamu menggunakan jenis ammo yang tepat. Karena kamu sebagian besar hanya memakai satu jenis ammo, ini adalah peningkatan mudah bagi total damage-mu.
+- **Normal/Rapid Up, Pierce/Pierce Up, Pellet/Spread Up:** Skill peningkat damage esensialmu di G-Rank. Meningkatkan damage-mu sebesar 10%, atau 30% jika menggunakan Pellet S, selama kamu menggunakan jenis ammo yang tepat. Karena kamu sebagian besar hanya memakai satu jenis ammo, ini adalah peningkatan mudah bagi total damage-mu.
 
-- Shot Booster Shot Booster memberikan perpanjangan +50% pada Critical Distance milikmu. Sebaiknya gunakan ini hanya untuk set yang berfokus pada Pierce, karena akan membuatnya jauh lebih mudah mengenai sasaran di Critical Distance. Perlu dicatat juga: kamu tidak wajib memakai ini jika kamu adalah dewa positioning. Penjagaan jarak dan pergerakan yang sempurna akan membuatmu hampir selalu mengenai di Critical Distance. Tapi karena kebanyakan orang bukan dewa (dan jika kamu membaca panduan ini, kamu jelas bukan salah satunya), Shot Booster cukup berguna.
+- **Shot Booster:** Shot Booster memberikan perpanjangan +50% pada Critical Distance milikmu. Sebaiknya gunakan ini hanya untuk set yang berfokus pada Pierce, karena akan membuatnya jauh lebih mudah mengenai sasaran di Critical Distance. Perlu dicatat juga: kamu tidak wajib memakai ini jika kamu adalah dewa positioning. Penjagaan jarak dan pergerakan yang sempurna akan membuatmu hampir selalu mengenai di Critical Distance. Tapi karena kebanyakan orang bukan dewa (dan jika kamu membaca panduan ini, kamu jelas bukan salah satunya), Shot Booster cukup berguna.
 
-- Weakness Exploit Memberikan 50% Affinity selama kamu mengenai weakspot. Kamu adalah seorang Gunner, jadi kecuali monster tersebut benar-benar terdiri dari hitzone ampas (shitzone) atau punya weakspot yang tidak bisa kamu tembak secara konsisten, skill ini selalu sangat bernilai.
+- **Weakness Exploit:** Memberikan 50% Affinity selama kamu mengenai weakspot. Kamu adalah seorang Gunner, jadi kecuali monster tersebut benar-benar terdiri dari hitzone ampas (shitzone) atau punya weakspot yang tidak bisa kamu tembak secara konsisten, skill ini selalu sangat bernilai.
 
-- Repeat Offender Memberikan hingga 30% Affinity selama kamu terus mengenai monster. Berguna jika kamu belum memiliki akses ke Weakness Exploit atau tidak bisa memakainya dengan baik karena alasan apa pun.
+- **Repeat Offender:** Memberikan hingga 30% Affinity selama kamu terus mengenai monster. Berguna jika kamu belum memiliki akses ke Weakness Exploit atau tidak bisa memakainya dengan baik karena alasan apa pun.
 
-- Critical Boost Critical Boost meningkatkan Attack-mu lebih jauh lagi jika kamu menghasilkan Critical Hit. Sangat berguna jika kamu punya banyak Affinity, baik dari skill maupun bawaan senjata.
+- **Critical Boost:** Critical Boost meningkatkan Attack-mu lebih jauh lagi jika kamu menghasilkan Critical Hit. Sangat berguna jika kamu punya banyak Affinity, baik dari skill maupun bawaan senjata.
 
-- Critical Eye Critical Eye biasanya digunakan untuk melengkapi sebuah set, tetapi sulit didapat dalam jumlah besar di G-Rank, kecuali kamu menggunakan Hayabusa Feather.
+- **Critical Eye:** Critical Eye biasanya digunakan untuk melengkapi sebuah set, tetapi sulit didapat dalam jumlah besar di G-Rank, kecuali kamu menggunakan Hayabusa Feather.
 
-- Challenger Di sisi lain, poin Challenger bisa didapatkan dengan cukup mudah di G-Rank, dan monster G-Rank mudah masuk kondisi enrage. Skill yang hebat, terutama jika kamu mendapatkan +2.
+- **Challenger:** Di sisi lain, poin Challenger bisa didapatkan dengan cukup mudah di G-Rank, dan monster G-Rank mudah masuk kondisi enrage. Skill yang hebat, terutama jika kamu mendapatkan +2.
 
-- Bitter Affinity Hanya digunakan sebagai set niche pada Diablos HBG. Namun skill ini efektif di niche tersebut, karena biasanya kamu tidak akan punya cukup poin Expert untuk menutupi Affinity negatifnya akibat kamu juga mengambil…
+- **Bitter Affinity:** Hanya digunakan sebagai set niche pada Diablos HBG. Namun skill ini efektif di niche tersebut, karena biasanya kamu tidak akan punya cukup poin Expert untuk menutupi Affinity negatifnya akibat kamu juga mengambil…
 
-- Recoil Down HBG tidak dapat mengurangi Recoil melalui Attachment tidak seperti LBG. Siege juga tidak mengabaikan efek Recoil, jadi kamu perlu mengambil skill ini pada HBG yang belum mencapai tingkat Recoil yang diperlukan untuk menembak tanpa recoil. Meski secara realistis skill ini hanya diambil pada Diablos HBG untuk memungkinkan penggunaan Siege P2-nya.
+- **Recoil Down:** HBG tidak dapat mengurangi Recoil melalui Attachment tidak seperti LBG. Siege juga tidak mengabaikan efek Recoil, jadi kamu perlu mengambil skill ini pada HBG yang belum mencapai tingkat Recoil yang diperlukan untuk menembak tanpa recoil. Meski secara realistis skill ini hanya diambil pada Diablos HBG untuk memungkinkan penggunaan Siege P2-nya.
 
-- Peak Performance Peak Performance memberikan +20 raw sederhana saat darahmu penuh (maximum health). Blademaster tidak bisa memakainya, tetapi jika kamu seorang Gunner, kamu tidak akan semudah Blademaster terkena chip damage atau damage besar, sehingga kamu bisa memanfaatkannya.
+- **Peak Performance:** Peak Performance memberikan +20 raw sederhana saat darahmu penuh (maximum health). Blademaster tidak bisa memakainya, tetapi jika kamu seorang Gunner, kamu tidak akan semudah Blademaster terkena chip damage atau damage besar, sehingga kamu bisa memanfaatkannya.
 
-- [Elem] Atk, Elemental Atk Up Gunakan ini pada set elemental. Karena damage Elemental S berskala dengan raw milikmu, Elemental Atk Up semakin memperkuat damage-mu, dan wajib untuk memaksimalkan penggunaan RF P.Element Lv. 2 yang hanya tersedia sebagai Internal.
+- **[Elem] Atk, Elemental Atk Up:** Gunakan ini pada set elemental. Karena damage Elemental S berskala dengan raw milikmu, Elemental Atk Up semakin memperkuat damage-mu, dan wajib untuk memaksimalkan penggunaan RF P.Element Lv. 2 yang hanya tersedia sebagai Internal.
 
-- Elemental Crit Jika kamu entah bagaimana bisa mendapatkan Elemental dan Critical Eye sekaligus pada HBG yang sama, maka skill ini hebat, karena akan memperkuat elemental damage-mu sebesar 35% saat crit.
+- **Elemental Crit:** Jika kamu entah bagaimana bisa mendapatkan Elemental dan Critical Eye sekaligus pada HBG yang sama, maka skill ini hebat, karena akan memperkuat elemental damage-mu sebesar 35% saat crit.
 
-- Ammo Saver Bagus tetapi tidak mutlak diperlukan pada HBG. Kamu biasanya membawa Mass Combiner jika memakai style terkutuk itu, jadi kamu toh sudah punya banyak peluru.
+- **Ammo Saver:** Bagus tetapi tidak mutlak diperlukan pada HBG. Kamu biasanya membawa Mass Combiner jika memakai style terkutuk itu, jadi kamu toh sudah punya banyak peluru.
 
-- Fleet Feet Menggabungkan efek Evade Extender dan Peak Performance; satu-satunya set relevan yang akan kamu gunakan dengan skill ini adalah set GX Old Fatalis. Untungnya, set tersebut sangat kuat untuk ukuran full set. Asal jangan jadi salah satu noob yang mencoba melakukan Valor Sheathe terhadap petirnya.
+- **Fleet Feet:** Menggabungkan efek Evade Extender dan Peak Performance; satu-satunya set relevan yang akan kamu gunakan dengan skill ini adalah set GX Old Fatalis. Untungnya, set tersebut sangat kuat untuk ukuran full set. Asal jangan jadi salah satu noob yang mencoba melakukan Valor Sheathe terhadap petirnya.
 
 ## Penutup
 

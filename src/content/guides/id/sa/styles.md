@@ -65,7 +65,9 @@ Sword Mode:
 
 - Di udara X - Jumping Down Slash - 30% damage
 
-Guild Style adalah style SA standar yang memberikan akses penuh dan tanpa batas ke kedua moveset. Guild SA sendiri terasa kurang menonjol karena semua tambahan keren pada style lain, terutama slot HA pada Striker dan Alchemy serta minimnya serangan yang hilang pada Adept dan Aerial. Kamu bisa memakai style ini jika ingin mencoba pengalaman SA yang murni, tetapi selain itu? Tidak terlalu disarankan. Rekomendasi Hunter Arts:
+Guild Style adalah style SA standar yang memberikan akses penuh dan tanpa batas ke kedua moveset. Guild SA sendiri terasa kurang menonjol karena semua tambahan keren pada style lain, terutama slot HA pada Striker dan Alchemy serta minimnya serangan yang hilang pada Adept dan Aerial. Kamu bisa memakai style ini jika ingin mencoba pengalaman SA yang murni, tetapi selain itu? Tidak terlalu disarankan.
+
+**Rekomendasi Hunter Arts:**
 
 - Energy Charge II/III
 
@@ -95,7 +97,9 @@ Sword Mode:
 
 - Setelah Side Slash, A - Striker Side Slash - 29% damage
 
-Striker Style adalah style klasik yang menjadi favorit banyak pemain di GU, hanya saja kamu tidak bisa melakukan spam A sebaik di Guild Style dan juga tidak bisa menggunakan Hack ‘n Finisher seperti di Guild. Poin utamanya adalah slot HA-nya, yang memungkinkanmu memakai tiga serangkai HA terbaik SA: Energy Charge, Demon Riot, dan Absolute Readiness. Rekomendasi Hunter Arts:
+Striker Style adalah style klasik yang menjadi favorit banyak pemain di GU, hanya saja kamu tidak bisa melakukan spam A sebaik di Guild Style dan juga tidak bisa menggunakan Hack ‘n Finisher seperti di Guild. Poin utamanya adalah slot HA-nya, yang memungkinkanmu memakai tiga serangkai HA terbaik SA: Energy Charge, Demon Riot, dan Absolute Readiness.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -121,7 +125,9 @@ Sword Mode:
 
 - Setelah Aerial Hop - Aerial Upslash - 35% damage
 
-Aerial Style menyerang secara otomatis saat kamu melompat menginjak monster, selama kamu berada dalam Sword Mode. Style ini juga memungkinkanmu menyerang sekali lagi saat mendarat, termasuk melakukan Elemental Thrust. Aerial Style Axe Mode tidak memberimu banyak opsi selain hal-hal biasa yang bisa kamu lakukan saat melompat dari tepian, sehingga style ini benar-benar memaksimalkan konsep “Buat Sword Mode Lebih Baik”. Meskipun rasanya hampir semua style memang melakukan hal itu sampai batas tertentu. Rekomendasi Hunter Arts:
+Aerial Style menyerang secara otomatis saat kamu melompat menginjak monster, selama kamu berada dalam Sword Mode. Style ini juga memungkinkanmu menyerang sekali lagi saat mendarat, termasuk melakukan Elemental Thrust. Aerial Style Axe Mode tidak memberimu banyak opsi selain hal-hal biasa yang bisa kamu lakukan saat melompat dari tepian, sehingga style ini benar-benar memaksimalkan konsep “Buat Sword Mode Lebih Baik”. Meskipun rasanya hampir semua style memang melakukan hal itu sampai batas tertentu.
+
+**Rekomendasi Hunter Arts:**
 
 - Energy Charge II
 
@@ -147,7 +153,9 @@ Sword Mode:
 
 - Setelah Adept Slashes, R - Morph to Axe (Sama seperti Down Swing.)
 
-Adept Style mengunci Axe Finisher di balik Adept Dodge, alih-alih Hack ‘n Slash, sementara tidak banyak mengubah Sword Mode. Meski begitu, Axe Finisher-nya menghasilkan 3 hit cepat dengan total 95 MV, sedangkan serangan balik Adept di Sword Mode berupa dua ayunan berjumlah total 50 MV yang tetap memakan Phial Gauge. Style ini kemungkinan merupakan style yang paling menguntungkan bagi Axe Mode, jadi jika kamu sangat menyukai Axe Mode, kamu patut mempertimbangkan untuk memakai style ini. Rekomendasi Hunter Arts:
+Adept Style mengunci Axe Finisher di balik Adept Dodge, alih-alih Hack ‘n Slash, sementara tidak banyak mengubah Sword Mode. Meski begitu, Axe Finisher-nya menghasilkan 3 hit cepat dengan total 95 MV, sedangkan serangan balik Adept di Sword Mode berupa dua ayunan berjumlah total 50 MV yang tetap memakan Phial Gauge. Style ini kemungkinan merupakan style yang paling menguntungkan bagi Axe Mode, jadi jika kamu sangat menyukai Axe Mode, kamu patut mempertimbangkan untuk memakai style ini.
+
+**Rekomendasi Hunter Arts:**
 
 - Tempest Axe III
 
@@ -201,7 +209,9 @@ Sword Mode:
 
 - Setelah Elemental Discharge - Elemental Double Discharge - 40% + 60% = 100% damage / 2 hit
 
-Valor Style memberimu setidaknya 3 cara bermain saat kamu berada dalam Valor Mode. Gaya yang paling jelas adalah terus menyambung Morph Attacks dengan R, sehingga kamu menghemat phial sambil tetap menghasilkan damage. Gaya berikutnya yang cukup jelas adalah spam Elemental Discharge, menggunakan Double Discharge untuk menghasilkan damage besar dalam waktu singkat. Double Discharge juga hanya menggunakan energi phial sebesar satu Discharge, sehingga kamu bisa menghemat phial dengan cara itu. Cara ketiga dan mungkin yang paling membosankan adalah bermain Axe Mode, yang pada dasarnya sama saja seperti Axe Mode di style lain kecuali kamu memiliki Valor Step yang lebih cepat daripada Sword?? Rekomendasi Hunter Arts:
+Valor Style memberimu setidaknya 3 cara bermain saat kamu berada dalam Valor Mode. Gaya yang paling jelas adalah terus menyambung Morph Attacks dengan R, sehingga kamu menghemat phial sambil tetap menghasilkan damage. Gaya berikutnya yang cukup jelas adalah spam Elemental Discharge, menggunakan Double Discharge untuk menghasilkan damage besar dalam waktu singkat. Double Discharge juga hanya menggunakan energi phial sebesar satu Discharge, sehingga kamu bisa menghemat phial dengan cara itu. Cara ketiga dan mungkin yang paling membosankan adalah bermain Axe Mode, yang pada dasarnya sama saja seperti Axe Mode di style lain kecuali kamu memiliki Valor Step yang lebih cepat daripada Sword??
+
+**Rekomendasi Hunter Arts:**
 
 - Energy Charge III
 
@@ -241,7 +251,9 @@ Sword Mode:
 
 - Isi Alchemy Gauge dengan cepat menggunakan Double Slash.
 
-Alchemy Style meletakkan Morph Attacks pada tombol X atau A, tergantung pada mode mana yang sedang kamu gunakan saat ini. Berubah dan gunakan Axe Mode dengan X, dan Sword Mode dengan A. Kamu bisa melakukan satu serangan menggunakan tombol mode lawan, tetapi jika kamu menekannya dua kali kamu akan langsung berubah mode. Karena hal ini, kamu tidak bisa melakukan serangan X tak terbatas (infinite X), tetapi kamu memiliki infinite A. Pilihan antara style ini atau Striker Style terutama bergantung pada combo infinite mana yang kamu butuhkan. Infinite X dapat menyelipkan serangan penutup jarak dengan menekan Forward + X, sedangkan infinite A memiliki Double Slash. Terserah padamu style mana yang paling cocok untuk tiap pertarungan. Rekomendasi Hunter Arts:
+Alchemy Style meletakkan Morph Attacks pada tombol X atau A, tergantung pada mode mana yang sedang kamu gunakan saat ini. Berubah dan gunakan Axe Mode dengan X, dan Sword Mode dengan A. Kamu bisa melakukan satu serangan menggunakan tombol mode lawan, tetapi jika kamu menekannya dua kali kamu akan langsung berubah mode. Karena hal ini, kamu tidak bisa melakukan serangan X tak terbatas (infinite X), tetapi kamu memiliki infinite A. Pilihan antara style ini atau Striker Style terutama bergantung pada combo infinite mana yang kamu butuhkan. Infinite X dapat menyelipkan serangan penutup jarak dengan menekan Forward + X, sedangkan infinite A memiliki Double Slash. Terserah padamu style mana yang paling cocok untuk tiap pertarungan.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness (SP)
 

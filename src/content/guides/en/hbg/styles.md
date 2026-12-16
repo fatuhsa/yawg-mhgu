@@ -41,7 +41,9 @@ Two Hunter Art slots (1 SP Art). Has the power ofSiege and the flexibility of un
 
 - In midair, A - Jumping Shot
 
-Guild Style is your basic HBG gameplay, where youcan play with or without Siege. In general, Siege is normally not used since it basically amputates your ability to dodge things, and monsters can outmaneuver you with basically any attack. Recommended Hunter Arts:
+Guild Style is your basic HBG gameplay, where youcan play with or without Siege. In general, Siege is normally not used since it basically amputates your ability to dodge things, and monsters can outmaneuver you with basically any attack.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion
 
@@ -53,7 +55,9 @@ Guild Style is your basic HBG gameplay, where youcan play with or without Siege.
 
 - Cannot Siege.
 
-Striker Style is often quoted to have ‘all the negatives of Limiter Removal but none of the benefits’ and to be honest, that’s true. However, if you didn’tplan on Sieging anyway, Striker is a good choice. Or was until Alchemy HBG came along and was basicallythe same. Recommended Hunter Arts:
+Striker Style is often quoted to have ‘all the negatives of Limiter Removal but none of the benefits’ and to be honest, that’s true. However, if you didn’tplan on Sieging anyway, Striker is a good choice. Or was until Alchemy HBG came along and was basicallythe same.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion
 
@@ -81,7 +85,9 @@ Striker Style is often quoted to have ‘all the negatives of Limiter Removal bu
 
 - Post-Aerial Hop and after hitting the ground, X -Siege (Points in the direction of the monster, or in any direction if you input on the Control Stick.)
 
-Aerial Style is a meme. You can’t precisely aim your shots, which kills your damage output, especially on monsters with precise weakspots. You can still Siege normally, but you may as well play a different Style. Recommended Hunter Arts:
+Aerial Style is a meme. You can’t precisely aim your shots, which kills your damage output, especially on monsters with precise weakspots. You can still Siege normally, but you may as well play a different Style.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -99,7 +105,9 @@ Aerial Style is a meme. You can’t precisely aim your shots, which kills your d
 
 - After Power Load, X -Siege
 
-Adept Style is like mini-Valor if Valor HBG is toohard for you. :( It provides plenty of protection,so long as you time the Adept Dodge right. If you fail, you’lltake extra time to recover. Recommended Hunter Arts:
+Adept Style is like mini-Valor if Valor HBG is toohard for you. :( It provides plenty of protection,so long as you time the Adept Dodge right. If you fail, you’lltake extra time to recover.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -127,7 +135,9 @@ Adept Style is like mini-Valor if Valor HBG is toohard for you. :( It provides p
 
 - While Power Running, B C - ancel Run
 
-Valor Style breaks the game. Recommended Hunter Arts:
+Valor Style breaks the game.
+
+**Recommended Hunter Arts:**
 
 - Mass Combiner / Absolute Readiness
 
@@ -147,7 +157,9 @@ Valor Style breaks the game. Recommended Hunter Arts:
 
 - To charge the Alchemy Barrel faster,land shots in Critical Distance.
 
-Alchemy Style is basically a better Striker Style, simply due to the barrel and faster Reload Speed. Recommended Hunter Arts:
+Alchemy Style is basically a better Striker Style, simply due to the barrel and faster Reload Speed.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion (SP)
 

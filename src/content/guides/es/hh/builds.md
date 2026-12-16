@@ -306,9 +306,9 @@ Tu elección de HH dependerá tanto de las estadísticas normales como del reper
 
 ### Recomendaciones de progresión
 
-Low Rank (Village 1-6*, Hub 1-3*)
+**Low Rank (Village 1-6*, Hub 1-3*)**
 
-- Petrified Horn
+- **Petrified Horn**
 
   - Attack +10% (1, 3, 3)
 
@@ -320,7 +320,7 @@ Low Rank (Village 1-6*, Hub 1-3*)
 
   El clásico Petrified Horn es tu HH inicial que tienes al comienzo del juego y progresa bastante bien a lo largo del juego con sus mejoras. Al principio no tiene Green Sharpness, pero puedes usarlo para defenderte hasta que puedas subirlo al nivel 4.
 
-- Iron Horn
+- **Iron Horn**
 
   - Attack +10% (1, 3, 3)
 
@@ -330,7 +330,7 @@ Low Rank (Village 1-6*, Hub 1-3*)
 
   El Iron Horn puede cubrir al Petrified Horn mientras subes de nivel al Petrified Horn. Tendrás menos opciones de canciones, siendo esa la única Melody de Attack, pero sí obtiene Green Sharpness antes.
 
-- Hidden Harmonic
+- **Hidden Harmonic**
 
   - Attack +10% (1, 2, 2)
 
@@ -342,7 +342,7 @@ Low Rank (Village 1-6*, Hub 1-3*)
 
   El HH de Nargacuga obtiene Blue Sharpness antes que otras armas, permitiéndote conseguirlo con Gore Magala de Low Rank. Las canciones aquí son similares a las del Petrified Horn, salvo que la Red Note está en la posición de Note 2 en lugar de Note 3, haciendo que la canción de Attack Up sea más fácil de ejecutar.
 
-- Hunter’s Horn
+- **Hunter’s Horn**
 
   - Attack +15% (1, 3, 2, 1)
 
@@ -356,7 +356,7 @@ Low Rank (Village 1-6*, Hub 1-3*)
 
   El Hunter’s Horn, que se ramifica desde el Bone Horn, es el Horn más temprano con el que obtienes la Purple Note, la cual mejora tus canciones. En particular, este Horn tiene Attack Up +15% en lugar de Attack Up +10%. Muy útil, especialmente para el punto del juego en el que lo consigues.
 
-- Striped Dragonga
+- **Striped Dragonga**
 
   - Attack +10% (1, 3, 3)
 
@@ -370,7 +370,7 @@ Low Rank (Village 1-6*, Hub 1-3*)
 
   El HH de Tigrex es una alternativa decente al HH de Nargacuga, pero resulta más útil en High Rank, donde obtiene Purple Notes con Blangonga de HR. En ese momento su utilidad se dispara gracias a la potente combinación de Attack Up +15% y HG Earplugs.
 
-- Hell Horn
+- **Hell Horn**
 
   - Attack +10% (1, 2, 2)
 
@@ -380,9 +380,9 @@ Low Rank (Village 1-6*, Hub 1-3*)
 
   Un Horn de Glavenus aceptable que con el tiempo se mejora bastante pronto en High Rank, otorgándole Attack Up (L) y Finale, lo que mantendrá bien tus canciones.
 
-High Rank (Village 7-10*, Hub 4-7*)
+**High Rank (Village 7-10*, Hub 4-7*)**
 
-- Obsidian Horn
+- **Obsidian Horn**
 
   - Attack +15% (1, 3, 2, 1)
 
@@ -394,7 +394,7 @@ High Rank (Village 7-10*, Hub 4-7*)
 
   Un Horn sólido en general con buenas canciones y fácil de mejorar. Obtiene Blue Sharpness en el nivel 2 y tiene un Raw generalmente bueno a lo largo de los rangos.
 
-- Striped Dragonga
+- **Striped Dragonga**
 
   - Attack +15% (1, 3, 2, 1)
 
@@ -408,7 +408,7 @@ High Rank (Village 7-10*, Hub 4-7*)
 
   Una vez que llegas a Blangonga de High Rank, las Notes del Horn de Tigrex se mejoran, convirtiéndolo en un Horn bastante versátil tanto en utilidad por la canción Hearing Protection como por la canción Attack Up (L).
 
-- Hell Horn
+- **Hell Horn**
 
   - Attack +15% (1, 3, 3, 2)
 
@@ -418,7 +418,7 @@ High Rank (Village 7-10*, Hub 4-7*)
 
   Se puede mejorar pronto en High Rank con Monster Keenbones, una recompensa de captura de Yian Kut-Ku así como de otros monstruos. La canción Finale no es demasiado útil por sí sola, pero puede usarse junto con la Melody Attack Up +15% para hacer que extenderla sea más corto y rápido de ejecutar.
 
-- Hidden Harmonic
+- **Hidden Harmonic**
 
   - Attack +15% (1, 2, 3, 1)
 
@@ -430,7 +430,7 @@ High Rank (Village 7-10*, Hub 4-7*)
 
   Con las mejoras en High Rank, las Notes del HH de Narga también mejoran, aumentando los bonos de estadísticas que otorgan sus Melodies. Además gana una ranura, lo que lo hace útil para armar sets.
 
-- Hunter’s Horn
+- **Hunter’s Horn**
 
   - Attack +15% (1, 3, 2, 1)
 
@@ -444,7 +444,7 @@ High Rank (Village 7-10*, Hub 4-7*)
 
   El alto Raw y la Sharpness decente del Hunter’s Horn hacen de este otra opción temprana de progresión en High Rank. También es bastante fácil de mejorar y cuenta con todo un repertorio de canciones de utilidad muy provechosas, además de la siempre útil Melody Attack Up.
 
-- Emerald Flap
+- **Emerald Flap**
 
   - Defense +15% (1, 3, 3, 1)
 
@@ -458,9 +458,9 @@ High Rank (Village 7-10*, Hub 4-7*)
 
   Al mejorarlo en High Rank, las canciones del HH de Astalos se vuelven mucho más útiles de repente. Ofrece tanto Melodies de Attack y Defense Up, como la útil Wind Pressure Negation y la Melody Negate Stamina Use (L) para esos usuarios de DB o Bow.
 
-G-Rank (Hub G1-G4*)
+**G-Rank (Hub G1-G4*)**
 
-- Elder Horn
+- **Elder Horn**
 
   - Defense +15% (1, 2, 2, 1)
 
@@ -474,7 +474,7 @@ G-Rank (Hub G1-G4*)
 
   Tiene un Raw alto y White natural, y Elder normalmente se recomienda para progresar. Sin embargo, para HH, el repertorio de canciones no es particularmente bueno. Consíguelo solo si quieres centrarte en el Raw y aportar Melodies más defensivas.
 
-- Zurogong Secundo
+- **Zurogong Secundo**
 
   - Attack +10% (1, 2, 3)
 
@@ -486,7 +486,7 @@ G-Rank (Hub G1-G4*)
 
   El HH de Arzuros, a pesar de tener mucho menos potencial que el Elder Horn, tiene 3 canciones de Attack +10% en su repertorio, lo que te permite mantener esa Melody de manera extremadamente eficiente. Es una buena opción para el inicio de G si quieres mantener la canción Attack Up.
 
-- Sandcrier
+- **Sandcrier**
 
   - Attack +15% (1, 2, 3, 1)
 
@@ -496,7 +496,7 @@ G-Rank (Hub G1-G4*)
 
   Si esperas hasta la Urgent de G1, por fin tendrás acceso al Horn de Barroth, que tiene un Raw realmente alto pero sin White Sharpness y con Affinity negativa. Sí cuenta con un repertorio decente, con Attack +15% además de Recovery Speed Up (L) y Health Recovery (S), que pueden resultar útiles.
 
-- Cry in the Night
+- **Cry in the Night**
 
   - Attack +15% (1, 2, 3, 1)
 
@@ -508,7 +508,7 @@ G-Rank (Hub G1-G4*)
 
   Tiene una cantidad baja de Raw para G2, pero queda mayormente compensada por su White Sharpness natural, alta Affinity y Attack +15%, además de dos ranuras para que disfrutes armando tu set.
 
-- Yukumo Spirit Flute
+- **Yukumo Spirit Flute**
 
   - Attack +15% (1, 3, 2, 1)
 
@@ -518,7 +518,7 @@ G-Rank (Hub G1-G4*)
 
   El Yukumo Spirit Flute es el primer HH en el que por fin puedes combinar un Raw decente, alta Sharpness y una canción Attack Up (L) todo en un mismo paquete. Y también es bastante fácil de conseguir.
 
-- Glavenus Horn
+- **Glavenus Horn**
 
   - Attack +15% (1, 3, 3, 2)
 
@@ -528,7 +528,7 @@ G-Rank (Hub G1-G4*)
 
   El HH de Glavenus es una gran elección para G3 y G4 gracias a su White natural, su alto Raw y su Melody Attack +15%.
 
-- Lightning Flap
+- **Lightning Flap**
 
   - Defense +15% (1, 3, 3, 1)
 
@@ -544,7 +544,7 @@ G-Rank (Hub G1-G4*)
 
 ### Endgame HH Recommendations
 
-- Grimclaw Gong
+- **Grimclaw Gong**
 
   - Attack +15% (1, 3, 2, 1)
 
@@ -558,7 +558,7 @@ G-Rank (Hub G1-G4*)
 
   Una gran elección para cacerías multijugador: el HH de Grimclaw tiene Purple natural y una Sharpness bar al máximo, por lo que puedes prescindir de las típicas skills de Sharpness. También cuenta con un repertorio de Attack Up (L) + Melodies de utilidad.
 
-- Grünlicht Flap
+- **Grünlicht Flap**
 
   - Defense +15% (1, 3, 3, 1)
 
@@ -572,7 +572,7 @@ G-Rank (Hub G1-G4*)
 
   Con Purple natural, unos buenos 42 de Thunder y algo de Affinity natural, esta también es una buena elección para cacerías multijugador, especialmente si tienes tipos de armas que consumen mucha Stamina en tu equipo, como DBs, Bow o cualquier persona con Aerial style.
 
-- Crimson Superb Horn
+- **Crimson Superb Horn**
 
   - Attack +10% (1, 2, 3)
 
@@ -586,7 +586,7 @@ G-Rank (Hub G1-G4*)
 
   Alto Raw, algo de Affinity y 3 Melodies de Attack Up (S) en este repertorio, pero necesitarás Sharpness +2 para obtener la Purple Sharpness. Muy útil para jugar en solitario debido a lo fácil que es mantener activas las Melodies de Attack.
 
-- Heavy Bone Horn
+- **Heavy Bone Horn**
 
   - Attack +10% (1, 3, 3)
 
@@ -600,7 +600,7 @@ G-Rank (Hub G1-G4*)
 
   Tiene una cantidad bastante alta de Raw así como 2 ranuras para flexibilidad del set. Te obliga a tocar Attack Up (S) con una sola Melody, pero es bueno para jugar en solitario. Requiere Sharpness +2 para acceder a Purple y para evitar la Blue natural.
 
-- Trauerklang
+- **Trauerklang**
 
   - Attack +10% (1, 3, 3)
 
@@ -610,7 +610,7 @@ G-Rank (Hub G1-G4*)
 
   El HH de Gore Magala tiene bastante Dragon y Affinity, pero necesitarás llevar Sharpness +2 para su Purple Sharpness. Este HH te obliga a tocar esa única Melody de Attack Up (S) para mantenerla, pero es favorecido en juego en solitario cuando te enfrentas a monstruos débiles a Dragon.
 
-- Daybreak Horn
+- **Daybreak Horn**
 
   - Attack +15% (1, 2, 3, 1)
 
@@ -622,7 +622,7 @@ G-Rank (Hub G1-G4*)
 
   Tiene mucha Purple natural así como una Sharpness bar al máximo, de modo que este HH te permitirá prescindir de las skills habituales de Sharpness. También cuenta con el clásico repertorio de buffs grandes para dar grandes mejoras tanto a Attack como a Defense. Se aprovecha mejor en multijugador.
 
-- Fatalis Menace
+- **Fatalis Menace**
 
   - Attack +15% (1, 3, 2, 1)
 
@@ -636,7 +636,7 @@ G-Rank (Hub G1-G4*)
 
   FATALISMAN ES UNA AMENAZA PARA LA SOCIEDAD Y DEBE SER DETENIDO. Hablando en serio, el Fatalis Menace sí requiere Sharpness +2, pero tiene las mismas canciones que el HH de Grimclaw y cuenta con 3 ranuras, además de un poco de Dragon. Úsalo en multijugador.
 
-- Elderfrost Mythmaker
+- **Elderfrost Mythmaker**
 
   - Divine Protection (1, 3, 1, 2)
 
@@ -648,7 +648,7 @@ G-Rank (Hub G1-G4*)
 
   Una de las dos opciones para canciones de Negate Abnormal Stat., útil en combates donde anular estados alterados también anula cualquier amenaza del monstruo. Necesita Sharpness +2 para acceder a White Sharpness, pero tiene un Raw masivo y buen daño de Ice.
 
-- Menat Sekhem
+- **Menat Sekhem**
 
   - Divine Protection (1, 2, 1, 3)
 
@@ -660,9 +660,9 @@ G-Rank (Hub G1-G4*)
 
   La otra opción para Negate Abnormal Stat.; usa este si necesitas triple ranura y no quieres llevar Sharpness +2.
 
-Recomendaciones de Elemental HH — Debido a lo lento que golpea HH, por lo general no se recomienda Element.
+**Recomendaciones de Elemental HH:** — Debido a lo lento que golpea HH, por lo general no se recomienda Element.
 
-- Scaldertina
+- **Scaldertina**
 
   - Attack +10% (1, 2, 3)
 
@@ -676,7 +676,7 @@ Recomendaciones de Elemental HH — Debido a lo lento que golpea HH, por lo gene
 
   El HH de Agnaktor tiene bajo Raw, pero cuenta con una cantidad masiva de Fire y Affinity para repartir. Sharpness es opcional debido a la presencia de White Sharpness, pero si quieres Purple, puedes conseguirla con Sharpness +1. También tiene el repertorio triple de Attack Up (S).
 
-- Sublime Bell
+- **Sublime Bell**
 
   - Health Recovery (S) (1, 3, 1)
 
@@ -686,9 +686,9 @@ Recomendaciones de Elemental HH — Debido a lo lento que golpea HH, por lo gene
 
   El HH de Mizutsune tiene una cantidad igualmente alta de Water y tiene acceso a Purple Sharpness con Sharpness +1, aunque es opcional. La canción de Affinity Up es una alternativa a las canciones de Attack Up, y además otorga HG Earplugs de entrada, en lugar de requerir que toques la canción dos veces.
 
-Recomendaciones de Status HH — Eh, esto es aún peor. Más te vale estar seguro de esto.
+**Recomendaciones de Status HH:** — Eh, esto es aún peor. Más te vale estar seguro de esto.
 
-- Occult Shamisen
+- **Occult Shamisen**
 
   - Attack +10% (1, 2, 3)
 
@@ -702,7 +702,7 @@ Recomendaciones de Status HH — Eh, esto es aún peor. Más te vale estar segur
 
   Tiene buena Affinity y suficiente Poison, con mucha White Sharpness y acceso a Purple Sharpness con Sharpness +1. También tiene el repertorio triple de Attack Up (S).
 
-- Baleful Haar
+- **Baleful Haar**
 
   - Attack +10% (1, 2, 2)
 
@@ -716,7 +716,7 @@ Recomendaciones de Status HH — Eh, esto es aún peor. Más te vale estar segur
 
   Buen Raw, Para decente… pero Sharpness terrible. Ni siquiera alcanza Purple con Sharpness +2, así que quédate con Sharpness +1 para este HH. Tiene una variante de repertorio más débil que el típico Grimclaw Gong.
 
-- Cloaked Albtraum
+- **Cloaked Albtraum**
 
   - Attack +15% (1, 2, 3, 1)
 
@@ -726,7 +726,7 @@ Recomendaciones de Status HH — Eh, esto es aún peor. Más te vale estar segur
 
   Si un arma de Nightcloak logró entrar en las recomendaciones, puedes darte una idea de que los demás HHs de Sleep son absolutamente terribles. Usa Sharpness +1 para evitar la Blue Sharpness natural que tiene este HH.
 
-- Glavepyre Horn
+- **Glavepyre Horn**
 
   - Attack +15% (1, 3, 3, 2)
 
@@ -742,55 +742,55 @@ Como HH, puedes usar el conjunto típico de skills de Blademaster. Sharpness +2 
 
 ### Armor Sets de progresión
 
-Low Rank (Village 1-6*, Hub 1-3*)
+**Low Rank (Village 1-6*, Hub 1-3*)**
 
-- BuJaBu: El clásico. Bulldrome Cap, Jaggi Mail, Bulldrome Vambraces, Jaggi Faulds, Bulldrome Greaves así como algunos Attack Jwls te darán Attack Up (L) al principio del juego.
+- **BuJaBu:** El clásico. **Bulldrome Cap**, **Jaggi Mail**, **Bulldrome Vambraces**, **Jaggi Faulds**, **Bulldrome Greaves** así como algunos Attack Jwls te darán Attack Up (L) al principio del juego.
 
-- Ceanataur: Debido a que HH no necesita Razor Sharp, no necesitas este set, pero si quieres defensa extra o si quieres relajar las restricciones de Sharpness de algunos HHs, este set te vendrá bien.
+- **Ceanataur:** Debido a que HH no necesita Razor Sharp, no necesitas este set, pero si quieres defensa extra o si quieres relajar las restricciones de Sharpness de algunos HHs, este set te vendrá bien.
 
-- Rathalos: El set de Rathalos te otorga Attack Up y Weakness Exploit, lo que lo convierte en un buen set para hacer la transición a High Rank.
+- **Rathalos:** El set de Rathalos te otorga Attack Up y Weakness Exploit, lo que lo convierte en un buen set para hacer la transición a High Rank.
 
-- Rathalos Mixset: Este set se compone de Rathalos Cap, Rathalos Mail, Ceanataur Vambraces, Rathalos Faulds y Bnahabra Boots, y sacrifica algunos puntos de Attack por Razor Sharp, lo que puede serte útil o no dependiendo de tu HH.
+- **Rathalos Mixset:** Este set se compone de **Rathalos Cap**, **Rathalos Mail**, **Ceanataur Vambraces**, **Rathalos Faulds** y **Bnahabra Boots**, y sacrifica algunos puntos de Attack por Razor Sharp, lo que puede serte útil o no dependiendo de tu HH.
 
-High Rank (Village 7-10*, Hub 4-7*)
+**High Rank (Village 7-10*, Hub 4-7*)**
 
-- BuJaBu S: Igual que BuJa en High Rank pero con todas las piezas reemplazadas por sus equivalentes de High Rank. El atractivo principal aquí es la mayor defensa, así que solo fabrícalo si por alguna razón no hiciste el set de Rathalos de Low Rank.
+- **BuJaBu S:** Igual que BuJa en High Rank pero con todas las piezas reemplazadas por sus equivalentes de High Rank. El atractivo principal aquí es la mayor defensa, así que solo fabrícalo si por alguna razón no hiciste el set de Rathalos de Low Rank.
 
-- Ceanataur S: Tiene Razor Sharp y más puntos en Expert en comparación con LR Ceanataur. No es necesario para progresar, pero si quieres defensa de High Rank invirtiendo menos Armor Spheres, está bien.
+- **Ceanataur S:** Tiene Razor Sharp y más puntos en Expert en comparación con LR Ceanataur. No es necesario para progresar, pero si quieres defensa de High Rank invirtiendo menos Armor Spheres, está bien.
 
-- Rathalos S: Rathalos de High Rank es más de lo mismo, con más puntos en Attack que el de LR. Genial para progresar hacia G-Rank.
+- **Rathalos S:** Rathalos de High Rank es más de lo mismo, con más puntos en Attack que el de LR. Genial para progresar hacia G-Rank.
 
-- Rathalos Mixset S: Simplemente reemplaza todas las piezas de la versión de Low Rank por sus equivalentes de High Rank y podrás obtener este set, que también es sólido para entrar en G-Rank, especialmente porque tus armas de progresión de G-Rank tendrán inicialmente una Sharpness bajísima.
+- **Rathalos Mixset S:** Simplemente reemplaza todas las piezas de la versión de Low Rank por sus equivalentes de High Rank y podrás obtener este set, que también es sólido para entrar en G-Rank, especialmente porque tus armas de progresión de G-Rank tendrán inicialmente una Sharpness bajísima.
 
-- Silver Sol: Una variante del set de Rathalos; otorga Weakness Exploit y Critical Boost. Si te gusta sufrir, puedes farmearlo, pero no le veo mucho sentido.
+- **Silver Sol:** Una variante del set de Rathalos; otorga Weakness Exploit y Critical Boost. Si te gusta sufrir, puedes farmearlo, pero no le veo mucho sentido.
 
-- Hayasol: El set meta de Gen, si puedes soportar completar al 100% Village de Low Rank, es bastante sólido para la progresión de G-Rank. He oído historias de gente que llega hasta HR Break solo con este set, así que si eres completista, deberías hacerlo.
+- **Hayasol:** El set meta de Gen, si puedes soportar completar al 100% Village de Low Rank, es bastante sólido para la progresión de G-Rank. He oído historias de gente que llega hasta HR Break solo con este set, así que si eres completista, deberías hacerlo.
 
-G-Rank (Hub G1-G4*)
+**G-Rank (Hub G1-G4*)**
 
-- Ceanataur X/GX/XR: Las variantes de Ceanataur otorgan ya sea Razor Sharp, Critical Eye, Repeat Offender o Sharpness +2. Sugiero conseguir GX para tener Sharpness +1 o +2 y hacer que algunos HHs sean más útiles.
+- **Ceanataur X/GX/XR:** Las variantes de Ceanataur otorgan ya sea Razor Sharp, Critical Eye, Repeat Offender o Sharpness +2. Sugiero conseguir GX para tener Sharpness +1 o +2 y hacer que algunos HHs sean más útiles.
 
-- Rathalos X: El set de Rathalos tiene algunos puntos en Earplugs, lo que te permite ignorar los rugidos de los monstruos para tocar (Recite) tus propias canciones, y en general es sólido para llevarte hasta HR Break.
+- **Rathalos X:** El set de Rathalos tiene algunos puntos en Earplugs, lo que te permite ignorar los rugidos de los monstruos para tocar (Recite) tus propias canciones, y en general es sólido para llevarte hasta HR Break.
 
-- Rathalos Mixset X: Este mixset sacrifica los puntos en Earplugs por Razor Sharp, lo que puede ser útil para algunos HHs. Se fabrica con Rathalos Helm X, Rathalos Mail X, Rathalos Vambraces X, Vaik Faulds X y Bnahabra Boots X.
+- **Rathalos Mixset X:** Este mixset sacrifica los puntos en Earplugs por Razor Sharp, lo que puede ser útil para algunos HHs. Se fabrica con **Rathalos Helm X**, **Rathalos Mail X**, **Rathalos Vambraces X**, **Vaik Faulds X** y **Bnahabra Boots X**.
 
-- Jho Ceana: El set Jho Ceana, compuesto por piezas de armadura Esurient XR y Ceanataur XR alternadas, otorga Sharpness +2 y Razor Sharp de base, lo que lo hace algo útil para HH. Sin embargo, recomiendo armar mixsets con solo Sharpness +2 o incluso sin otras skills de Sharpness.
+- **Jho Ceana:** El set Jho Ceana, compuesto por piezas de armadura **Esurient XR** y **Ceanataur XR** alternadas, otorga Sharpness +2 y Razor Sharp de base, lo que lo hace algo útil para HH. Sin embargo, recomiendo armar mixsets con solo Sharpness +2 o incluso sin otras skills de Sharpness.
 
 ### Recomendaciones de skills
 
-- Weakness Exploit: Un gran aumento a tu daño; añade 50% de Affinity al golpear puntos débiles. Recuerda que como los movimientos de HH infligen daño de tipo Impact, tendrás que consultar las tablas de Impact y no las de Cut para las hitzones al revisar monstruos.
+- **Weakness Exploit:** Un gran aumento a tu daño; añade 50% de Affinity al golpear puntos débiles. Recuerda que como los movimientos de HH infligen daño de tipo Impact, tendrás que consultar las tablas de Impact y no las de Cut para las hitzones al revisar monstruos.
 
-- Sharpness +1/2: Útil dependiendo del HH. Para evaluar la utilidad de Sharpness en un HH, fíjate principalmente en el grado más alto de Sharpness que obtendrás cuando lleves esta armor skill. Si obtienes un grado de Sharpness más alto con Sharpness +1 o +2 que de base, entonces es más útil que no llevarlo.
+- **Sharpness +1/2:** Útil dependiendo del HH. Para evaluar la utilidad de Sharpness en un HH, fíjate principalmente en el grado más alto de Sharpness que obtendrás cuando lleves esta armor skill. Si obtienes un grado de Sharpness más alto con Sharpness +1 o +2 que de base, entonces es más útil que no llevarlo.
 
-- Critical Boost: Si tienes mucha Affinity en un HH, entonces Critical Boost es más útil. En prácticamente cualquier set meta, querrás esta skill.
+- **Critical Boost:** Si tienes mucha Affinity en un HH, entonces Critical Boost es más útil. En prácticamente cualquier set meta, querrás esta skill.
 
-- Critical Eye: Esta skill es más útil cuando estás redondeando un set que como algo en lo que debas centrarte. Weakness Exploit y la Affinity natural pesan mucho más que la Affinity que puedes conseguir con esto.
+- **Critical Eye:** Esta skill es más útil cuando estás redondeando un set que como algo en lo que debas centrarte. Weakness Exploit y la Affinity natural pesan mucho más que la Affinity que puedes conseguir con esto.
 
-- Challenger +2: Los monstruos de G-Rank entran en furia muy seguido, lo que hace útil esta skill. También es buena para redondear un set.
+- **Challenger +2:** Los monstruos de G-Rank entran en furia muy seguido, lo que hace útil esta skill. También es buena para redondear un set.
 
-- Razor Sharp: Solo útil situacionalmente. Absolute Readiness y la velocidad a la que golpea HH son lo bastante bajas como para hacer que Razor Sharp no sea tan útil en HH como en otras armas Blademaster, pero algunos HHs pueden aprovecharlo.
+- **Razor Sharp:** Solo útil situacionalmente. Absolute Readiness y la velocidad a la que golpea HH son lo bastante bajas como para hacer que Razor Sharp no sea tan útil en HH como en otras armas Blademaster, pero algunos HHs pueden aprovecharlo.
 
-- Horn Maestro / Flying Pub Soul: Aumenta la duración y la recuperación de duración de tus Melodies. El sistema de Double Note existe, así que Horn Maestro no es ni de cerca tan útil en este juego como lo era en entregas anteriores, por lo que puede ignorarse. Si de algún modo te sobran 5 ranuras, entonces puedes ponértela. Flying Pub Soul hace lo mismo, salvo que añade un insignificante +10% de KO a tus ataques.
+- **Horn Maestro / Flying Pub Soul:** Aumenta la duración y la recuperación de duración de tus Melodies. El sistema de Double Note existe, así que Horn Maestro no es ni de cerca tan útil en este juego como lo era en entregas anteriores, por lo que puede ignorarse. Si de algún modo te sobran 5 ranuras, entonces puedes ponértela. Flying Pub Soul hace lo mismo, salvo que añade un insignificante +10% de KO a tus ataques.
 
 ## Reflexiones finales
 

@@ -43,7 +43,9 @@ Two Hunter Art slots (1 SP Art). Learn the basicsof LBG with this versatile styl
 
 - Performing a Jumping Shot with a Rapid Fire-able shot ype loaded will let you Rapid Fire from mid-air, until you either fire all the shots of the volley or hit the ground.
 
-Guild Style is the basic LBG style, able to performup to two steps in a row. ...There’s not much else to say aside from that is there? Recommended Hunter Arts:
+Guild Style is the basic LBG style, able to performup to two steps in a row. ...There’s not much else to say aside from that is there?
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion
 
@@ -55,7 +57,9 @@ Guild Style is the basic LBG style, able to performup to two steps in a row. ...
 
 - Cannot Backstep or Sidestep.
 
-Striker Style replaces one of your mobility tools for an additional HA slot, which isn’t as bad as it sounds. Instead of stepping, you’ll roll instead. Recommended Hunter Arts:
+Striker Style replaces one of your mobility tools for an additional HA slot, which isn’t as bad as it sounds. Instead of stepping, you’ll roll instead.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion
 
@@ -95,7 +99,9 @@ Striker Style replaces one of your mobility tools for an additional HA slot, whi
 
 - After Adept Reload or Post-Adept Dodge, A F- ire Shot
 
-Adept Style is the best LBG style simply due to thepower boost it gets from Adept Reloading. If performed frequently, you can also reposition quickly and maintain enhanced damage. Recommended Hunter Arts:
+Adept Style is the best LBG style simply due to thepower boost it gets from Adept Reloading. If performed frequently, you can also reposition quickly and maintain enhanced damage.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -119,7 +125,9 @@ Adept Style is the best LBG style simply due to thepower boost it gets from Adep
 
 - On performing the third step in a step combo - Valor Buster (fires 3 Valor S in quick succession)
 
-Valor Style is gimmicky. The Valor S fired don’t have much effect and can’t be fired precisely. If you’re using Valor LBG, then you should focus on the fixedreload time that Valor Load offers. If you’re playing Valor LBG, you either 1) think Adept LBG istoo hard :( or 2) you have the reaction time of a snail on acid. Recommended Hunter Arts:
+Valor Style is gimmicky. The Valor S fired don’t have much effect and can’t be fired precisely. If you’re using Valor LBG, then you should focus on the fixedreload time that Valor Load offers. If you’re playing Valor LBG, you either 1) think Adept LBG istoo hard :( or 2) you have the reaction time of a snail on acid.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -133,7 +141,9 @@ Valor Style is gimmicky. The Valor S fired don’t have much effect and can’t 
 
 - In the Alchemy Barrel, Alchemy S replaces AlchemyWhetstones. When loaded, Alchemy S is Rapid Fired automatically, and charges HAs faster.
 
-Alchemy Style is… the exact same as Guild LBG. Whosaw that one coming? I didn’t. Use Alchemy S to charge your HAs faster! Use Alchemy Earplugs to negatethe effects of monster roars! And more... Recommended Hunter Arts:
+Alchemy Style is… the exact same as Guild LBG. Whosaw that one coming? I didn’t. Use Alchemy S to charge your HAs faster! Use Alchemy Earplugs to negatethe effects of monster roars! And more...
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion (SP)
 

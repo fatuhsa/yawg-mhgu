@@ -65,7 +65,9 @@ Sword Mode:
 
 - En el aire X - Jumping Down Slash - 30% damage
 
-Guild Style es el estilo típico de SA con acceso ilimitado y completo a ambos movimientos. Guild SA en sí resulta poco impresionante debido a todas las vistosas incorporaciones de los otros estilos, es decir, las ranuras de HA para Striker y Alchemy, y la falta de pérdida de movimientos en Adept y Aerial. Puedes usar este estilo si quieres probar la experiencia pura de SA, pero aparte de eso, ¿realmente vale la pena? No tanto. Hunter Arts recomendadas:
+Guild Style es el estilo típico de SA con acceso ilimitado y completo a ambos movimientos. Guild SA en sí resulta poco impresionante debido a todas las vistosas incorporaciones de los otros estilos, es decir, las ranuras de HA para Striker y Alchemy, y la falta de pérdida de movimientos en Adept y Aerial. Puedes usar este estilo si quieres probar la experiencia pura de SA, pero aparte de eso, ¿realmente vale la pena? No tanto.
+
+**Hunter Arts recomendadas:**
 
 - Energy Charge II/III
 
@@ -95,7 +97,9 @@ Sword Mode:
 
 - Después de Side Slash, A - Striker Side Slash - 29% damage
 
-Striker Style es el nuevo estilo clásico favorecido por muchos en GU, solo que no puedes spamear A tan bien como en Guild Style ni tampoco puedes usar el Hack ‘n Finisher como ahí. La clave aquí son las ranuras de HA, que te permiten usar la tríada de HAs de SA: Energy Charge, Demon Riot y Absolute Readiness. Hunter Arts recomendadas:
+Striker Style es el nuevo estilo clásico favorecido por muchos en GU, solo que no puedes spamear A tan bien como en Guild Style ni tampoco puedes usar el Hack ‘n Finisher como ahí. La clave aquí son las ranuras de HA, que te permiten usar la tríada de HAs de SA: Energy Charge, Demon Riot y Absolute Readiness.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -121,7 +125,9 @@ Sword Mode:
 
 - Después de Aerial Hop - Aerial Upslash - 35% damage
 
-Aerial Style ataca automáticamente cuando saltas sobre el monstruo, siempre que estés en Sword Mode. También te permite atacar una vez más cuando estás aterrizando, y esto incluye realizar un Elemental Thrust. El Axe Mode de Aerial Style realmente no te deja hacer mucho aparte de lo normal que puedes hacer al saltar desde un desnivel, así que este estilo realmente sube al máximo el dial de “Hacer Mejor el Sword Mode”. Aunque supongo que todos los estilos hacen eso más o menos. Hunter Arts recomendadas:
+Aerial Style ataca automáticamente cuando saltas sobre el monstruo, siempre que estés en Sword Mode. También te permite atacar una vez más cuando estás aterrizando, y esto incluye realizar un Elemental Thrust. El Axe Mode de Aerial Style realmente no te deja hacer mucho aparte de lo normal que puedes hacer al saltar desde un desnivel, así que este estilo realmente sube al máximo el dial de “Hacer Mejor el Sword Mode”. Aunque supongo que todos los estilos hacen eso más o menos.
+
+**Hunter Arts recomendadas:**
 
 - Energy Charge II
 
@@ -147,7 +153,9 @@ Sword Mode:
 
 - Después de Adept Slashes, R - Morph to Axe (Igual que Down Swing.)
 
-Adept Style bloquea el Axe Finisher detrás del Adept Dodging en lugar del Hack ‘n Slash, mientras que no cambia demasiado el Sword Mode. Dicho esto, el Axe Finisher son 3 golpes casi instantáneos de 95 MV, pero el contraataque Adept de Sword son dos tajos que suman 50 MV y además consumen Phial Gauge. Este estilo es probablemente el más beneficioso para Axe que existe, así que si realmente te gusta Axe Mode, deberías considerar usar este estilo. Hunter Arts recomendadas:
+Adept Style bloquea el Axe Finisher detrás del Adept Dodging en lugar del Hack ‘n Slash, mientras que no cambia demasiado el Sword Mode. Dicho esto, el Axe Finisher son 3 golpes casi instantáneos de 95 MV, pero el contraataque Adept de Sword son dos tajos que suman 50 MV y además consumen Phial Gauge. Este estilo es probablemente el más beneficioso para Axe que existe, así que si realmente te gusta Axe Mode, deberías considerar usar este estilo.
+
+**Hunter Arts recomendadas:**
 
 - Tempest Axe III
 
@@ -201,7 +209,9 @@ Sword Mode:
 
 - Después de Elemental Discharge - Elemental Double Discharge - 40% + 60% = 100% damage / 2 hits
 
-Valor Style te otorga 3 maneras de jugar, al menos mientras estás en Valor Mode. El estilo más obvio es seguir encadenando Morph Attacks con R, lo que te permite ahorrar Phials mientras sacas bastante daño. El siguiente estilo más obvio es el spam de Elemental Discharge, usando el Double Discharge para infligir grandes cantidades de daño en ráfagas cortas. El Double Discharge también consume la energía de Phial de un solo Discharge, así que ahorrarás Phials de esa forma. La tercera y probablemente más aburrida manera de jugar es en Axe Mode, que básicamente es igual que Axe Mode en otros estilos excepto que tienes Valor Steps más rápidos que Sword?? Hunter Arts recomendadas:
+Valor Style te otorga 3 maneras de jugar, al menos mientras estás en Valor Mode. El estilo más obvio es seguir encadenando Morph Attacks con R, lo que te permite ahorrar Phials mientras sacas bastante daño. El siguiente estilo más obvio es el spam de Elemental Discharge, usando el Double Discharge para infligir grandes cantidades de daño en ráfagas cortas. El Double Discharge también consume la energía de Phial de un solo Discharge, así que ahorrarás Phials de esa forma. La tercera y probablemente más aburrida manera de jugar es en Axe Mode, que básicamente es igual que Axe Mode en otros estilos excepto que tienes Valor Steps más rápidos que Sword??
+
+**Hunter Arts recomendadas:**
 
 - Energy Charge III
 
@@ -241,7 +251,9 @@ Sword Mode:
 
 - Carga la Alchemy Gauge rápidamente usando Double Slash.
 
-Alchemy Style coloca los Morph Attacks en X o en A, según el modo en el que estés actualmente. Cambia y usa Axe Mode con X, y Sword Mode con A. Puedes realizar un ataque con el botón del modo opuesto, pero cuando lo haces dos veces cambiarás de modo. Debido a esto, no puedes realizar el ataque infinito con X, pero sí tienes infinito con A. Usar este estilo o Striker Style dependerá principalmente de qué infinito necesites. El infinito con X puede intercalar el ataque para acortar distancias usando Forward + X, mientras que el infinito con A tiene el Double Slash. Depende de ti qué estilo se adapte mejor a cada combate. Hunter Arts recomendadas:
+Alchemy Style coloca los Morph Attacks en X o en A, según el modo en el que estés actualmente. Cambia y usa Axe Mode con X, y Sword Mode con A. Puedes realizar un ataque con el botón del modo opuesto, pero cuando lo haces dos veces cambiarás de modo. Debido a esto, no puedes realizar el ataque infinito con X, pero sí tienes infinito con A. Usar este estilo o Striker Style dependerá principalmente de qué infinito necesites. El infinito con X puede intercalar el ataque para acortar distancias usando Forward + X, mientras que el infinito con A tiene el Double Slash. Depende de ti qué estilo se adapte mejor a cada combate.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness (SP)
 

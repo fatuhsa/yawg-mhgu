@@ -91,7 +91,9 @@ Two Hunter Art slots (1 SP Art), go into Demon Modeand charge your guard to ente
 
 - After Arch Jumping Slashes, X - Demon Jumping Finisher- (16% * 2) + (10% * 2) + (7% * 2) = 66% damage / 6 hits
 
-Guild Style is the classic Dual Blades style withall of the enhancements it received in MH4U. It can charge up the Demon Gauge relatively quickly withWhirling Dervish and Demon Dances and can use Archdemon Mode to maneuver around the monster easily.This style does pale in comparison to the fancier styles, like Adept or Striker, but Guild DBsis solid for learning. Recommended Hunter Arts:
+Guild Style is the classic Dual Blades style withall of the enhancements it received in MH4U. It can charge up the Demon Gauge relatively quickly withWhirling Dervish and Demon Dances and can use Archdemon Mode to maneuver around the monster easily.This style does pale in comparison to the fancier styles, like Adept or Striker, but Guild DBsis solid for learning.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -121,7 +123,9 @@ Hurricane Dance Assault While in Archdemon Mode - Sp. Attack Button, X, X,X, A, 
 
 - Cannot be entered due to the removal of the DemonGauge.
 
-Striker Style puts your power behind Demon Mode inexchange for sacrificing the utility and speed of Archdemon Mode. Though you may miss Archdemon Mode,abusing Mega Dash Juices will let you stay in Demon Mode as long as you don’t get hit orget affected by the monster in any other way. By extension, Striker Style also has a significant power boost due to Demon Mode granting you more damage. Recommended Hunter Arts:
+Striker Style puts your power behind Demon Mode inexchange for sacrificing the utility and speed of Archdemon Mode. Though you may miss Archdemon Mode,abusing Mega Dash Juices will let you stay in Demon Mode as long as you don’t get hit orget affected by the monster in any other way. By extension, Striker Style also has a significant power boost due to Demon Mode granting you more damage.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -161,7 +165,9 @@ Speedy Demon Dance While in Demon Mode - X + A, side + B In and out after a Demo
 
 - After Aerial Arch Upslashes, X - Aerial Arch Downslashes- (16% * 2) + (9% * 2) + (7% * 2) = 56% damage / 6 hits
 
-Aerial Style is very niche, though it fills its niche well. Aerial Dual Blades lets you spam jumps on the monster dealing hits on the way up and on the way down extremely effectively, though at a loss of focusing your damage on a single weakspot and at the risk of consuming all of your Stamina extremely quickly. Recommended Hunter Arts:
+Aerial Style is very niche, though it fills its niche well. Aerial Dual Blades lets you spam jumps on the monster dealing hits on the way up and on the way down extremely effectively, though at a loss of focusing your damage on a single weakspot and at the risk of consuming all of your Stamina extremely quickly.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness Hop and Down While in Demon Mode, B, then Post-Aerial Hop, X, X A simple and easy Post-Aerial Hop combo. The lastX is to lag cancel while attacking.
 
@@ -189,7 +195,9 @@ Easy Gapclose ‘n Hopping While in Demon or Archdemon Mode, X+A, X, X, X, B,the
 
 - After landing from Adept Arch Dodge -Adept Arch Dashes
 
-Adept Style isn’t as broken as it was before since you have to upkeep Demon Gauge by actually going into Demon Mode now, but it’s still a force to bereckoned with. The Adept Dodges will, more often than not, automatically connect with the monster since you’re automatically counterattacking, and the followup Demon Dashes provide complete invincibility,providing protection against multi-hit attacks. You can even cancel the dashes at any time by pressing X before performing one, so you can perform multiple Adept Dodges in a row. Truly a highskill-cap weapon/style combo. Recommended Hunter Arts:
+Adept Style isn’t as broken as it was before since you have to upkeep Demon Gauge by actually going into Demon Mode now, but it’s still a force to bereckoned with. The Adept Dodges will, more often than not, automatically connect with the monster since you’re automatically counterattacking, and the followup Demon Dashes provide complete invincibility,providing protection against multi-hit attacks. You can even cancel the dashes at any time by pressing X before performing one, so you can perform multiple Adept Dodges in a row. Truly a highskill-cap weapon/style combo.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness / Wolf’s Maw III
 
@@ -225,7 +233,9 @@ EZ Modo Canceling While in Demon or Archdemon Mode: B, then Post-Adept Dodge, X 
 
 - After Valor Sheath, X - Valor Whirling Dervish - (5% * 4) + (10% * 2) = 40% damage / 6 hits
 
-Valor Style places a focus on Archdemon Mode, sinceyou gain its attacks when you fill the Valor Gauge. Instead of being able to refill the Demon Gaugehowever, you gain access to the Demon Run, which lets you restore Sharpness and counterattack at the same time, as well as the True Demon Dance, which deals more damage than the standard DemonDance. Use this if you don’t mind not having Demon Mode. Recommended Hunter Arts:
+Valor Style places a focus on Archdemon Mode, sinceyou gain its attacks when you fill the Valor Gauge. Instead of being able to refill the Demon Gaugehowever, you gain access to the Demon Run, which lets you restore Sharpness and counterattack at the same time, as well as the True Demon Dance, which deals more damage than the standard DemonDance. Use this if you don’t mind not having Demon Mode.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness / Wolf’s Maw III
 
@@ -261,7 +271,9 @@ True Demon Dance While in Valor Mode: X, X+A The power of the True Demon Dance i
 
 - To charge the Alchemy Gauge faster, perform Hurricane Dance.
 
-Alchemy Style’s main draw is the Alchemy Barrel. Thisstyle removes all forms of the Whirling Dervish making this style equivalent to the classic 3U DBs.If you can deal without the Whirling Dervish, this style is… okay? There’s definitely less freedom when it comes to performing attacks in Archdemon Mode since you basically want to avoid anything to do with the A button. I find it difficult to recommend this style to anyone that remotely values the Whirling Dervish nowadays. Recommended Hunter Arts:
+Alchemy Style’s main draw is the Alchemy Barrel. Thisstyle removes all forms of the Whirling Dervish making this style equivalent to the classic 3U DBs.If you can deal without the Whirling Dervish, this style is… okay? There’s definitely less freedom when it comes to performing attacks in Archdemon Mode since you basically want to avoid anything to do with the A button. I find it difficult to recommend this style to anyone that remotely values the Whirling Dervish nowadays.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness (SP)
 

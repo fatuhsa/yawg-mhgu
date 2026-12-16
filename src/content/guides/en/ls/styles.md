@@ -83,7 +83,9 @@ Baka Gaijin With Spirit: X, Left/Right + X + A, R, X, R, R A simple post Fade Sl
 
 - Cannot Rushing Slash nor Rushing Spirit Slash.
 
-Striker Style may remove some utility but grants you infinitely more power in the additional HA slot. With that slot you can run one of the other two noteworthy LS Arts. You also lose some mobility from the Side Fade Slashes, but the standard Fade Slashesshould suffice for most fights. Recommended Hunter Arts:
+Striker Style may remove some utility but grants you infinitely more power in the additional HA slot. With that slot you can run one of the other two noteworthy LS Arts. You also lose some mobility from the Side Fade Slashes, but the standard Fade Slashesshould suffice for most fights.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -115,7 +117,9 @@ Moshi moshi motherfucker desu With Spirit, X, R, R, R, R The typical Spirit Roun
 
 - Post-Aerial Hop, R with Spirit with at least WhiteSpirit Gauge - Aerial Spirit Slash III (Replaces Spirit Slash III.)- 6% + 6% + 15% = 27% damage / 3 hits
 
-Aerial Style forces you to hop off of monsters to gain access to your Spirit Slashes again, which is more frustrating than you think in practice. Sure you can spam a lot of Spirit Slashes mid-air, but spamming doesn’t necessarily mean more damage. Furthermore,this is hampered by requiring you to get at least White Spirit Gauge before you can really ramp up your Spirit Gauge, but once you do you can maintain your Spirit Gauge relatively easily, so much so that you’ll sometimes need to before normal attacks to regain Spirit again. Recommended Hunter Arts:
+Aerial Style forces you to hop off of monsters to gain access to your Spirit Slashes again, which is more frustrating than you think in practice. Sure you can spam a lot of Spirit Slashes mid-air, but spamming doesn’t necessarily mean more damage. Furthermore,this is hampered by requiring you to get at least White Spirit Gauge before you can really ramp up your Spirit Gauge, but once you do you can maintain your Spirit Gauge relatively easily, so much so that you’ll sometimes need to before normal attacks to regain Spirit again.
+
+**Recommended Hunter Arts:**
 
 - Sakura Slash III / Absolute Readiness
 
@@ -139,7 +143,9 @@ Nani The Fuck Is This After obtaining White Spirit Gauge, with Spirit: B,R, R Af
 
 - After Bushido Cut-In, R with Spirit -Spirit Reckoning- 30% + 80% = 110% damage / 2 hits
 
-Bushido Style can make it easy to get to and maintain high Spirit Gauge, so long as you dodge attacks quickly, and can aim the Spirit Reckoningattack. Note that the only part that counts towards levelling your Spirit Gauge is the second hit on Spirit Reckoning, so if you can’t land that, you can’t level your gauge. Recommended Hunter Arts:
+Bushido Style can make it easy to get to and maintain high Spirit Gauge, so long as you dodge attacks quickly, and can aim the Spirit Reckoningattack. Note that the only part that counts towards levelling your Spirit Gauge is the second hit on Spirit Reckoning, so if you can’t land that, you can’t level your gauge.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -169,7 +175,7 @@ Outside of Brave State:
 
 - Cannot Rushing Slash or Rushing Spirit Slash afterBrave Fade Slash.
 
-While in Brave State:
+**While in Brave State:**
 
 - R with Spirit - Brave Spirit Slash I- 28% damage
 
@@ -183,7 +189,9 @@ While in Brave State:
 
 - After Brave Spirit Slash III, R B- rave ReckoningSlash - 35% + 60% = 95% damage / 2 hits
 
-Brave Style literally lets you become a god while you’re in Brave State. Simply press R to attain true godhood and prevent yourself from taking any damage, so long as you can guard the attack normally. Oh, and some people may say that the GP lasts a short time but don’t listen to them. Just press R and it’ll be okay. Recommended Hunter Arts:
+Brave Style literally lets you become a god while you’re in Brave State. Simply press R to attain true godhood and prevent yourself from taking any damage, so long as you can guard the attack normally. Oh, and some people may say that the GP lasts a short time but don’t listen to them. Just press R and it’ll be okay.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness / Critical Juncture III
 
@@ -217,7 +225,9 @@ MUDA MUDA MUDA While in Brave State: R, then after landing the counter,X, (repea
 
 - To Charge the Alchemy Gauge quickly, use Spirit Slash II, III, and Roundslash.
 
-Alchemy Style really puts the restrictions on your moveset, but makes your basic combo really obvious, just mash X. Access to 3 HAs is good, butyou won’t be using SP Mode much, except on Absolute Readiness, since you want those HAs up ASAP. Recommended Hunter Arts:
+Alchemy Style really puts the restrictions on your moveset, but makes your basic combo really obvious, just mash X. Access to 3 HAs is good, butyou won’t be using SP Mode much, except on Absolute Readiness, since you want those HAs up ASAP.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness (SP)
 

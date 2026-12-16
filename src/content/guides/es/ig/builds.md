@@ -49,15 +49,12 @@ Culldrone / Mauldrome
 
 - Kinsect básico entregado en todas las IGs recién fabricadas
 
-Se mejora a: Nombre | Nivel | Power | Speed | Weight
-
-Alucanid / Foebeetle | 3 | 68 | 65 | 60
-
-Rigiprayne / Ladytarge | 3 | 56 | 65 | 80
-
-Windchopper / Gullshad | 3 | 56 | 80 | 60
-
-Elscarad / Arginesse | 6 | 86 | 110 | 110
+| Se mejora a: Nombre | Nivel | Power | Speed | Weight |
+| --- | --- | --- | --- | --- |
+| Alucanid / Foebeetle | 3 | 68 | 65 | 60 |
+| Rigiprayne / Ladytarge | 3 | 56 | 65 | 80 |
+| Windchopper / Gullshad | 3 | 56 | 80 | 60 |
+| Elscarad / Arginesse | 6 | 86 | 110 | 110 |
 
 ### Kinsects de Tier 1
 
@@ -73,13 +70,11 @@ Extract Skills:
 
 - R Attack Up (S) - Cuando Red Extract está activo, +10 Attack.
 
-Se mejora a: Nombre | Nivel | Power | Speed | Weight
-
-Monarch Alucanid / Carnage Beetle | 6 | 113 | 65 | 60
-
-Empresswing / Bonnetfille | 6 | 68 | 90 | 100
-
-Exalted Alucanid / Gleambeetle | 9 | 127 | 130 | 90
+| Se mejora a: Nombre | Nivel | Power | Speed | Weight |
+| --- | --- | --- | --- | --- |
+| Monarch Alucanid / Carnage Beetle | 6 | 113 | 65 | 60 |
+| Empresswing / Bonnetfille | 6 | 68 | 90 | 100 |
+| Exalted Alucanid / Gleambeetle | 9 | 127 | 130 | 90 |
 
 Rigiprayne / Ladytarge (Weight) — Kinsect Skills:
 
@@ -93,13 +88,11 @@ Extract Skills:
 
 - O Defense Up (S) - Mejora tu Defense cuando tienes Orange Extract.
 
-Se mejora a: Nombre | Nivel | Power | Speed | Weight
-
-Cancadaman / Ladypavise | 6 | 56 | 65 | 150
-
-Fiddlebrix / Arkmaiden | 6 | 74 | 100 | 80
-
-Bilbobrix / Ladytower | 9 | 99 | 90 | 170
+| Se mejora a: Nombre | Nivel | Power | Speed | Weight |
+| --- | --- | --- | --- | --- |
+| Cancadaman / Ladypavise | 6 | 56 | 65 | 150 |
+| Fiddlebrix / Arkmaiden | 6 | 74 | 100 | 80 |
+| Bilbobrix / Ladytower | 9 | 99 | 90 | 170 |
 
 Windchopper / Gullshad (Speed) — Kinsect Skills:
 
@@ -113,13 +106,11 @@ Extract Skills:
 
 - W Affinity Up (S) - Otorga +15% Affinity mientras tienes White Extract.
 
-Se mejora a: Nombre | Nivel | Power | Speed | Weight
-
-Grancathar / Bullshroud | 6 | 56 | 150 | 60
-
-Pseudocath / Whispervesp | 6 | 80 | 80 | 90
-
-Foliacath / Fleetflammer | 9 | 74 | 170 | 130
+| Se mejora a: Nombre | Nivel | Power | Speed | Weight |
+| --- | --- | --- | --- | --- |
+| Grancathar / Bullshroud | 6 | 56 | 150 | 60 |
+| Pseudocath / Whispervesp | 6 | 80 | 80 | 90 |
+| Foliacath / Fleetflammer | 9 | 74 | 170 | 130 |
 
 ### Kinsects de Tier 2
 
@@ -141,9 +132,9 @@ Extract Skills:
 
 - (Requiere Nivel 9) R Restore Sharpness - Cuando recolectas Red Extract, restaura un poco tu Sharpness.
 
-Se mejora a: Nombre | Nivel | Power | Speed | Weight
-
-Exalted Alucanid / Gleambeetle | 9 | 127 | 130 | 90
+| Se mejora a: Nombre | Nivel | Power | Speed | Weight |
+| --- | --- | --- | --- | --- |
+| Exalted Alucanid / Gleambeetle | 9 | 127 | 130 | 90 |
 
 Empresswing / Bonnetfille (Power / Balanced) — Kinsect Skills:
 
@@ -161,9 +152,9 @@ Extract Skills:
 
 - (Requiere Nivel 9) R Jump Attack+ - Aumenta el daño y el daño de mount de tus ataques en salto en un 10% mientras tienes Red Extract.
 
-Se mejora a: Nombre | Nivel | Power | Speed | Weight
-
-Exalted Alucanid / Gleambeetle | 9 | 127 | 130 | 90
+| Se mejora a: Nombre | Nivel | Power | Speed | Weight |
+| --- | --- | --- | --- | --- |
+| Exalted Alucanid / Gleambeetle | 9 | 127 | 130 | 90 |
 
 Cancadaman / Ladypavise (Pure Weight) — Kinsect Skills:
 
@@ -183,9 +174,9 @@ Extract Skills:
 
 - (Requiere Nivel 9) O Hero’s Talisman - Niega el daño y los efectos de cualquier ataque que inflija menos de 5 de daño, tras la mitigación, mientras tienes Orange Extract.
 
-Se mejora a: Nombre | Nivel | Power | Speed | Weight
-
-Bilbobrix / Ladytower | 9 | 99 | 90 | 170
+| Se mejora a: Nombre | Nivel | Power | Speed | Weight |
+| --- | --- | --- | --- | --- |
+| Bilbobrix / Ladytower | 9 | 99 | 90 | 170 |
 
 Fiddlebrix / Arkmaiden (Weight / Balanced) — Kinsect Skills:
 
@@ -207,9 +198,9 @@ Extract Skills:
 
 - (Requiere Nivel 9) G Status Recovery - Cuando recolectas Green Extract, se eliminan los Status negativos.
 
-Se mejora a: Nombre | Nivel | Power | Speed | Weight
-
-Foliacath / Fleetflammer | 9 | 74 | 170 | 130
+| Se mejora a: Nombre | Nivel | Power | Speed | Weight |
+| --- | --- | --- | --- | --- |
+| Foliacath / Fleetflammer | 9 | 74 | 170 | 130 |
 
 Grancathar / Bullshroud (Pure Speed) — Kinsect Skills:
 
@@ -227,9 +218,9 @@ Extract Skills:
 
 - (Requiere Nivel 9) W Deflect Res - Evita que rebotes, pero no evita la pérdida de sharpness asociada mientras tienes White Extract.
 
-Se mejora a: Nombre | Nivel | Power | Speed | Weight
-
-Bilbobrix / Ladytower | 9 | 99 | 90 | 170
+| Se mejora a: Nombre | Nivel | Power | Speed | Weight |
+| --- | --- | --- | --- | --- |
+| Bilbobrix / Ladytower | 9 | 99 | 90 | 170 |
 
 Pseudocath / Whispervesp (Speed / Balanced) — Kinsect Skills:
 
@@ -249,9 +240,9 @@ Extract Skills:
 
 - (Requiere Nivel 9) W Elem / Status Up - Aumenta la cantidad de daño Elemental o de Status infligido en un 10% mientras tienes White Extract.
 
-Se mejora a: Nombre | Nivel | Power | Speed | Weight
-
-Foliacath / Fleetflammer | 9 | 74 | 170 | 130
+| Se mejora a: Nombre | Nivel | Power | Speed | Weight |
+| --- | --- | --- | --- | --- |
+| Foliacath / Fleetflammer | 9 | 74 | 170 | 130 |
 
 Elscarad / Arginesse (Pure Balanced) — Kinsect Skills:
 
@@ -377,77 +368,77 @@ Las Insect Glaives normalmente buscan igualar la debilidad elemental del monstru
 
 ### Recomendaciones de Progresión
 
-Low Rank (Hub 1-3*, Village 1-6*)
+**Low Rank (Hub 1-3*, Village 1-6*)**
 
-- Petrified Rod: Petrified Rod está en un punto intermedio en cuanto a raw y Sharpness, llegando incluso a obtener una gran cantidad de Green cuando la subes a nivel 4. Además, se mejora a Obsidian, que también es sólida en High Rank.
+- **Petrified Rod:** Petrified Rod está en un punto intermedio en cuanto a raw y Sharpness, llegando incluso a obtener una gran cantidad de Green cuando la subes a nivel 4. Además, se mejora a Obsidian, que también es sólida en High Rank.
 
-- Fader Rod: La IG de Great Maccao es posiblemente la forma más temprana de conseguir Green Sharpness, lo cual es muy importante tan al principio del juego. Solo la fabricarás y no la mejorarás, pero algo de Green Sharpness es mejor que nada de Green Sharpness.
+- **Fader Rod:** La IG de Great Maccao es posiblemente la forma más temprana de conseguir Green Sharpness, lo cual es muy importante tan al principio del juego. Solo la fabricarás y no la mejorarás, pero algo de Green Sharpness es mejor que nada de Green Sharpness.
 
-- Hidden Scythe: La IG de Nargacuga presume de mucho Green Sharpness para el rango en el que puedes conseguirla, y además tiene bastante Affinity.
+- **Hidden Scythe:** La IG de Nargacuga presume de mucho Green Sharpness para el rango en el que puedes conseguirla, y además tiene bastante Affinity.
 
-- Fox Halberd / Astalos Cudgel / Flaming Teuza: Las de los Fated Four, como en la mayoría de los otros tipos de armas, son todas bastante sólidas durante todo Low Rank, y la de Glavenus en particular es buena para High Rank, ya que puedes mejorarla temprano al entrar en HR.
+- **Fox Halberd / Astalos Cudgel / Flaming Teuza:** Las de los Fated Four, como en la mayoría de los otros tipos de armas, son todas bastante sólidas durante todo Low Rank, y la de Glavenus en particular es buena para High Rank, ya que puedes mejorarla temprano al entrar en HR.
 
-High Rank (Hub 4-8*, Village 7-10*)
+**High Rank (Hub 4-8*, Village 7-10*)**
 
-- Obsidian Rod: Mucho Green, relativamente fácil de mejorar, obtiene Blue Sharpness temprano; es una IG sólida. La dejarás más adelante en HR por mejores IGs, pero es genial para el comienzo de HR.
+- **Obsidian Rod:** Mucho Green, relativamente fácil de mejorar, obtiene Blue Sharpness temprano; es una IG sólida. La dejarás más adelante en HR por mejores IGs, pero es genial para el comienzo de HR.
 
-- Ashen Teuza: Se mejora temprano en HR con Monster Keenbones y ofrece unos fáciles 160 de raw al inicio. También tiene Fire para respaldar el daño de tu IG.
+- **Ashen Teuza:** Se mejora temprano en HR con Monster Keenbones y ofrece unos fáciles 160 de raw al inicio. También tiene Fire para respaldar el daño de tu IG.
 
-- Hidden Scythe: Importante mantenerla, si no usarla, simplemente porque probablemente sea la mejor IG que puedes conseguir antes de pelear contra el jefe final. También incluye muchísima Affinity que puedes acumular fácilmente con Kinsects enfocados en Speed y armadura Rathalos.
+- **Hidden Scythe:** Importante mantenerla, si no usarla, simplemente porque probablemente sea la mejor IG que puedes conseguir antes de pelear contra el jefe final. También incluye muchísima Affinity que puedes acumular fácilmente con Kinsects enfocados en Speed y armadura Rathalos.
 
-- Flaming Halberd: La IG de Agnaktor tiene rasgos similares a la IG de Nargacuga pero con Fire. No tiene ranuras para compensar el tener Fire, aunque es un buen intercambio. Además, eventualmente se convierte en la mejor IG de Fire.
+- **Flaming Halberd:** La IG de Agnaktor tiene rasgos similares a la IG de Nargacuga pero con Fire. No tiene ranuras para compensar el tener Fire, aunque es un buen intercambio. Además, eventualmente se convierte en la mejor IG de Fire.
 
-- Fox Halberd: La IG de Mizu sigue siendo sólida hasta mediados-finales de HR después de conseguir su mejora. Será la mejor IG de Water durante un buen tiempo, así que deberías seguir mejorándola.
+- **Fox Halberd:** La IG de Mizu sigue siendo sólida hasta mediados-finales de HR después de conseguir su mejora. Será la mejor IG de Water durante un buen tiempo, así que deberías seguir mejorándola.
 
-- Astalos Cudgel: Más afilada y más electrificante que las otras opciones de IG de Thunder que tienes en este punto. En general es sólida.
+- **Astalos Cudgel:** Más afilada y más electrificante que las otras opciones de IG de Thunder que tienes en este punto. En general es sólida.
 
-G-Rank (Hub G1*-G4)
+**G-Rank (Hub G1*-G4)**
 
-- Elder Rod: Incluye unos magníficos 270 de raw y White Sharpness natural, lo cual superará sin duda a cualquier otra IG que puedas fabricar o tener al inicio de G-Rank. No la mejorarás mucho, ya que otras opciones alcanzan el estándar de G-Rank después de esto, pero es una excelente forma de mantener el daño en G1 y G2.
+- **Elder Rod:** Incluye unos magníficos 270 de raw y White Sharpness natural, lo cual superará sin duda a cualquier otra IG que puedas fabricar o tener al inicio de G-Rank. No la mejorarás mucho, ya que otras opciones alcanzan el estándar de G-Rank después de esto, pero es una excelente forma de mantener el daño en G1 y G2.
 
-- Evening Calm: Si mejoraste tu IG de Narga con partes de Hyper Narga, podrás mejorarla con las partes de Nargacuga que obtienes en G2, permitiéndote conseguir una IG con 250 de raw, 40% Affinity, White natural y dos ranuras en G2, lo cual es increíble. Además, puedes mejorarla al máximo antes del final de G-Rank para usarla contra el jefe final.
+- **Evening Calm:** Si mejoraste tu IG de Narga con partes de Hyper Narga, podrás mejorarla con las partes de Nargacuga que obtienes en G2, permitiéndote conseguir una IG con 250 de raw, 40% Affinity, White natural y dos ranuras en G2, lo cual es increíble. Además, puedes mejorarla al máximo antes del final de G-Rank para usarla contra el jefe final.
 
-- Curved Naginagi: Comparte muchos de los mismos rasgos que hacen genial a Evening Calm, pero intercambia Affinity y una ranura por daño Water. Sigue siendo genial durante la mayor parte de mediados de G-Rank después de mejorarla.
+- **Curved Naginagi:** Comparte muchos de los mismos rasgos que hacen genial a **Evening Calm**, pero intercambia Affinity y una ranura por daño Water. Sigue siendo genial durante la mayor parte de mediados de G-Rank después de mejorarla.
 
-- Full Bolt Chamber: La IG de Khezu puede mejorarse al máximo antes de pelear contra el jefe final y probablemente sea la mejor IG de Thunder incluso antes de ese punto. Claro que tendrás que pelear contra Hyper Khezu, y no todo el mundo quiere hacer eso.
+- **Full Bolt Chamber:** La IG de Khezu puede mejorarse al máximo antes de pelear contra el jefe final y probablemente sea la mejor IG de Thunder incluso antes de ese punto. Claro que tendrás que pelear contra Hyper Khezu, y no todo el mundo quiere hacer eso.
 
-- Glavenus Helldait: La mejor IG de Fire durante un rato, ya que puedes mejorar la IG de Agnaktor una vez que haces HR Break. Sin embargo, puedes optar por saltarte esta IG, aunque tiene unos sólidos 300 de raw y una porción decente de White Sharpness.
+- **Glavenus Helldait:** La mejor IG de Fire durante un rato, ya que puedes mejorar la IG de Agnaktor una vez que haces HR Break. Sin embargo, puedes optar por saltarte esta IG, aunque tiene unos sólidos 300 de raw y una porción decente de White Sharpness.
 
 ### Recomendaciones de IG para Endgame
 
-- Absolute Ruiner Glaive: Con un gran raw de 330, un gran Blast de 55, 15% Affinity y tres ranuras, esta es una gran IG todoterreno. Eso sí, esta IG requiere tanto S+2 como RS, así que fabrica Jho Ceana en cuanto puedas.
+- **Absolute Ruiner Glaive:** Con un gran raw de 330, un gran Blast de 55, 15% Affinity y tres ranuras, esta es una gran IG todoterreno. Eso sí, esta IG requiere tanto S+2 como RS, así que fabrica Jho Ceana en cuanto puedas.
 
-- Fatalis Overlord: La Fatalis Overlord es una de las mejores IGs de Thunder que puedes conseguir, ya que comparte las mismas estadísticas que Absolute Ruiner Glaive, pero cambia el Blast, la Affinity y las ranuras por una mejor barra de Sharpness y unos excelentes 45 de Thunder. Al igual que Absolute Ruiner Glaive, necesitarás S+2 y RS.
+- **Fatalis Overlord:** La Fatalis Overlord es una de las mejores IGs de Thunder que puedes conseguir, ya que comparte las mismas estadísticas que Absolute Ruiner Glaive, pero cambia el Blast, la Affinity y las ranuras por una mejor barra de Sharpness y unos excelentes 45 de Thunder. Al igual que Absolute Ruiner Glaive, necesitarás S+2 y RS.
 
-- Elderfrost Gambado: La IG de Elderfrost comparte las mismas cualidades que las demás armas de Elderfrost: raw masivo, Ice decente, un poquito de Affinity natural y Defense, y una mala barra de Sharpness que puede arreglarse con S+2 y RS. ¿Ves el patrón? Es bastante genial para usar prácticamente en cualquier parte.
+- **Elderfrost Gambado:** La IG de Elderfrost comparte las mismas cualidades que las demás armas de Elderfrost: raw masivo, Ice decente, un poquito de Affinity natural y Defense, y una mala barra de Sharpness que puede arreglarse con S+2 y RS. ¿Ves el patrón? Es bastante genial para usar prácticamente en cualquier parte.
 
-- Eventide Kazanagi: La IG de Mizu comparte el primer puesto como la mejor IG de Water junto con la IG de Soulseer (más sobre eso luego). Buen raw, buen Water, tiene muchísimo Purple con S+2 (y también es manejable con S+1); simplemente es una IG sólida.
+- **Eventide Kazanagi:** La IG de Mizu comparte el primer puesto como la mejor IG de Water junto con la IG de Soulseer (más sobre eso luego). Buen raw, buen Water, tiene muchísimo Purple con S+2 (y también es manejable con S+1); simplemente es una IG sólida.
 
-- Fleeting Existence: La IG de Soulseer pierde 5 de Water, un poquito de Sharpness y una ranura a cambio de un 10% más de Affinity y Deviant Boost. Si puedes lidiar con la ligera pérdida de Sharpness, puedes cargar más rápido Extract Hunter, lo cual es un trato bastante bueno considerando todo.
+- **Fleeting Existence:** La IG de Soulseer pierde 5 de Water, un poquito de Sharpness y una ranura a cambio de un 10% más de Affinity y Deviant Boost. Si puedes lidiar con la ligera pérdida de Sharpness, puedes cargar más rápido Extract Hunter, lo cual es un trato bastante bueno considerando todo.
 
-- Inferno Halberd: Esta IG tiene estadísticas parecidas a las de Nargacuga y una gran cantidad de Purple y Fire. Probablemente podrías llevar solo S+1 y RS y estarías bien durante toda la pelea.
+- **Inferno Halberd:** Esta IG tiene estadísticas parecidas a las de Nargacuga y una gran cantidad de Purple y Fire. Probablemente podrías llevar solo S+1 y RS y estarías bien durante toda la pelea.
 
-- Fatalis Glaive: Buen raw y alto Dragon hacen que esta IG de Dragon destaque sobre el resto del grupo, las cuales o carecen de raw o carecen del Dragon necesario para marcar la diferencia. Necesita S+2 y RS.
+- **Fatalis Glaive:** Buen raw y alto Dragon hacen que esta IG de Dragon destaque sobre el resto del grupo, las cuales o carecen de raw o carecen del Dragon necesario para marcar la diferencia. Necesita S+2 y RS.
 
-- Veil Caster: Buen raw, el Poison más alto de las IGs y dos ranuras hacen de esta una muy buena IG anti-Kushala. Sin embargo, necesitarás S+2 y RS, al igual que las otras IGs que he recomendado aquí.
+- **Veil Caster:** Buen raw, el Poison más alto de las IGs y dos ranuras hacen de esta una muy buena IG anti-Kushala. Sin embargo, necesitarás S+2 y RS, al igual que las otras IGs que he recomendado aquí.
 
-- Paralyzing Vine: Esta es la IG de Para que quieres usar en solitario, ya que tiene mayor raw y Sharpness en comparación con Stratosphere Glaive. Además, solo cede 3 de Para respecto a Stratosphere.
+- **Paralyzing Vine:** Esta es la IG de Para que quieres usar en solitario, ya que tiene mayor raw y Sharpness en comparación con Stratosphere Glaive. Además, solo cede 3 de Para respecto a Stratosphere.
 
-- Stratosphere Glaive: Alto Sharpness, más Para, solo cede 10 de raw y además tiene 3 ranuras, lo que convierte a esta IG en la IG de Para preferida para locuras en multijugador. Bastante efectiva, ya que puedes iniciar una cadena de estados alterados solo con esta y un Hammer.
+- **Stratosphere Glaive:** Alto Sharpness, más Para, solo cede 10 de raw y además tiene 3 ranuras, lo que convierte a esta IG en la IG de Para preferida para locuras en multijugador. Bastante efectiva, ya que puedes iniciar una cadena de estados alterados solo con esta y un Hammer.
 
-- Nercharybdis: Cuando tu competencia para IG de Sleep solo tiene 30 más de raw que tú, sí, vas a ganar. Además tiene buen Sharpness y Affinity natural.
+- **Nercharybdis:** Cuando tu competencia para IG de Sleep solo tiene 30 más de raw que tú, sí, vas a ganar. Además tiene buen Sharpness y Affinity natural.
 
 ### Recomendaciones de Kinsect
 
 Los Kinsects recomendados generalmente por la mayoría de la gente están todos basados en Speed, ya que Speed es la estadística más importante de los Kinsects. Un Speed alto significa una recolección de extracts más rápida y más fácil de lograr a distancia. Los Kinsects de inicio de juego están básicamente enfocados en Speed, ya que en este juego no puedes arruinar tan fácilmente el desarrollo de tu Kinsect, y de todos modos todos los del meta se mejoran a partir del Speed Kinsect. No entraré en el método exacto para mejorar tus Kinsects, ya que hay muchas guías por ahí para hacerlo correctamente y también puedes descubrir por tu cuenta cómo mejorarlo por el camino correcto.
 
-- Grancathar/Bullshroud: El enfoque puro en Speed te consigue el mejor Kinsect relacionado con Affinity del juego. Obtener White significa un aumento instantáneo del 30% de Affinity, lo que con Weakness Exploit y Critical Eye +2 significa que alcanzas el límite de Affinity incluso con 0 de Affinity natural. El efecto de Mind’s Eye también viene muy bien contra algunos monstruos.
+- **Grancathar/Bullshroud:** El enfoque puro en Speed te consigue el mejor Kinsect relacionado con Affinity del juego. Obtener White significa un aumento instantáneo del 30% de Affinity, lo que con Weakness Exploit y Critical Eye +2 significa que alcanzas el límite de Affinity incluso con 0 de Affinity natural. El efecto de Mind’s Eye también viene muy bien contra algunos monstruos.
 
-- Foliacath/Fleetflammer: El único Kinsect de Tier 3 que está en el meta; este Kinsect de Speed + Weight proporciona Tremor Res cuando tienes Orange, lo cual es genial para ciertos combates como Rajang, Lao y otros monstruos con muchos temblores. También tiene el clásico bono de 30% de Affinity cuando obtienes White, e incluso consigues Recovery Speed +1 con White y Orange.
+- **Foliacath/Fleetflammer:** El único Kinsect de Tier 3 que está en el meta; este Kinsect de Speed + Weight proporciona Tremor Res cuando tienes Orange, lo cual es genial para ciertos combates como Rajang, Lao y otros monstruos con muchos temblores. También tiene el clásico bono de 30% de Affinity cuando obtienes White, e incluso consigues Recovery Speed +1 con White y Orange.
 
-- Pseudocath/Whispervesp: El Kinsect de Tier 2 Speed/Balance proporciona mejoras a tu ofensiva elemental, lo cual es genial si te enfrentas a cosas como Chameleos, que es más resistente a tu daño raw que a tu daño elemental. Reduce a la mitad el buff normal de Affinity, pero es algo relativamente menor cuando buscas mayores mejoras elementales.
+- **Pseudocath/Whispervesp:** El Kinsect de Tier 2 Speed/Balance proporciona mejoras a tu ofensiva elemental, lo cual es genial si te enfrentas a cosas como Chameleos, que es más resistente a tu daño raw que a tu daño elemental. Reduce a la mitad el buff normal de Affinity, pero es algo relativamente menor cuando buscas mayores mejoras elementales.
 
-- Elscarad/Arginesse: El Kinsect Pure Balanced no solo proporciona buffs a tu equipo cuando recolectas Extracts, sino que lo más importante es que otorga el muy valorado Triple Up+, el cual aumenta la duración de tu Triple Up. Esto incluye a Extract Hunter, así que puedes encadenarlos con mayor facilidad. Usa este Kinsect si vas a pasarte del límite de Affinity al usar los otros Kinsects que aumentan Affinity.
+- **Elscarad/Arginesse:** El Kinsect Pure Balanced no solo proporciona buffs a tu equipo cuando recolectas Extracts, sino que lo más importante es que otorga el muy valorado Triple Up+, el cual aumenta la duración de tu Triple Up. Esto incluye a Extract Hunter, así que puedes encadenarlos con mayor facilidad. Usa este Kinsect si vas a pasarte del límite de Affinity al usar los otros Kinsects que aumentan Affinity.
 
 ## ¿Qué Skills usar?
 
@@ -455,53 +446,53 @@ IG es más o menos como las demás armas Blademaster en términos de sets de ski
 
 ### Sets de Armadura para Progresión
 
-Low Rank (Hub 1-3*, Village 1-6*)
+**Low Rank (Hub 1-3*, Village 1-6*)**
 
-- BuJaBuJaBu: Es la recomendación clásica para el inicio del juego. Bulldrome Cap, Jaggi Mail, Bulldrome Vambraces, Jaggi Faulds y Bulldrome Greaves con unas cuantas Attack Jwls otorgan Attack Up (L) en las primeras horas del juego, que es lo mejor que puedes conseguir tan temprano.
+- **BuJaBuJaBu:** Es la recomendación clásica para el inicio del juego. **Bulldrome Cap**, **Jaggi Mail**, **Bulldrome Vambraces**, **Jaggi Faulds** y **Bulldrome Greaves** con unas cuantas Attack Jwls otorgan Attack Up (L) en las primeras horas del juego, que es lo mejor que puedes conseguir tan temprano.
 
-- Ceanataur: El set de Ceanataur puede fabricarse si sientes que BuJaBu no te convence del todo, o si no te gusta el aspecto de BuJaBu. Otorga Razor Sharp y Critical Eye, que es un poco más débil que AuL, pero es una alternativa cercana.
+- **Ceanataur:** El set de Ceanataur puede fabricarse si sientes que **BuJaBu** no te convence del todo, o si no te gusta el aspecto de **BuJaBu**. Otorga Razor Sharp y Critical Eye, que es un poco más débil que AuL, pero es una alternativa cercana.
 
-- Rathalos: Attack Up y Weakness Exploit combinados forman una fuerza a tener en cuenta y pueden llevarte fácilmente hasta High Rank, o al menos a las partes iniciales de este.
+- **Rathalos:** Attack Up y Weakness Exploit combinados forman una fuerza a tener en cuenta y pueden llevarte fácilmente hasta High Rank, o al menos a las partes iniciales de este.
 
-- Rathalos Mixset: Un set que usa Rathalos Cap / Rathalos Mail / Ceanataur Braces / Rathalos Faulds / Bnahabra Boots para conseguir Weakness Exploit, Razor Sharp y Attack Up (S). Este set es mejor, aunque ligeramente molesto de conseguir debido al uso de las Bnahabra Boots. Sin embargo, si logras armarlo, la pequeña pérdida en ataque se compensa con la adición de Razor Sharp y extiende la utilidad del set. Eso sí, perderás algo de Defense en comparación con Rathalos completo, así que tú decides cuál usar.
+- **Rathalos Mixset:** Un set que usa **Rathalos Cap** / **Rathalos Mail** / **Ceanataur Braces** / **Rathalos Faulds** / **Bnahabra Boots** para conseguir Weakness Exploit, Razor Sharp y Attack Up (S). Este set es mejor, aunque ligeramente molesto de conseguir debido al uso de las **Bnahabra Boots**. Sin embargo, si logras armarlo, la pequeña pérdida en ataque se compensa con la adición de Razor Sharp y extiende la utilidad del set. Eso sí, perderás algo de Defense en comparación con Rathalos completo, así que tú decides cuál usar.
 
-High Rank (Village 7-10*, Hub 4-8*)
+**High Rank (Village 7-10*, Hub 4-8*)**
 
-- BuJaBu S: Es una versión de High Rank de BuJaBuJaBu, ¿qué esperabas? Sigue otorgándote AuL pero con una mayor cantidad de Defense si quieres mejorar un poco respecto al Rathalos común, a costa de daño.
+- **BuJaBu S:** Es una versión de High Rank de BuJaBuJaBu, ¿qué esperabas? Sigue otorgándote AuL pero con una mayor cantidad de Defense si quieres mejorar un poco respecto al Rathalos común, a costa de daño.
 
-- Ceanataur S: Prácticamente lo mismo que Ceanataur normal pero en High Rank. La versión de HR te da más puntos en Expert, lo que se traduce en más Critical Eye y, por lo tanto, más Affinity.
+- **Ceanataur S:** Prácticamente lo mismo que Ceanataur normal pero en High Rank. La versión de HR te da más puntos en Expert, lo que se traduce en más Critical Eye y, por lo tanto, más Affinity.
 
-- Rathalos S: Muy en la misma línea que la armadura Rathalos, esto es simplemente más daño con Weakness Exploit y Attack Up. No hay mucho más que decir aparte de eso.
+- **Rathalos S:** Muy en la misma línea que la armadura Rathalos, esto es simplemente más daño con Weakness Exploit y Attack Up. No hay mucho más que decir aparte de eso.
 
-- Rathalos Mixset S: Básicamente lo mismo que la versión de LR pero con partes de High Rank. Úsalo si te sientes cómodo sacrificando defensa por la funcionalidad adicional de Razor Sharp.
+- **Rathalos Mixset S:** Básicamente lo mismo que la versión de LR pero con partes de High Rank. Úsalo si te sientes cómodo sacrificando defensa por la funcionalidad adicional de Razor Sharp.
 
-- Silver Sol: Armadura de Silver Rathalos que te da Critical Boost en lugar de Attack Up. A diferencia del Rathalos Mixset, no creo que puedas mezclar esta con las mismas piezas y obtener las mismas skills.
+- **Silver Sol:** Armadura de Silver Rathalos que te da Critical Boost en lugar de Attack Up. A diferencia del **Rathalos Mixset**, no creo que puedas mezclar esta con las mismas piezas y obtener las mismas skills.
 
-- Hayasol: El legendario mixset Hayasol de Gen. Si eres lo suficientemente dedicado como para completar la mayoría de las misiones de Village de LR, desbloquearás la Hayabusa Feather tras una Village Quest particularmente difícil. Conseguir esta pieza de cabeza significa que también puedes hacer este set, que básicamente fue el set de armadura único usado en el lategame de Gen. Este set incluso puede llevarte hasta superar el HR Break. Si por casualidad tienes la Hayabusa Feather, adelante y fabrica este set.
+- **Hayasol:** El legendario mixset Hayasol de Gen. Si eres lo suficientemente dedicado como para completar la mayoría de las misiones de Village de LR, desbloquearás la **Hayabusa Feather** tras una Village Quest particularmente difícil. Conseguir esta pieza de cabeza significa que también puedes hacer este set, que básicamente fue el set de armadura único usado en el lategame de Gen. Este set incluso puede llevarte hasta superar el HR Break. Si por casualidad tienes la **Hayabusa Feather**, adelante y fabrica este set.
 
-G-Rank (Hub G1-G4*)
+**G-Rank (Hub G1-G4*)**
 
-- Hayasol: El conjunto de skills de este set es lo suficientemente bueno como para llevarte hasta HR Break, o eso he oído. No lo recomendaría porque las armaduras en G-Rank empiezan a ofrecer defensa y skills mucho más lucrativas, pero si eres lo bastante bueno podrías atravesar legítimamente todo G-Rank llevando solo Hayasol encima.
+- **Hayasol:** El conjunto de skills de este set es lo suficientemente bueno como para llevarte hasta HR Break, o eso he oído. No lo recomendaría porque las armaduras en G-Rank empiezan a ofrecer defensa y skills mucho más lucrativas, pero si eres lo bastante bueno podrías atravesar legítimamente todo G-Rank llevando solo Hayasol encima.
 
-- Ceanataur X/GX/XR: Ceanataur X es más de lo mismo cuando se trata de armaduras Ceanataur: Critical Eye y Razor Sharp. GX está un poco más adelante en el camino ya que te pide conseguir Pristine Ores de Mewstress, pero ofrece un conjunto de skills distinto: concretamente Sharpness +1, Critical Eye +1 y Repeat Offender, lo cual es ligeramente más útil que el Razor Sharp que obtienes de Ceanataur X. Ceanataur XR no está disponible hasta G3, y solo cuando hayas completado todas las misiones clave allí. Pero si logras conseguirla y farmearla, te otorga tanto Sharpness +1, Critical Eye +3 como Razor Sharp, todas ellas más o menos útiles. Y puedes reciclar algunas de las piezas para usarlas después en Jho Ceana.
+- **Ceanataur X/GX/XR:** Ceanataur X es más de lo mismo cuando se trata de armaduras Ceanataur: Critical Eye y Razor Sharp. GX está un poco más adelante en el camino ya que te pide conseguir Pristine Ores de Mewstress, pero ofrece un conjunto de skills distinto: concretamente Sharpness +1, Critical Eye +1 y Repeat Offender, lo cual es ligeramente más útil que el Razor Sharp que obtienes de Ceanataur X. **Ceanataur XR** no está disponible hasta G3, y solo cuando hayas completado todas las misiones clave allí. Pero si logras conseguirla y farmearla, te otorga tanto Sharpness +1, Critical Eye +3 como Razor Sharp, todas ellas más o menos útiles. Y puedes reciclar algunas de las piezas para usarlas después en **Jho Ceana**.
 
-- Rathalos X: Rathalos vuelve a ser el siguiente gran peldaño en términos de armaduras, e incluso ofrece Hearing para los usuarios de Hammer; solo tienes que engarzar la skill con joyas.
+- **Rathalos X:** Rathalos vuelve a ser el siguiente gran peldaño en términos de armaduras, e incluso ofrece Hearing para los usuarios de Hammer; solo tienes que engarzar la skill con joyas.
 
-- Jho Ceana: El frecuentemente recomendado set Jho Ceana (Esurient XR / Ceanataur XR alternadas) es un set general de Blademaster y funciona increíblemente bien para el juego de IG en Endgame, ya que puedes sacar de él todas las skills que IG necesita.
+- **Jho Ceana:** El frecuentemente recomendado set Jho Ceana (**Esurient XR** / **Ceanataur XR** alternadas) es un set general de Blademaster y funciona increíblemente bien para el juego de IG en Endgame, ya que puedes sacar de él todas las skills que IG necesita.
 
 ### Recomendaciones de Skills
 
-- Sharpness +2: Esencial para la mayoría de las IGs en el meta. La mayoría de las IGs del meta obtienen Purple Sharpness cuando tienen Sharpness +2, y bastante cantidad además, con la excepción de la IG de Elderfrost, que la necesita de todos modos para evitar el decepcionante bloque de Green que tiene.
+- **Sharpness +2:** Esencial para la mayoría de las IGs en el meta. La mayoría de las IGs del meta obtienen Purple Sharpness cuando tienen Sharpness +2, y bastante cantidad además, con la excepción de la IG de Elderfrost, que la necesita de todos modos para evitar el decepcionante bloque de Green que tiene.
 
-- Razor Sharp: Necesitarás Razor Sharp para compensar el consumo de Sharpness que tiene la IG. Sin esto, tampoco es que vayas a caer en Blue a cada segundo, pero combinado con Readiness prácticamente hace que rara vez bajes siquiera a White Sharpness durante la cacería.
+- **Razor Sharp:** Necesitarás Razor Sharp para compensar el consumo de Sharpness que tiene la IG. Sin esto, tampoco es que vayas a caer en Blue a cada segundo, pero combinado con Readiness prácticamente hace que rara vez bajes siquiera a White Sharpness durante la cacería.
 
-- Weakness Exploit: 50% Affinity al golpear puntos débiles es 50% Affinity. Al usar IG, deberías poder golpear puntos débiles que las otras armas elementales, DBs y SnS, no alcanzan tanto. Incluso puedes hacer Mount a los monstruos si quieres facilitar el acceso a sus puntos débiles.
+- **Weakness Exploit:** 50% Affinity al golpear puntos débiles es 50% Affinity. Al usar IG, deberías poder golpear puntos débiles que las otras armas elementales, DBs y SnS, no alcanzan tanto. Incluso puedes hacer Mount a los monstruos si quieres facilitar el acceso a sus puntos débiles.
 
-- Critical Boost: Cuando el arma puede darte un 30% de Affinity gratis y permitirte alcanzar el límite de Affinity con solo Weakness Exploit y Critical Eye +2, necesitas Critical Boost. Hacer esto literalmente aumentará tu daño en un 15%.
+- **Critical Boost:** Cuando el arma puede darte un 30% de Affinity gratis y permitirte alcanzar el límite de Affinity con solo Weakness Exploit y Critical Eye +2, necesitas Critical Boost. Hacer esto literalmente aumentará tu daño en un 15%.
 
-- Critical Eye: No necesitas demasiada Affinity en IG, ya que la mayoría del tiempo tienes un 30% natural, pero como mínimo puedes aspirar a conseguir +2 ya que eso te llevará al límite. Si solo puedes conseguir +1, no pasa nada ya que 90% es “suficientemente bueno” para la mayoría de las situaciones.
+- **Critical Eye:** No necesitas demasiada Affinity en IG, ya que la mayoría del tiempo tienes un 30% natural, pero como mínimo puedes aspirar a conseguir +2 ya que eso te llevará al límite. Si solo puedes conseguir +1, no pasa nada ya que 90% es “suficientemente bueno” para la mayoría de las situaciones.
 
-- Challenger +2: Potenciador de Attack y Affinity. La mayoría de los monstruos en G-Rank se enfurecerán con frecuencia, haciendo que esto sea bastante útil, aunque no encontrarás espacio para ello a menos que tengas amuletos extremadamente malos. Además, necesitarás Sharpness +2, haciendo que sea aún más difícil de meter en sets normales de IG.
+- **Challenger +2:** Potenciador de Attack y Affinity. La mayoría de los monstruos en G-Rank se enfurecerán con frecuencia, haciendo que esto sea bastante útil, aunque no encontrarás espacio para ello a menos que tengas amuletos extremadamente malos. Además, necesitarás Sharpness +2, haciendo que sea aún más difícil de meter en sets normales de IG.
 
 ## Reflexiones Finales
 

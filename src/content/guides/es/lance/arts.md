@@ -21,13 +21,11 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 Embeste hacia adelante con tu escudo frente a ti, bloqueando automáticamente cualquier ataque entrante, anulando el retroceso y sin consumo de Stamina. Después de recorrer cierta distancia, te detendrás, o si cancelas antes con un ataque, ejecutarás un remate único que puede enlazar hacia los combos típicos de estocadas de la Lance.
 
-Rango de HA | Carga Necesaria
-
-I | 250 (500 SP)
-
-II | 330 (596 SP)
-
-III | 420 (704 SP)
+| Rango de HA | Carga Necesaria |
+| --- | --- |
+| I | 250 (500 SP) |
+| II | 330 (596 SP) |
+| III | 420 (704 SP) |
 
 Con rangos más altos, aumenta la distancia recorrida. Cada hitbox al embestir tiene 10% damage, mientras que el Finisher tiene 30% damage de tipo Impact y 50% damage de tipo Cut.
 
@@ -37,13 +35,11 @@ Shield Assault no es particularmente útil como una HA de daño real, pero puede
 
 Tu cazador carga una estocada poderosa y luego la libera en una dirección determinada. La fuerza de la estocada inflige múltiples golpes, pero puede mandar a volar a los cazadores aliados. La estocada generada también tiene alcance adicional en comparación con las estocadas normales de Lance.
 
-Rango de HA | Carga Necesaria | Daño Total
-
-I | 1080 (1496 SP) | 45 * 3 = 135% / 3 hits
-
-II | 1170 (1604 SP) | 32 * 5 = 160% / 5 hits
-
-III | 1250 (1700 SP) | 27 * 7 = 189% / 7 hits
+| Rango de HA | Carga Necesaria | Daño Total |
+| --- | --- | --- |
+| I | 1080 (1496 SP) | 45 * 3 = 135% / 3 hits |
+| II | 1170 (1604 SP) | 32 * 5 = 160% / 5 hits |
+| III | 1250 (1700 SP) | 27 * 7 = 189% / 7 hits |
 
 Con cada nivel, también aumenta el tiempo necesario para cargar la estocada.
 
@@ -53,21 +49,17 @@ Corkscrew Jab es la mejor HA de daño de la Lance, ya que se ejecuta rápido e i
 
 Tu cazador inicia una guardia poderosa. Si un ataque conecta con tu guardia, entonces tu cazador lo bloqueará perfectamente (siempre que sea bloqueable con tu configuración de skills) sin ninguna pérdida de Stamina, Health ni retroceso. Luego, tu cazador obtiene una mejora de daño basada en lo poderoso que haya sido el ataque que golpeó la guardia.
 
-Rango de HA | Carga Necesaria | Duración
+| Rango de HA | Carga Necesaria | Duración |
+| --- | --- | --- |
+| I | 670 (1004 SP) | 60 segundos |
+| II | 750 (1100 SP) | 120 |
+| III | 830 (1196 SP) | 180 |
 
-I | 670 (1004 SP) | 60 segundos
-
-II | 750 (1100 SP) | 120
-
-III | 830 (1196 SP) | 180
-
-Color del Efecto de HA | Modificador de Attack
-
-Rojo | +10%
-
-Naranja | +20%
-
-Amarillo | +30%
+| Color del Efecto de HA | Modificador de Attack |
+| --- | --- |
+| Rojo | +10% |
+| Naranja | +20% |
+| Amarillo | +30% |
 
 Contrario a lo que dice el juego, el Attack no aumenta con el rango, solo la duración. Para ejecutar el art, debes tener al menos 25 de Stamina para comenzar a bloquear.
 
@@ -77,12 +69,10 @@ Esta suele ser el art que se lleva cuando juegas Striker Lance, simplemente porq
 
 Esparce medicina sobre tu escudo durante una breve animación. Después, bloquear ataques (¡Adept Guard y los ataques potenciados con Guard Point también funcionan!) dispersará la medicina de tu escudo, curando a los compañeros cercanos y a ti mismo.
 
-Rango de HA | Carga Necesaria | Duración
-
-I | 670 (1004 SP) | 30 segundos
-
-II | 750 (1100 SP) | 60
-
-III | 830 (1196 SP) | 90
+| Rango de HA | Carga Necesaria | Duración |
+| --- | --- | --- |
+| I | 670 (1004 SP) | 30 segundos |
+| II | 750 (1100 SP) | 60 |
+| III | 830 (1196 SP) | 90 |
 
 La curación se reduce a 2/3 para los cazadores aliados. Healing Shield es muy decepcionante a pesar de que te permite curarte mientras bloqueas. Básicamente tendrías que jugar a encerrarte detrás del escudo, lo cual, aunque la Lance puede bloquear, nunca deberías hacer. Es un truco curioso, pero los efectos no tienen el impacto suficiente como para justificar su uso.

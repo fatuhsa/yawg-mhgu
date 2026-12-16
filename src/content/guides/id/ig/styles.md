@@ -73,7 +73,9 @@ Dengan Red Extract:
 
 - Di udara X - Double Jumping Strikes - 17% + 7% = 24% damage / 2 hit
 
-Guild Style adalah style andalan klasik dari semua style IG yang menghadirkan segala yang kamu butuhkan pada IG tanpa embel-embel atau gimmick. Kamu dapat mengeksekusi infinite combo sebanyak yang kamu mau, selama kamu memiliki Red Extract. Style ini juga memberikan cukup banyak mobilitas dengan memberimu vault vertikal murni dan kemampuan untuk melakukan side roll dengan cepat keluar dari sebagian besar serangan, memungkinkanmu bermain agresif. Hunter Art yang Direkomendasikan:
+Guild Style adalah style andalan klasik dari semua style IG yang menghadirkan segala yang kamu butuhkan pada IG tanpa embel-embel atau gimmick. Kamu dapat mengeksekusi infinite combo sebanyak yang kamu mau, selama kamu memiliki Red Extract. Style ini juga memberikan cukup banyak mobilitas dengan memberimu vault vertikal murni dan kemampuan untuk melakukan side roll dengan cepat keluar dari sebagian besar serangan, memungkinkanmu bermain agresif.
+
+**Hunter Art yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -113,7 +115,9 @@ Dengan Red Extract -
 
 - Second Slam, Forward X - Long Swipes
 
-Striker Style sangat mengecewakan, karena kehilangan infinite combo tradisional demi sebuah slot HA yang biasa-biasa saja. Memang kamu bisa melakukan versi “ala kadarnya” dari infinite combo, tetapi itu membuatmu bergerak terlalu jauh ke depan dan memakan waktu eksekusi lebih lama dibanding yang tradisional. Hunter Art yang Direkomendasikan:
+Striker Style sangat mengecewakan, karena kehilangan infinite combo tradisional demi sebuah slot HA yang biasa-biasa saja. Memang kamu bisa melakukan versi “ala kadarnya” dari infinite combo, tetapi itu membuatmu bergerak terlalu jauh ke depan dan memakan waktu eksekusi lebih lama dibanding yang tradisional.
+
+**Hunter Art yang Direkomendasikan:**
 
 - Absolute Evasion
 
@@ -145,7 +149,9 @@ Dengan Red Extract:
 
 - Setelah Aerial Hop, X - Aerial Spin Assault
 
-Aerial Style ternyata tidak mubazir pada IG, secara mengejutkan. Lunging Vault memungkinkanmu menempuh jarak yang jauh dalam waktu singkat, baik untuk menutup jarak maupun menjauh dari bahaya. Aerial Spin Assault memungkinkanmu menumpuk banyak damage dan banyak mounting damage. Aerial bahkan tetap mempertahankan infinite combo, sehingga kamu tidak harus selalu vault untuk melakukan sesuatu. Hunter Art yang Direkomendasikan:
+Aerial Style ternyata tidak mubazir pada IG, secara mengejutkan. Lunging Vault memungkinkanmu menempuh jarak yang jauh dalam waktu singkat, baik untuk menutup jarak maupun menjauh dari bahaya. Aerial Spin Assault memungkinkanmu menumpuk banyak damage dan banyak mounting damage. Aerial bahkan tetap mempertahankan infinite combo, sehingga kamu tidak harus selalu vault untuk melakukan sesuatu.
+
+**Hunter Art yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -177,7 +183,9 @@ Dengan Red Extract:
 
 - Setelah Double Down, X - Super Backflip
 
-Adept Style terasa aneh karena ia memberlakukan batasan-batasan ini pada Kinsect-mu, alih-alih pada dirimu sendiri. Hal ini juga kebetulan membuat stat Stamina Kinsect-mu sama sekali tidak berguna, jadi baguslah. Tidak juga. Pada akhirnya, Adept lebih terasa seperti IG dengan batasan-batasan yang sebenarnya bisa kamu hindari cukup dengan memainkan Guild Style. Kamu memang punya keamanan dari Adept Dodge, tetapi jika kamu menginginkan keamanan, kamu bisa memainkan Valor saja. Hal yang perlu diperhatikan adalah Kinsect tidak mengunci (home) ke bagian yang sama persis dengan yang kamu pukul, melainkan menyerang dalam garis horizontal di depan tempat kamu menyerang. Ini bisa berarti kamu mengambil extract yang mungkin tidak kamu inginkan. Hunter Art yang Direkomendasikan:
+Adept Style terasa aneh karena ia memberlakukan batasan-batasan ini pada Kinsect-mu, alih-alih pada dirimu sendiri. Hal ini juga kebetulan membuat stat Stamina Kinsect-mu sama sekali tidak berguna, jadi baguslah. Tidak juga. Pada akhirnya, Adept lebih terasa seperti IG dengan batasan-batasan yang sebenarnya bisa kamu hindari cukup dengan memainkan Guild Style. Kamu memang punya keamanan dari Adept Dodge, tetapi jika kamu menginginkan keamanan, kamu bisa memainkan Valor saja. Hal yang perlu diperhatikan adalah Kinsect tidak mengunci (home) ke bagian yang sama persis dengan yang kamu pukul, melainkan menyerang dalam garis horizontal di depan tempat kamu menyerang. Ini bisa berarti kamu mengambil extract yang mungkin tidak kamu inginkan.
+
+**Hunter Art yang Direkomendasikan:**
 
 - Extract Hunter III
 
@@ -223,7 +231,9 @@ Dengan Red Extract:
 
 - Kinsect akan dipanggil kembali bersama Double Roundhouse
 
-Valor Style IG secara efektif mirip seperti Guild IG namun tanpa serangan-serangan tertentu yang kurang berguna sebagai ganti dari sedikit keamanan melalui Valor Sheath. Kinsect yang menemani seranganmu adalah peningkatan yang sederhana, dan bahkan tanpa Valor State aktif, kamu tetap bisa melakukan infinite combo. Di luar itu, Valor Style tidak memengaruhi Kinsect sama sekali. Hal lain yang perlu diperhatikan adalah damage Kinsect dapat mengisi HA lebih cepat daripada biasanya, karena ia menemani serangan-seranganmu. Hunter Art yang Direkomendasikan:
+Valor Style IG secara efektif mirip seperti Guild IG namun tanpa serangan-serangan tertentu yang kurang berguna sebagai ganti dari sedikit keamanan melalui Valor Sheath. Kinsect yang menemani seranganmu adalah peningkatan yang sederhana, dan bahkan tanpa Valor State aktif, kamu tetap bisa melakukan infinite combo. Di luar itu, Valor Style tidak memengaruhi Kinsect sama sekali. Hal lain yang perlu diperhatikan adalah damage Kinsect dapat mengisi HA lebih cepat daripada biasanya, karena ia menemani serangan-seranganmu.
+
+**Hunter Art yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -257,7 +267,9 @@ Dengan Red Extract:
 
 - Isi Alchemy Gauge dengan cepat menggunakan Triple Roundhouse
 
-Alchemy Style kehilangan infinite combo namun selain itu tidak mengacaukan kontrol Kinsect atau hal lainnya. Meski begitu, style ini tetap cukup mengecewakan karena memaksamu menggunakan serangan yang lebih lambat untuk mengisi Alch Gauge. Hunter Art yang Direkomendasikan:
+Alchemy Style kehilangan infinite combo namun selain itu tidak mengacaukan kontrol Kinsect atau hal lainnya. Meski begitu, style ini tetap cukup mengecewakan karena memaksamu menggunakan serangan yang lebih lambat untuk mengisi Alch Gauge.
+
+**Hunter Art yang Direkomendasikan:**
 
 - Absolute Readiness (SP)
 

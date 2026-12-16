@@ -4,7 +4,6 @@ import searchEn from '@/data/search-index.json';
 import searchId from '@/data/search-index-id.json';
 import searchEs from '@/data/search-index-es.json';
 import { Badge } from '@/components/ui/badge';
-import { buttonVariants } from '@/components/ui/button';
 import { SearchModal, type SearchEntry } from '@/components/islands/SearchModal';
 import { TocSpy, type TocHeading } from '@/components/islands/TocSpy';
 import { MobileNav } from '@/components/islands/MobileNav';
@@ -18,8 +17,9 @@ import {
   switchLocaleHref,
   type Locale,
 } from '@/lib/i18n';
-import { ChevronRight, ExternalLink } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
 import Analytics from '@vercel/analytics/astro';
+import SpeedInsights from '@vercel/speed-insights/astro';
 
 interface Props {
   title: string;
@@ -199,22 +199,6 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
           </div>
 
           <ThemeToggle client:idle />
-
-          <a
-            href={creditsHref}
-            class={buttonVariants({ variant: 'ghost', size: 'sm', className: 'hidden md:inline-flex' })}
-          >
-            {t.credits}
-          </a>
-          <a
-            href="https://github.com/fatuhsa/yawg-mhgu"
-            target="_blank"
-            rel="noopener noreferrer"
-            class={buttonVariants({ variant: 'outline', size: 'sm', className: 'hidden lg:inline-flex' })}
-          >
-            GitHub
-            <ExternalLink className="h-3.5 w-3.5" />
-          </a>
         </div>
       </div>
     </header>
@@ -312,5 +296,6 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
       </aside>
     </div>
     <Analytics />
+    <SpeedInsights />
   </body>
 </html>

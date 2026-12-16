@@ -73,7 +73,9 @@ Con Red Extract:
 
 - En el aire, X - Double Jumping Strikes - 17% + 7% = 24% damage / 2 hits
 
-Guild Style es el peso pesado clásico de todos los estilos de IG, ofreciendo todo lo que necesitas en IG sin adornos ni trucos raros. Puedes ejecutar el combo infinito tanto como quieras siempre que tengas Red Extract. También proporciona una buena cantidad de movilidad al darte saltos puramente verticales y la capacidad de rodar lateralmente con rapidez tras la mayoría de los ataques, permitiéndote jugar de forma agresiva. Hunter Arts recomendadas:
+Guild Style es el peso pesado clásico de todos los estilos de IG, ofreciendo todo lo que necesitas en IG sin adornos ni trucos raros. Puedes ejecutar el combo infinito tanto como quieras siempre que tengas Red Extract. También proporciona una buena cantidad de movilidad al darte saltos puramente verticales y la capacidad de rodar lateralmente con rapidez tras la mayoría de los ataques, permitiéndote jugar de forma agresiva.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -117,7 +119,9 @@ Con Red Extract:
 
 - Second Slam, Forward + X - Long Swipes
 
-Striker Style es terriblemente decepcionante, ya que pierde el combo infinito tradicional a cambio de una ranura de HA mediocre. Claro que puedes hacer una versión improvisada del combo infinito, pero te desplaza bastante hacia adelante y tarda más en ejecutarse en comparación con el tradicional. Hunter Arts recomendadas:
+Striker Style es terriblemente decepcionante, ya que pierde el combo infinito tradicional a cambio de una ranura de HA mediocre. Claro que puedes hacer una versión improvisada del combo infinito, pero te desplaza bastante hacia adelante y tarda más en ejecutarse en comparación con el tradicional.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion
 
@@ -149,7 +153,9 @@ Con Red Extract:
 
 - Después de Aerial Hop, X - Aerial Spin Assault
 
-Sorprendentemente, Aerial Style no resulta redundante en IG. El Lunging Vault te permite cubrir muchísima distancia en poco tiempo tanto para acercarte como para alejarte de los ataques. Aerial Spin Assault te permite acumular muchísimo daño y muchísimo daño de Mounting. Aerial incluso conserva el combo infinito, así que no estás obligado a saltar siempre para hacer daño. Hunter Arts recomendadas:
+Sorprendentemente, Aerial Style no resulta redundante en IG. El Lunging Vault te permite cubrir muchísima distancia en poco tiempo tanto para acercarte como para alejarte de los ataques. Aerial Spin Assault te permite acumular muchísimo daño y muchísimo daño de Mounting. Aerial incluso conserva el combo infinito, así que no estás obligado a saltar siempre para hacer daño.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -181,7 +187,9 @@ Con Red Extract:
 
 - Después de Double Down, X - Super Backflip
 
-Adept Style es extraño porque impone estas limitaciones sobre tu Kinsect en lugar de sobre ti mismo. También hace que la estadística de Stamina de tu Kinsect sea completamente inútil, qué bien. No es cierto. Al final, Adept es más bien como IG con limitaciones que podrías evitar simplemente jugando Guild Style. Tienes la seguridad del Adept Dodge, pero si quieres seguridad, podrías jugar Valor en su lugar. Algo a tener en cuenta es que el Kinsect no se dirige automáticamente hacia la misma parte que golpeaste, sino que ataca en una línea horizontal por delante de donde atacaste. Esto puede provocar que recolectes extracts que no tenías intención de agarrar. Hunter Arts recomendadas:
+Adept Style es extraño porque impone estas limitaciones sobre tu Kinsect en lugar de sobre ti mismo. También hace que la estadística de Stamina de tu Kinsect sea completamente inútil, qué bien. No es cierto. Al final, Adept es más bien como IG con limitaciones que podrías evitar simplemente jugando Guild Style. Tienes la seguridad del Adept Dodge, pero si quieres seguridad, podrías jugar Valor en su lugar. Algo a tener en cuenta es que el Kinsect no se dirige automáticamente hacia la misma parte que golpeaste, sino que ataca en una línea horizontal por delante de donde atacaste. Esto puede provocar que recolectes extracts que no tenías intención de agarrar.
+
+**Hunter Arts recomendadas:**
 
 - Extract Hunter III
 
@@ -229,7 +237,9 @@ Con Red Extract:
 
 - El Kinsect será llamado de vuelta con Double Roundhouse
 
-Valor Style IG es efectivamente como Guild IG pero sin ciertos ataques inútiles, a cambio de un mínimo de seguridad mediante el Valor Sheath. Que el Kinsect acompañe tus ataques es un simple extra, e incluso sin tener Valor State activo puedes ejecutar el combo infinito. Por lo demás, Valor Style no afecta al Kinsect en absoluto. También cabe destacar que el daño del Kinsect puede cargar las HAs incluso más rápido de lo normal, ya que acompaña tus ataques. Hunter Arts recomendadas:
+Valor Style IG es efectivamente como Guild IG pero sin ciertos ataques inútiles, a cambio de un mínimo de seguridad mediante el Valor Sheath. Que el Kinsect acompañe tus ataques es un simple extra, e incluso sin tener Valor State activo puedes ejecutar el combo infinito. Por lo demás, Valor Style no afecta al Kinsect en absoluto. También cabe destacar que el daño del Kinsect puede cargar las HAs incluso más rápido de lo normal, ya que acompaña tus ataques.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -263,7 +273,9 @@ Con Red Extract:
 
 - Carga el Alchemy Gauge rápidamente usando Triple Roundhouse
 
-Alchemy Style pierde el combo infinito, pero por lo demás no estropea los controles del Kinsect ni nada parecido. Aun así, resulta bastante decepcionante porque te obliga a usar los ataques más lentos para cargar el Alchemy Gauge. Hunter Arts recomendadas:
+Alchemy Style pierde el combo infinito, pero por lo demás no estropea los controles del Kinsect ni nada parecido. Aun así, resulta bastante decepcionante porque te obliga a usar los ataques más lentos para cargar el Alchemy Gauge.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness (SP)
 

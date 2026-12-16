@@ -91,7 +91,9 @@ Dua slot Hunter Art (1 SP Art), masuk ke Demon Mode dan isi gauge-mu untuk masuk
 
 - Setelah Arch Jumping Slashes, X - Demon Jumping Finisher - (16% * 2) + (10% * 2) + (7% * 2) = 66% damage / 6 hits
 
-Guild Style adalah style Dual Blades klasik dengan semua penyempurnaan yang diterimanya di MH4U. Style ini dapat mengisi Demon Gauge relatif cepat dengan Whirling Dervish dan Demon Dance, serta dapat menggunakan Archdemon Mode untuk bermanuver di sekitar monster dengan mudah. Style ini memang kalah mentereng dibandingkan style yang lebih menarik seperti Adept atau Striker, tetapi Guild DB tetap solid untuk belajar. Rekomendasi Hunter Arts:
+Guild Style adalah style Dual Blades klasik dengan semua penyempurnaan yang diterimanya di MH4U. Style ini dapat mengisi Demon Gauge relatif cepat dengan Whirling Dervish dan Demon Dance, serta dapat menggunakan Archdemon Mode untuk bermanuver di sekitar monster dengan mudah. Style ini memang kalah mentereng dibandingkan style yang lebih menarik seperti Adept atau Striker, tetapi Guild DB tetap solid untuk belajar.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -121,7 +123,9 @@ Hurricane Dance Assault Saat berada di Archdemon Mode - Sp. Attack Button, X, X,
 
 - Tidak dapat dimasuki karena Demon Gauge dihapus.
 
-Striker Style memusatkan kekuatanmu pada Demon Mode sebagai ganti mengorbankan utilitas dan kecepatan Archdemon Mode. Meskipun kamu mungkin merindukan Archdemon Mode, memanfaatkan Mega Dash Juice secara terus-menerus akan membuatmu bisa bertahan di Demon Mode selama kamu tidak terkena serangan atau terganggu oleh monster dengan cara apa pun. Sebagai dampaknya, Striker Style juga memiliki peningkatan kekuatan yang signifikan karena Demon Mode memberimu lebih banyak damage. Rekomendasi Hunter Arts:
+Striker Style memusatkan kekuatanmu pada Demon Mode sebagai ganti mengorbankan utilitas dan kecepatan Archdemon Mode. Meskipun kamu mungkin merindukan Archdemon Mode, memanfaatkan Mega Dash Juice secara terus-menerus akan membuatmu bisa bertahan di Demon Mode selama kamu tidak terkena serangan atau terganggu oleh monster dengan cara apa pun. Sebagai dampaknya, Striker Style juga memiliki peningkatan kekuatan yang signifikan karena Demon Mode memberimu lebih banyak damage.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -161,7 +165,9 @@ Speedy Demon Dance Saat berada di Demon Mode - X + A, side + B Masuk dan keluar 
 
 - Setelah Aerial Arch Upslashes, X - Aerial Arch Downslashes - (16% * 2) + (9% * 2) + (7% * 2) = 56% damage / 6 hits
 
-Aerial Style sangat situasional, meski mengisi ceruknya dengan baik. Aerial Dual Blades memungkinkanmu terus melompat ke arah monster dan menghasilkan hit saat naik maupun turun dengan sangat efektif, meski dengan mengorbankan fokus damage pada satu titik lemah serta berisiko menguras seluruh Stamina-mu dengan sangat cepat. Rekomendasi Hunter Arts:
+Aerial Style sangat situasional, meski mengisi ceruknya dengan baik. Aerial Dual Blades memungkinkanmu terus melompat ke arah monster dan menghasilkan hit saat naik maupun turun dengan sangat efektif, meski dengan mengorbankan fokus damage pada satu titik lemah serta berisiko menguras seluruh Stamina-mu dengan sangat cepat.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness. Hop and Down Saat berada di Demon Mode, B, lalu setelah Aerial Hop, X, X Kombo setelah Aerial Hop yang sederhana dan mudah. X terakhir berfungsi untuk membatalkan jeda (lag cancel) saat menyerang.
 
@@ -189,7 +195,9 @@ Easy Gapclose ‘n Hopping Saat berada di Demon Mode atau Archdemon Mode, X+A, X
 
 - Setelah mendarat dari Adept Arch Dodge - Adept Arch Dashes
 
-Adept Style tidak lagi sekuat sebelumnya karena sekarang kamu harus menjaga Demon Gauge dengan benar-benar masuk ke Demon Mode, tetapi tetap menjadi kekuatan yang patut diperhitungkan. Adept Dodge hampir selalu otomatis mengenai monster karena kamu langsung melakukan counterattack, dan Demon Dash lanjutannya memberikan invincibility penuh, melindungimu dari serangan multi-hit. Kamu bahkan bisa membatalkan dash tersebut kapan saja dengan menekan X sebelum melakukannya, sehingga kamu bisa melakukan beberapa Adept Dodge berturut-turut. Benar-benar kombinasi senjata/style dengan skill-cap tinggi. Rekomendasi Hunter Arts:
+Adept Style tidak lagi sekuat sebelumnya karena sekarang kamu harus menjaga Demon Gauge dengan benar-benar masuk ke Demon Mode, tetapi tetap menjadi kekuatan yang patut diperhitungkan. Adept Dodge hampir selalu otomatis mengenai monster karena kamu langsung melakukan counterattack, dan Demon Dash lanjutannya memberikan invincibility penuh, melindungimu dari serangan multi-hit. Kamu bahkan bisa membatalkan dash tersebut kapan saja dengan menekan X sebelum melakukannya, sehingga kamu bisa melakukan beberapa Adept Dodge berturut-turut. Benar-benar kombinasi senjata/style dengan skill-cap tinggi.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness / Wolf’s Maw III
 
@@ -225,7 +233,9 @@ EZ Modo Canceling Saat berada di Demon Mode atau Archdemon Mode: B, lalu setelah
 
 - Setelah Valor Sheath, X - Valor Whirling Dervish - (5% * 4) + (10% * 2) = 40% damage / 6 hits
 
-Valor Style menaruh fokus pada Archdemon Mode, karena kamu mendapatkan serangannya saat mengisi penuh Valor Gauge. Namun, alih-alih bisa mengisi ulang Demon Gauge, kamu mendapatkan akses ke Demon Run yang memungkinkanmu memulihkan Sharpness sekaligus melakukan counterattack, serta True Demon Dance yang menghasilkan damage lebih besar daripada Demon Dance standar. Gunakan style ini jika kamu tidak keberatan tidak memiliki Demon Mode. Rekomendasi Hunter Arts:
+Valor Style menaruh fokus pada Archdemon Mode, karena kamu mendapatkan serangannya saat mengisi penuh Valor Gauge. Namun, alih-alih bisa mengisi ulang Demon Gauge, kamu mendapatkan akses ke Demon Run yang memungkinkanmu memulihkan Sharpness sekaligus melakukan counterattack, serta True Demon Dance yang menghasilkan damage lebih besar daripada Demon Dance standar. Gunakan style ini jika kamu tidak keberatan tidak memiliki Demon Mode.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness / Wolf’s Maw III
 
@@ -261,7 +271,9 @@ True Demon Dance Saat berada di Valor Mode: X, X+A Kekuatan True Demon Dance tid
 
 - Untuk mengisi Alchemy Gauge lebih cepat, lakukan Hurricane Dance.
 
-Daya tarik utama Alchemy Style adalah Alchemy Barrel. Style ini menghapus semua bentuk Whirling Dervish sehingga menjadikannya setara dengan DB klasik di 3U. Jika kamu bisa bermain tanpa Whirling Dervish, style ini… lumayan? Jelas ada kebebasan yang berkurang saat melancarkan serangan di Archdemon Mode karena pada dasarnya kamu ingin menghindari segala hal yang berkaitan dengan tombol A. Aku merasa sulit merekomendasikan style ini kepada siapa pun yang sedikit saja menghargai Whirling Dervish saat ini. Rekomendasi Hunter Arts:
+Daya tarik utama Alchemy Style adalah Alchemy Barrel. Style ini menghapus semua bentuk Whirling Dervish sehingga menjadikannya setara dengan DB klasik di 3U. Jika kamu bisa bermain tanpa Whirling Dervish, style ini… lumayan? Jelas ada kebebasan yang berkurang saat melancarkan serangan di Archdemon Mode karena pada dasarnya kamu ingin menghindari segala hal yang berkaitan dengan tombol A. Aku merasa sulit merekomendasikan style ini kepada siapa pun yang sedikit saja menghargai Whirling Dervish saat ini.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness (SP)
 

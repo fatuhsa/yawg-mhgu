@@ -21,13 +21,11 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 Melompat ke belakang, lalu menembakkan muatan peledak ke tanah. Memanfaatkan recoil-nya, kamu akan menciptakan jarak yang cukup jauh. Setelah satu atau dua detik, muatan tersebut meledak.
 
-HA Rank | To Charge | Total Damage
-
-I | 300 (560 SP) | 20 Fixed / 10 Fire
-
-II | 500 (800 SP) | 13 * 3 Fixed / 10 * 3 Fire
-
-III | 650 (980 SP) | 10 * 6 Fixed / 10 * 6 Fire
+| HA Rank | To Charge | Total Damage |
+| --- | --- | --- |
+| I | 300 (560 SP) | 20 Fixed / 10 Fire |
+| II | 500 (800 SP) | 13 * 3 Fixed / 10 * 3 Fire |
+| III | 650 (980 SP) | 10 * 6 Fixed / 10 * 6 Fire |
 
 Invincibility dimulai dari lompatan mundur pertama, dan bertahan hingga kamu mendarat di tanah dari backstep kedua. Rank tambahan menciptakan ledakan yang memancar ke belakang. Kegunaan HA ini sebagian besar tertutup oleh keberadaan Absolute HA. Damage yang dihasilkannya benar-benar menyedihkan, bahkan dalam kondisi terbaik sekalipun.
 
@@ -35,13 +33,11 @@ Invincibility dimulai dari lompatan mundur pertama, dan bertahan hingga kamu men
 
 Melakukan reload ekstrem, yang memuat beberapa tipe shot secara bersamaan.
 
-HA Rank | To Charge | Efek
-
-I | 250 (500 SP) | Memuat semua shot non-RF.
-
-II | 310 (572 SP) | Memuat semua shot non-RF lebih cepat daripada di Rank I.
-
-III | 650 (980 SP) | Memuat semua shot secepat di Rank II.
+| HA Rank | To Charge | Efek |
+| --- | --- | --- |
+| I | 250 (500 SP) | Memuat semua shot non-RF. |
+| II | 310 (572 SP) | Memuat semua shot non-RF lebih cepat daripada di Rank I. |
+| III | 650 (980 SP) | Memuat semua shot secepat di Rank II. |
 
 Perlu dicatat bahwa ada mekanik khusus yang diubah di GU. Sebelum tembakan terakhir yang kamu lepaskan keluar dari area dengan cara apa pun, kamu tidak dapat mengganti shot. Dengan mengetahui hal itu, Full House tergolong cukup bagus, meskipun ada perubahan mekanik tersebut. HA ini memungkinkanmu menembakkan beberapa shot dari jenis umum yang sama secara berurutan, seperti misalnya… Pierce S.
 
@@ -49,13 +45,11 @@ Perlu dicatat bahwa ada mekanik khusus yang diubah di GU. Sebelum tembakan terak
 
 Memuat shot khusus ke dalam LBG-mu, yang disebut Rapid S. Kemudian, berjongkok dan bersiap untuk menembak, di mana selama itu kamu dapat membidik. Setelah beberapa saat, kamu akan mulai menembak secara cepat ke satu arah. Kamu dapat membatalkan tembakan dengan B.
 
-HA Rank | To Charge | Jumlah Terisi
-
-I | 300 (560 SP) | 15
-
-II | 500 (800 SP) | 18
-
-III | 650 (980 SP) | 21
+| HA Rank | To Charge | Jumlah Terisi |
+| --- | --- | --- |
+| I | 300 (560 SP) | 15 |
+| II | 500 (800 SP) | 18 |
+| III | 650 (980 SP) | 21 |
 
 Kamu menembak dalam rentetan 3 tembakan. 6% damage per tembakan.
 
@@ -65,13 +59,11 @@ Oh, mari kita lihat ada berapa banyak hal yang salah dengan HA ini. 1) Kamu mela
 
 Bergaya ala Megaman sepenuhnya, dan memuat shot khusus ke dalam LBG-mu. Setelah terisi, kamu dapat men-charge Normal S Lv. 1 milikmu agar menghasilkan damage lebih besar. Namun, meningkatnya level charge juga akan membuatmu menerima recoil lebih besar.
 
-HA Rank | To Charge | Shot Terisi
-
-I | 300 (560 SP) | 5
-
-II | 500 (800 SP) | 10
-
-III | 750 (1100 SP) | 10
+| HA Rank | To Charge | Shot Terisi |
+| --- | --- | --- |
+| I | 300 (560 SP) | 5 |
+| II | 500 (800 SP) | 10 |
+| III | 750 (1100 SP) | 10 |
 
 Recoil-nya adalah sebagai berikut:
 

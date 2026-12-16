@@ -52,23 +52,28 @@ export function buildSidebarGroups(
   ];
 }
 
+export function wrapTablesHtml(html: string): string {
+  return html.replace(/<table(\b[^>]*)>([\s\S]*?)<\/table>/g, '<div class="yawg-table-wrap"><table$1>$2</table></div>');
+}
+
 export function splitStylesHtml(html: string): {
   introHtml: string;
   sections: StyleSection[];
 } {
+  const safeHtml = wrapTablesHtml(html);
   const h3Regex = /<h3\s+id="([^"]+)">([\s\S]*?)<\/h3>/g;
-  const matches = Array.from(html.matchAll(h3Regex));
+  const matches = Array.from(safeHtml.matchAll(h3Regex));
 
   if (matches.length === 0) {
-    return { introHtml: html, sections: [] };
+    return { introHtml: safeHtml, sections: [] };
   }
 
   const firstIdx = matches[0].index ?? 0;
-  const introHtml = html.slice(0, firstIdx).trim();
+  const introHtml = safeHtml.slice(0, firstIdx).trim();
 
   const sections: StyleSection[] = matches.map((m, i) => {
     const startAfterH3 = (m.index ?? 0) + m[0].length;
-    const endIdx = i + 1 < matches.length ? (matches[i + 1].index ?? html.length) : html.length;
+    const endIdx = i + 1 < matches.length ? (matches[i + 1].index ?? safeHtml.length) : safeHtml.length;
     const rawTitle = m[2].replace(/<[^>]+>/g, '').trim();
     const isMod = /\(community mod\)/i.test(rawTitle);
     const cleanTitle = rawTitle.replace(/\s*\(Community Mod\)\s*/i, '').trim();
@@ -78,7 +83,7 @@ export function splitStylesHtml(html: string): {
       label: shortLabel,
       title: cleanTitle,
       isMod,
-      html: html.slice(startAfterH3, endIdx).trim(),
+      html: safeHtml.slice(startAfterH3, endIdx).trim(),
     };
   });
 

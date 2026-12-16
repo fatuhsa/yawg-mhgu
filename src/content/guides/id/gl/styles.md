@@ -59,7 +59,9 @@ Dua slot Hunter Art (1 SP Art). Akses mudah ke beberapa jurus Gunlance yang lebi
 
 - Jika me-reload - 40% damage
 
-Guild Style memberi akses mudah ke slam, memungkinkanmu melakukan Full Burst kapan saja secara normal, serta melakukan Upswing untuk sedikit memperpanjang combo. Ingatlah untuk menggunakan shell guna memperpanjang combo tusukanmu, setelah Heat-mu tinggi. Hunter Art yang Direkomendasikan:
+Guild Style memberi akses mudah ke slam, memungkinkanmu melakukan Full Burst kapan saja secara normal, serta melakukan Upswing untuk sedikit memperpanjang combo. Ingatlah untuk menggunakan shell guna memperpanjang combo tusukanmu, setelah Heat-mu tinggi.
+
+**Hunter Art yang Direkomendasikan:**
 
 - Absolute Evasion
 
@@ -89,7 +91,9 @@ Full Burst Reload X, X, X, A, B, A Cara sederhana untuk melakukan Full Burst dan
 
 - Setelah Striker 3rd Thrust, X + A - Wyvernsfire
 
-Striker Style sangat oke untuk permainan dasar, hanya kehilangan slam dibandingkan style lainnya. Hal ini membuat Full Burst menjadi sulit, tetapi jika kamu membawa Blast Dash kamu masih bisa melakukan Full Burst lewat cara itu. Striker berguna untuk rangkaian combo panjang yang diselingi shelling sesekali, serta menggunakan kedua Absolute HA untuk meningkatkan mobilitas, membuat Striker jauh lebih lincah dibandingkan style GL lainnya. Hunter Art yang Direkomendasikan:
+Striker Style sangat oke untuk permainan dasar, hanya kehilangan slam dibandingkan style lainnya. Hal ini membuat Full Burst menjadi sulit, tetapi jika kamu membawa Blast Dash kamu masih bisa melakukan Full Burst lewat cara itu. Striker berguna untuk rangkaian combo panjang yang diselingi shelling sesekali, serta menggunakan kedua Absolute HA untuk meningkatkan mobilitas, membuat Striker jauh lebih lincah dibandingkan style GL lainnya.
+
+**Hunter Art yang Direkomendasikan:**
 
 - Absolute Evasion / Blast Dash III
 
@@ -121,7 +125,9 @@ Super Heat Charger Forward + R + A, (ulang) A, A, R + A Menggunakan shell untuk 
 
 - Jika me-reload - 40% damage
 
-Aerial Style memudahkanmu melakukan spam Full Burst, dan bahkan memungkinkanmu melakukan combo shelling di udara ke slam. Lebih cocok untuk jenis shell Normal dibandingkan yang lain. Oh, dan shelling tidak menghasilkan mounting damage. Hunter Art yang Direkomendasikan:
+Aerial Style memudahkanmu melakukan spam Full Burst, dan bahkan memungkinkanmu melakukan combo shelling di udara ke slam. Lebih cocok untuk jenis shell Normal dibandingkan yang lain. Oh, dan shelling tidak menghasilkan mounting damage.
+
+**Hunter Art yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -145,7 +151,9 @@ Aerial Full Combo Forward + X, X, X, X, B, lalu Setelah Aerial Hop, A, X, A Comb
 
 - Setelah Adept Reload Swing, X - Adept Slam - 50% damage
 
-Adept Style memiliki salah satu jurus terkuat yang dimiliki Gunlance dengan mengorbankan kemampuan me-reload shell secara cepat seperti biasa, yang sama sekali tidak buruk. Ingatlah bahwa kamu dapat mengubah arah serangan balikmu dengan menekan arah tersebut pada Control Stick, dan ini berlaku baik untuk Reload Swing maupun Slam. Hunter Art yang Direkomendasikan:
+Adept Style memiliki salah satu jurus terkuat yang dimiliki Gunlance dengan mengorbankan kemampuan me-reload shell secara cepat seperti biasa, yang sama sekali tidak buruk. Ingatlah bahwa kamu dapat mengubah arah serangan balikmu dengan menekan arah tersebut pada Control Stick, dan ini berlaku baik untuk Reload Swing maupun Slam.
+
+**Hunter Art yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -205,7 +213,9 @@ Dalam Valor State:
 
 - Setelah Slam, A - Valor Full Burst (Damage meningkat pada setiap shell yang ditembakkan.)
 
-Valor Style berfokus pada damage shell, yang memang unik, tetapi tidak bekerja dengan baik dalam praktiknya, dan jelas tidak membuat Gunlance menjadi bagus. Meski begitu, style ini sangat seru dimainkan, dan Valor Gauge terisi dengan cepat dari shelling serta Wyvernsfire. Hunter Art yang Direkomendasikan:
+Valor Style berfokus pada damage shell, yang memang unik, tetapi tidak bekerja dengan baik dalam praktiknya, dan jelas tidak membuat Gunlance menjadi bagus. Meski begitu, style ini sangat seru dimainkan, dan Valor Gauge terisi dengan cepat dari shelling serta Wyvernsfire.
+
+**Hunter Art yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -239,7 +249,9 @@ Valor Load Up ‘n Burst Dalam Valor State: Y, lalu X, X, A Varian dari combo di
 
 - Untuk mengisi Alchemy Barrel lebih cepat, gunakan Slam.
 
-Alchemy Style cukup lumayan, karena menghapus Charged Shots yang memang sudah lambat, serta upswing di tengah combo yang agak mengecewakan tapi masih oke. Wyvernsfire yang lebih cepat memiliki sisi baik dan buruk: bagus jika kamu ingin men-spam-nya untuk “damage”, tetapi buruk jika kamu ingin mempertahankan dan mengunci heat tinggi pada Gunlance-mu. Hunter Art yang Direkomendasikan:
+Alchemy Style cukup lumayan, karena menghapus Charged Shots yang memang sudah lambat, serta upswing di tengah combo yang agak mengecewakan tapi masih oke. Wyvernsfire yang lebih cepat memiliki sisi baik dan buruk: bagus jika kamu ingin men-spam-nya untuk “damage”, tetapi buruk jika kamu ingin mempertahankan dan mengunci heat tinggi pada Gunlance-mu.
+
+**Hunter Art yang Direkomendasikan:**
 
 - Absolute Evasion (SP) / Dragon’s Breath III
 

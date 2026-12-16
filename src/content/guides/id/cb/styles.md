@@ -85,7 +85,9 @@ Axe Mode:
 
 - Saat di udara, R - Jumping Morph to Sword Attack (Langsung bertransisi ke Sword Mode.) - 22% damage
 
-Guild Style adalah style CB klasik yang sudah kamu kenal dan sukai… kecuali jika kamu berasal dari 4U. Di sini, GP tidak langsung membawamu ke Super, melainkan hanya membiarkanmu melanjutkan animasi. Tetap saja, Guild CB memiliki seluruh sisi teknis CB orisinal, hanya saja kali ini lebih seimbang. Rekomendasi Hunter Arts:
+Guild Style adalah style CB klasik yang sudah kamu kenal dan sukai… kecuali jika kamu berasal dari 4U. Di sini, GP tidak langsung membawamu ke Super, melainkan hanya membiarkanmu melanjutkan animasi. Tetap saja, Guild CB memiliki seluruh sisi teknis CB orisinal, hanya saja kali ini lebih seimbang.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -117,7 +119,9 @@ Axe Mode:
 
 - Red Shield memberikan +20% damage alih-alih +15%.
 
-Striker Style sangat digemari karena tambahan boost yang diberikan Red Shield, sekaligus menghilangkan jalur combo Yellow Shield sepenuhnya—yang sejak awal memang merupakan kesalahan. Hal ini memang berarti kamu harus melakukan pembatalan SAED setiap kali ingin mengisi (ulang) Shield-mu, tetapi dalam praktiknya itu bukan masalah besar. GP pada serangan Draw Slash juga sangat berguna karena memungkinkanmu menutup jarak dengan aman dan efektif. Rekomendasi Hunter Arts:
+Striker Style sangat digemari karena tambahan boost yang diberikan Red Shield, sekaligus menghilangkan jalur combo Yellow Shield sepenuhnya—yang sejak awal memang merupakan kesalahan. Hal ini memang berarti kamu harus melakukan pembatalan SAED setiap kali ingin mengisi (ulang) Shield-mu, tetapi dalam praktiknya itu bukan masalah besar. GP pada serangan Draw Slash juga sangat berguna karena memungkinkanmu menutup jarak dengan aman dan efektif.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Evasion
 
@@ -157,7 +161,9 @@ Axe Mode:
 
 - Post-Aerial Hop, R - Morph to Sword
 
-Super AED milik Aerial Style benar-benar bisa menghajar monster habis-habisan, karena ayunannya saja sudah menghasilkan 90% damage, dibandingkan 75% damage pada versi normalnya. Masalahnya adalah kamu harus sering mengisi ulang phial karena Super terus menghabiskan phial-mu. Beberapa pemain bahkan memiliki set khusus untuk Aerial CB, yang menunjukkan betapa bergunanya style ini dibandingkan Aerial style untuk senjata lain. Rekomendasi Hunter Arts:
+Super AED milik Aerial Style benar-benar bisa menghajar monster habis-habisan, karena ayunannya saja sudah menghasilkan 90% damage, dibandingkan 75% damage pada versi normalnya. Masalahnya adalah kamu harus sering mengisi ulang phial karena Super terus menghabiskan phial-mu. Beberapa pemain bahkan memiliki set khusus untuk Aerial CB, yang menunjukkan betapa bergunanya style ini dibandingkan Aerial style untuk senjata lain.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness / Ripper Shield III
 
@@ -193,7 +199,9 @@ Axe Mode:
 
 - Post-Adept Dodge, R - Morph to Sword
 
-Adept Style memberi imbalan besar bagi pemain yang menguasai kedua mekanik Adept karena tidak hanya memungkinkanmu mengisi phial dengan cepat, tetapi juga melancarkan serangan balik dengan cepat dalam Axe Mode, serta melakukan Charge Slash yang jauh lebih cepat setelah Adept Guard. Rekomendasi Hunter Arts:
+Adept Style memberi imbalan besar bagi pemain yang menguasai kedua mekanik Adept karena tidak hanya memungkinkanmu mengisi phial dengan cepat, tetapi juga melancarkan serangan balik dengan cepat dalam Axe Mode, serta melakukan Charge Slash yang jauh lebih cepat setelah Adept Guard.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -245,7 +253,7 @@ Axe Mode:
 
 - Tidak bisa melakukan Super AED setelah AED II.
 
-Saat Berada dalam Valor State:
+**Saat Berada dalam Valor State:**
 
 - Mendapatkan Blue Shield khusus yang memiliki peningkatan damage yang sama seperti Red Shield standar, tetapi tidak memberikan Guard +1 secara normal. Saat GP, efek Guard +1 tetap aktif. Juga tidak memicu Mini Phial Discharge saat melakukan Guard Point.
 
@@ -275,7 +283,9 @@ Axe Mode:
 
 - Jika tidak menggunakan phial - 20% + 55% = 75% damage / 2 hit
 
-Valor Style benar-benar bertumpu pada dash GP baru yang keren, yang memungkinkanmu bermain sangat agresif. Charge Slash instan dari Shield Thrust saat berada dalam Valor State mempercepat perolehan phial-mu, sementara combo AED tak terbatas dalam Axe Mode menghabiskan semuanya untuk damage yang efisien dan efektif. Kamu bahkan bisa melakukan spam Ultra untuk menambah sedikit ekstra damage. Rekomendasi Hunter Arts:
+Valor Style benar-benar bertumpu pada dash GP baru yang keren, yang memungkinkanmu bermain sangat agresif. Charge Slash instan dari Shield Thrust saat berada dalam Valor State mempercepat perolehan phial-mu, sementara combo AED tak terbatas dalam Axe Mode menghabiskan semuanya untuk damage yang efisien dan efektif. Kamu bahkan bisa melakukan spam Ultra untuk menambah sedikit ekstra damage.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -313,7 +323,9 @@ Axe Mode:
 
 - Untuk mengisi Alchemy Barrel dengan cepat, gunakan Super AED.
 
-Alchemy Style sebenarnya lumayan oke. Style ini menyingkirkan Shield Thrust dan Ultra yang mengganggu, yang memang tidak ingin dilakukan pemain juga. Kamu bisa menganggap ini sebagai Striker CB versi ringan, dengan tambahan barrel. Rekomendasi Hunter Arts:
+Alchemy Style sebenarnya lumayan oke. Style ini menyingkirkan Shield Thrust dan Ultra yang mengganggu, yang memang tidak ingin dilakukan pemain juga. Kamu bisa menganggap ini sebagai Striker CB versi ringan, dengan tambahan barrel.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Evasion (SP) / Energy Blade III
 

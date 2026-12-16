@@ -61,7 +61,9 @@ Dos ranuras de Hunter Art (1 SP Art). Encadena tus ataques sin parar con el pote
 
 - Mientras haces Guard, Y - Usar objeto
 
-Guild Style cuenta con todos los movimientos clásicos de la Sword and Shield, incluidos los malos que nunca querrás usar. También ofrece la capacidad de encadenar hacia la mayoría de los demás movimientos en cualquier momento, ya sea con el Round Slash o con el Backstep Charge. Esto hace que Guild SnS sea bastante versátil y además fácil de usar. Hunter Arts recomendadas:
+Guild Style cuenta con todos los movimientos clásicos de la Sword and Shield, incluidos los malos que nunca querrás usar. También ofrece la capacidad de encadenar hacia la mayoría de los demás movimientos en cualquier momento, ya sea con el Round Slash o con el Backstep Charge. Esto hace que Guild SnS sea bastante versátil y además fácil de usar.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -85,7 +87,9 @@ Tres ranuras de Hunter Art (1 SP Art). Pierdes el acceso al ataque de carga con 
 
 - Tiene Super Armor natural al usar objetos sin enfundar.
 
-Striker Style solo pierde el Backstep Charge, lo que elimina tu capacidad de extender combos de forma infinita, pero gana una utilidad infinitamente mayor en forma de esa tercera ranura de HA. Con ella puedes llevar una más de las fantásticas arts de la SnS, que normalmente será Round Force. Seamos sinceros, tampoco estabas usando tanto esa capacidad de extender combos, ¿verdad? Hunter Arts recomendadas:
+Striker Style solo pierde el Backstep Charge, lo que elimina tu capacidad de extender combos de forma infinita, pero gana una utilidad infinitamente mayor en forma de esa tercera ranura de HA. Con ella puedes llevar una más de las fantásticas arts de la SnS, que normalmente será Round Force. Seamos sinceros, tampoco estabas usando tanto esa capacidad de extender combos, ¿verdad?
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -109,7 +113,9 @@ Una ranura de Hunter Art (1 SP Art). Pierde el acceso a los ataques de espada co
 
 - Tras Aerial Rising Slash, X - Aerial Downward Slash - 20% damage
 
-Aerial Style es algo decepcionante, ya que solo te permite ejecutar los ataques propios de salientes después de hacer Aerial Hop. Además, te hace perder los Strong Sword Attacks, obligándote a ejecutar los ataques de shield que son realmente malos de usar y que mandarán a volar a tus compañeros. Así que supongo que en tierra solo puedes usar los ataques del botón X. Hunter Arts recomendadas:
+Aerial Style es algo decepcionante, ya que solo te permite ejecutar los ataques propios de salientes después de hacer Aerial Hop. Además, te hace perder los Strong Sword Attacks, obligándote a ejecutar los ataques de shield que son realmente malos de usar y que mandarán a volar a tus compañeros. Así que supongo que en tierra solo puedes usar los ataques del botón X.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -135,7 +141,9 @@ Una ranura de Hunter Art (1 SP Art). Esquiva ataques para ejecutar un Insta-Evad
 
 - Tras Adept Dodge desde el Backstep Charge, X - Adept Backstep Counter - 42% damage
 
-Adept Style elimina de algún modo aún más movimientos en comparación con Aerial Style y concentra tu poder en más ataques en el aire. Claro, supongo que ya no necesitas impulsarte sobre el monstruo ni usar un saliente, pero a veces esquivar ataques no es realmente viable o recomendable. Sin embargo, puedes hacer movimientos muy geniales con el Backstep Charge Adept Evade, lo que te permite ejecutar ataques a partir de ahí si logras dominarlo. Hunter Arts recomendadas:
+Adept Style elimina de algún modo aún más movimientos en comparación con Aerial Style y concentra tu poder en más ataques en el aire. Claro, supongo que ya no necesitas impulsarte sobre el monstruo ni usar un saliente, pero a veces esquivar ataques no es realmente viable o recomendable. Sin embargo, puedes hacer movimientos muy geniales con el Backstep Charge Adept Evade, lo que te permite ejecutar ataques a partir de ahí si logras dominarlo.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -161,7 +169,7 @@ Fuera de Valor State:
 
 - No puede realizar Backstep Charge.
 
-En Valor State:
+**En Valor State:**
 
 - Tras Down Slash, X + A - Valor Backflip - 14% damage
 
@@ -171,7 +179,9 @@ En Valor State:
 
 - Tras Valor Backflip Followup, X + A - Valor Rushing Slashes - 20% + 10% + 10% = 40% damage / 3 hits, el primer golpe también inflige 15 KO, 25 Exhaust
 
-Valor Style bloquea muchos de tus movimientos más fuertes detrás de Valor State y te impide extender combos o rematar tus combos con el Round Slash. Sin embargo, si dominas el backflip podrás saltar por todas partes reposicionándote rápidamente y continuar con ataques potentes. Hunter Arts recomendadas:
+Valor Style bloquea muchos de tus movimientos más fuertes detrás de Valor State y te impide extender combos o rematar tus combos con el Round Slash. Sin embargo, si dominas el backflip podrás saltar por todas partes reposicionándote rápidamente y continuar con ataques potentes.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -201,7 +211,9 @@ Tres ranuras de Hunter Art (3 SP Arts). Pierde muchos de los ataques más molest
 
 - Para cargar el Alchemy Barrel rápidamente, ejecuta Round Slash.
 
-Alchemy Style es en realidad muy sólido en SnS, ya que aparta los movimientos realmente malos que mandan a volar a otras personas a cambio de tener el Round Slash como remate de combo. También careces de la capacidad de extender combos de otros estilos, pero incluso puedes usar el Alchemy Barrel después de X + A para evitar retroceder mientras agitas ese barril. Hunter Arts recomendadas:
+Alchemy Style es en realidad muy sólido en SnS, ya que aparta los movimientos realmente malos que mandan a volar a otras personas a cambio de tener el Round Slash como remate de combo. También careces de la capacidad de extender combos de otros estilos, pero incluso puedes usar el Alchemy Barrel después de X + A para evitar retroceder mientras agitas ese barril.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness (SP)
 

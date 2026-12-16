@@ -61,7 +61,9 @@ Dua slot Hunter Art (1 SP Art), akses ke berbagai macam Charge Finisher, dan mov
 
 - Saat di udara dan Charge!-, X - Jumping Charge Finisher - 50% damage
 
-Guild Style adalah style klasik dengan akses ke semua gerakan dan combo thrust klasik Lance. Yah, dulunya klasik sebelum mereka menambahkan Strong Thrusts. Berkat penambahan Strong Thrusts, tidak perlu lagi melanjutkan combo ke gerakan tersebut, karena lambat dan hanya memberikan tiga hit kecil. Namun, jika kamu memiliki Lance berelemen, Strong Thrusts bisa menjadi ide yang bagus. Rekomendasi Hunter Arts:
+Guild Style adalah style klasik dengan akses ke semua gerakan dan combo thrust klasik Lance. Yah, dulunya klasik sebelum mereka menambahkan Strong Thrusts. Berkat penambahan Strong Thrusts, tidak perlu lagi melanjutkan combo ke gerakan tersebut, karena lambat dan hanya memberikan tiga hit kecil. Namun, jika kamu memiliki Lance berelemen, Strong Thrusts bisa menjadi ide yang bagus.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Evasion
 
@@ -91,7 +93,9 @@ Tiga slot Hunter Art (1 SP Art), akses ke Charge Finisher yang diperkuat dengan 
 
 - Saat Charge!-, X atau A - Striker Charge Finisher (Memiliki animasi yang sama dengan Charge Finisher normal, tetapi menghasilkan damage lebih besar.) - 67% damage
 
-Striker Style menghapus Strong Thrusts yang kaku demi mengembalikan 3rd Thrusts lama, yang lebih cepat meskipun secara keseluruhan lebih lemah daripada Strong Thrusts. Style ini juga menghapus Charge Finisher lainnya untuk memperkuat Charge Finisher standar. Kombinasi kedua atribut ini menjadikan Striker Lance sangat kuat, karena kamu dapat merangkai combo Charge Finisher tanpa henti. Bahkan tanpa combo tersebut, kamu bisa dengan cepat melakukan combo tiga tusukan standar lalu melompat keluar dengan cepat. Tiga slot HA hanyalah pelengkap manis di atasnya. Rekomendasi Hunter Arts:
+Striker Style menghapus Strong Thrusts yang kaku demi mengembalikan 3rd Thrusts lama, yang lebih cepat meskipun secara keseluruhan lebih lemah daripada Strong Thrusts. Style ini juga menghapus Charge Finisher lainnya untuk memperkuat Charge Finisher standar. Kombinasi kedua atribut ini menjadikan Striker Lance sangat kuat, karena kamu dapat merangkai combo Charge Finisher tanpa henti. Bahkan tanpa combo tersebut, kamu bisa dengan cepat melakukan combo tiga tusukan standar lalu melompat keluar dengan cepat. Tiga slot HA hanyalah pelengkap manis di atasnya.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -123,7 +127,9 @@ Satu slot Hunter Art (1 SP Art), akses ke Aerial Hop ke depan alih-alih backstep
 
 - Setelah mendarat dari Aerial Hop tetapi belum menyerang, Forward + X - Block-Advance
 
-Aerial Style pada Lance sebenarnya memungkinkan Lance melakukan lompatan cepat ke depan alih-alih back hop yang biasanya dimiliki, dan juga memungkinkanmu menghajar musuh dari atas dengan Aerial Strong Thrusts, yang menghasilkan tiga hit setiap kali digunakan. Selain itu tidak ada hal menonjol lainnya selain fakta bahwa kamu tidak dapat melakukan step evade lain di Aerial Style, yang bisa mengacaukan gaya bermain Lance pada umumnya. Tapi kamu sedang memainkan Aerial, jadi kamu memang tidak bisa mengharapkan sesuatu yang biasa-biasa saja. Rekomendasi Hunter Arts:
+Aerial Style pada Lance sebenarnya memungkinkan Lance melakukan lompatan cepat ke depan alih-alih back hop yang biasanya dimiliki, dan juga memungkinkanmu menghajar musuh dari atas dengan Aerial Strong Thrusts, yang menghasilkan tiga hit setiap kali digunakan. Selain itu tidak ada hal menonjol lainnya selain fakta bahwa kamu tidak dapat melakukan step evade lain di Aerial Style, yang bisa mengacaukan gaya bermain Lance pada umumnya. Tapi kamu sedang memainkan Aerial, jadi kamu memang tidak bisa mengharapkan sesuatu yang biasa-biasa saja.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -141,7 +147,9 @@ Satu slot Hunter Art (1 SP Art), kehilangan kemampuan untuk merangkai masuk dan 
 
 - Setelah Adept Block, X - Adept Counter Sweeps - 41% + 36% = 77% damage / 2 hit
 
-Adept Style menukar kemampuan untuk memperpanjang combo thrust secara tak terbatas dengan Adept Guard yang sangat kuat, yang jika berhasil mendarat dalam frame aktivasi yang ketat, memungkinkanmu menangkis serangan dengan sempurna tanpa kehilangan Stamina, chip damage, ataupun knockback. Setelah itu, kamu dapat melanjutkannya dengan serangan ber-damage 77% yang sangat kuat atau terus melakukan Adept Guard, yang memungkinkanmu merangkai beberapa Adept Guard secara beruntun. Hal ini memungkinkanmu memblokir serangan multi-hit, seperti patukan paruh Yian Garuga, atau serangan melompat Shogun Ceanataur. Rekomendasi Hunter Arts:
+Adept Style menukar kemampuan untuk memperpanjang combo thrust secara tak terbatas dengan Adept Guard yang sangat kuat, yang jika berhasil mendarat dalam frame aktivasi yang ketat, memungkinkanmu menangkis serangan dengan sempurna tanpa kehilangan Stamina, chip damage, ataupun knockback. Setelah itu, kamu dapat melanjutkannya dengan serangan ber-damage 77% yang sangat kuat atau terus melakukan Adept Guard, yang memungkinkanmu merangkai beberapa Adept Guard secara beruntun. Hal ini memungkinkanmu memblokir serangan multi-hit, seperti patukan paruh Yian Garuga, atau serangan melompat Shogun Ceanataur.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -169,7 +177,9 @@ Satu slot Hunter Art (1 SP Art), Valor State memungkinkanmu melancarkan Shield S
 
 - Setelah Shield Smash, X + A - Charge!
 
-Valor Style memberikan tingkat agresi yang tidak dapat dilakukan oleh Block-Advance normal dari style lain. Shield Smash dalam Valor State dapat dirangkai ke beberapa gerakan, dan Shield Smash itu sendiri memiliki Guard Point di awal gerakannya, memungkinkanmu mengabaikan serangan jika mengenai dirimu. Gunakan Shield Smash lalu Counter Thrust untuk potensi bertahan sejati, atau Shield Smash ke Charge untuk menutup jarak dengan cepat ke arah musuh, atau cukup lanjutkan dengan tusukan-tusukan. Rekomendasi Hunter Arts:
+Valor Style memberikan tingkat agresi yang tidak dapat dilakukan oleh Block-Advance normal dari style lain. Shield Smash dalam Valor State dapat dirangkai ke beberapa gerakan, dan Shield Smash itu sendiri memiliki Guard Point di awal gerakannya, memungkinkanmu mengabaikan serangan jika mengenai dirimu. Gunakan Shield Smash lalu Counter Thrust untuk potensi bertahan sejati, atau Shield Smash ke Charge untuk menutup jarak dengan cepat ke arah musuh, atau cukup lanjutkan dengan tusukan-tusukan.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -197,7 +207,9 @@ Tiga slot Hunter Art (3 SP Arts), gunakan Strong Thrusts untuk mengisi Alchemy B
 
 - Untuk mengisi Alchemy Barrel dengan cepat, gunakan Strong Low Thrusts atau Strong High Thrusts.
 
-Alchemy Style memang terasa aneh, tetapi setidaknya kamu bisa berpindah dari guard ke combo thrust dengan lebih efisien dan efektif dibandingkan style lainnya. Dengan kemampuan tersebut, kamu bisa menangkis serangan, lalu langsung masuk ke combo thrust, alih-alih menggunakan back step atau Counter Thrust yang sedikit lebih lambat. Perlu diingat bahwa Alchemy Earplugs apa pun yang kamu buat agak mubazir karena kamu memiliki shield dan seharusnya bisa menggunakannya. Rekomendasi Hunter Arts:
+Alchemy Style memang terasa aneh, tetapi setidaknya kamu bisa berpindah dari guard ke combo thrust dengan lebih efisien dan efektif dibandingkan style lainnya. Dengan kemampuan tersebut, kamu bisa menangkis serangan, lalu langsung masuk ke combo thrust, alih-alih menggunakan back step atau Counter Thrust yang sedikit lebih lambat. Perlu diingat bahwa Alchemy Earplugs apa pun yang kamu buat agak mubazir karena kamu memiliki shield dan seharusnya bisa menggunakannya.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Evasion (SP)
 

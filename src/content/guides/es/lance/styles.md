@@ -61,7 +61,9 @@ Dos ranuras de Hunter Art (1 SP Art), acceso a la variedad de Charge Finishers y
 
 - En el aire y durante Charge!, X - Jumping Charge Finisher - 50% damage
 
-Guild Style es un estilo clásico con acceso a todos los movimientos clásicos de Lance y combos de estocadas. O bueno, solían ser clásicos hasta que añadieron los Strong Thrusts. Debido a la incorporación de los Strong Thrusts, ya no es necesario encadenar hacia ellos, puesto que son lentos y solo aplican tres golpes más pequeños. Sin embargo, si tienes una Lance elemental, los Strong Thrusts pueden ser una buena idea. Hunter Arts recomendadas:
+Guild Style es un estilo clásico con acceso a todos los movimientos clásicos de Lance y combos de estocadas. O bueno, solían ser clásicos hasta que añadieron los Strong Thrusts. Debido a la incorporación de los Strong Thrusts, ya no es necesario encadenar hacia ellos, puesto que son lentos y solo aplican tres golpes más pequeños. Sin embargo, si tienes una Lance elemental, los Strong Thrusts pueden ser una buena idea.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion
 
@@ -91,7 +93,9 @@ Tres ranuras de Hunter Art (1 SP Art), acceso a un Charge Finisher potenciado a 
 
 - Durante Charge!, X o A - Striker Charge Finisher (Tiene la misma animación que el Charge Finisher normal, pero inflige más daño.) - 67% damage
 
-Striker Style elimina los torpes Strong Thrusts a favor de los antiguos 3rd Thrusts, que son más rápidos aunque en conjunto más débiles que los Strong Thrusts. También elimina los otros Charge Finishers para potenciar el Charge Finisher estándar. La combinación de estos dos atributos convierte a Striker Lance en una bestia, ya que puedes encadenar infinitamente el combo de Charge Finisher. Incluso sin ese combo, puedes ejecutar rápidamente un combo estándar de tres estocadas y salir de él dando un salto veloz. Las tres ranuras de HA son simplemente la cereza del pastel. Hunter Arts recomendadas:
+Striker Style elimina los torpes Strong Thrusts a favor de los antiguos 3rd Thrusts, que son más rápidos aunque en conjunto más débiles que los Strong Thrusts. También elimina los otros Charge Finishers para potenciar el Charge Finisher estándar. La combinación de estos dos atributos convierte a Striker Lance en una bestia, ya que puedes encadenar infinitamente el combo de Charge Finisher. Incluso sin ese combo, puedes ejecutar rápidamente un combo estándar de tres estocadas y salir de él dando un salto veloz. Las tres ranuras de HA son simplemente la cereza del pastel.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -123,7 +127,9 @@ Una ranura de Hunter Art (1 SP Art), acceso a un Aerial Hop hacia adelante en lu
 
 - Tras aterrizar de un Aerial Hop sin haber atacado, Forward + X - Block-Advance
 
-Aerial Style en Lance te permite realizar un salto rápido hacia adelante en lugar del salto hacia atrás que tiene normalmente, y también te permite golpear repetidamente a los enemigos con los Aerial Strong Thrusts, que infligen tres golpes por uso. Por lo demás, no tiene nada destacable salvo el hecho de que no puedes realizar ningún otro paso evasivo en Aerial Style, lo que puede arruinar el estilo de juego típico de Lance. Pero estás jugando Aerial, no puedes esperar nada típico. Hunter Arts recomendadas:
+Aerial Style en Lance te permite realizar un salto rápido hacia adelante en lugar del salto hacia atrás que tiene normalmente, y también te permite golpear repetidamente a los enemigos con los Aerial Strong Thrusts, que infligen tres golpes por uso. Por lo demás, no tiene nada destacable salvo el hecho de que no puedes realizar ningún otro paso evasivo en Aerial Style, lo que puede arruinar el estilo de juego típico de Lance. Pero estás jugando Aerial, no puedes esperar nada típico.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -141,7 +147,9 @@ Una ranura de Hunter Art (1 SP Art), pierde la capacidad de encadenar entradas y
 
 - Tras Adept Block, X - Adept Counter Sweeps - 41% + 36% = 77% damage / 2 hits
 
-Adept Style intercambia la capacidad de extender infinitamente tu combo de estocadas por un Adept Guard sumamente poderoso que, si lo conectas dentro de sus estrictos frames de activación, te permite bloquear perfectamente un ataque sin pérdida de Stamina, daño residual ni retroceso. Después, puedes continuar con un poderoso ataque de 77% damage o seguir haciendo Adept Guards, lo que te permite encadenar varios Adept Guards seguidos. Esto te permite bloquear movimientos de múltiples golpes, como el picotazo de Yian Garuga o el golpe en salto de Shogun Ceanataur. Hunter Arts recomendadas:
+Adept Style intercambia la capacidad de extender infinitamente tu combo de estocadas por un Adept Guard sumamente poderoso que, si lo conectas dentro de sus estrictos frames de activación, te permite bloquear perfectamente un ataque sin pérdida de Stamina, daño residual ni retroceso. Después, puedes continuar con un poderoso ataque de 77% damage o seguir haciendo Adept Guards, lo que te permite encadenar varios Adept Guards seguidos. Esto te permite bloquear movimientos de múltiples golpes, como el picotazo de Yian Garuga o el golpe en salto de Shogun Ceanataur.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -169,7 +177,9 @@ Una ranura de Hunter Art (1 SP Art); Valor State te permite lanzarte hacia adela
 
 - Después de Shield Smash, X + A - Charge!
 
-Valor Style ofrece un nivel de agresividad que los Block-Advances normales de otros estilos no pueden lograr. Los Shield Smashes en Valor State pueden encadenarse a varios movimientos, y el propio Shield Smash tiene un Guard Point al inicio, lo que te permite ignorar ataques si impactan contra ti. Usa Shield Smash y luego Counter Thrust para un verdadero potencial defensivo, o Shield Smash hacia Charge para acortar distancia rápidamente contra un enemigo, o simplemente continúa con estocadas. Hunter Arts recomendadas:
+Valor Style ofrece un nivel de agresividad que los Block-Advances normales de otros estilos no pueden lograr. Los Shield Smashes en Valor State pueden encadenarse a varios movimientos, y el propio Shield Smash tiene un Guard Point al inicio, lo que te permite ignorar ataques si impactan contra ti. Usa Shield Smash y luego Counter Thrust para un verdadero potencial defensivo, o Shield Smash hacia Charge para acortar distancia rápidamente contra un enemigo, o simplemente continúa con estocadas.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -199,7 +209,9 @@ Tres ranuras de Hunter Art (3 SP Arts); usa Strong Thrusts para cargar el Alchem
 
 - Para cargar rápido el Alchemy Barrel, usa Strong Low Thrusts o Strong High Thrusts.
 
-Alchemy Style es raro, pero al menos te permite pasar de una guardia a un combo de estocadas de manera más eficiente y efectiva que otros estilos. Con esa capacidad, puedes bloquear un ataque y pasar de inmediato a un combo de estocadas, en lugar de usar un paso hacia atrás ligeramente más lento o un Counter Thrust. Ten en cuenta que los Alchemy Earplugs que fabriques son algo redundantes, ya que tienes un escudo y se supone que puedes usarlo. Hunter Arts recomendadas:
+Alchemy Style es raro, pero al menos te permite pasar de una guardia a un combo de estocadas de manera más eficiente y efectiva que otros estilos. Con esa capacidad, puedes bloquear un ataque y pasar de inmediato a un combo de estocadas, en lugar de usar un paso hacia atrás ligeramente más lento o un Counter Thrust. Ten en cuenta que los Alchemy Earplugs que fabriques son algo redundantes, ya que tienes un escudo y se supone que puedes usarlo.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion (SP)
 

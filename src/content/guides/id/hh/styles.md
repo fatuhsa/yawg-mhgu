@@ -59,7 +59,9 @@ Memiliki 2 slot Hunter Art (1 SP Art). Memiliki utilitas dari Flourish, kekuatan
 
 - Di udara saat senjata terhunus, X, A, atau X + A - Jumping Swing (Note yang ditambahkan tergantung tombol yang ditekan) - 36% damage, 20 KO, 20 Exhaust
 
-Guild Style adalah style klasik yang secara umum solid untuk sebagian besar situasi. Memberikan fleksibilitas dan damage melalui moveset-nya, serta dukungan yang solid lewat Recital. Rekomendasi Hunter Arts:
+Guild Style adalah style klasik yang secara umum solid untuk sebagian besar situasi. Memberikan fleksibilitas dan damage melalui moveset-nya, serta dukungan yang solid lewat Recital.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Evasion
 
@@ -95,7 +97,9 @@ Memiliki 3 slot Hunter Art (1 SP Art). Rasakan nostalgia dengan moveset era FU s
 
 - X + A - Sweep ‘n Slam (Note 3)
 
-Striker Style memiliki moveset yang sama seperti FU, sambil tetap menggunakan mekanik Recital dari game modern. Hal ini berujung pada pengalaman yang buruk. Tidak hanya kamu terjebak dalam animasi recovery setelah melakukan Sweep ‘n Slam, kamu juga tidak memiliki Flourish untuk mengeluarkan note yang lebih sulit didapat. Semua itu demi satu slot HA tambahan… yang bisa kamu isi dengan… apa tepatnya? Rekomendasi Hunter Arts:
+Striker Style memiliki moveset yang sama seperti FU, sambil tetap menggunakan mekanik Recital dari game modern. Hal ini berujung pada pengalaman yang buruk. Tidak hanya kamu terjebak dalam animasi recovery setelah melakukan Sweep ‘n Slam, kamu juga tidak memiliki Flourish untuk mengeluarkan note yang lebih sulit didapat. Semua itu demi satu slot HA tambahan… yang bisa kamu isi dengan… apa tepatnya?
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Evasion
 
@@ -119,7 +123,9 @@ Memiliki 1 slot Hunter Art (1 SP Art). Lakukan Aerial Jump di atas monster untuk
 
 - Setelah Aerial Flourish dan saat mendarat, R - Aerial Recital (berlanjut ke Encore lainnya seperti biasa)
 
-Aerial Style menghilangkan kemampuanmu untuk melakukan Flourish biasa sebagai ganti Flourish yang lebih cepat yang bisa diisi kombinasi dua note apa saja, alih-alih harus memulai note pertama dengan Note 2. Kamu juga mendapatkan Aerial Recital yang sangat cepat, yang tidak menyerang tetapi memulai animasi Recital lebih awal. Style ini berguna jika kamu sering bisa melompat di atas monster, jadi jika kamu benar-benar ingin bermain total dengan style ini, kamu bisa membawa HH dengan Negate Stamina Use. Rekomendasi Hunter Arts:
+Aerial Style menghilangkan kemampuanmu untuk melakukan Flourish biasa sebagai ganti Flourish yang lebih cepat yang bisa diisi kombinasi dua note apa saja, alih-alih harus memulai note pertama dengan Note 2. Kamu juga mendapatkan Aerial Recital yang sangat cepat, yang tidak menyerang tetapi memulai animasi Recital lebih awal. Style ini berguna jika kamu sering bisa melompat di atas monster, jadi jika kamu benar-benar ingin bermain total dengan style ini, kamu bisa membawa HH dengan Negate Stamina Use.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -139,7 +145,9 @@ Memiliki 1 slot Hunter Art (1 SP Art). Hindari serangan untuk melakukan combo ti
 
 - Setelah Adept Dodge, R - Adept Recital (memiliki i-frames sebelum Melody dimainkan)
 
-Adept Style mirip dengan Aerial Style dalam hal gerakan yang dihilangkan, tetapi memungkinkanmu melakukan Flourish yang diperkuat setelah Adept Dodge. Combo tersebut cukup panjang, namun kamu bisa melakukan dodge di sela-sela serangan yang kamu lakukan, sehingga tetap bisa melanjutkan combo. Akan tetapi, kamu hanya dapat melakukan Recital setelah menyelesaikan bagian Forward Slam dari combo tersebut. Rekomendasi Hunter Arts:
+Adept Style mirip dengan Aerial Style dalam hal gerakan yang dihilangkan, tetapi memungkinkanmu melakukan Flourish yang diperkuat setelah Adept Dodge. Combo tersebut cukup panjang, namun kamu bisa melakukan dodge di sela-sela serangan yang kamu lakukan, sehingga tetap bisa melanjutkan combo. Akan tetapi, kamu hanya dapat melakukan Recital setelah menyelesaikan bagian Forward Slam dari combo tersebut.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -177,7 +185,9 @@ Memiliki 1 slot Hunter Art (1 SP Art). Isi Valor Gauge untuk melakukan Valor Ste
 
 - Setelah Valor Bravura, R - Valor Virtuoso - 45% + 15% = 60% damage, 15 + 25 = 40 KO, 15 + 25 = 40 Exhaust
 
-Valor Style bisa sangat kuat, namun di luar itu mirip dengan Guild dalam eksekusinya, yang menjelaskan mengapa orang dapat menggunakannya sebagai pengganti Guild. Saat berada dalam Valor State, kamu dapat melakukan Valor Bravura, yang jauh lebih cepat daripada Recital standarmu. Rekomendasi Hunter Arts:
+Valor Style bisa sangat kuat, namun di luar itu mirip dengan Guild dalam eksekusinya, yang menjelaskan mengapa orang dapat menggunakannya sebagai pengganti Guild. Saat berada dalam Valor State, kamu dapat melakukan Valor Bravura, yang jauh lebih cepat daripada Recital standarmu.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -207,7 +217,9 @@ Memiliki 3 slot Hunter Art (3 SP Art). Isi Alchemy Barrel untuk memberikan timmu
 
 - Untuk mengisi Alchemy Barrel lebih cepat, lakukan Sweep ‘n Slam.
 
-Alchemy Style tampak seperti Striker Style yang dieksekusi dengan lebih baik, lebih mirip dengan Adept atau Aerial dalam hal pembatasan moveset. Satu-satunya hal signifikan yang dihilangkan adalah kemampuan melakukan Back Slam dari posisi diam, yang mengurangi kemampuanmu untuk bermanuver menjauh dari monster. Terlepas dari itu, ini merupakan pilihan style yang solid jika kamu ingin berfokus lebih jauh dalam mendukung (“Support”) rekan timmu. Rekomendasi Hunter Arts:
+Alchemy Style tampak seperti Striker Style yang dieksekusi dengan lebih baik, lebih mirip dengan Adept atau Aerial dalam hal pembatasan moveset. Satu-satunya hal signifikan yang dihilangkan adalah kemampuan melakukan Back Slam dari posisi diam, yang mengurangi kemampuanmu untuk bermanuver menjauh dari monster. Terlepas dari itu, ini merupakan pilihan style yang solid jika kamu ingin berfokus lebih jauh dalam mendukung (“Support”) rekan timmu.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Evasion (SP)
 

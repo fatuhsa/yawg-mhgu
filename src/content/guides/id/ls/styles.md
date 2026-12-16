@@ -63,7 +63,9 @@ Dua slot Hunter Art (1 SP Art). Gunakan Fade Slashes untuk masuk ke Spirit Combo
 
 - Saat di udara dan setidaknya White Spirit Gauge aktif, R dengan Spirit - Jumping Spirit Slash II (Menggantikan Spirit Slash II.) - 12% + 36% = 48% damage / 2 hits
 
-Daya tarik utama Guild Style adalah kemampuan untuk langsung melakukan Spirit Slash dari Fade Slashes, serta kemampuan untuk menaikkan warna Spirit Gauge dengan Spirit Roundslash tanpa syarat khusus apa pun. Ada banyak cara untuk mengakali agar Spirit Combos keluar lebih cepat dengan Guild, seperti dari atas tebing (ledge) atau setelah Fade Slash, jadi bereksperimenlah. Rekomendasi Hunter Arts:
+Daya tarik utama Guild Style adalah kemampuan untuk langsung melakukan Spirit Slash dari Fade Slashes, serta kemampuan untuk menaikkan warna Spirit Gauge dengan Spirit Roundslash tanpa syarat khusus apa pun. Ada banyak cara untuk mengakali agar Spirit Combos keluar lebih cepat dengan Guild, seperti dari atas tebing (ledge) atau setelah Fade Slash, jadi bereksperimenlah.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -85,7 +87,9 @@ Baka Gaijin Dengan Spirit: X, Left/Right + X + A, R, X, R, R Combo sederhana set
 
 - Tidak dapat melakukan Rushing Slash maupun Rushing Spirit Slash.
 
-Striker Style memang menghilangkan sebagian utilitas, tetapi memberimu kekuatan yang jauh lebih besar lewat slot HA tambahan tersebut. Dengan slot itu, kamu bisa membawa salah satu dari dua Art LS unggulan lainnya. Kamu juga kehilangan sedikit mobilitas dari Side Fade Slashes, tetapi Fade Slashes standar sudah cukup untuk sebagian besar pertarungan. Rekomendasi Hunter Arts:
+Striker Style memang menghilangkan sebagian utilitas, tetapi memberimu kekuatan yang jauh lebih besar lewat slot HA tambahan tersebut. Dengan slot itu, kamu bisa membawa salah satu dari dua Art LS unggulan lainnya. Kamu juga kehilangan sedikit mobilitas dari Side Fade Slashes, tetapi Fade Slashes standar sudah cukup untuk sebagian besar pertarungan.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -117,7 +121,9 @@ Moshi moshi motherfucker desu Dengan Spirit, X, R, R, R, R Combo Spirit Roundsla
 
 - Setelah Aerial Hop, R dengan Spirit saat setidaknya memiliki White Spirit Gauge - Aerial Spirit Slash III (Menggantikan Spirit Slash III.) - 6% + 6% + 15% = 27% damage / 3 hits
 
-Aerial Style memaksamu melompat dari monster untuk mendapatkan kembali akses ke Spirit Slashes milikmu, yang pada praktiknya jauh lebih menjengkelkan daripada kedengarannya. Memang kamu bisa melakukan spam banyak Spirit Slashes di udara, tetapi melakukan spam tidak selalu berarti damage lebih besar. Selain itu, hal ini terhambat oleh keharusan mendapatkan setidaknya White Spirit Gauge sebelum kamu benar-benar bisa menaikkan Spirit Gauge dengan cepat, tetapi begitu kamu mendapatkannya, kamu bisa mempertahankan Spirit Gauge dengan relatif mudah—saking mudahnya sampai-sampai terkadang kamu perlu melakukan serangan normal terlebih dahulu untuk mengisi Spirit kembali. Rekomendasi Hunter Arts:
+Aerial Style memaksamu melompat dari monster untuk mendapatkan kembali akses ke Spirit Slashes milikmu, yang pada praktiknya jauh lebih menjengkelkan daripada kedengarannya. Memang kamu bisa melakukan spam banyak Spirit Slashes di udara, tetapi melakukan spam tidak selalu berarti damage lebih besar. Selain itu, hal ini terhambat oleh keharusan mendapatkan setidaknya White Spirit Gauge sebelum kamu benar-benar bisa menaikkan Spirit Gauge dengan cepat, tetapi begitu kamu mendapatkannya, kamu bisa mempertahankan Spirit Gauge dengan relatif mudah—saking mudahnya sampai-sampai terkadang kamu perlu melakukan serangan normal terlebih dahulu untuk mengisi Spirit kembali.
+
+**Rekomendasi Hunter Arts:**
 
 - Sakura Slash III / Absolute Readiness
 
@@ -141,7 +147,9 @@ Nani The Fuck Is This Setelah mendapatkan White Spirit Gauge, dengan Spirit: B, 
 
 - Setelah Bushido Cut-In, R dengan Spirit - Spirit Reckoning - 30% + 80% = 110% damage / 2 hits
 
-Bushido Style dapat membuatmu mudah mencapai dan mempertahankan Spirit Gauge yang tinggi, selama kamu bisa menghindari serangan dengan cepat dan mampu mengarahkan serangan Spirit Reckoning. Perlu diperhatikan bahwa satu-satunya bagian yang dihitung untuk menaikkan level Spirit Gauge adalah pukulan kedua dari Spirit Reckoning, jadi jika kamu tidak bisa mendaratkan pukulan itu, kamu tidak bisa menaikkan level gauge milikmu. Rekomendasi Hunter Arts:
+Bushido Style dapat membuatmu mudah mencapai dan mempertahankan Spirit Gauge yang tinggi, selama kamu bisa menghindari serangan dengan cepat dan mampu mengarahkan serangan Spirit Reckoning. Perlu diperhatikan bahwa satu-satunya bagian yang dihitung untuk menaikkan level Spirit Gauge adalah pukulan kedua dari Spirit Reckoning, jadi jika kamu tidak bisa mendaratkan pukulan itu, kamu tidak bisa menaikkan level gauge milikmu.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -171,7 +179,7 @@ Di luar Brave State:
 
 - Tidak dapat melakukan Rushing Slash atau Rushing Spirit Slash setelah Brave Fade Slash.
 
-Saat berada dalam Brave State:
+**Saat berada dalam Brave State:**
 
 - R dengan Spirit - Brave Spirit Slash I - 28% damage
 
@@ -185,7 +193,9 @@ Saat berada dalam Brave State:
 
 - Setelah Brave Spirit Slash III, R - Brave Reckoning Slash - 35% + 60% = 95% damage / 2 hits
 
-Brave Style secara harfiah membuatmu menjadi dewa saat berada dalam Brave State. Cukup tekan R untuk mencapai keilahian sejati dan mencegah dirimu menerima damage apa pun, selama serangan tersebut memang bisa di-guard secara normal. Oh, dan beberapa orang mungkin bilang durasi GP-nya singkat, tapi jangan dengarkan mereka. Tekan saja R dan semuanya akan baik-baik saja. Rekomendasi Hunter Arts:
+Brave Style secara harfiah membuatmu menjadi dewa saat berada dalam Brave State. Cukup tekan R untuk mencapai keilahian sejati dan mencegah dirimu menerima damage apa pun, selama serangan tersebut memang bisa di-guard secara normal. Oh, dan beberapa orang mungkin bilang durasi GP-nya singkat, tapi jangan dengarkan mereka. Tekan saja R dan semuanya akan baik-baik saja.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness / Critical Juncture III
 
@@ -219,7 +229,9 @@ MUDA MUDA MUDA Saat dalam Brave State: R, lalu setelah mendaratkan counter, X, (
 
 - Untuk mengisi Alchemy Gauge dengan cepat, gunakan Spirit Slash II, III, dan Roundslash.
 
-Alchemy Style memang memberi banyak batasan pada moveset-mu, tetapi membuat combo dasarmu sangat jelas—cukup tekan X terus-menerus. Akses ke 3 HA memang bagus, tetapi kamu tidak akan sering memakai SP Mode, kecuali pada Absolute Readiness, karena kamu ingin HA-mu siap dipakai secepat mungkin. Rekomendasi Hunter Arts:
+Alchemy Style memang memberi banyak batasan pada moveset-mu, tetapi membuat combo dasarmu sangat jelas—cukup tekan X terus-menerus. Akses ke 3 HA memang bagus, tetapi kamu tidak akan sering memakai SP Mode, kecuali pada Absolute Readiness, karena kamu ingin HA-mu siap dipakai secepat mungkin.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness (SP)
 

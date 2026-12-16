@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { StyleTabs } from '@/components/islands/StyleTabs';
-import { sectionHref, splitStylesHtml, type GuideEntry } from '@/lib/guides';
+import { sectionHref, splitStylesHtml, wrapTablesHtml, type GuideEntry } from '@/lib/guides';
 import { SITE_URL, UI_STRINGS, localePath, type Locale } from '@/lib/i18n';
 import { ChevronLeft, ChevronRight, List } from 'lucide-react';
 
@@ -29,8 +29,9 @@ const categoryVariant =
       : 'prowler';
 
 const isStylesPage = guide.data.section === 'styles';
-const renderedHtml = isStylesPage ? guide.rendered?.html ?? '' : '';
-const stylesParsed = isStylesPage ? splitStylesHtml(renderedHtml) : null;
+const rawRenderedHtml = guide.rendered?.html ?? '';
+const stylesParsed = isStylesPage ? splitStylesHtml(rawRenderedHtml) : null;
+const articleHtml = !isStylesPage && rawRenderedHtml ? wrapTablesHtml(rawRenderedHtml) : '';
 const jumpHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
 
 const pageUrl = `${SITE_URL}${sectionHref(guide.data.weaponSlug, guide.data.section, locale)}`;
@@ -100,26 +101,30 @@ const jsonLd = [
     <span class="text-foreground font-medium truncate">{guide.data.weapon}</span>
   </nav>
 
-  <header class="space-y-2.5 pb-4 sm:pb-5">
+  <header class="space-y-2 pb-5 sm:pb-6">
     <div class="flex flex-wrap items-center gap-2">
       <Badge variant={categoryVariant}>{guide.data.category}</Badge>
       <Badge variant="outline" className="font-mono">{guide.data.abbr}</Badge>
+      <span class="text-xs font-medium text-muted-foreground">·</span>
+      <span class="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+        {guide.data.sectionLabel}
+      </span>
     </div>
-    <h1 class="text-2xl sm:text-4xl font-bold tracking-tight leading-tight">
+    <h1 class="text-2xl sm:text-[2.25rem] font-bold tracking-[-0.025em] leading-[1.15] text-foreground">
       {guide.data.weapon}
     </h1>
   </header>
 
-  <div class="mb-5 flex items-center gap-1 overflow-x-auto no-scrollbar rounded-lg border bg-muted/50 p-1">
+  <div class="mb-6 flex items-center gap-1 overflow-x-auto no-scrollbar rounded-lg border bg-muted/50 p-1">
     {weaponSections.map((sec) => {
       const active = sec.data.section === guide.data.section;
       return (
         <a
           href={sectionHref(sec.data.weaponSlug, sec.data.section, locale)}
-          class={`shrink-0 rounded-md px-3 py-2 sm:py-1.5 text-xs sm:text-sm font-medium transition-colors ${
+          class={`shrink-0 rounded-md px-3 py-2 sm:py-1.5 text-xs sm:text-sm transition-colors ${
             active
-              ? 'bg-background text-foreground shadow-xs'
-              : 'text-muted-foreground hover:text-foreground'
+              ? 'bg-background text-foreground font-semibold shadow-xs'
+              : 'text-muted-foreground font-medium hover:text-foreground'
           }`}
         >
           {sec.data.sectionLabel}
@@ -162,8 +167,8 @@ const jsonLd = [
       oneByOneLabel={t.oneByOne}
     />
   ) : (
-    <article class="prose prose-neutral dark:prose-invert max-w-none break-words prose-headings:scroll-mt-20 prose-h2:border-b prose-h2:pb-2 prose-h3:text-primary prose-p:leading-relaxed">
-      <Content />
+    <article class="prose prose-neutral dark:prose-invert yawg-prose max-w-none break-words">
+      {articleHtml ? <Fragment set:html={articleHtml} /> : <Content />}
     </article>
   )}
 

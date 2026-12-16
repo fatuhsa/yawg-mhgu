@@ -59,7 +59,9 @@ Dos ranuras de Hunter Art (1 SP Art), acceso ilimitado a Charge Attacks.
 
 - Suelta Charge Lv. 1 en el aire - Jumping Charge Lv.3 - 80% damage, 40 KO, 10 Exhaust
 
-Guild Style es el más popular y el más fiable de todos los Styles de Hammer. La mayor parte del tiempo estarás esperando justo fuera del alcance del monstruo cerca de la cabeza, aguardando el momento oportuno para ejecutar un movimiento de cierre de distancia hacia la cabeza e iniciar un combo. A pesar de su reducido repertorio de movimientos, Guild también puede extender sus combos enlazándolos con otro ataque de carga, generalmente Charge Lv. 1. Hunter Arts recomendadas:
+Guild Style es el más popular y el más fiable de todos los Styles de Hammer. La mayor parte del tiempo estarás esperando justo fuera del alcance del monstruo cerca de la cabeza, aguardando el momento oportuno para ejecutar un movimiento de cierre de distancia hacia la cabeza e iniciar un combo. A pesar de su reducido repertorio de movimientos, Guild también puede extender sus combos enlazándolos con otro ataque de carga, generalmente Charge Lv. 1.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion
 
@@ -81,7 +83,9 @@ Combo para monstruo derribado: A, X, X, mantén R, suelta, (repetir). Este combo
 
 - Weak Smash, X - Striker Power Pound - 60% damage, 40 KO, 10 Exhaust
 
-Striker Style pierde el golf swing, que es sin duda la mejor parte de Hammer. Gana una ranura de HA, pero las HAs de Hammer tampoco son nada del otro mundo y el auto-Focus para cargar más rápido no merece realmente la pena. Si quieres usar Overhead Smash, usa Alchemy en su lugar. Hunter Arts recomendadas:
+Striker Style pierde el golf swing, que es sin duda la mejor parte de Hammer. Gana una ranura de HA, pero las HAs de Hammer tampoco son nada del otro mundo y el auto-Focus para cargar más rápido no merece realmente la pena. Si quieres usar Overhead Smash, usa Alchemy en su lugar.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion
 
@@ -107,7 +111,9 @@ Combo extendido para cerrar distancia: Mantén R hasta el primer destello, X, X,
 
 - Tras Aerial Hop, R - Charge
 
-Aerial Style es bastante sólido, irónicamente. Conserva el Golf Swing y pierde por completo el Charge Lv. 3 habitual, lo que significa que siempre tienes el Dash Attack para cerrar distancia. Sin embargo, al ser Hammer, usarás mucha Stamina, así que vigílala. Además, si quieres usar Aerial Double Down, asegúrate de acertar al monstruo, ya que si fallas tendrás más frames de recuperación al tocar el suelo. Hunter Arts recomendadas:
+Aerial Style es bastante sólido, irónicamente. Conserva el Golf Swing y pierde por completo el Charge Lv. 3 habitual, lo que significa que siempre tienes el Dash Attack para cerrar distancia. Sin embargo, al ser Hammer, usarás mucha Stamina, así que vigílala. Además, si quieres usar Aerial Double Down, asegúrate de acertar al monstruo, ya que si fallas tendrás más frames de recuperación al tocar el suelo.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -141,7 +147,9 @@ Spam de Aerial Hop: B, y luego tras lograr un Aerial Hop exitoso, A, B (hacia un
 
 - Adept Strong Charge hasta el segundo destello, suelta en el aire - Adept Jumping Charge Lv. 3 - 90% damage, 45 KO, 10 Exhaust
 
-Adept Style es bastante sólido porque realmente no pierdes mucho, solo el Rushing Uppercut de Charge Lv. 2. Sigues conservando la capacidad de cierre de distancia de Charge Lv. 1, y Charge Lv. 2 también se convierte en un Charge Lv. 1 ligeramente más fuerte, así que no quedas completamente limitado a la hora de acercarte a un monstruo. Además obtienes la capacidad de ejecutar Strong Charges después de hacer un Adept Dodge, y si los usas bien puedes castigar duramente a un monstruo. Hunter Arts recomendadas:
+Adept Style es bastante sólido porque realmente no pierdes mucho, solo el Rushing Uppercut de Charge Lv. 2. Sigues conservando la capacidad de cierre de distancia de Charge Lv. 1, y Charge Lv. 2 también se convierte en un Charge Lv. 1 ligeramente más fuerte, así que no quedas completamente limitado a la hora de acercarte a un monstruo. Además obtienes la capacidad de ejecutar Strong Charges después de hacer un Adept Dodge, y si los usas bien puedes castigar duramente a un monstruo.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -203,7 +211,9 @@ Mientras Valor State está activo:
 
 - Valor Jumping 3rd Charge 2 - 100% damage, 50 KO, 10 Exhaust
 
-Valor Style pone un gran énfasis en encadenar Charge Attacks para castigar con fuerza y rapidez a un monstruo, y para dejarlo KO incluso más rápido. Gracias al Valor Stance Hook, puedes cargar el medidor muchísimo más rápido, e incluso puedes omitir la carga de los dos primeros ataques de la cadena para llegar también rápido a Lv. 3. No sorprende que sea el segundo estilo más popular para Hammer. Hunter Arts recomendadas:
+Valor Style pone un gran énfasis en encadenar Charge Attacks para castigar con fuerza y rapidez a un monstruo, y para dejarlo KO incluso más rápido. Gracias al Valor Stance Hook, puedes cargar el medidor muchísimo más rápido, e incluso puedes omitir la carga de los dos primeros ataques de la cadena para llegar también rápido a Lv. 3. No sorprende que sea el segundo estilo más popular para Hammer.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -227,7 +237,9 @@ Encadenamiento rápido de Valor Charge (en Valor Mode): Mantén R, suelta, mant�
 
 - B (hacia adelante) + Y - Alchemy Barrel (también puedes acceder a él normalmente desde la barra de objetos).
 
-Alchemy Style es en realidad bastante sólido, dejando de lado la incapacidad de extender tu combo desde Golf Swing. Conservas el Golf Swing en comparación con Striker y pierdes el molesto Top Spin, haciendo que el Overhead Smash sea bastante accesible y más usable. Además, puedes usar el Alchemy Barrel para generar Alchemy Earplugs, dándote inmunidad al siguiente rugido del monstruo. Hunter Arts recomendadas:
+Alchemy Style es en realidad bastante sólido, dejando de lado la incapacidad de extender tu combo desde Golf Swing. Conservas el Golf Swing en comparación con Striker y pierdes el molesto Top Spin, haciendo que el Overhead Smash sea bastante accesible y más usable. Además, puedes usar el Alchemy Barrel para generar Alchemy Earplugs, dándote inmunidad al siguiente rugido del monstruo.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion (SP)
 

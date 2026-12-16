@@ -41,7 +41,9 @@ Dos espacios de Hunter Art (1 SP Art). Tiene el poder de Siege y la flexibilidad
 
 - En el aire, A - Jumping Shot
 
-Guild Style es tu jugabilidad básica de HBG, donde puedes jugar con o sin Siege. En general, Siege normalmente no se usa ya que prácticamente amputa tu capacidad de esquivar ataques, y los monstruos pueden superarte en movilidad con casi cualquier ataque. Hunter Arts recomendadas:
+Guild Style es tu jugabilidad básica de HBG, donde puedes jugar con o sin Siege. En general, Siege normalmente no se usa ya que prácticamente amputa tu capacidad de esquivar ataques, y los monstruos pueden superarte en movilidad con casi cualquier ataque.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion
 
@@ -53,7 +55,9 @@ Guild Style es tu jugabilidad básica de HBG, donde puedes jugar con o sin Siege
 
 - No puede usar Siege.
 
-Se suele decir que Striker Style tiene ‘todo lo negativo de Limiter Removal pero ninguno de sus beneficios’ y, para ser honesto, es verdad. Sin embargo, si de todas formas no planeabas usar Siege, Striker es una buena opción. O lo era hasta que llegó Alchemy HBG y resultó ser básicamente lo mismo. Hunter Arts recomendadas:
+Se suele decir que Striker Style tiene ‘todo lo negativo de Limiter Removal pero ninguno de sus beneficios’ y, para ser honesto, es verdad. Sin embargo, si de todas formas no planeabas usar Siege, Striker es una buena opción. O lo era hasta que llegó Alchemy HBG y resultó ser básicamente lo mismo.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion
 
@@ -81,7 +85,9 @@ Se suele decir que Striker Style tiene ‘todo lo negativo de Limiter Removal pe
 
 - Tras Aerial Hop y después de tocar el suelo, X - Siege (Apunta en dirección al monstruo, o en cualquier dirección si mueves el Control Stick.)
 
-Aerial Style es un meme. No puedes apuntar tus disparos con precisión, lo que arruina tu producción de daño, especialmente contra monstruos con puntos débiles precisos. Aun así puedes usar Siege normalmente, pero mejor juega otro Style. Hunter Arts recomendadas:
+Aerial Style es un meme. No puedes apuntar tus disparos con precisión, lo que arruina tu producción de daño, especialmente contra monstruos con puntos débiles precisos. Aun así puedes usar Siege normalmente, pero mejor juega otro Style.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -99,7 +105,9 @@ Aerial Style es un meme. No puedes apuntar tus disparos con precisión, lo que a
 
 - Después de Power Load, X - Siege
 
-Adept Style es como un mini-Valor por si Valor HBG es demasiado difícil para ti. :( Brinda mucha protección, siempre que sincronices bien el Adept Dodge. Si fallas, tardarás más tiempo en recuperarte. Hunter Arts recomendadas:
+Adept Style es como un mini-Valor por si Valor HBG es demasiado difícil para ti. :( Brinda mucha protección, siempre que sincronices bien el Adept Dodge. Si fallas, tardarás más tiempo en recuperarte.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -127,7 +135,9 @@ Adept Style es como un mini-Valor por si Valor HBG es demasiado difícil para ti
 
 - Mientras haces Power Run, B - Cancel Run
 
-Valor Style rompe el juego. Hunter Arts recomendadas:
+Valor Style rompe el juego.
+
+**Hunter Arts recomendadas:**
 
 - Mass Combiner / Absolute Readiness
 
@@ -147,7 +157,9 @@ Valor Style rompe el juego. Hunter Arts recomendadas:
 
 - Para cargar el Alchemy Barrel más rápido, acierta disparos en Critical Distance.
 
-Alchemy Style es básicamente un Striker Style mejorado, simplemente gracias al barril y a un Reload Speed más rápido. Hunter Arts recomendadas:
+Alchemy Style es básicamente un Striker Style mejorado, simplemente gracias al barril y a un Reload Speed más rápido.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion (SP)
 

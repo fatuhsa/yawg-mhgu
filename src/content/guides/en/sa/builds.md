@@ -39,65 +39,65 @@ First and foremost, always choose Power Phial SAs.Unless you plan to exclusively
 
 ### Progression Recommendations
 
-Low Rank (Village 1-6*, Hub 1-3*)
+**Low Rank (Village 1-6*, Hub 1-3*)**
 
-- Petrified Axe This is a classic SA because this is really the only SA that you can use. No other SA has quite as much raw or sharpness in this point in the game for a long while, so you’d better get used to this.
+- **Petrified Axe:** This is a classic SA because this is really the only SA that you can use. No other SA has quite as much raw or sharpness in this point in the game for a long while, so you’d better get used to this.
 
-- Usurper’s Downpour Zinogre’s SA. Petrified SA will lose a bit of effectivenessby this point, so this is basically looking for SAs to fill in late Low Rank. Zinogre’sSA qualifies, with decent raw, Power Phial, and good Sharpness. It’s even got Thunder, and upgradesinto the best Thunder SA in the game.
+- **Usurper’s Downpour:** Zinogre’s SA. Petrified SA will lose a bit of effectivenessby this point, so this is basically looking for SAs to fill in late Low Rank. Zinogre’sSA qualifies, with decent raw, Power Phial, and good Sharpness. It’s even got Thunder, and upgradesinto the best Thunder SA in the game.
 
-- Fond Farewell Mizutsune’s SA. This basically fulfills the above requirements, but for Water. You’ll be using this for parts in both HR and GR too, so keep it maintained.
+- **Fond Farewell:** Mizutsune’s SA. This basically fulfills the above requirements, but for Water. You’ll be using this for parts in both HR and GR too, so keep it maintained.
 
-- Rath Flame Splitter The Rathalos SA also qualifies, but this time forFire. This can also be used on LR Nakarkos, since he’s weak to Fire. This also coincidentallyupgrades into the best Fire SA in the game.
+- **Rath Flame Splitter:** The Rathalos SA also qualifies, but this time forFire. This can also be used on LR Nakarkos, since he’s weak to Fire. This also coincidentallyupgrades into the best Fire SA in the game.
 
-- Aksa Switch Seregios’s SA is easily the best SA you can get at this point because of the auto-sharpening mechanic. And you’re an SA user, if you’re not rolling, then you’re probably sheathed and running towards the monster. Furthermore, the bluesharpness this SA has is effectively infinite. This SA is invaluable for progression, so use it and love it.
+- **Aksa Switch:** Seregios’s SA is easily the best SA you can get at this point because of the auto-sharpening mechanic. And you’re an SA user, if you’re not rolling, then you’re probably sheathed and running towards the monster. Furthermore, the bluesharpness this SA has is effectively infinite. This SA is invaluable for progression, so use it and love it.
 
-High Rank (Village 7-10*, Hub 4-7*)
+**High Rank (Village 7-10*, Hub 4-7*)**
 
-- Aksa Switch Seregios’s SA can be upgraded relatively early on in HR, when it just needs Keenbones and some Seregios materials. It’ll stay that way untilyou get Petrified Axe to Level 7. Until then, this will get you pretty far.
+- **Aksa Switch:** Seregios’s SA can be upgraded relatively early on in HR, when it just needs Keenbones and some Seregios materials. It’ll stay that way untilyou get **Petrified Axe** to Level 7. Until then, this will get you pretty far.
 
-- Petrified Axe Yeah, you still aren’t gonna upgrade this into Obsidian Axe because that has Dragon Phial, and that’s pretty trash. At least when you upgrade this to Level 7 it gains a bit of Blue Sharpness and higher raw than the Aksa Switch, so you can use this for a bit, until you gain access to HR Seregios.
+- **Petrified Axe:** Yeah, you still aren’t gonna upgrade this into **Obsidian Axe** because that has Dragon Phial, and that’s pretty trash. At least when you upgrade this to Level 7 it gains a bit of Blue Sharpness and higher raw than the **Aksa Switch**, so you can use this for a bit, until you gain access to HR Seregios.
 
-- Fond Farewell Fond Farewell at this point has the same raw and Sharpnessas the Petrified, but also has additional Water on top of it, and some Affinity. This may be only a minor improvement, but if you’ve kept up your Mizu SA improvements you shoulduse this.
+- **Fond Farewell:** Fond Farewell at this point has the same raw and Sharpnessas the Petrified, but also has additional Water on top of it, and some Affinity. This may be only a minor improvement, but if you’ve kept up your Mizu SA improvements you shoulduse this.
 
-- Aksa Switch/Baran Defiance The two branches off of Seregios SA are really competitive with each other, so I’ve recommended both here. They both retain the sharpness-restoration effect of the original Seregios SA but the Aksa Switch has less Sharpness, Affinity, and slots, but has higher raw damage, as well as an easier upgrading line. BaranDefiance has more Sharpness, Affinity, and two slots, but slightly less raw and a harder upgrading line. Your call, since it’s really close.
+- **Aksa Switch/Baran Defiance:** The two branches off of Seregios SA are really competitive with each other, so I’ve recommended both here. They both retain the sharpness-restoration effect of the original Seregios SA but the Aksa Switch has less Sharpness, Affinity, and slots, but has higher raw damage, as well as an easier upgrading line. BaranDefiance has more Sharpness, Affinity, and two slots, but slightly less raw and a harder upgrading line. Your call, since it’s really close.
 
-G-Rank (Hub G1-G4*)
+**G-Rank (Hub G1-G4*)**
 
-- Elder Axe Elder Axe, at last, has the highest raw you’ve seen yet on a natural-White weapon. And it even has Power Phial! Too good to be true? Hell no. Make this and love it to get through the beginning stages of G-Rank.
+- **Elder Axe:** Elder Axe, at last, has the highest raw you’ve seen yet on a natural-White weapon. And it even has Power Phial! Too good to be true? Hell no. Make this and love it to get through the beginning stages of G-Rank.
 
-- Dragon Ripper I hope you get all the drops you need from Lao onyour first time hunting him, since his SA, new to this game, is quite a powerhouse in its own right. The competition between this and Elder Axe is somewhat close though, so even if you don’t get this SA, it’s alright.
+- **Dragon Ripper:** I hope you get all the drops you need from Lao onyour first time hunting him, since his SA, new to this game, is quite a powerhouse in its own right. The competition between this and **Elder Axe** is somewhat close though, so even if you don’t get this SA, it’s alright.
 
-- Despot’s Cloudburst If you can somehow scrape together the Rajang Hardhornsrequired to upgrade this SA, this will be the best weapon to fight Ahtal-Ka with, since it has 290 raw and a decent amount of Thunder, combined with SA. It’s even got a slot.
+- **Despot’s Cloudburst:** If you can somehow scrape together the Rajang Hardhornsrequired to upgrade this SA, this will be the best weapon to fight Ahtal-Ka with, since it has 290 raw and a decent amount of Thunder, combined with SA. It’s even got a slot.
 
-- Parting Slice Mizu’s SA is in the same boat as Zinogre’s SA, with a high amount of raw, natural White Sharpness, and a decent amount of Water. This is a solid option through G3 and G4.
+- **Parting Slice:** Mizu’s SA is in the same boat as Zinogre’s SA, with a high amount of raw, natural White Sharpness, and a decent amount of Water. This is a solid option through G3 and G4.
 
 ### Endgame SA Recommendations
 
-- Elderfrost Unleasher High raw outbalances low Sharpness when you use Sharpness +2 here. Deviant bonus is crucial to maintaining Demon Riot when you combineit with Energy Charge, so Elderfrost is generally a great choice. Run Absolute Readiness formaximum sharpness upkeep.
+- **Elderfrost Unleasher:** High raw outbalances low Sharpness when you use Sharpness +2 here. Deviant bonus is crucial to maintaining Demon Riot when you combineit with Energy Charge, so Elderfrost is generally a great choice. Run Absolute Readiness formaximum sharpness upkeep.
 
-- Anat Karnaim Ahtal-Ka’s SA is solid with 3 slots, average raw, and a bit of Purple Sharpness that you can maintain with Readiness and Razor Sharp. S+2 is optionalhere because of that. You will also miss the Deviant boost with this SA so run EnergyCharge II instead of III.
+- **Anat Karnaim:** Ahtal-Ka’s SA is solid with 3 slots, average raw, and a bit of Purple Sharpness that you can maintain with Readiness and Razor Sharp. S+2 is optionalhere because of that. You will also miss the Deviant boost with this SA so run EnergyCharge II instead of III.
 
-- Fatalis End This is Black Fatalis’s SA, upgraded from the oneyou get from mining materials at Pokke’s giant stone. Slightly above-average raw with a healthy amount of Dragon, though you need to run Sharpness +2 with this one to get a usable amount of high Sharpness.
+- **Fatalis End:** This is Black Fatalis’s SA, upgraded from the oneyou get from mining materials at Pokke’s giant stone. Slightly above-average raw with a healthy amount of Dragon, though you need to run Sharpness +2 with this one to get a usable amount of high Sharpness.
 
-- Magnastar Batis Valstrax’s SA packs Element Phial rather than PowerPhial, but is (slightly) compensated by the fact that you don’t need to run either S+2 or RazorSharp on this SA. Two slots with a high amount of Dragon is also nice. Useful for Axe Modefocus, like headlocking a Rathian.
+- **Magnastar Batis:** Valstrax’s SA packs Element Phial rather than PowerPhial, but is (slightly) compensated by the fact that you don’t need to run either S+2 or RazorSharp on this SA. Two slots with a high amount of Dragon is also nice. Useful for Axe Modefocus, like headlocking a Rathian.
 
-- Glaverno Axe Hellblade’s SA is still relevant in GU because you don’t have to run S+2 nor RS on this SA. Has a decent amount of Blast to compensate for its below-averageraw. This is more suited for longer hunt-a-thons.
+- **Glaverno Axe:** Hellblade’s SA is still relevant in GU because you don’t have to run S+2 nor RS on this SA. Has a decent amount of Blast to compensate for its below-averageraw. This is more suited for longer hunt-a-thons.
 
-Elemental SA Recommendations
+**Elemental SA Recommendations**
 
-- Rath Inferno Splitter Rathalos’s SA is the best Fire SA due to it havingthe highest raw and access to Power Phial. You’ll need S+2 to get Purple Sharpness though.
+- **Rath Inferno Splitter:** Rathalos’s SA is the best Fire SA due to it havingthe highest raw and access to Power Phial. You’ll need S+2 to get Purple Sharpness though.
 
-- Lanternlight Grave Soulseer Mizutsune’s SA is the best Water SA mostlybecause of Deviant boost, but also because of its decent stats too. All you need is S+1 here, not S+2.
+- **Lanternlight Grave:** Soulseer Mizutsune’s SA is the best Water SA mostlybecause of Deviant boost, but also because of its decent stats too. All you need is S+1 here, not S+2.
 
-- Oppressor’s Deluge Great stats across the board without sacrificing too much on either raw or element. Only needs S+1 for a decent amount of Purple.
+- **Oppressor’s Deluge:** Great stats across the board without sacrificing too much on either raw or element. Only needs S+1 for a decent amount of Purple.
 
-Status SA Recommendations Disclaimer: Status SA is particularly ineffective because it doesn’t hit often enough to apply the status. If you do use these SAs, bring out and usethat Sword Mode.
+**Status SA Recommendations:** Disclaimer: Status SA is particularly ineffective because it doesn’t hit often enough to apply the status. If you do use these SAs, bring out and usethat Sword Mode.
 
-- Dreadqueen Cleaver Deviant boost, good amount of Poison, good Sharpness.The only thing not going for this SA is the low-ish amount of raw it has, but if you’re going Poison SA, you’re probably fighting Crystalbeard or Kushala anyway, so.
+- **Dreadqueen Cleaver:** Deviant boost, good amount of Poison, good Sharpness.The only thing not going for this SA is the low-ish amount of raw it has, but if you’re going Poison SA, you’re probably fighting Crystalbeard or Kushala anyway, so.
 
-- Exoskeleton Hacker You’ll deal little damage with this SA, but you’ll actually have a chance of paralyzing the monster with this one. Triple slots and natural Purpleis okay for Status SA.
+- **Exoskeleton Hacker:** You’ll deal little damage with this SA, but you’ll actually have a chance of paralyzing the monster with this one. Triple slots and natural Purpleis okay for Status SA.
 
-- Cascade Rhipidon This is the only Sleep SA with Power Phial. That’sit. This kinda wins by default.
+- **Cascade Rhipidon:** This is the only Sleep SA with Power Phial. That’sit. This kinda wins by default.
 
 ## What Skills Should I Use?
 
@@ -105,63 +105,63 @@ We’ll go over skills and armor sets for progression in this section. SA can go
 
 ### Progression Armor Sets
 
-Low Rank (Village 1-6*, Hub 1-3*)
+**Low Rank (Village 1-6*, Hub 1-3*)**
 
-- BuJaBu Standard early-LR set for Blademasters. Grants AttackUp (L) early in the game by using alternating Bulldrome and Jaggi parts. You’ll needto gem in the rest of Attack, and you need to use the Bulldrome Cap instead of the Helm.
+- **BuJaBu:** Standard early-LR set for Blademasters. Grants AttackUp (L) early in the game by using alternating Bulldrome and Jaggi parts. You’ll needto gem in the rest of Attack, and you need to use the **Bulldrome Cap** instead of the Helm.
 
-- Ceanataur Alternative LR set that you can use on basically anyBlademaster weapon type. Has Razor Sharp and Critical Eye, so this set will be a littleless effective in terms of damage output this early in the game, but if you want a sorta-good looking set and don’t want to use BuJaBu anymore, then you can use this.
+- **Ceanataur:** Alternative LR set that you can use on basically anyBlademaster weapon type. Has Razor Sharp and Critical Eye, so this set will be a littleless effective in terms of damage output this early in the game, but if you want a sorta-good looking set and don’t want to use **BuJaBu** anymore, then you can use this.
 
-- Nargacuga An interesting alternative really only useful for non-Adept SA sets because it has Evade Extender and Critical Eye, which are both importantfor SA sets… but this is kinda too early in the game for Critical Eye to be useful, as mentioned.
+- **Nargacuga:** An interesting alternative really only useful for non-Adept SA sets because it has Evade Extender and Critical Eye, which are both importantfor SA sets… but this is kinda too early in the game for Critical Eye to be useful, as mentioned.
 
-- Rathalos Provides a variant of Attack Up and Weakness Exploit,which will boost your damage quite effectively. This will most likely take you to early High Rank, so keep and maintain this armor for a little bit.
+- **Rathalos:** Provides a variant of Attack Up and Weakness Exploit,which will boost your damage quite effectively. This will most likely take you to early High Rank, so keep and maintain this armor for a little bit.
 
-- Rathalos Mix Exchanges some points of Attack for points to Sharpness, which provides a measure of utility for Blademasters. Specifically, this set needs RathalosCap, Rathalos Mail, Ceanataur Braces, Rathalos Faulds, and Bnahabra Boots and a few decorationsto get the right skill setup, but this can be even more effective than the standard Rathalos set, especially if you plan to use the Aksa Switch.
+- **Rathalos Mix:** Exchanges some points of Attack for points to Sharpness, which provides a measure of utility for Blademasters. Specifically, this set needs **Rathalos Cap**, **Rathalos Mail**, **Ceanataur Braces**, **Rathalos Faulds**, and **Bnahabra Boots** and a few decorationsto get the right skill setup, but this can be even more effective than the standard Rathalos set, especially if you plan to use the **Aksa Switch**.
 
-High Rank (Village 7-10*, Hub 4-8*)
+**High Rank (Village 7-10*, Hub 4-8*)**
 
-- BuJaBu S An improved version of BuJaBu but with more Defensethan the Low Rank version. Doesn’t really have other advantages, so only get it if you didn’t get Rathalos armor and do not want to farm Rathalos.
+- **BuJaBu S:** An improved version of **BuJaBu** but with more Defensethan the Low Rank version. Doesn’t really have other advantages, so only get it if you didn’t get Rathalos armor and do not want to farm Rathalos.
 
-- Ceanataur S Has more points in Critical Eye compared to the LRversion and has more Defense too. Still packs Razor Sharp, so this is a solid set for Blademasters.
+- **Ceanataur S:** Has more points in Critical Eye compared to the LRversion and has more Defense too. Still packs Razor Sharp, so this is a solid set for Blademasters.
 
-- Nargacuga S Has Evade Distance, Evasion +1 (with a few decorations),and Critical Eye, which is pretty nice for SA. Don’t use Adept SA though since Evasion doesn'tstack with Adept’s triggering frames.
+- **Nargacuga S:** Has Evade Distance, Evasion +1 (with a few decorations),and Critical Eye, which is pretty nice for SA. Don’t use Adept SA though since Evasion doesn'tstack with Adept’s triggering frames.
 
-- Rathalos S More Attack and more Defense than the LR version,this set is pretty great on its own, and easily capable of taking you through the early vestiges of G-Rank.
+- **Rathalos S:** More Attack and more Defense than the LR version,this set is pretty great on its own, and easily capable of taking you through the early vestiges of G-Rank.
 
-- Rathalos Mix S This set is the same as the standard Rathalos mixset from Low Rank but with all of the parts upgraded to their respective High Rank versions. Stillgreat for the same reasons, and even better at taking you through early G-Rank.
+- **Rathalos Mix S:** This set is the same as the standard Rathalos mixset from Low Rank but with all of the parts upgraded to their respective High Rank versions. Stillgreat for the same reasons, and even better at taking you through early G-Rank.
 
-- Silver Sol If you somehow managed to get through High Rank withoutgetting Rathalos S, this is a good alternative. Packs Weakness Exploit and Critical Boost,which grants an instant 20% on-average damage boost when you hit weakspots, but you have to suffer through Silver Rathalos to get it, so.
+- **Silver Sol:** If you somehow managed to get through High Rank withoutgetting **Rathalos S**, this is a good alternative. Packs Weakness Exploit and Critical Boost,which grants an instant 20% on-average damage boost when you hit weakspots, but you have to suffer through Silver Rathalos to get it, so.
 
-- Hayasol The legendary mixset from Gen is great as a progression set, so long as you have the required charm and the ability to get both the HayabusaFeather and to defeat the extremely-hard event Hyper Silver Rathalos. More oftenthan not though only people who transferred their end-game character from Gen will use this as progression. If you do so though, this can take you all the way through Ahtal Ka.
+- **Hayasol:** The legendary mixset from Gen is great as a progression set, so long as you have the required charm and the ability to get both the **Hayabusa Feather** and to defeat the extremely-hard event Hyper Silver Rathalos. More oftenthan not though only people who transferred their end-game character from Gen will use this as progression. If you do so though, this can take you all the way through Ahtal Ka.
 
-G-Rank (Hub G1-G4*)
+**G-Rank (Hub G1-G4*)**
 
-- Ceanataur X/GX/XR Depending on the variant, you’ll get one of these 3 sets in G2 and G3, and it’s a great set to take you through the remainder of G2 and partway through G3. It’s got lots of Critical Eye and still has Razor Sharp, so it’s perfect for takingup to G-Rank Defense properly.
+- **Ceanataur X/GX/XR:** Depending on the variant, you’ll get one of these 3 sets in G2 and G3, and it’s a great set to take you through the remainder of G2 and partway through G3. It’s got lots of Critical Eye and still has Razor Sharp, so it’s perfect for takingup to G-Rank Defense properly.
 
-- Nargacuga X A simple upgrade from Narga S with more points inExpert and Evasion for your evasion needs. Remember to only use this with non-Adept SAsets, as Adept won’t benefit from the Evasion boosts.
+- **Nargacuga X:** A simple upgrade from **Narga S** with more points inExpert and Evasion for your evasion needs. Remember to only use this with non-Adept SAsets, as Adept won’t benefit from the Evasion boosts.
 
-- Rathalos X Rathalos X packs more points in Attack and Tenderizer as well as points in Earplugs, which can be useful at times. This set will be the last one you make before Ahtal-Ka in all likelihood.
+- **Rathalos X:** Rathalos X packs more points in Attack and Tenderizer as well as points in Earplugs, which can be useful at times. This set will be the last one you make before Ahtal-Ka in all likelihood.
 
-- Rathalos X Mixset Sacrifices the ability to get Earplugs but grantsyou more Blademaster-relevant skills like Attack Up (L), Weakness Exploit, and Razor Sharp.Composed of Rathalos X/Rathalos X/Rathalos X/Vaik X/Bnahabra X.
+- **Rathalos X Mixset:** Sacrifices the ability to get Earplugs but grantsyou more Blademaster-relevant skills like Attack Up (L), Weakness Exploit, and Razor Sharp.Composed of **Rathalos X/Rathalos X/Rathalos X/Vaik X/Bnahabra X**.
 
-- Jho Cena The legendary Jho Cena provides Sharpness +2 and RazorSharp at base, without charms or decorations. S+2 and RS isn’t quite required for mostSAs, but if you plan on using Elderfrost’s SA then this is a set to shoot for.
+- **Jho Cena:** The legendary Jho Cena provides Sharpness +2 and RazorSharp at base, without charms or decorations. S+2 and RS isn’t quite required for mostSAs, but if you plan on using Elderfrost’s SA then this is a set to shoot for.
 
 ### Skill Recommendations
 
-- Weakness Exploit This is a classic damage-boosting skill, where if you hit weakspots your Affinity rises by 50%, which is a 12.5% boost to your damage! SA is kind of a pro at hitting weakspots with Sword Mode, since your strikes are so precise and very vertical, so there’s little chance you’ll miss the hitzone you’re targeting.
+- **Weakness Exploit:** This is a classic damage-boosting skill, where if you hit weakspots your Affinity rises by 50%, which is a 12.5% boost to your damage! SA is kind of a pro at hitting weakspots with Sword Mode, since your strikes are so precise and very vertical, so there’s little chance you’ll miss the hitzone you’re targeting.
 
-- Razor Sharp Being a Blademaster weapon, Razor Sharp is alwaysnice to prolong your sharpness bar and prevent dropping into lower levels of sharpness. SA may only be faster than GS, but swinging that sword around will eat your sharpness somewhat quickly. That, and Readiness really helps with managing Sharpness.
+- **Razor Sharp:** Being a Blademaster weapon, Razor Sharp is alwaysnice to prolong your sharpness bar and prevent dropping into lower levels of sharpness. SA may only be faster than GS, but swinging that sword around will eat your sharpness somewhat quickly. That, and Readiness really helps with managing Sharpness.
 
-- Critical Boost Stack Critical Boost with Weakness Exploit to geta further 7.5% damage boost at base! This is a pretty obvious choice if you even think about taking Weakness Exploit, which you should most of the time.
+- **Critical Boost:** Stack Critical Boost with Weakness Exploit to geta further 7.5% damage boost at base! This is a pretty obvious choice if you even think about taking Weakness Exploit, which you should most of the time.
 
-- Sharpness +2 Required for some SAs, not so much for others. Ifyou’re looking at a particular SA and wondering whether or not S+2 is useful, look at the Sharpness Gauges. If it gains White or Purple, like Elderfrost does, then this is great.If with Sharpness +1 you get a solid chunk of Purple to work with, then you just need Sharpness +1. And obviously if you have a full sharpness bar or if you don’t get a higher sharpness grade than White with S+2, don’t take this.
+- **Sharpness +2:** Required for some SAs, not so much for others. Ifyou’re looking at a particular SA and wondering whether or not S+2 is useful, look at the Sharpness Gauges. If it gains White or Purple, like Elderfrost does, then this is great.If with Sharpness +1 you get a solid chunk of Purple to work with, then you just need Sharpness +1. And obviously if you have a full sharpness bar or if you don’t get a higher sharpness grade than White with S+2, don’t take this.
 
-- Critical Eye +1/2/3 More Affinity is more damage, and you really can’t say no to more damage, right? Furthermore, crits in Sword Mode will benefit offof Power Phial, making them extra-sweet.
+- **Critical Eye +1/2/3:** More Affinity is more damage, and you really can’t say no to more damage, right? Furthermore, crits in Sword Mode will benefit offof Power Phial, making them extra-sweet.
 
-- Challenger +2 If you can’t fit anything of relevance on your armor set, then this is the skill to go for. Especially useful if your SA doesn’t need S+2, since you can devote those 15 points to something else. Plus the monster is nearly always gonna be enraged in G-Rank, so this is a solid pick nevertheless.
+- **Challenger +2:** If you can’t fit anything of relevance on your armor set, then this is the skill to go for. Especially useful if your SA doesn’t need S+2, since you can devote those 15 points to something else. Plus the monster is nearly always gonna be enraged in G-Rank, so this is a solid pick nevertheless.
 
-- Evade Extender Very useful for SA, as the sheath time is very lengthy, and should be avoided. This is mainly used to cover additional distance with your forward rolls to close the gap between you and the monster, but the sidehops also get extra-hoppy, letting you hop from the monster’s head to their sides easily.
+- **Evade Extender:** Very useful for SA, as the sheath time is very lengthy, and should be avoided. This is mainly used to cover additional distance with your forward rolls to close the gap between you and the monster, but the sidehops also get extra-hoppy, letting you hop from the monster’s head to their sides easily.
 
-- Evasion +1 Sometimes useful to open up additional windows of opportunity on monsters, especially since you’re rolling all the time. A word of warning though, it’s discouraged to run both this and Evade Extender at the same time, and both skillscan easily make you dependent on them, so use sparingly.
+- **Evasion +1:** Sometimes useful to open up additional windows of opportunity on monsters, especially since you’re rolling all the time. A word of warning though, it’s discouraged to run both this and Evade Extender at the same time, and both skillscan easily make you dependent on them, so use sparingly.
 
 ## Final Thoughts
 

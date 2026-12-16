@@ -95,7 +95,9 @@ Archdemon Mode:
 
 - Después de Arch Jumping Slashes, X - Demon Jumping Finisher - (16% * 2) + (10% * 2) + (7% * 2) = 66% damage / 6 hits
 
-Guild Style es el estilo clásico de Dual Blades con todas las mejoras que recibió en MH4U. Puede cargar la Demon Gauge con relativa rapidez mediante Whirling Dervish y Demon Dances, y puede usar Archdemon Mode para maniobrar alrededor del monstruo fácilmente. Este estilo palidece en comparación con los estilos más llamativos, como Adept o Striker, pero Guild DBs es sólido para aprender. Hunter Arts recomendados:
+Guild Style es el estilo clásico de Dual Blades con todas las mejoras que recibió en MH4U. Puede cargar la Demon Gauge con relativa rapidez mediante Whirling Dervish y Demon Dances, y puede usar Archdemon Mode para maniobrar alrededor del monstruo fácilmente. Este estilo palidece en comparación con los estilos más llamativos, como Adept o Striker, pero Guild DBs es sólido para aprender.
+
+**Hunter Arts recomendados:**
 
 - Absolute Readiness
 
@@ -129,7 +131,9 @@ Archdemon Mode:
 
 - No se puede entrar debido a la eliminación de la Demon Gauge.
 
-Striker Style pone todo tu poder detrás de Demon Mode a cambio de sacrificar la utilidad y velocidad de Archdemon Mode. Aunque puede que extrañes Archdemon Mode, abusar de Mega Dash Juices te permitirá permanecer en Demon Mode siempre que no recibas un golpe ni te afecte el monstruo de ninguna otra manera. Por extensión, Striker Style también tiene un aumento de poder significativo debido a que Demon Mode te otorga más daño. Hunter Arts recomendados:
+Striker Style pone todo tu poder detrás de Demon Mode a cambio de sacrificar la utilidad y velocidad de Archdemon Mode. Aunque puede que extrañes Archdemon Mode, abusar de Mega Dash Juices te permitirá permanecer en Demon Mode siempre que no recibas un golpe ni te afecte el monstruo de ninguna otra manera. Por extensión, Striker Style también tiene un aumento de poder significativo debido a que Demon Mode te otorga más daño.
+
+**Hunter Arts recomendados:**
 
 - Absolute Readiness
 
@@ -173,7 +177,9 @@ Archdemon Mode:
 
 - Después de Aerial Arch Upslashes, X - Aerial Arch Downslashes - (16% * 2) + (9% * 2) + (7% * 2) = 56% damage / 6 hits
 
-Aerial Style es muy de nicho, aunque cumple bien con su nicho. Aerial Dual Blades te permite spamear saltos sobre el monstruo infligiendo golpes al subir y al bajar de manera extremadamente efectiva, aunque a costa de perder concentración de daño en un único punto débil y con el riesgo de consumir toda tu Stamina extremadamente rápido. Hunter Arts recomendados:
+Aerial Style es muy de nicho, aunque cumple bien con su nicho. Aerial Dual Blades te permite spamear saltos sobre el monstruo infligiendo golpes al subir y al bajar de manera extremadamente efectiva, aunque a costa de perder concentración de daño en un único punto débil y con el riesgo de consumir toda tu Stamina extremadamente rápido.
+
+**Hunter Arts recomendados:**
 
 - Absolute Readiness
 
@@ -207,7 +213,9 @@ Archdemon Mode:
 
 - Después de aterrizar de Adept Arch Dodge - Adept Arch Dashes
 
-Adept Style no está tan roto como antes porque ahora tienes que mantener la Demon Gauge entrando realmente en Demon Mode, pero sigue siendo una fuerza a tener en cuenta. Los Adept Dodges conectarán automáticamente con el monstruo la mayoría de las veces ya que contraatacas de forma automática, y los Demon Dashes posteriores otorgan invulnerabilidad completa, brindando protección contra ataques multigolpe. Incluso puedes cancelar los dashes en cualquier momento presionando X antes de realizar uno, así que puedes encadenar varios Adept Dodges seguidos. Verdaderamente una combinación de arma/estilo de alto techo de habilidad. Hunter Arts recomendados:
+Adept Style no está tan roto como antes porque ahora tienes que mantener la Demon Gauge entrando realmente en Demon Mode, pero sigue siendo una fuerza a tener en cuenta. Los Adept Dodges conectarán automáticamente con el monstruo la mayoría de las veces ya que contraatacas de forma automática, y los Demon Dashes posteriores otorgan invulnerabilidad completa, brindando protección contra ataques multigolpe. Incluso puedes cancelar los dashes en cualquier momento presionando X antes de realizar uno, así que puedes encadenar varios Adept Dodges seguidos. Verdaderamente una combinación de arma/estilo de alto techo de habilidad.
+
+**Hunter Arts recomendados:**
 
 - Absolute Readiness / Wolf’s Maw III
 
@@ -247,7 +255,9 @@ Mientras Valor Mode está activo:
 
 - Después de Valor Sheath, X - Valor Whirling Dervish - (5% * 4) + (10% * 2) = 40% damage / 6 hits
 
-Valor Style pone el enfoque en Archdemon Mode, ya que obtienes sus ataques cuando llenas la Valor Gauge. Sin embargo, en lugar de poder rellenar la Demon Gauge, obtienes acceso al Demon Run, que te permite restaurar Sharpness y contraatacar al mismo tiempo, así como al True Demon Dance, que inflige más daño que el Demon Dance estándar. Úsalo si no te importa no tener Demon Mode. Hunter Arts recomendados:
+Valor Style pone el enfoque en Archdemon Mode, ya que obtienes sus ataques cuando llenas la Valor Gauge. Sin embargo, en lugar de poder rellenar la Demon Gauge, obtienes acceso al Demon Run, que te permite restaurar Sharpness y contraatacar al mismo tiempo, así como al True Demon Dance, que inflige más daño que el Demon Dance estándar. Úsalo si no te importa no tener Demon Mode.
+
+**Hunter Arts recomendados:**
 
 - Absolute Readiness / Wolf’s Maw III
 
@@ -287,7 +297,9 @@ Archdemon Mode:
 
 - Para cargar la Alchemy Gauge más rápido, realiza Hurricane Dance.
 
-El atractivo principal de Alchemy Style es el Alchemy Barrel. Este estilo elimina todas las formas de Whirling Dervish, haciendo que este estilo sea equivalente a las DBs clásicas de 3U. Si puedes arreglártelas sin el Whirling Dervish, este estilo está... ¿aceptable? Definitivamente hay menos libertad al momento de realizar ataques en Archdemon Mode, ya que básicamente quieres evitar cualquier cosa que tenga que ver con el botón A. Me cuesta recomendar este estilo hoy en día a cualquiera que valore aunque sea un poco el Whirling Dervish. Hunter Arts recomendados:
+El atractivo principal de Alchemy Style es el Alchemy Barrel. Este estilo elimina todas las formas de Whirling Dervish, haciendo que este estilo sea equivalente a las DBs clásicas de 3U. Si puedes arreglártelas sin el Whirling Dervish, este estilo está... ¿aceptable? Definitivamente hay menos libertad al momento de realizar ataques en Archdemon Mode, ya que básicamente quieres evitar cualquier cosa que tenga que ver con el botón A. Me cuesta recomendar este estilo hoy en día a cualquiera que valore aunque sea un poco el Whirling Dervish.
+
+**Hunter Arts recomendados:**
 
 - Absolute Readiness (SP)
 

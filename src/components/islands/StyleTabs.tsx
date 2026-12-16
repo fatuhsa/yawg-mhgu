@@ -48,7 +48,7 @@ export function StyleTabs({
   if (sections.length === 0) {
     return (
       <div
-        className="prose prose-neutral dark:prose-invert max-w-none break-words"
+        className="prose prose-neutral dark:prose-invert yawg-prose max-w-none break-words"
         dangerouslySetInnerHTML={{ __html: introHtml }}
       />
     );
@@ -58,13 +58,15 @@ export function StyleTabs({
     <div className="space-y-5">
       {introHtml && (
         <div
-          className="prose prose-neutral dark:prose-invert max-w-none break-words"
+          className="prose prose-neutral dark:prose-invert yawg-prose max-w-none break-words"
           dangerouslySetInnerHTML={{ __html: introHtml }}
         />
       )}
 
-      <div className="flex items-center justify-between gap-3">
-        <h2 className="text-lg sm:text-xl font-semibold tracking-tight">{headingLabel}</h2>
+      <div className="flex items-center justify-between gap-3 pt-1">
+        <h2 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground">
+          {headingLabel}
+        </h2>
         <Button
           variant={compareAll ? 'default' : 'outline'}
           size="sm"
@@ -86,12 +88,15 @@ export function StyleTabs({
       </div>
 
       {compareAll ? (
-        <div className="grid grid-cols-1 gap-4">
+        <div className="grid grid-cols-1 gap-5">
           {sections.map((sec) => (
-            <Card key={sec.id} id={sec.id}>
-              <CardHeader className="border-b pb-3">
-                <div className="flex flex-wrap items-center gap-2">
-                  <CardTitle className="text-lg text-primary">{sec.title}</CardTitle>
+            <Card key={sec.id} id={sec.id} className="overflow-hidden">
+              <CardHeader className="border-b bg-muted/30 px-5 py-3.5">
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <span className="h-4 w-1 rounded-full bg-primary shrink-0" aria-hidden="true" />
+                  <CardTitle className="text-base sm:text-lg font-bold tracking-tight text-foreground">
+                    {sec.title}
+                  </CardTitle>
                   {sec.isMod && (
                     <Badge variant="secondary" className="gap-1 text-[11px]">
                       <Sparkles className="h-3 w-3 text-primary" />
@@ -100,9 +105,9 @@ export function StyleTabs({
                   )}
                 </div>
               </CardHeader>
-              <CardContent className="pt-4">
+              <CardContent className="px-5 py-5">
                 <div
-                  className="prose prose-neutral dark:prose-invert max-w-none break-words"
+                  className="prose prose-neutral dark:prose-invert yawg-prose yawg-prose-card max-w-none break-words"
                   dangerouslySetInnerHTML={{ __html: sec.html }}
                 />
               </CardContent>
@@ -121,10 +126,13 @@ export function StyleTabs({
           </TabsList>
           {sections.map((sec) => (
             <TabsContent key={sec.id} value={sec.id}>
-              <Card id={sec.id}>
-                <CardHeader className="border-b pb-3">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <CardTitle className="text-lg sm:text-xl text-primary">{sec.title}</CardTitle>
+              <Card id={sec.id} className="overflow-hidden">
+                <CardHeader className="border-b bg-muted/30 px-5 py-3.5 sm:px-6 sm:py-4">
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <span className="h-4 w-1 rounded-full bg-primary shrink-0" aria-hidden="true" />
+                    <CardTitle className="text-lg sm:text-xl font-bold tracking-tight text-foreground">
+                      {sec.title}
+                    </CardTitle>
                     {sec.isMod && (
                       <Badge variant="secondary" className="gap-1 text-[11px]">
                         <Sparkles className="h-3 w-3 text-primary" />
@@ -133,9 +141,9 @@ export function StyleTabs({
                     )}
                   </div>
                 </CardHeader>
-                <CardContent className="pt-4 sm:pt-5">
+                <CardContent className="px-5 py-5 sm:px-6 sm:py-6">
                   <div
-                    className="prose prose-neutral dark:prose-invert max-w-none break-words"
+                    className="prose prose-neutral dark:prose-invert yawg-prose yawg-prose-card max-w-none break-words"
                     dangerouslySetInnerHTML={{ __html: sec.html }}
                   />
                 </CardContent>

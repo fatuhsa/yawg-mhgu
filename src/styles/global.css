@@ -23,6 +23,9 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-editorial-positive: var(--editorial-positive);
+  --color-editorial-warning: var(--editorial-warning);
+  --color-editorial-info: var(--editorial-info);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -37,41 +40,55 @@
   --card-foreground: oklch(0.145 0.015 260);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0.015 260);
-  --primary: oklch(0.62 0.16 68);
+  --primary: oklch(0.545 0.15 66);
   --primary-foreground: oklch(0.99 0.002 247);
   --secondary: oklch(0.955 0.008 260);
   --secondary-foreground: oklch(0.22 0.015 260);
   --muted: oklch(0.955 0.008 260);
-  --muted-foreground: oklch(0.48 0.018 260);
+  --muted-foreground: oklch(0.46 0.018 260);
   --accent: oklch(0.95 0.012 260);
   --accent-foreground: oklch(0.18 0.015 260);
-  --destructive: oklch(0.577 0.245 27.325);
+  --destructive: oklch(0.56 0.22 27);
   --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.90 0.008 260);
-  --input: oklch(0.90 0.008 260);
-  --ring: oklch(0.62 0.16 68);
+  --border: oklch(0.895 0.008 260);
+  --input: oklch(0.895 0.008 260);
+  --ring: oklch(0.545 0.15 66);
+
+  /* Editorial semantic tokens (light mode — WCAG AA/AAA verified) */
+  --editorial-body: oklch(0.245 0.014 260);
+  --editorial-surface: oklch(0.968 0.005 260);
+  --editorial-positive: oklch(0.46 0.13 155);
+  --editorial-warning: oklch(0.54 0.155 46);
+  --editorial-info: oklch(0.48 0.12 242);
 }
 
 .dark {
   --background: oklch(0.13 0.012 260);
-  --foreground: oklch(0.94 0.008 260);
+  --foreground: oklch(0.95 0.006 260);
   --card: oklch(0.165 0.014 260);
-  --card-foreground: oklch(0.94 0.008 260);
+  --card-foreground: oklch(0.95 0.006 260);
   --popover: oklch(0.165 0.014 260);
-  --popover-foreground: oklch(0.94 0.008 260);
-  --primary: oklch(0.77 0.15 72);
+  --popover-foreground: oklch(0.95 0.006 260);
+  --primary: oklch(0.77 0.145 72);
   --primary-foreground: oklch(0.14 0.015 260);
   --secondary: oklch(0.21 0.015 260);
   --secondary-foreground: oklch(0.92 0.008 260);
-  --muted: oklch(0.21 0.015 260);
-  --muted-foreground: oklch(0.67 0.015 260);
+  --muted: oklch(0.20 0.014 260);
+  --muted-foreground: oklch(0.68 0.014 260);
   --accent: oklch(0.23 0.018 260);
   --accent-foreground: oklch(0.95 0.008 260);
-  --destructive: oklch(0.65 0.21 25);
+  --destructive: oklch(0.66 0.20 25);
   --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.25 0.016 260);
-  --input: oklch(0.25 0.016 260);
-  --ring: oklch(0.77 0.15 72);
+  --border: oklch(0.255 0.016 260);
+  --input: oklch(0.255 0.016 260);
+  --ring: oklch(0.77 0.145 72);
+
+  /* Editorial semantic tokens (dark mode — restrained, high contrast) */
+  --editorial-body: oklch(0.845 0.008 260);
+  --editorial-surface: oklch(0.175 0.014 260);
+  --editorial-positive: oklch(0.74 0.125 155);
+  --editorial-warning: oklch(0.77 0.14 55);
+  --editorial-info: oklch(0.74 0.115 238);
 }
 
 @layer base {
@@ -81,10 +98,358 @@
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
   }
   body {
     @apply bg-background text-foreground antialiased selection:bg-primary/20 selection:text-foreground overflow-x-hidden;
   }
+}
+
+/* ==========================================================================
+   YAWG Editorial Documentation Prose
+   Designed as a structured, restrained MHGU technical field manual.
+   ========================================================================== */
+.yawg-prose {
+  --tw-prose-body: var(--editorial-body);
+  --tw-prose-headings: var(--foreground);
+  --tw-prose-lead: var(--muted-foreground);
+  --tw-prose-links: var(--primary);
+  --tw-prose-bold: var(--foreground);
+  --tw-prose-counters: var(--primary);
+  --tw-prose-bullets: color-mix(in oklch, var(--primary) 62%, var(--muted-foreground));
+  --tw-prose-hr: var(--border);
+  --tw-prose-quotes: var(--editorial-body);
+  --tw-prose-quote-borders: var(--primary);
+  --tw-prose-captions: var(--muted-foreground);
+  --tw-prose-code: var(--foreground);
+  --tw-prose-th-borders: var(--border);
+  --tw-prose-td-borders: color-mix(in oklch, var(--border) 65%, transparent);
+
+  color: var(--editorial-body);
+  font-size: 0.96875rem;
+  line-height: 1.74;
+  letter-spacing: -0.003em;
+}
+
+@media (min-width: 640px) {
+  .yawg-prose {
+    font-size: 1rem;
+    line-height: 1.76;
+  }
+}
+
+/* Level 2 — Major Guide Sections */
+.yawg-prose h2 {
+  scroll-margin-top: 5.5rem;
+  margin-top: 2.75rem;
+  margin-bottom: 1.1rem;
+  padding-left: 0.75rem;
+  padding-bottom: 0.55rem;
+  border-left: 3px solid var(--primary);
+  border-bottom: 1px solid var(--border);
+  font-size: 1.325rem;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--foreground);
+}
+
+@media (min-width: 640px) {
+  .yawg-prose h2 {
+    font-size: 1.475rem;
+  }
+}
+
+.yawg-prose > h2:first-child {
+  margin-top: 0.25rem;
+}
+
+/* Level 3 — Subsections (Mechanics, Arts, Build Groups) */
+.yawg-prose h3 {
+  scroll-margin-top: 5.5rem;
+  margin-top: 2.1rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.1rem;
+  line-height: 1.35;
+  font-weight: 650;
+  letter-spacing: -0.014em;
+  color: var(--foreground);
+}
+
+@media (min-width: 640px) {
+  .yawg-prose h3 {
+    font-size: 1.1875rem;
+  }
+}
+
+.yawg-prose h2 + h3 {
+  margin-top: 1.25rem;
+}
+
+/* Level 4 — Minor Subheadings */
+.yawg-prose h4 {
+  scroll-margin-top: 5.5rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  font-weight: 650;
+  letter-spacing: 0.005em;
+  color: var(--primary);
+}
+
+/* Standalone bold tier/group labels (e.g. **Low Rank (...)**, **Fire:**, **Weapons:**) */
+.yawg-prose > p:has(> strong:only-child) {
+  margin-top: 1.65rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  letter-spacing: 0.015em;
+}
+
+.yawg-prose > p:has(> strong:only-child) > strong {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.yawg-prose h2 + p:has(> strong:only-child),
+.yawg-prose h3 + p:has(> strong:only-child) {
+  margin-top: 0.85rem;
+}
+
+/* Body paragraphs */
+.yawg-prose p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.yawg-prose p:last-child {
+  margin-bottom: 0;
+}
+
+/* Strategic bold emphasis — crisp weight + full foreground contrast */
+.yawg-prose strong {
+  font-weight: 650;
+  color: var(--foreground);
+}
+
+/* Links */
+.yawg-prose a {
+  color: var(--primary);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in oklch, var(--primary) 42%, transparent);
+  text-underline-offset: 3px;
+  transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+
+.yawg-prose a:hover {
+  text-decoration-color: var(--primary);
+}
+
+/* Lists & Hierarchy */
+.yawg-prose ul,
+.yawg-prose ol {
+  margin-top: 0.5rem;
+  margin-bottom: 1.35rem;
+  padding-left: 1.35rem;
+}
+
+.yawg-prose li {
+  margin-top: 0.45rem;
+  margin-bottom: 0.45rem;
+  padding-left: 0.2rem;
+}
+
+.yawg-prose li > p {
+  margin-top: 0.25rem;
+  margin-bottom: 0.4rem;
+}
+
+/* Leading bold label in weapon/armor/skill/mechanic bullets */
+.yawg-prose li > strong:first-child,
+.yawg-prose li > p:first-child > strong:first-child {
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+/* Ordered list markers with aligned numerals */
+.yawg-prose ol > li::marker {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--primary);
+}
+
+.yawg-prose ul > li::marker {
+  color: color-mix(in oklch, var(--primary) 65%, var(--muted-foreground));
+}
+
+/* Nested lists: recessed visual rail + tighter spacing */
+.yawg-prose ul ul,
+.yawg-prose ol ul,
+.yawg-prose ul ol,
+.yawg-prose ol ol {
+  margin-top: 0.35rem;
+  margin-bottom: 0.5rem;
+  padding-left: 1.15rem;
+  border-left: 1px solid var(--border);
+  font-size: 0.94em;
+  color: var(--muted-foreground);
+}
+
+.yawg-prose ul ul li,
+.yawg-prose ol ul li {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+/* Inline code / button inputs / numeric values */
+.yawg-prose :not(pre) > code {
+  font-size: 0.84em;
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+  color: var(--foreground);
+  background-color: var(--editorial-surface);
+  border: 1px solid var(--border);
+  border-radius: 0.3rem;
+  padding: 0.1rem 0.38rem;
+  white-space: nowrap;
+}
+
+.yawg-prose :not(pre) > code::before,
+.yawg-prose :not(pre) > code::after {
+  content: none;
+}
+
+/* Field-Manual Callout (Blockquote) */
+.yawg-prose blockquote {
+  margin-top: 1.25rem;
+  margin-bottom: 1.35rem;
+  padding: 0.875rem 1.1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--primary);
+  background-color: var(--editorial-surface);
+  font-style: normal;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--editorial-body);
+}
+
+.yawg-prose blockquote p:first-of-type::before,
+.yawg-prose blockquote p:last-of-type::after {
+  content: none;
+}
+
+.yawg-prose blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+/* Semantic Callout Utilities (available for structured notices) */
+.yawg-callout {
+  margin-block: 1.25rem;
+  padding: 0.875rem 1.1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  border-left-width: 3px;
+  background-color: var(--editorial-surface);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}
+
+.yawg-callout-info {
+  border-left-color: var(--editorial-info);
+}
+
+.yawg-callout-tip {
+  border-left-color: var(--editorial-positive);
+}
+
+.yawg-callout-warning {
+  border-left-color: var(--editorial-warning);
+}
+
+.yawg-callout-example {
+  border-left-color: var(--muted-foreground);
+  color: var(--muted-foreground);
+}
+
+/* Tables — Field-Manual Data Reference with Mobile Horizontal Scroll */
+.yawg-prose .yawg-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 1.15rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.yawg-prose table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+
+.yawg-prose thead {
+  background-color: var(--editorial-surface);
+}
+
+.yawg-prose thead th {
+  padding: 0.625rem 0.875rem;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted-foreground);
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.yawg-prose tbody td {
+  padding: 0.6rem 0.875rem;
+  color: var(--editorial-body);
+  border-bottom: 1px solid color-mix(in oklch, var(--border) 60%, transparent);
+  vertical-align: top;
+}
+
+.yawg-prose tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.yawg-prose tbody tr:nth-child(even) td {
+  background-color: color-mix(in oklch, var(--editorial-surface) 55%, transparent);
+}
+
+.yawg-prose tbody tr:hover td {
+  background-color: color-mix(in oklch, var(--accent) 55%, transparent);
+}
+
+.yawg-prose tbody td:first-child {
+  font-weight: 650;
+  color: var(--foreground);
+  white-space: nowrap;
+}
+
+/* Horizontal Rules */
+.yawg-prose hr {
+  margin-top: 2.25rem;
+  margin-bottom: 2.25rem;
+  border-color: var(--border);
+}
+
+/* Compact prose variant inside StyleTabs cards */
+.yawg-prose-card > p:first-child {
+  margin-top: 0;
+}
+
+.yawg-prose-card h4:first-child {
+  margin-top: 0;
 }
 
 .no-scrollbar::-webkit-scrollbar {

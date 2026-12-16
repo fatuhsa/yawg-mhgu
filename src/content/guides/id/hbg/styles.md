@@ -41,7 +41,9 @@ Dua slot Hunter Art (1 SP Art). Memiliki kekuatan Siege sekaligus fleksibilitas 
 
 - Di udara, A - Jumping Shot
 
-Guild Style adalah gameplay HBG dasarmu, di mana kamu bisa bermain dengan atau tanpa Siege. Secara umum, Siege biasanya tidak digunakan karena pada dasarnya memotong kemampuanmu untuk menghindar, dan monster bisa dengan mudah mengakali pergerakanmu dengan hampir serangan apa saja. Rekomendasi Hunter Arts:
+Guild Style adalah gameplay HBG dasarmu, di mana kamu bisa bermain dengan atau tanpa Siege. Secara umum, Siege biasanya tidak digunakan karena pada dasarnya memotong kemampuanmu untuk menghindar, dan monster bisa dengan mudah mengakali pergerakanmu dengan hampir serangan apa saja.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Evasion
 
@@ -53,7 +55,9 @@ Guild Style adalah gameplay HBG dasarmu, di mana kamu bisa bermain dengan atau t
 
 - Tidak bisa Siege.
 
-Striker Style sering dikutip memiliki ‘semua sisi negatif dari Limiter Removal tanpa satu pun keuntungannya’, dan sejujurnya, itu memang benar. Namun, jika kamu memang tidak berencana melakukan Siege sejak awal, Striker adalah pilihan yang bagus. Atau setidaknya dulu begitu, sampai Alchemy HBG hadir dan pada dasarnya melakukan hal yang sama. Rekomendasi Hunter Arts:
+Striker Style sering dikutip memiliki ‘semua sisi negatif dari Limiter Removal tanpa satu pun keuntungannya’, dan sejujurnya, itu memang benar. Namun, jika kamu memang tidak berencana melakukan Siege sejak awal, Striker adalah pilihan yang bagus. Atau setidaknya dulu begitu, sampai Alchemy HBG hadir dan pada dasarnya melakukan hal yang sama.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Evasion
 
@@ -81,7 +85,9 @@ Striker Style sering dikutip memiliki ‘semua sisi negatif dari Limiter Removal
 
 - Setelah Aerial Hop dan setelah menyentuh tanah, X - Siege (Mengarah ke arah monster, atau ke arah mana pun jika kamu menggerakkan Control Stick.)
 
-Aerial Style itu meme. Kamu tidak bisa membidik shot secara presisi, yang membunuh output damage kamu, terutama pada monster dengan weakspot yang spesifik. Kamu masih bisa Siege secara normal, tapi sebaiknya kamu mainkan Style lain saja. Rekomendasi Hunter Arts:
+Aerial Style itu meme. Kamu tidak bisa membidik shot secara presisi, yang membunuh output damage kamu, terutama pada monster dengan weakspot yang spesifik. Kamu masih bisa Siege secara normal, tapi sebaiknya kamu mainkan Style lain saja.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -99,7 +105,9 @@ Aerial Style itu meme. Kamu tidak bisa membidik shot secara presisi, yang membun
 
 - Setelah Power Load, X - Siege
 
-Adept Style itu seperti mini-Valor jika Valor HBG terlalu sulit untukmu. :( Style ini memberikan banyak perlindungan, selama kamu mengatur waktu Adept Dodge dengan tepat. Jika gagal, kamu akan membutuhkan waktu ekstra untuk pulih. Rekomendasi Hunter Arts:
+Adept Style itu seperti mini-Valor jika Valor HBG terlalu sulit untukmu. :( Style ini memberikan banyak perlindungan, selama kamu mengatur waktu Adept Dodge dengan tepat. Jika gagal, kamu akan membutuhkan waktu ekstra untuk pulih.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Readiness
 
@@ -127,7 +135,9 @@ Adept Style itu seperti mini-Valor jika Valor HBG terlalu sulit untukmu. :( Styl
 
 - Saat melakukan Power Run, B - Cancel Run
 
-Valor Style merusak keseimbangan game. Rekomendasi Hunter Arts:
+Valor Style merusak keseimbangan game.
+
+**Rekomendasi Hunter Arts:**
 
 - Mass Combiner / Absolute Readiness
 
@@ -147,7 +157,9 @@ Valor Style merusak keseimbangan game. Rekomendasi Hunter Arts:
 
 - Untuk mengisi Alchemy Barrel lebih cepat, daratkan shot di Critical Distance.
 
-Alchemy Style pada dasarnya adalah versi lebih baik dari Striker Style, semata-mata karena adanya barrel dan Reload Speed yang lebih cepat. Rekomendasi Hunter Arts:
+Alchemy Style pada dasarnya adalah versi lebih baik dari Striker Style, semata-mata karena adanya barrel dan Reload Speed yang lebih cepat.
+
+**Rekomendasi Hunter Arts:**
 
 - Absolute Evasion (SP)
 

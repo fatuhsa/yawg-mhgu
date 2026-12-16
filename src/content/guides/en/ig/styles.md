@@ -69,7 +69,9 @@ Two Hunter Art slots (1 SP Art), infinite combo enabled.
 
 - Midair X - Double Jumping Strikes - 17% + 7% = 24% damage / 2 hits
 
-Guild Style is the classical powerhouse of all of the IG styles featuring everything you need on IG without frills or gimmicks. You can execute the infinite combo as much as you want, so long as you have Red Extract. It also provides a fair amount ofmobility by giving you purely vertical vaults and the ability to side roll quickly out of most attacks, letting you be aggressive. Recommended Hunter Arts:
+Guild Style is the classical powerhouse of all of the IG styles featuring everything you need on IG without frills or gimmicks. You can execute the infinite combo as much as you want, so long as you have Red Extract. It also provides a fair amount ofmobility by giving you purely vertical vaults and the ability to side roll quickly out of most attacks, letting you be aggressive.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -105,7 +107,9 @@ Downed Monster Finisher X, X, A, A, Side B. A good way to end off the infinite c
 
 - Second Slam, Forward X -Long Swipes
 
-Striker Style is underwhelming as heck, since it loses the traditional infinite combo in exchange for a mediocre HA slot. Sure you can perform a ghetto versionof the infinite combo, but it moves you forward a bunch and takes longer to execute compared to the traditional one. Recommended Hunter Arts:
+Striker Style is underwhelming as heck, since it loses the traditional infinite combo in exchange for a mediocre HA slot. Sure you can perform a ghetto versionof the infinite combo, but it moves you forward a bunch and takes longer to execute compared to the traditional one.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion
 
@@ -133,7 +137,9 @@ Ghetto Infinite Lunges: Forward X, Forward X, Forward X, repeat. An infinite com
 
 - Post-Aerial Hop, X -Aerial Spin Assault
 
-Aerial Style isn’t redundant on IG, surprisingly.The Lunging Vault lets you cover a bunch of distance in a short amount of time for both closing distance and getting away from things. Aerial Spin Assault lets you rack up a lot of damage and a lot of mounting damage. Aerial even keeps the infinite combo going on, so you don’t have to vault to do things. Recommended Hunter Arts:
+Aerial Style isn’t redundant on IG, surprisingly.The Lunging Vault lets you cover a bunch of distance in a short amount of time for both closing distance and getting away from things. Aerial Spin Assault lets you rack up a lot of damage and a lot of mounting damage. Aerial even keeps the infinite combo going on, so you don’t have to vault to do things.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -193,7 +199,9 @@ Back Vault Assault X, Back + R + B, X. The easiest way to get to a backwards vau
 
 - Kinsect will be recalled with Double Roundhouse
 
-Valor Style IG is effectively like Guild IG but withoutcertain useless attacks in exchange for a modicum of safety via the Valor Sheath. The kinsect accompanying your attacks is a simple boost, and even without Valor State up, you can perform the infinite combo. Valor Style otherwise doesn’t affect the Kinsect at all. Also of note is that theKinsect’s damage can charge HAs even faster than you would normally, since it accompanies your attacks. Recommended Hunter Arts:
+Valor Style IG is effectively like Guild IG but withoutcertain useless attacks in exchange for a modicum of safety via the Valor Sheath. The kinsect accompanying your attacks is a simple boost, and even without Valor State up, you can perform the infinite combo. Valor Style otherwise doesn’t affect the Kinsect at all. Also of note is that theKinsect’s damage can charge HAs even faster than you would normally, since it accompanies your attacks.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness Charging Valor Aggression: Y, X, A, repeat. A simple combo to charge up Valor.
 
@@ -221,7 +229,9 @@ Combined Extract Aggression: (While in Valor Mode) R + X, X, X, A, A, X, X, A,(r
 
 - Charge the Alchemy Gauge quickly by using Triple Roundhouse
 
-Alchemy Style loses out on the infinite combo but otherwise doesn’t screw with the Kinsect controlsor anything. It’s still quite underwhelming since itmakes you use the slower attacks to build Alch Gauge, though. Recommended Hunter Arts:
+Alchemy Style loses out on the infinite combo but otherwise doesn’t screw with the Kinsect controlsor anything. It’s still quite underwhelming since itmakes you use the slower attacks to build Alch Gauge, though.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness (SP)
 

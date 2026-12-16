@@ -65,7 +65,9 @@ Dos ranuras de Hunter Art (1 SP Art). ¡Te permite realizar tanto tácticas de g
 
 - En el aire, X - Jumping Slash - 48% damage, inflige daño de Mounting
 
-Guild Style es el estilo clásico de Great Sword, famoso por ser difícil de dominar pero fácil de aprender. Dominar la Great Sword puede darle una paliza a cualquier monstruo, y es muy satisfactorio conectar un combo completamente cargado, ¿verdad? Úsalo si puedes conectar el Strong Charge en los monstruos de forma constante y frecuente. Hunter Arts recomendadas:
+Guild Style es el estilo clásico de Great Sword, famoso por ser difícil de dominar pero fácil de aprender. Dominar la Great Sword puede darle una paliza a cualquier monstruo, y es muy satisfactorio conectar un combo completamente cargado, ¿verdad? Úsalo si puedes conectar el Strong Charge en los monstruos de forma constante y frecuente.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion / Lion’s Maw III
 
@@ -87,7 +89,9 @@ The Fast Charge: Estando desenfundado, Forward + B, X, Back + X (mantener), solt
 
 - No puede hacer Overcharge.
 
-Striker Style es una versión ligeramente reducida de Great Sword que elimina el Strong Charge, pero evita que hagas Overcharge, lo que puede relajar un poco el timing de esos Charge Attacks. Se usa mejor con un estilo de juego de golpear y retroceder debido a la falta de Strong Charge. Hunter Arts recomendadas:
+Striker Style es una versión ligeramente reducida de Great Sword que elimina el Strong Charge, pero evita que hagas Overcharge, lo que puede relajar un poco el timing de esos Charge Attacks. Se usa mejor con un estilo de juego de golpear y retroceder debido a la falta de Strong Charge.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion
 
@@ -127,7 +131,9 @@ The Kicking Mule: Mientras bloqueas (Guard), X, X, X (mantener), soltar. Un comb
 
 - Después de cualquier Aerial Charge Attack, A - Aerial Side Slash (No inflige daño de Mounting.) - 60% damage, +20% Sharpness
 
-Aerial Style te permite realizar cargas más rápidas mientras estás en el aire y hace que acortar distancias desde el arma enfundada sea más poderoso gracias a la incorporación del Aerial Slash. Sin embargo, es difícil apuntar estos Aerial Charges, y no puedes cargar en el suelo... Hunter Arts recomendadas:
+Aerial Style te permite realizar cargas más rápidas mientras estás en el aire y hace que acortar distancias desde el arma enfundada sea más poderoso gracias a la incorporación del Aerial Slash. Sin embargo, es difícil apuntar estos Aerial Charges, y no puedes cargar en el suelo...
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -155,7 +161,9 @@ The Three-peat: B, luego después de Aerial Hop, X (mantener), soltar, X, (repet
 
 - Después de cualquier Adept Upswing Charge Attack, X (mantener) - Adept Strong Charge (Comparte los mismos atributos que Strong Charge y se carga más rápido de lo normal.)
 
-Adept Style te permite infligir muchísimo daño en poco tiempo y tiene los mismos combos básicos que Striker GS, pero sin la inmunidad al Overcharge. Sin embargo, si no logras conectar el Strong Charge tras esquivar, es algo difícil justificar su uso por encima de Striker, lo que complica pelear contra monstruos muy móviles. Hunter Arts recomendadas:
+Adept Style te permite infligir muchísimo daño en poco tiempo y tiene los mismos combos básicos que Striker GS, pero sin la inmunidad al Overcharge. Sin embargo, si no logras conectar el Strong Charge tras esquivar, es algo difícil justificar su uso por encima de Striker, lo que complica pelear contra monstruos muy móviles.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -189,7 +197,7 @@ Fuera de Valor State:
 
 - No puede hacer Charge después de Kick.
 
-En Valor State:
+**En Valor State:**
 
 - B - Valor Step
 
@@ -237,7 +245,9 @@ En Valor State:
 
 - Valor Finisher Side Slash Lv. 3 - 80% damage, +30% Sharpness
 
-Valor Style es una auténtica bestia, con la capacidad de llenar fácilmente el Valor Gauge usando los ataques Valor Stance Charge. Una vez que lo llenas, tu capacidad para realizar Charge Attacks aumenta enormemente: la carga al desenfundar se carga rapidísimo, mientras que la carga estando desenfundado te permite maniobrar desplazándote hacia adelante al liberar el ataque. Hunter Arts recomendadas:
+Valor Style es una auténtica bestia, con la capacidad de llenar fácilmente el Valor Gauge usando los ataques Valor Stance Charge. Una vez que lo llenas, tu capacidad para realizar Charge Attacks aumenta enormemente: la carga al desenfundar se carga rapidísimo, mientras que la carga estando desenfundado te permite maniobrar desplazándote hacia adelante al liberar el ataque.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -261,7 +271,9 @@ The Charging Dash: Estando en Valor State, desenfundado: X (mantener), A. Esto d
 
 - Para cargar el Alchemy Gauge rápidamente, realiza Charge Attacks y Alchemy Side Slash.
 
-Alchemy Style te permite usar un Alchemy Barrel junto con el repertorio típico de Striker GS, salvo que puedes hacer Overcharge. Dicho esto, no pierdes mucho en comparación con los otros estilos y de hecho ganas un ataque. Sin embargo, Alchemy Side Slash es súper lento y tiene muchísimos fotogramas de recuperación en los que no puedes hacer nada. Sugiero tratarlo como Striker GS, pero teniendo en cuenta que puedes hacer Overcharge. Hunter Arts recomendadas:
+Alchemy Style te permite usar un Alchemy Barrel junto con el repertorio típico de Striker GS, salvo que puedes hacer Overcharge. Dicho esto, no pierdes mucho en comparación con los otros estilos y de hecho ganas un ataque. Sin embargo, Alchemy Side Slash es súper lento y tiene muchísimos fotogramas de recuperación en los que no puedes hacer nada. Sugiero tratarlo como Striker GS, pero teniendo en cuenta que puedes hacer Overcharge.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion (SP)
 

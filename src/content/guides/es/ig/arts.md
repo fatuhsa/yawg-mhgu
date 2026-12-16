@@ -21,13 +21,11 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 Tras una breve preparación, tu cazador lanza tu Kinsect directamente hacia adelante. Si tu Kinsect colisiona con un monstruo, recolectará los Extracts Red, White y Orange al mismo tiempo, y luego regresará.
 
-Rango | Para Cargar | Duración
-
-I | 700 (1040 SP) | 30 segundos
-
-II | 900 (1280 SP) | 60
-
-III | 1000 (1400 SP) | 90
+| Rango | Para Cargar | Duración |
+| --- | --- | --- |
+| I | 700 (1040 SP) | 30 segundos |
+| II | 900 (1280 SP) | 60 |
+| III | 1000 (1400 SP) | 90 |
 
 Tu cazador debe esperar a que el Kinsect regrese antes de lanzarlo. Esta HA tiene un MV de 70, basado en la estadística de Power de tu Kinsect. Se lanza a la misma velocidad sin importar la estadística de Speed. Consumirá toda la Stamina, sin importar la Stamina máxima o actual.
 
@@ -37,21 +35,17 @@ Esta arte es realmente excelente, ya que incluso refresca la duración de Triple
 
 Realiza una breve animación de lanzamiento, tras la cual un enjambre de insectos girará lentamente a tu alrededor, infligiendo daño a todo aquello con lo que colisione. Obtiene mejoras según los extracts activos.
 
-Rango | Para Cargar | Frecuencia de Golpe | Duración
+| Rango | Para Cargar | Frecuencia de Golpe | Duración |
+| --- | --- | --- | --- |
+| I | 1000 (1400 SP) | Lenta | 90 segundos |
+| II | 1080 (1496 SP) | Media | 90 |
+| III | 1250 (1700 SP) | Rápida | 60 |
 
-I | 1000 (1400 SP) | Lenta | 90 segundos
-
-II | 1080 (1496 SP) | Media | 90
-
-III | 1250 (1700 SP) | Rápida | 60
-
-Extract | Efecto
-
-Red | Aumenta el daño por golpe de 5 fixed damage a 6 fixed damage.
-
-White | Aproximadamente duplica la velocidad a la que golpea el enjambre.
-
-Orange | Aumenta el daño de stagger en un 20%.
+| Extract | Efecto |
+| --- | --- |
+| Red | Aumenta el daño por golpe de 5 fixed damage a 6 fixed damage. |
+| White | Aproximadamente duplica la velocidad a la que golpea el enjambre. |
+| Orange | Aumenta el daño de stagger en un 20%. |
 
 Por golpe, el daño infligido es de 5 Fixed damage, a menos que tengas Red Extract, como se indica arriba. Asesta más golpes cuanto más cerca estés del monstruo. Recientemente se descubrió que el DPS de Swarm es increíblemente pobre, con 5 fixed damage por golpe. Esto hace que prácticamente no valga la pena a menos que estés spameando Bug Blow junto con Swarm.
 
@@ -59,21 +53,17 @@ Por golpe, el daño infligido es de 5 Fixed damage, a menos que tengas Red Extra
 
 Blande el arma hacia arriba dos veces antes de impulsarse muy alto en el aire, y luego golpea hacia abajo, infligiendo una gran cantidad de daño de Mounting. Si Swarm está activo, consume su duración para infligir daño adicional.
 
-Rango | Para Cargar | Daño Total
+| Rango | Para Cargar | Daño Total |
+| --- | --- | --- |
+| I | 580 (896 SP) | 10 + 10 + 80 = 100% / 3 hits |
+| II | 670 (1004 SP) | 10 + 10 + 105 = 125% / 3 hits |
+| III | 750 (1100 SP) | 10 + 10 + 120 = 140% / 3 hits |
 
-I | 580 (896 SP) | 10 + 10 + 80 = 100% / 3 hits
-
-II | 670 (1004 SP) | 10 + 10 + 105 = 125% / 3 hits
-
-III | 750 (1100 SP) | 10 + 10 + 120 = 140% / 3 hits
-
-Rango de Swarm | Daño Adicional
-
-I (Blue) | 90%
-
-II (Yellow) | 120%
-
-III (Red) | 150%
+| Rango de Swarm | Daño Adicional |
+| --- | --- |
+| I (Blue) | 90% |
+| II (Yellow) | 120% |
+| III (Red) | 150% |
 
 La altura alcanzada aumenta con el rango. Los buffs de Swarm provenientes de los Extracts no se tienen en cuenta al usar Bug Bash.
 
@@ -83,13 +73,11 @@ Esta es la única HA de ataque para IG, y sorprendentemente está bien. Se ejecu
 
 Tu cazador invoca insectos para amplificar las habilidades de tu Kinsect, permitiéndole realizar ataques giratorios cada 2.º Send en lugar de cada 3.º Send, y si el Kinsect conecta con un monstruo mientras está girando, entonces tu Kinsect también ejecutará un movimiento en combo, golpeando veces adicionales.
 
-Rango | Para Cargar | Duración
-
-I | 1080 (1496 SP) | 120 segundos
-
-II | 1170 (1604 SP) | 150
-
-III | 1250 (1700 SP) | 180
+| Rango | Para Cargar | Duración |
+| --- | --- | --- |
+| I | 1080 (1496 SP) | 120 segundos |
+| II | 1170 (1604 SP) | 150 |
+| III | 1250 (1700 SP) | 180 |
 
 El Power del Kinsect aumenta en un 10% durante la duración del arte. El ataque en combo inflige 60% + 25% + 35% = 120% damage, basado en su estadística de Power.
 

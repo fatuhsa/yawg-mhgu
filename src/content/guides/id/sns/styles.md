@@ -61,7 +61,9 @@ Dua slot Hunter Art (1 SP Art). Rangkai serangan Anda tanpa henti dengan seranga
 
 - Saat Guard, Y - Use Item
 
-Guild Style menghadirkan seluruh gerakan klasik Sword and Shield, termasuk gerakan-gerakan buruk yang tidak pernah ingin Anda gunakan. Style ini juga memiliki kemampuan untuk menyambungkan ke hampir semua gerakan lain kapan saja, baik dengan Round Slash maupun Backstep Charge. Hal ini membuat Guild SnS cukup serbaguna dan mudah digunakan pula. Hunter Arts yang Direkomendasikan:
+Guild Style menghadirkan seluruh gerakan klasik Sword and Shield, termasuk gerakan-gerakan buruk yang tidak pernah ingin Anda gunakan. Style ini juga memiliki kemampuan untuk menyambungkan ke hampir semua gerakan lain kapan saja, baik dengan Round Slash maupun Backstep Charge. Hal ini membuat Guild SnS cukup serbaguna dan mudah digunakan pula.
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -85,7 +87,9 @@ Tiga slot Hunter Art (1 SP Art). Kehilangan akses ke serangan backstep charge se
 
 - Memiliki Super Armor alami saat menggunakan item dalam kondisi unsheathed.
 
-Striker Style hanya menghilangkan Backstep Charge, yang menghapus kemampuan Anda memperpanjang combo tanpa henti, namun mendapatkan manfaat yang jauh lebih besar dalam bentuk slot HA ke-3 tersebut. Dengannya Anda bisa membawa satu lagi Hunter Art SnS yang luar biasa, yang biasanya adalah Round Force. Jujur saja, Anda tidak benar-benar sering memakai kemampuan memperpanjang combo itu, kan? Hunter Arts yang Direkomendasikan:
+Striker Style hanya menghilangkan Backstep Charge, yang menghapus kemampuan Anda memperpanjang combo tanpa henti, namun mendapatkan manfaat yang jauh lebih besar dalam bentuk slot HA ke-3 tersebut. Dengannya Anda bisa membawa satu lagi Hunter Art SnS yang luar biasa, yang biasanya adalah Round Force. Jujur saja, Anda tidak benar-benar sering memakai kemampuan memperpanjang combo itu, kan?
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -109,7 +113,9 @@ Satu slot Hunter Art (1 SP Art). Kehilangan akses ke serangan pedang tombol A se
 
 - Setelah Aerial Rising Slash, X - Aerial Downward Slash - 20% damage
 
-Aerial Style terasa agak mengecewakan karena hanya membolehkan Anda melakukan serangan berbasis ledge setelah Aerial Hop. Ditambah lagi style ini membuat Anda kehilangan Strong Sword Attacks, memaksa Anda melakukan serangan berbasis perisai yang sangat buruk digunakan, yang akan mementalkan pemain lain. Jadi sepertinya Anda hanya bisa menggunakan serangan tombol X saat di darat. Hunter Arts yang Direkomendasikan:
+Aerial Style terasa agak mengecewakan karena hanya membolehkan Anda melakukan serangan berbasis ledge setelah Aerial Hop. Ditambah lagi style ini membuat Anda kehilangan Strong Sword Attacks, memaksa Anda melakukan serangan berbasis perisai yang sangat buruk digunakan, yang akan mementalkan pemain lain. Jadi sepertinya Anda hanya bisa menggunakan serangan tombol X saat di darat.
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -135,7 +141,9 @@ Satu slot Hunter Art (1 SP Art). Hindari serangan untuk melakukan Insta-Evade da
 
 - Setelah Adept Dodge dari Backstep Charge, X - Adept Backstep Counter - 42% damage
 
-Adept Style entah bagaimana menghapus lebih banyak gerakan dibandingkan Aerial Style dan menempatkan kekuatan Anda pada serangan berbasis udara lainnya. Memang Anda tidak perlu lagi melompat dari monster atau memakai ledge, tetapi terkadang menghindari serangan tidak selalu memungkinkan atau disarankan. Meski begitu, Anda bisa melakukan gerakan yang sangat keren dengan Backstep Charge Adept Evade, memungkinkan Anda melancarkan serangan dari situ jika berhasil menguasainya. Hunter Arts yang Direkomendasikan:
+Adept Style entah bagaimana menghapus lebih banyak gerakan dibandingkan Aerial Style dan menempatkan kekuatan Anda pada serangan berbasis udara lainnya. Memang Anda tidak perlu lagi melompat dari monster atau memakai ledge, tetapi terkadang menghindari serangan tidak selalu memungkinkan atau disarankan. Meski begitu, Anda bisa melakukan gerakan yang sangat keren dengan Backstep Charge Adept Evade, memungkinkan Anda melancarkan serangan dari situ jika berhasil menguasainya.
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -173,7 +181,9 @@ Dalam Valor State:
 
 - Setelah Valor Backflip Followup, X + A - Valor Rushing Slashes - 20% + 10% + 10% = 40% damage / 3 hits, serangan pertama juga menghasilkan 15 KO, 25 Exhaust
 
-Valor Style mengunci banyak gerakan terkuat Anda di balik Valor State dan mencegah Anda memperpanjang combo atau menutup combo dengan RoundSlash. Namun, kuasai backflip-nya dan Anda bisa melompat ke sana kemari dengan cepat mengatur ulang posisi, lalu menindaklanjuti dengan serangan kuat. Hunter Arts yang Direkomendasikan:
+Valor Style mengunci banyak gerakan terkuat Anda di balik Valor State dan mencegah Anda memperpanjang combo atau menutup combo dengan RoundSlash. Namun, kuasai backflip-nya dan Anda bisa melompat ke sana kemari dengan cepat mengatur ulang posisi, lalu menindaklanjuti dengan serangan kuat.
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Readiness
 
@@ -203,7 +213,9 @@ Tiga slot Hunter Art (3 SP Arts). Menghilangkan banyak gerakan yang lebih menyeb
 
 - Untuk mengisi Alchemy Barrel dengan cepat, lakukan Round Slash.
 
-Alchemy Style sebenarnya sangat solid untuk SnS, menyingkirkan gerakan-gerakan buruk yang melempar pemain lain demi Round Slash sebagai penutup combo. Anda memang kehilangan kemampuan memperpanjang combo dari style lain, tetapi Anda bahkan bisa menggunakan Alchemy Barrel setelah X + A untuk mencegah knockback saat sedang mengocok barrel tersebut. Hunter Arts yang Direkomendasikan:
+Alchemy Style sebenarnya sangat solid untuk SnS, menyingkirkan gerakan-gerakan buruk yang melempar pemain lain demi Round Slash sebagai penutup combo. Anda memang kehilangan kemampuan memperpanjang combo dari style lain, tetapi Anda bahkan bisa menggunakan Alchemy Barrel setelah X + A untuk mencegah knockback saat sedang mengocok barrel tersebut.
+
+**Hunter Arts yang Direkomendasikan:**
 
 - Absolute Readiness (SP)
 

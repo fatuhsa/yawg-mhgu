@@ -43,13 +43,11 @@ II 1000 (1400 SP)
 
 III 1170 (1604 SP)
 
-Rango de HA | Golpes iniciales | Daño del remate | KO total | Exhaust total
-
-I 5 + 5 = 10% | 30 * (1 + weaponRaw * 1.6 / 100) | 5 + 20 + 10 = 35 | 5 + 5 + 10 = 20
-
-II 5 + 5 = 10% | 35 * (1 + weaponRaw * 1.6 / 100) | 10 + 20 + 10 = 40 | 10 + 10 + 10 = 30
-
-III 5 + 5 + 5 + 5 = 20% | 38 * (1 + weaponRaw * 1.6 / 100) | 15 + 15 + 15 + 20 = 65 | 15 + 15 + 15 + 15 + 10 = 55
+| Rango de HA | Golpes iniciales | Daño del remate | KO total | Exhaust total |
+| --- | --- | --- | --- | --- |
+| I | 5 + 5 = 10% | 30 * (1 + weaponRaw * 1.6 / 100) | 5 + 20 + 10 = 35 | 5 + 5 + 10 = 20 |
+| II | 5 + 5 = 10% | 35 * (1 + weaponRaw * 1.6 / 100) | 10 + 20 + 10 = 40 | 10 + 10 + 10 = 30 |
+| III | 5 + 5 + 5 + 5 = 20% | 38 * (1 + weaponRaw * 1.6 / 100) | 15 + 15 + 15 + 20 = 65 | 15 + 15 + 15 + 15 + 10 = 55 |
 
 Ejemplo de cómo calcular el daño del remate: supón que tienes un arma con 300 de Raw. Entonces, para Sonic Smash III, la ecuación es: 38 * (1 + 300 * 1.6 / 100). Evaluamos multiplicaciones y divisiones de izquierda a derecha, así que queda: 38 * (1 + 480 / 100) -> 38 * (1 + 4.8) -> 38 * (5.8) = 220.4. MonHun redondea todo el daño hacia abajo, así que el daño resultante que infliges es 220.
 

@@ -61,7 +61,9 @@ Two Hunter Art slots (1 SP Art), access to the multitudeof Charge Finishers and 
 
 - While midair and Charge!-ing, X - Jumping Charge Finisher- 50% damage
 
-Guild Style is a classic style with access to all of the classic Lance moves and thrust combos. Or,well, they used to be classic until they added the Strong Thrusts. Due to the addition of the Strong Thrusts, it’s not necessary to combo into them anymore, since they’re slow and only apply three smaller hits. If you have an elemental Lance though Strong Thrustsmight be good ideas. Recommended Hunter Arts:
+Guild Style is a classic style with access to all of the classic Lance moves and thrust combos. Or,well, they used to be classic until they added the Strong Thrusts. Due to the addition of the Strong Thrusts, it’s not necessary to combo into them anymore, since they’re slow and only apply three smaller hits. If you have an elemental Lance though Strong Thrustsmight be good ideas.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion
 
@@ -91,7 +93,9 @@ Three Hunter Art slots (1 SP Art), access to a poweredup Charge Finisher at the 
 
 - While Charge!-ing, X or A - Striker Charge Finisher(Has the same animation as normal Charge Finisher, but deals more damage.)- 67% damage
 
-Striker Style removes the clunky Strong Thrusts in favor of the old 3rd Thrusts, which are faster but overall weaker than the Strong Thrusts. It also removesthe other Charge Finishers to power up the standard Charge Finisher. The combination of thesetwo attributes make Striker Lance a powerhouse, since you can infinitely chain the Charge Finisher combo. Even without the combo you can quickly perform a standard three-poke combo and hop out of it quickly. The three HA slots are just icing on top of the cake. Recommended Hunter Arts:
+Striker Style removes the clunky Strong Thrusts in favor of the old 3rd Thrusts, which are faster but overall weaker than the Strong Thrusts. It also removesthe other Charge Finishers to power up the standard Charge Finisher. The combination of thesetwo attributes make Striker Lance a powerhouse, since you can infinitely chain the Charge Finisher combo. Even without the combo you can quickly perform a standard three-poke combo and hop out of it quickly. The three HA slots are just icing on top of the cake.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -123,7 +127,9 @@ One Hunter Art slot (1 SP Art), access to a forwardAerial Hop rather than a back
 
 - After landing from an Aerial Hop but not attacking,Forward + X - Block-Advance
 
-Aerial Style on Lance actually allows Lance to performa quick forward hop rather than the back hop it normally has, and it also allows you to clobber down enemies with the Aerial Strong Thrusts, which deal three hits a pop. It otherwise doesn’t have anythingof note other than the fact that you can’t perform any other step evades in Aerial Style, which can screw up the typical Lance playstyle. But you’re playing Aerial, you can’t expect anything typical. Recommended Hunter Arts:
+Aerial Style on Lance actually allows Lance to performa quick forward hop rather than the back hop it normally has, and it also allows you to clobber down enemies with the Aerial Strong Thrusts, which deal three hits a pop. It otherwise doesn’t have anythingof note other than the fact that you can’t perform any other step evades in Aerial Style, which can screw up the typical Lance playstyle. But you’re playing Aerial, you can’t expect anything typical.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -141,7 +147,9 @@ One Hunter Art slot (1 SP Art), loses the abilityto chain into and out of Counte
 
 - Post-Adept Block, X -Adept Counter Sweeps - 41% + 36% = 77% damage / 2 hits
 
-Adept Style trades the capability to infinitely extend your thrust combo for an extremely powerful Adept Guard, which, if you land it within its stringent activation frames, lets you perfectly guard an attack without any loss of stamina, chip damage, or knockback. Afterwards, you can follow up with a powerful 77% damage attack or you can keep on Adept Guarding, which allows you to chain multiple Adept Guards in succession. This lets you block multi-hit moves, like Yian Garuga’s beak peck, or Shogun Ceanataur’s jumping strike. Recommended Hunter Arts:
+Adept Style trades the capability to infinitely extend your thrust combo for an extremely powerful Adept Guard, which, if you land it within its stringent activation frames, lets you perfectly guard an attack without any loss of stamina, chip damage, or knockback. Afterwards, you can follow up with a powerful 77% damage attack or you can keep on Adept Guarding, which allows you to chain multiple Adept Guards in succession. This lets you block multi-hit moves, like Yian Garuga’s beak peck, or Shogun Ceanataur’s jumping strike.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -169,7 +177,9 @@ One Hunter Art slot (1 SP Art), Valor State allowsyou to launch forth guarding S
 
 - After Shield Smash, X + A - Charge!
 
-Valor Style provides a measure of aggression which normal Block-Advances from other styles cannot do. Shield Smashes in Valor State can chain into several moves, and the Shield Smash itself has a Guard Point at the beginning of it, allowing you toignore moves if they connect with you. Use Shield Smash then Counter Thrust for true guarding potential, or Shield Smash to Charge to quickly gapclose into an enemy, or simply follow up with thrusts. Recommended Hunter Arts:
+Valor Style provides a measure of aggression which normal Block-Advances from other styles cannot do. Shield Smashes in Valor State can chain into several moves, and the Shield Smash itself has a Guard Point at the beginning of it, allowing you toignore moves if they connect with you. Use Shield Smash then Counter Thrust for true guarding potential, or Shield Smash to Charge to quickly gapclose into an enemy, or simply follow up with thrusts.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -197,7 +207,9 @@ Three Hunter Art slots (3 SP Arts), use Strong Thruststo charge the Alchemy Barr
 
 - To charge the Alchemy Barrel Quickly, useStrong LowThrusts or Strong High Thrusts.
 
-Alchemy Style is weird, but you can at least go from a guard to a thrust combo more efficiently and effectively than other styles. With that ability, you can guard an attack, then immediately go into a thrust combo, rather than use a slightly-slower back step or Counter Thrust. Keep in mind that any Alchemy Earplugs you make are slightly redundant sinceyou have a shield and can presumably use it. Recommended Hunter Arts:
+Alchemy Style is weird, but you can at least go from a guard to a thrust combo more efficiently and effectively than other styles. With that ability, you can guard an attack, then immediately go into a thrust combo, rather than use a slightly-slower back step or Counter Thrust. Keep in mind that any Alchemy Earplugs you make are slightly redundant sinceyou have a shield and can presumably use it.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion (SP)
 

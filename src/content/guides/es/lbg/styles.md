@@ -43,7 +43,9 @@ Dos espacios de Hunter Art (1 SP Art). Aprende los fundamentos de LBG con este e
 
 - Realizar un Jumping Shot con un tipo de disparo compatible con Rapid Fire cargado te permitirá hacer Rapid Fire desde el aire, hasta que dispares toda la ráfaga o toques el suelo.
 
-Guild Style es el estilo básico de LBG, capaz de realizar hasta dos steps seguidos. ...No hay mucho más que decir aparte de eso, ¿verdad? Hunter Arts recomendadas:
+Guild Style es el estilo básico de LBG, capaz de realizar hasta dos steps seguidos. ...No hay mucho más que decir aparte de eso, ¿verdad?
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion
 
@@ -55,7 +57,9 @@ Guild Style es el estilo básico de LBG, capaz de realizar hasta dos steps segui
 
 - No puede hacer Backstep ni Sidestep.
 
-Striker Style reemplaza una de tus herramientas de movilidad por un espacio adicional de HA, lo cual no es tan malo como suena. En lugar de hacer step, rodarás. Hunter Arts recomendadas:
+Striker Style reemplaza una de tus herramientas de movilidad por un espacio adicional de HA, lo cual no es tan malo como suena. En lugar de hacer step, rodarás.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion
 
@@ -95,7 +99,9 @@ Striker Style reemplaza una de tus herramientas de movilidad por un espacio adic
 
 - Después de Adept Reload o tras Adept Dodge, A - Fire Shot
 
-Adept Style es el mejor estilo de LBG simplemente por la mejora de poder que obtiene con Adept Reload. Si lo realizas con frecuencia, también puedes reposicionarte rápido y mantener un daño potenciado. Hunter Arts recomendadas:
+Adept Style es el mejor estilo de LBG simplemente por la mejora de poder que obtiene con Adept Reload. Si lo realizas con frecuencia, también puedes reposicionarte rápido y mantener un daño potenciado.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -119,7 +125,9 @@ Adept Style es el mejor estilo de LBG simplemente por la mejora de poder que obt
 
 - Al realizar el tercer step en un combo de steps - Valor Buster (dispara 3 Valor S en rápida sucesión)
 
-Valor Style es un truco poco práctico. Las Valor S disparadas no tienen mucho efecto y no pueden apuntarse con precisión. Si vas a usar Valor LBG, deberías enfocarte en el tiempo fijo de recarga que ofrece Valor Load. Si juegas Valor LBG, o 1) piensas que Adept LBG es demasiado difícil :( o 2) tienes el tiempo de reacción de un caracol en ácido. Hunter Arts recomendadas:
+Valor Style es un truco poco práctico. Las Valor S disparadas no tienen mucho efecto y no pueden apuntarse con precisión. Si vas a usar Valor LBG, deberías enfocarte en el tiempo fijo de recarga que ofrece Valor Load. Si juegas Valor LBG, o 1) piensas que Adept LBG es demasiado difícil :( o 2) tienes el tiempo de reacción de un caracol en ácido.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -133,7 +141,9 @@ Valor Style es un truco poco práctico. Las Valor S disparadas no tienen mucho e
 
 - En el Alchemy Barrel, Alchemy S reemplaza a Alchemy Whetstones. Al cargarse, Alchemy S se dispara automáticamente con Rapid Fire y carga las HAs más rápido.
 
-Alchemy Style es… exactamente igual que Guild LBG. ¿Quién se lo habría imaginado? Yo no. ¡Usa Alchemy S para cargar tus HAs más rápido! ¡Usa Alchemy Earplugs para anular los efectos de los rugidos de los monstruos! Y más... Hunter Arts recomendadas:
+Alchemy Style es… exactamente igual que Guild LBG. ¿Quién se lo habría imaginado? Yo no. ¡Usa Alchemy S para cargar tus HAs más rápido! ¡Usa Alchemy Earplugs para anular los efectos de los rugidos de los monstruos! Y más...
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion (SP)
 

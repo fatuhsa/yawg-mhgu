@@ -83,7 +83,9 @@ Two Hunter Art slots (1 SP Art). Has the power toShield Thrust and Quick Charge,
 
 - While midair, R -Jumping Morph to Sword Attack(Transitions to Sword Mode immediately.)- 22% damage
 
-Guild Style is the classic CB style you’ve come to know and love… except if you’re from 4U. Here, GPs don’t let you Super instantly, and instead just let you carry through the animation. Still, Guild CB has all of the technicalities of the original CB, except it’s more balanced this time around. Recommended Hunter Arts:
+Guild Style is the classic CB style you’ve come to know and love… except if you’re from 4U. Here, GPs don’t let you Super instantly, and instead just let you carry through the animation. Still, Guild CB has all of the technicalities of the original CB, except it’s more balanced this time around.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -111,7 +113,9 @@ Full Chain Super Axe Mode, with at least 3 Phials charged:Forward + A, A, A, Bac
 
 - Red Shield grants +20% damage rather than +15%.
 
-Striker Style is favored for the extra boost that Red Shield grants, as well as removing Yellow Shield’s combo path entirely, which was a mistake in the first place. This does mean you’ll have to perform the SAED cancellation each and every time you want to (re)charge your Shield, but in practice this doesn’t mean much. The GP on the Draw Slash attackis also nice, since it lets you gapclose safely and effectively. Recommended Hunter Arts:
+Striker Style is favored for the extra boost that Red Shield grants, as well as removing Yellow Shield’s combo path entirely, which was a mistake in the first place. This does mean you’ll have to perform the SAED cancellation each and every time you want to (re)charge your Shield, but in practice this doesn’t mean much. The GP on the Draw Slash attackis also nice, since it lets you gapclose safely and effectively.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion
 
@@ -149,7 +153,9 @@ Axe Infinite Axe Mode:Forward + X, (repeat) X, X A phialless option to deal dama
 
 - Post-Aerial Hop, R -Morph to Sword
 
-Aerial Style’s Super AED can really put the kibosh on monsters, as the swing alone deals 90% damage, as compared to the normal 75% damage. The issue is charging frequently, due to the Super eating up your phials. Some people have dedicated sets for Aerial CB, which speaks to its actual usefulness, as compared to the Aerial style for other weapons. Recommended Hunter Arts:
+Aerial Style’s Super AED can really put the kibosh on monsters, as the swing alone deals 90% damage, as compared to the normal 75% damage. The issue is charging frequently, due to the Super eating up your phials. Some people have dedicated sets for Aerial CB, which speaks to its actual usefulness, as compared to the Aerial style for other weapons.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness / Ripper Shield III
 
@@ -183,7 +189,9 @@ Aerial AED Axe Mode:Forward + X, B, then Post-Aerial Hop, A Uses a gapclose then
 
 - Post-Adept Dodge, R -Morph to Sword
 
-Adept Style rewards masters of both Adept styles by letting you not only quickly charge, but also quickly counterattack in Axe Mode, as well as performingeven faster Charge Slashes after you Adept Guard. Recommended Hunter Arts:
+Adept Style rewards masters of both Adept styles by letting you not only quickly charge, but also quickly counterattack in Axe Mode, as well as performingeven faster Charge Slashes after you Adept Guard.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -285,7 +293,9 @@ Valor Ultra Axe Axe Mode, Valor State, with Phials Charged:A, A, A, X + A An Ult
 
 - To charge the Alchemy Barrel quickly, useSuper AED.
 
-Alchemy Style is alright to be honest. It gets ridof the Shield Thrust and the pesky Ultra, which people didn’t want to do anyway. You can treat this as Striker CB-lite though, with a barrel. Recommended Hunter Arts:
+Alchemy Style is alright to be honest. It gets ridof the Shield Thrust and the pesky Ultra, which people didn’t want to do anyway. You can treat this as Striker CB-lite though, with a barrel.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion (SP) / Energy Blade III
 

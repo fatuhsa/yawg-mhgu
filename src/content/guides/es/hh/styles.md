@@ -59,7 +59,9 @@ Dos ranuras de Hunter Art (1 SP Art). Tiene la utilidad de Flourish, el poder de
 
 - En el aire con el arma desenfundada, X, A, o X + A - Jumping Swing (la Note añadida depende del botón presionado) - 36% damage, 20 KO, 20 Exhaust
 
-Guild Style es el estilo clásico que resulta sólido en general para la mayoría de las situaciones. Aporta flexibilidad y daño con su repertorio de movimientos, además de un soporte sólido con los Recitals. Hunter Arts recomendadas:
+Guild Style es el estilo clásico que resulta sólido en general para la mayoría de las situaciones. Aporta flexibilidad y daño con su repertorio de movimientos, además de un soporte sólido con los Recitals.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion
 
@@ -95,7 +97,9 @@ Fortissimo: Forward + X, R, Left + R. Un combo bueno para acercarte mientras toc
 
 - X + A - Sweep ‘n Slam (Note 3)
 
-Striker Style tiene el mismo repertorio de movimientos que FU, a la vez que conserva la mecánica de Recital de los juegos modernos. Esto lleva a pasar malos ratos. No solo te quedas atrapado en la recuperación después de realizar Sweep ‘n Slam, sino que tampoco tienes Flourish para sacar rápido las Notes más incómodas de conseguir. Todo esto por una ranura extra de HA… con la que puedes hacer… ¿qué exactamente? Hunter Arts recomendadas:
+Striker Style tiene el mismo repertorio de movimientos que FU, a la vez que conserva la mecánica de Recital de los juegos modernos. Esto lleva a pasar malos ratos. No solo te quedas atrapado en la recuperación después de realizar Sweep ‘n Slam, sino que tampoco tienes Flourish para sacar rápido las Notes más incómodas de conseguir. Todo esto por una ranura extra de HA… con la que puedes hacer… ¿qué exactamente?
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion
 
@@ -119,7 +123,9 @@ Slur: A, A, A. Una forma rápida de golpear la cola del monstruo para ayudar a c
 
 - Después de Aerial Flourish y al aterrizar, R - Aerial Recital (enlaza con otros Encores como de costumbre)
 
-Aerial Style elimina tu capacidad de realizar Flourishes a cambio de un Flourish más rápido con el que puedes hacer cualquier combinación de dos Notes, en lugar de empezar la primera con Note 2. También obtienes un Aerial Recital muy rápido, que no ataca pero inicia la animación del Recital antes. Es útil si logras saltar encima del monstruo con frecuencia, así que si de verdad quieres lanzarte a por todas, puedes llevar un HH con Negate Stamina Use. Hunter Arts recomendadas:
+Aerial Style elimina tu capacidad de realizar Flourishes a cambio de un Flourish más rápido con el que puedes hacer cualquier combinación de dos Notes, en lugar de empezar la primera con Note 2. También obtienes un Aerial Recital muy rápido, que no ataca pero inicia la animación del Recital antes. Es útil si logras saltar encima del monstruo con frecuencia, así que si de verdad quieres lanzarte a por todas, puedes llevar un HH con Negate Stamina Use.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -139,7 +145,9 @@ Sharp Key Signature: Forward + X, X, B, luego Post-Aerial Hop, (cualquier combin
 
 - Post-Adept Dodge, R - Adept Recital (tiene iframes antes de que se toque la Melody)
 
-Adept Style es similar a Aerial Style en cuanto a los movimientos que se eliminan, pero te permite realizar un Flourish mejorado tras un Adept Dodge. El combo es bastante largo, pero puedes esquivar entre los ataques que realizas, lo que te permite seguir encadenando el combo. Sin embargo, solo puedes realizar un Recital cuando terminas la sección de Forward Slam del combo. Hunter Arts recomendadas:
+Adept Style es similar a Aerial Style en cuanto a los movimientos que se eliminan, pero te permite realizar un Flourish mejorado tras un Adept Dodge. El combo es bastante largo, pero puedes esquivar entre los ataques que realizas, lo que te permite seguir encadenando el combo. Sin embargo, solo puedes realizar un Recital cuando terminas la sección de Forward Slam del combo.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -175,7 +183,7 @@ Fuera de Valor State:
 
 - Durante Valor Sheathe, R - Valor Recital (puede enlazar con Encores como de costumbre)
 
-Mientras estás en Valor State:
+**Mientras estás en Valor State:**
 
 - B - Valor Step
 
@@ -183,7 +191,9 @@ Mientras estás en Valor State:
 
 - Después de Valor Bravura, R - Valor Virtuoso - 45% + 15% = 60% damage, 15 + 25 = 40 KO, 15 + 25 = 40 Exhaust
 
-Valor Style puede ser bastante potente, pero por lo demás es similar a Guild en su ejecución, lo que explica por qué la gente puede usarlo como sustituto de Guild. Cuando estás en Valor State, puedes realizar Valor Bravuras, que son mucho más rápidos que tus Recitals estándar. Hunter Arts recomendadas:
+Valor Style puede ser bastante potente, pero por lo demás es similar a Guild en su ejecución, lo que explica por qué la gente puede usarlo como sustituto de Guild. Cuando estás en Valor State, puedes realizar Valor Bravuras, que son mucho más rápidos que tus Recitals estándar.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Readiness
 
@@ -213,7 +223,9 @@ Tuplet: Mientras estás en Valor State: Forward + X, B, R, R. Una forma de reali
 
 - Para cargar el Alchemy Barrel más rápido, ejecuta Sweep ‘n Slam.
 
-Alchemy Style parece ser un Striker Style mejor ejecutado, siendo más parecido a Adept o Aerial en cuanto a restricciones de repertorio. Lo único importante que se elimina es la capacidad de realizar Back Slam desde posición neutral, lo que reduce tu capacidad de maniobrar para alejarte del monstruo. Por lo demás, parece ser una opción de estilo sólida si quieres redoblar esfuerzos en dar “Support” a tus aliados. Hunter Arts recomendadas:
+Alchemy Style parece ser un Striker Style mejor ejecutado, siendo más parecido a Adept o Aerial en cuanto a restricciones de repertorio. Lo único importante que se elimina es la capacidad de realizar Back Slam desde posición neutral, lo que reduce tu capacidad de maniobrar para alejarte del monstruo. Por lo demás, parece ser una opción de estilo sólida si quieres redoblar esfuerzos en dar “Support” a tus aliados.
+
+**Hunter Arts recomendadas:**
 
 - Absolute Evasion (SP)
 

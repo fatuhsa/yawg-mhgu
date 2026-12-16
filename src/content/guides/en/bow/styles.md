@@ -49,7 +49,9 @@ Two Hunter Art slots (1 SP Art). Unlimited accessto Power and Arc Shot.
 
 - In midair, A - Jumping Swipe
 
-Guild Style is generally a solid choice, though it pales in comparison to the “press button and win” styles, Valor and Adept. Make sure to use the backstepand backroll to your advantage, but be careful in using it -- they take a lot of stamina to execute. Used effectively, the backstep and backroll can be a powerful spacing tool, used both for closing gaps and for dodging away from monsters, but in practice they’re not overly useful. Recommended Hunter Arts:
+Guild Style is generally a solid choice, though it pales in comparison to the “press button and win” styles, Valor and Adept. Make sure to use the backstepand backroll to your advantage, but be careful in using it -- they take a lot of stamina to execute. Used effectively, the backstep and backroll can be a powerful spacing tool, used both for closing gaps and for dodging away from monsters, but in practice they’re not overly useful.
+
+**Recommended Hunter Arts:**
 
 - Haste Rain III
 
@@ -61,7 +63,9 @@ Guild Style is generally a solid choice, though it pales in comparison to the �
 
 - Cannot Power Shot.
 
-Striker Style is simply underwhelming, due to the lack of Power Shots. Power Shots can easily make up to 30% or more of a Bow’s damage per second, solosing access to that in exchange for Bow’s generally underwhelming Hunter Arts just feels bad.You do still have access to the insta-charge, so you can use that to close in on monsters relatively well. Recommended Hunter Arts:
+Striker Style is simply underwhelming, due to the lack of Power Shots. Power Shots can easily make up to 30% or more of a Bow’s damage per second, solosing access to that in exchange for Bow’s generally underwhelming Hunter Arts just feels bad.You do still have access to the insta-charge, so you can use that to close in on monsters relatively well.
+
+**Recommended Hunter Arts:**
 
 - Haste Rain III
 
@@ -85,7 +89,9 @@ Striker Style is simply underwhelming, due to the lack of Power Shots. Power Sho
 
 - After Firing Downwards, A -Fire Second Shot Downwards(fires Charge Lv. 2)
 
-Aerial Style is absolute trash, and if I see you usingit ever you will never be a real Bow user. Something worth noting though is that you can use up to 3 shots in mid-air, by doing X, A, A. It’s not going to make up for the poor damage output, but you can pretend like you’re helping? Recommended Hunter Arts:
+Aerial Style is absolute trash, and if I see you usingit ever you will never be a real Bow user. Something worth noting though is that you can use up to 3 shots in mid-air, by doing X, A, A. It’s not going to make up for the poor damage output, but you can pretend like you’re helping?
+
+**Recommended Hunter Arts:**
 
 - Tactical Retreat III
 
@@ -107,7 +113,9 @@ Aerial Style is absolute trash, and if I see you usingit ever you will never be 
 
 - Post-Adept Dodge, A -Arrow Lunge
 
-Adept Style is fairly solid, with the ability to perform Insta-charges after dodging attacks, and without the sacrifices needed to charge regularly, like some other Adept-style weapons. Since you rarely use Arc Shots anyway, Adept can be seen as an additional safety net to using Bow, which is great for some matchups. Recommended Hunter Arts:
+Adept Style is fairly solid, with the ability to perform Insta-charges after dodging attacks, and without the sacrifices needed to charge regularly, like some other Adept-style weapons. Since you rarely use Arc Shots anyway, Adept can be seen as an additional safety net to using Bow, which is great for some matchups.
+
+**Recommended Hunter Arts:**
 
 - Haste Rain III
 
@@ -161,7 +169,9 @@ Adept Style is fairly solid, with the ability to perform Insta-charges after dod
 
 - To Charge the Alchemy Barrel faster,land shots in Critical Distance.
 
-Alchemy Style on Bow, like most other Alchemy stylecombos, is fairly underwhelming for the cost of Power Shots. Alchemy Coatings don’t actually increase your damage, so solo play can’t really get a lot out of this style. Loading Coatings faster may seemgood on the Status Bows, but then you realize that Status Bow isn’t really super-great. If you mustplay this however, focus on outputting damage with Power Coatings, then use the stocked-up AlchemyCoatings to provide constant SP-state support to your teammates. Recommended Hunter Arts:
+Alchemy Style on Bow, like most other Alchemy stylecombos, is fairly underwhelming for the cost of Power Shots. Alchemy Coatings don’t actually increase your damage, so solo play can’t really get a lot out of this style. Loading Coatings faster may seemgood on the Status Bows, but then you realize that Status Bow isn’t really super-great. If you mustplay this however, focus on outputting damage with Power Coatings, then use the stocked-up AlchemyCoatings to provide constant SP-state support to your teammates.
+
+**Recommended Hunter Arts:**
 
 - Haste Rain III
 

@@ -21,21 +21,17 @@ sourceRepo: "https://github.com/Awesomeosity/YAWGs"
 
 Realiza un combo extremadamente largo de ataques de Axe y Sword, rematando con una Elemental Discharge Explosion. Si tienes Demon Riot y/o Tempest Axe activos en el momento en que activas este arte, añade golpes adicionales.
 
-Rango de HA | Carga Necesaria | Daño Total
+| Rango de HA | Carga Necesaria | Daño Total |
+| --- | --- | --- |
+| I | 670 (1004 SP) | (Axe) 13 + 15 + 20 + (Sword) 20 + 25 + 30 + (15 * 4) + 80 = 263% |
+| II | 750 (1100 SP) | (Axe) 15 + 17 + 22 + (Sword) 24 + 29 + 35 + (25 * 4) + 90 = 332% |
+| III | 830 (1196 SP) | (Axe) 18 + 20 + 25 + (Sword) 28 + 33 + 40 + (30 * 4) + 100 = 384% |
 
-I | 670 (1004 SP) | (Axe) 13 + 15 + 20 + (Sword) 20 + 25 + 30 + (15 * 4) + 80 = 263%
-
-II | 750 (1100 SP) | (Axe) 15 + 17 + 22 + (Sword) 24 + 29 + 35 + (25 * 4) + 90 = 332%
-
-III | 830 (1196 SP) | (Axe) 18 + 20 + 25 + (Sword) 28 + 33 + 40 + (30 * 4) + 100 = 384%
-
-Extensiones Completas: Rango de HA | Daño Total
-
-I | (Axe) 13 + 15 + 20 + (Tempest Axe) 16 + (10 * 3) + 34 + (Sword) 20 + 25 + 30 + (15 * 4) + (Demon Riot) 70 + 20 = 353%
-
-II | (Axe) 15 + 17 + 22 + (Tempest Axe) 16 + (10 * 3) + 34 + (Sword) 24 + 29 + 35 + (25 * 4) + (Demon Riot) 80 + 30 = 442%
-
-III | (Axe) 18 + 20 + 25 + (Tempest Axe) 16 + (10 * 3) + 34 + (Sword) 28 + 33 + 40 + (30 * 4) + (Demon Riot) 90 + 40 = 494%
+| Extensiones Completas: Rango de HA | Daño Total |
+| --- | --- |
+| I | (Axe) 13 + 15 + 20 + (Tempest Axe) 16 + (10 * 3) + 34 + (Sword) 20 + 25 + 30 + (15 * 4) + (Demon Riot) 70 + 20 = 353% |
+| II | (Axe) 15 + 17 + 22 + (Tempest Axe) 16 + (10 * 3) + 34 + (Sword) 24 + 29 + 35 + (25 * 4) + (Demon Riot) 80 + 30 = 442% |
+| III | (Axe) 18 + 20 + 25 + (Tempest Axe) 16 + (10 * 3) + 34 + (Sword) 28 + 33 + 40 + (30 * 4) + (Demon Riot) 90 + 40 = 494% |
 
 Aplica Phial únicamente durante el segmento de Sword Mode.
 
@@ -47,13 +43,11 @@ También es importante señalar que puedes reajustar tu posición en varios punt
 
 Tras realizar una animación corta, tu Switch Gauge comienza a drenarse con el tiempo en lugar de por ataque. Además, ya no puedes recargar tu Switch Gauge mientras dure el arte, y los efectos de Phial se potencian. Una vez que la Switch Gauge se agota, Demon Riot terminará.
 
-Rango de HA | Carga Necesaria | Efectos | Duración (con la Switch Gauge llena)
-
-I | 1080 (1496 SP) | +5% Phial Effects | 105 segundos
-
-II | 1170 (1604 SP) | +10% Phial Effects | 120 segundos
-
-III | 1250 (1700 SP) | +20% Phial Effects | 105 segundos
+| Rango de HA | Carga Necesaria | Efectos | Duración (con la Switch Gauge llena) |
+| --- | --- | --- | --- |
+| I | 1080 (1496 SP) | +5% Phial Effects | 105 segundos |
+| II | 1170 (1604 SP) | +10% Phial Effects | 120 segundos |
+| III | 1250 (1700 SP) | +20% Phial Effects | 105 segundos |
 
 La duración indicada para el arte se basa en una Switch Gauge al 100%, por lo que de lo contrario podrías experimentar una duración reducida.
 
@@ -65,13 +59,11 @@ Además, como no gastas Switch Gauge en los ataques, puedes usar Elemental Disch
 
 Recarga rápidamente la Switch Gauge, tras lo cual tu cazador realiza un tajo barrido rápido. Este ataque puede encadenarse a los ataques normales de Sword Mode. Los niveles posteriores también te otorgan Affinity.
 
-Rango de HA | Carga Necesaria | Efectos
-
-I | 500 (1004 SP) | Recarga 70% de Switch Gauge.
-
-II | 650 (1100 SP) | Recarga 100% de Switch Gauge, +10% Affinity durante 2 minutos.
-
-III | 850 (1196 SP) | Recarga 100% de Switch Gauge, +30% Affinity durante 2 minutos.
+| Rango de HA | Carga Necesaria | Efectos |
+| --- | --- | --- |
+| I | 500 (1004 SP) | Recarga 70% de Switch Gauge. |
+| II | 650 (1100 SP) | Recarga 100% de Switch Gauge, +10% Affinity durante 2 minutos. |
+| III | 850 (1196 SP) | Recarga 100% de Switch Gauge, +30% Affinity durante 2 minutos. |
 
 El movimiento de barrido que realiza inflige 25% damage.
 
@@ -81,13 +73,11 @@ La otra mitad del afamado combo Demon Riot/Energy Charge de Gen: encadenar Energ
 
 Realiza unos cuantos tajos iniciales en Axe Mode y luego potencia a tu cazador para ejecutar el Hack ‘n Slash más rápido y consumiendo menos Stamina. Además, te mueves al doble de velocidad mientras estás en Axe Mode y también puedes realizar un remate mejorado cuando presionas X durante Hack ‘n Slash.
 
-Rango de HA | Carga Necesaria | Duración
-
-I | 420 (704 SP) | 120 segundos
-
-II | 500 (800 SP) | 150 segundos
-
-III | 580 (896 SP) | 180 segundos
+| Rango de HA | Carga Necesaria | Duración |
+| --- | --- | --- |
+| I | 420 (704 SP) | 120 segundos |
+| II | 500 (800 SP) | 150 segundos |
+| III | 580 (896 SP) | 180 segundos |
 
 Los tajos iniciales infligen 22% + 22% = 44% damage. Durante Hack ‘n Slash (cualquier estilo), puedes realizar el remate especial presionando X. El remate inflige 25% + 55% = 80% damage.
 

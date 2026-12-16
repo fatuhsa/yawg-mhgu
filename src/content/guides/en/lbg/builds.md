@@ -461,77 +461,77 @@ When progressing, you’ll usually choose an LBG whichhas a high capacity of one
 
 ### Progression Recommendations
 
-Low Rank (Village 1-6*, Hub 1-3*)
+**Low Rank (Village 1-6*, Hub 1-3*)**
 
-- Petrified Shooter The difference between Gunner weapons and Blademasterweapons is that Petrified stuff doesn’t really matter once you get the better Bowguns,and this is especially true here. The basic Petrified Shooter doesn’t get a single RapidFire option through the entire game, so this is basically only used for the most basic of self-defense for starting out. You’ll drop this like a bad habit soon enough.
+- **Petrified Shooter:** The difference between Gunner weapons and Blademasterweapons is that Petrified stuff doesn’t really matter once you get the better Bowguns,and this is especially true here. The basic Petrified Shooter doesn’t get a single RapidFire option through the entire game, so this is basically only used for the most basic of self-defense for starting out. You’ll drop this like a bad habit soon enough.
 
-- Quill Burst Quill Burst is a classically good option, and evenremains relevant for progressing through the entire game. This is mainly due to its Rapid FirePierce Lv. 1 option, which in this game is incredibly good, and being easy to upgrade only helps out.
+- **Quill Burst:** Quill Burst is a classically good option, and evenremains relevant for progressing through the entire game. This is mainly due to its Rapid FirePierce Lv. 1 option, which in this game is incredibly good, and being easy to upgrade only helps out.
 
-- Hidden Eye The Nargacuga LBG is also another variant of the RapidFire Pierce Lv. 1 option, but is typically more used than Quill Burst since this hasnatural Affinity and scales slightly better post-Maccao.
+- **Hidden Eye:** The Nargacuga LBG is also another variant of the RapidFire Pierce Lv. 1 option, but is typically more used than **Quill Burst** since this hasnatural Affinity and scales slightly better post-Maccao.
 
-- Eldra Musket An interesting option for Low Rank, the explosivepower Eldra offers is quite significant in Low Rank, since Fixed damage ignores hitzones and theattack rating of your weapon. If you want to play with an unorthodox option, this is it.
+- **Eldra Musket:** An interesting option for Low Rank, the explosivepower Eldra offers is quite significant in Low Rank, since Fixed damage ignores hitzones and theattack rating of your weapon. If you want to play with an unorthodox option, this is it.
 
-High Rank (Village 7-10*, Hub 4-7*)
+**High Rank (Village 7-10*, Hub 4-7*)**
 
-- Shotgun (Azure) One of the earliest LBGs with access to Rapid FireNormal Lv. 2, the Velocidrome LBG is quite solid for the point where you can get it. With 160 raw and 20% natural Affinity, this isn’t too bad compared to Quill Burst and Hidden Eye for thepoint where you can get this at.
+- **Shotgun (Azure):** One of the earliest LBGs with access to Rapid FireNormal Lv. 2, the Velocidrome LBG is quite solid for the point where you can get it. With 160 raw and 20% natural Affinity, this isn’t too bad compared to **Quill Burst** and **Hidden Eye** for thepoint where you can get this at.
 
-- Quill Burst Quill Burst gains 170 raw when you upgrade it to HighRank stats which is definitely above-average compared to Blademaster weapons. Youcan use this before you get the Nargacuga LBG, or even if you don’t want to botherwith or don’t have access to Hyper Nargacuga for the upgrade.
+- **Quill Burst:** Quill Burst gains 170 raw when you upgrade it to HighRank stats which is definitely above-average compared to Blademaster weapons. Youcan use this before you get the Nargacuga LBG, or even if you don’t want to botherwith or don’t have access to Hyper Nargacuga for the upgrade.
 
-- Hidden Eye Narga’s LBG has high Affinity and only slightly-less-than-averageraw, but is still very capable of dealing lots of damage with the Pierce Lv. 1 RF.
+- **Hidden Eye:** Narga’s LBG has high Affinity and only slightly-less-than-averageraw, but is still very capable of dealing lots of damage with the Pierce Lv. 1 RF.
 
-- Blizzard Cannon Another alternative to the Pierce RF options, Bariothhas higher-than-average raw, some Affinity, and has the Freeze options if you want touse them.
+- **Blizzard Cannon:** Another alternative to the Pierce RF options, Bariothhas higher-than-average raw, some Affinity, and has the Freeze options if you want touse them.
 
-- Icesteel Wasp Kushala’s LBG RFs Normal Lv. 2, and has quite a bit of capacity on that as well. It also has natural Low Recoil, allowing you to potentially takeadvantage of Pierce as a backup ammo too, in case you somehow manage to run out of NormalS Lv. 2.
+- **Icesteel Wasp:** Kushala’s LBG RFs Normal Lv. 2, and has quite a bit of capacity on that as well. It also has natural Low Recoil, allowing you to potentially takeadvantage of Pierce as a backup ammo too, in case you somehow manage to run out of NormalS Lv. 2.
 
-- Polarstar Shooter A unique option, if used with Full House II you cankeep chaining together Pierce S of different levels. If that sounds fun to you, get this.It’s also useful for breaking open the Dread Rath’s backs if you need to do that, due to the DragonS this LBG has.
+- **Polarstar Shooter:** A unique option, if used with Full House II you cankeep chaining together Pierce S of different levels. If that sounds fun to you, get this.It’s also useful for breaking open the Dread Rath’s backs if you need to do that, due to the DragonS this LBG has.
 
-G-Rank (Hub G1-G4*)
+**G-Rank (Hub G1-G4*)**
 
-- Elder Shooter The Elder Shooter is actually pretty solid for starting out in G-Rank since you can RF Normal Lv. 2s with it and it’s got decent capacity for that. Furthermore, it’s craftable extremely early since you only need to gather G-Rank materials for it.
+- **Elder Shooter:** The Elder Shooter is actually pretty solid for starting out in G-Rank since you can RF Normal Lv. 2s with it and it’s got decent capacity for that. Furthermore, it’s craftable extremely early since you only need to gather G-Rank materials for it.
 
-- Plume Burst Plume Burst isstill a great option throughout G-Rank, since it still RFs Pierce Lv. 1s, and it’s upgradeable fairly early. The natural Some Recoilallows you to use the other Pierce options, if you want to.
+- **Plume Burst:** Plume Burst isstill a great option throughout G-Rank, since it still RFs Pierce Lv. 1s, and it’s upgradeable fairly early. The natural Some Recoilallows you to use the other Pierce options, if you want to.
 
-- Night Owl The Nargacuga LBG is still great but even more soliddue to the two slots it has. It also upgrades into one of the best LBGs in the game, sodefinitely make this if you haven’t by this point.
+- **Night Owl:** The Nargacuga LBG is still great but even more soliddue to the two slots it has. It also upgrades into one of the best LBGs in the game, sodefinitely make this if you haven’t by this point.
 
 ### Endgame LBG Recommendations
 
-Pure Raw
+**Pure Raw**
 
-- Hurricane’s Gaze One of two RF Pierce options, the Silverwind LBG hasgreat Pierce Lv. 1 capacity for the Rapid Fires, as well as a great amount of natural Affinity, 40%. This makes it absurdly easy for crit stacking. To top it all off, it’s also got Demon AffS, for when you’re with teammates.
+- **Hurricane’s Gaze:** One of two RF Pierce options, the Silverwind LBG hasgreat Pierce Lv. 1 capacity for the Rapid Fires, as well as a great amount of natural Affinity, 40%. This makes it absurdly easy for crit stacking. To top it all off, it’s also got Demon AffS, for when you’re with teammates.
 
-- Avidya Eye The other one of the main RF Pierce options, the regularNargacuga LBG only loses 10 raw for two slots, and a downgrade to Demon S rather thanDemon Aff S. If the two slots are valuable to you, which they usually are, then using this isn’t much of a downgrade.
+- **Avidya Eye:** The other one of the main RF Pierce options, the regularNargacuga LBG only loses 10 raw for two slots, and a downgrade to Demon S rather thanDemon Aff S. If the two slots are valuable to you, which they usually are, then using this isn’t much of a downgrade.
 
-- Blast of the North Star The Nakarkos LBG is mainly used for Pierce cyclingwith Full House, though it does have the other, more niche use of using Dragon S to break theDread Raths’ backs more easily than with other Pierce options.
+- **Blast of the North Star:** The Nakarkos LBG is mainly used for Pierce cyclingwith Full House, though it does have the other, more niche use of using Dragon S to break theDread Raths’ backs more easily than with other Pierce options.
 
-- Pinion Burst Another Pierce option, though this goes under theradar due to no natural Affinity in exchange for 10 more raw, which is underwhelming. Natural Some Recoil does let you run Long Barrel and not Silencer if you want to run theother Pierce options as backup.
+- **Pinion Burst:** Another Pierce option, though this goes under theradar due to no natural Affinity in exchange for 10 more raw, which is underwhelming. Natural Some Recoil does let you run Long Barrel and not Silencer if you want to run theother Pierce options as backup.
 
-- Daora’s Yellowjacket The first of the RF Normal options is Daora’s LBG. Has quite a bit of load capacity on the Normals, good raw, and some natural Affinity, as well as natural Low Recoil, though the biggest issue on this is the LR Mild Deviation. If you’re not too concerned with hitting a tiny weakspot, then it’s fine, but otherwise, it can be a pain.
+- **Daora’s Yellowjacket:** The first of the RF Normal options is Daora’s LBG. Has quite a bit of load capacity on the Normals, good raw, and some natural Affinity, as well as natural Low Recoil, though the biggest issue on this is the LR Mild Deviation. If you’re not too concerned with hitting a tiny weakspot, then it’s fine, but otherwise, it can be a pain.
 
-- Foxbow Authority Doesn’t have the natural Affinity that the Daora LBGhas, and has Avg. Recoil instead of Low, but this is a good option if you either need an extra slot or if you prefer your Deviation to be None.
+- **Foxbow Authority:** Doesn’t have the natural Affinity that the Daora LBGhas, and has Avg. Recoil instead of Low, but this is a good option if you either need an extra slot or if you prefer your Deviation to be None.
 
-- Fatalis Abyss The V. Slow Reload Speed on this LBG is mostly negatedby Full House, and the R Severe Deviation can be accounted for. This LBG has a massive350 raw, so if you can adjust your playstyle you’ll be able to hit monsters hard.
+- **Fatalis Abyss:** The V. Slow Reload Speed on this LBG is mostly negatedby Full House, and the R Severe Deviation can be accounted for. This LBG has a massive350 raw, so if you can adjust your playstyle you’ll be able to hit monsters hard.
 
-Pure Element
+**Pure Element**
 
-- Silver Asgard The Fire LBG of choice. All of the elemental LBGschosen have RF P. Element Lv. 2 capabilities, and this is the one for Fire. This has a high 350raw, and -10% Affinity doesn’t mean much less damage, especially if you’re using element. This also has RF Pierce Lv. 1 as a fallback option, so this is a great LBG for taking on Chameleos.
+- **Silver Asgard:** The Fire LBG of choice. All of the elemental LBGschosen have RF P. Element Lv. 2 capabilities, and this is the one for Fire. This has a high 350raw, and -10% Affinity doesn’t mean much less damage, especially if you’re using element. This also has RF Pierce Lv. 1 as a fallback option, so this is a great LBG for taking on Chameleos.
 
-- Plesioth Drencher The Plesioth LBG RFs P. Water 2, but it also has Sleep capabilities for some utility. Natural Some Recoil means that you’ll also be able to usePierce S recoillessly, as a backup.
+- **Plesioth Drencher:** The Plesioth LBG RFs P. Water 2, but it also has Sleep capabilities for some utility. Natural Some Recoil means that you’ll also be able to usePierce S recoillessly, as a backup.
 
-- Pearl Parasol The Pearl Parasol is a branch-off from the Black Parasol and is the main option for Thunder LBG. It has limited capabilities other than the P.Thunder S Lv. 2, but it has a lot of capacity for it, so it works well in multiplayer situations.
+- **Pearl Parasol:** The Pearl Parasol is a branch-off from the Black Parasol and is the main option for Thunder LBG. It has limited capabilities other than the P.Thunder S Lv. 2, but it has a lot of capacity for it, so it works well in multiplayer situations.
 
-- Orcus Barqus The Rare 9 Zinogre LBG, this has less capacity ofP. Thunder S Lv. 2, but it can also do things other than that. Useful in solo situations.
+- **Orcus Barqus:** The Rare 9 Zinogre LBG, this has less capacity ofP. Thunder S Lv. 2, but it can also do things other than that. Useful in solo situations.
 
-- Jowlcrusher The sole LBG which can RF both the P. Element Lv. 1 and Lv. 2, Jowlcrusher… is the most niche of the elemental options, simply because Ice isn’ta useful pure elemental weakness. Most Ice-weak monsters are weak to raw too, like Rajangand Zinogre. In its niche however, this works extremely well.
+- **Jowlcrusher:** The sole LBG which can RF both the P. Element Lv. 1 and Lv. 2, Jowlcrusher… is the most niche of the elemental options, simply because Ice isn’ta useful pure elemental weakness. Most Ice-weak monsters are weak to raw too, like Rajangand Zinogre. In its niche however, this works extremely well.
 
-Niche Choices
+**Niche Choices**
 
-- God’s Archipelago Necessary for you if you want to Charm Farm Brachyand you don’t have another status LBG user. The key component in HAME strategies, God’shas the ability to effectively fire Status shots of all flavors, but you’ll need a different set in order to make the best use out of the LBG. If you can however, this is an extremely potent LBG,though by itself it lacks damage potential.
+- **God’s Archipelago:** Necessary for you if you want to Charm Farm Brachyand you don’t have another status LBG user. The key component in HAME strategies, God’shas the ability to effectively fire Status shots of all flavors, but you’ll need a different set in order to make the best use out of the LBG. If you can however, this is an extremely potent LBG,though by itself it lacks damage potential.
 
-- Lost Xanadu A questionable choice for G-Rank, Lost Xanadu featuresa focus on pure Explosive shots, but in G-Rank they’re less notable due to G-Rank outscaling the damage that they can deal. More often than not you’ll ammo out, and have to resort to the Normal S…
+- **Lost Xanadu:** A questionable choice for G-Rank, Lost Xanadu featuresa focus on pure Explosive shots, but in G-Rank they’re less notable due to G-Rank outscaling the damage that they can deal. More often than not you’ll ammo out, and have to resort to the Normal S…
 
-- Oppressor’s Rift The Rare 3 Zinogre LBG is used as a pure Slicing focus.Since it’s boosted by TrueShot Up in this game, Slicing S can be effective if used on the right monsters, like say Zinogre itself.
+- **Oppressor’s Rift:** The Rare 3 Zinogre LBG is used as a pure Slicing focus.Since it’s boosted by TrueShot Up in this game, Slicing S can be effective if used on the right monsters, like say Zinogre itself.
 
-- Arm Cannon XX The Metroid DLC crossover LBG is notable mainly forits Dazzling S capabilities. As mentioned in the Almanac, Dazzling has high MV, no CriticalDistance, and a quick Reload Speed as well as little Recoil. It’s okay for an Internal Shot focusedset, but like other Internal shot focused sets, it’ll fizzle out if the fight is more than one normal monster.
+- **Arm Cannon XX:** The Metroid DLC crossover LBG is notable mainly forits Dazzling S capabilities. As mentioned in the Almanac, Dazzling has high MV, no CriticalDistance, and a quick Reload Speed as well as little Recoil. It’s okay for an Internal Shot focusedset, but like other Internal shot focused sets, it’ll fizzle out if the fight is more than one normal monster.
 
 ## What Skills Should I Use?
 
@@ -539,79 +539,81 @@ Since you’re a Gunner, you can’t use Blademaster progressionsets like they c
 
 ### Progression Armor Sets
 
-Low Rank (Village 1-6*, Hub 1-3*)
+**Low Rank (Village 1-6*, Hub 1-3*)**
 
-- BuJaBu Even Gunners take advantage of BuJaBu, but they canonly get Attack Up (M) at maximum instead of Attack Up (L) without additional slots available.
+- **BuJaBu:** Even Gunners take advantage of BuJaBu, but they canonly get Attack Up (M) at maximum instead of Attack Up (L) without additional slots available.
 
-- Ceanataur Ceanataur’s Ammo Saver effect is alright for saving ammo. It’s not Razor Sharp, but this can save you a few shots, especially this early in the game where you don’t have much combine materials.
+- **Ceanataur:** Ceanataur’s Ammo Saver effect is alright for saving ammo. It’s not Razor Sharp, but this can save you a few shots, especially this early in the game where you don’t have much combine materials.
 
-- Rathalos A pure Rathalos set will get you Attack Up (M) andWeakness Exploit which is great since you’re hitting shot weakspots anyway, and Attack Up (M) is great for the Nargacuga LBG since it has naturally lower raw than its colleagues.
+- **Rathalos:** A pure Rathalos set will get you Attack Up (M) andWeakness Exploit which is great since you’re hitting shot weakspots anyway, and Attack Up (M) is great for the Nargacuga LBG since it has naturally lower raw than its colleagues.
 
-High Rank (Village 7-10*, Hub 4-7*)
+**High Rank (Village 7-10*, Hub 4-7*)**
 
-- Ceanataur S HR Ceanataur just has more points in Expert than the Low Rank version, making this nice if you really want that High Rank defense.
+- **Ceanataur S:** HR Ceanataur just has more points in Expert than the Low Rank version, making this nice if you really want that High Rank defense.
 
-- Malfestio S Has Weakness Exploit by itself, so you can have moreappropriate Defense while not giving up too much damage.
+- **Malfestio S:** Has Weakness Exploit by itself, so you can have moreappropriate Defense while not giving up too much damage.
 
-- Rathalos S Rathalos S provides more points in Attack than LRRathalos and still provides Weakness Exploit. Not a bad choice if you want to go into G-Rank,but you still have many more options.
+- **Rathalos S:** Rathalos S provides more points in Attack than LRRathalos and still provides Weakness Exploit. Not a bad choice if you want to go into G-Rank,but you still have many more options.
 
-- Rathalos / Glavenus Mix S This set requires Rathalos from head to waist, andGlavenus Leggings S. Gem in for skills appropriate, until you get Attack Up (S), Weakness Exploit, and Shot Booster. The main thing about this set is that it gets you Shot Booster relativelyeasily, and with damage booster skills to boot.
+- **Rathalos / Glavenus Mix S:** This set requires Rathalos from head to waist, andGlavenus Leggings S. Gem in for skills appropriate, until you get Attack Up (S), Weakness Exploit, and Shot Booster. The main thing about this set is that it gets you Shot Booster relativelyeasily, and with damage booster skills to boot.
 
-- Rathalos / Lagi Mix S You’ll need at least a two slot charm, or another source of external slots for this set, but it provides at least both Weakness Exploit and Pierce/PierceUp. If you have a 3-slot charm, then you can get Attack Up (S) in addition. This is composed of Rath S/Rath S/Lagi S/Rath S/Lagi S, with the appropriate gem-ins.
+- **Rathalos / Lagi Mix S:** You’ll need at least a two slot charm, or another source of external slots for this set, but it provides at least both Weakness Exploit and Pierce/PierceUp. If you have a 3-slot charm, then you can get Attack Up (S) in addition. This is composed of **Rath S/Rath S/Lagi S/Rath S/Lagi S**, with the appropriate gem-ins.
 
-- Silver Sol Full Silver Sol provides Weakness Exploit and CriticalBoost, good for boosting your damage even further on weakspots. Good if you don’t really want to bother with mixed sets at the start of G-Rank.
+- **Silver Sol:** Full Silver Sol provides Weakness Exploit and CriticalBoost, good for boosting your damage even further on weakspots. Good if you don’t really want to bother with mixed sets at the start of G-Rank.
 
-- Hayasol Variant A Hayasol Variant refers to one of the variants basedon the famous Blademaster mixset, Hayasol. Composed mainly of the Hayabusa Feather,various Silver Sol parts, as well as potentially Lodestar or even Vaik parts, you typicallyreplace one of the skills - usually Razor Sharp - with the shot type up of your choice. If usingPierce, replace Critical Eye with Shot Booster.
+- **Hayasol Variant:** A **Hayasol** Variant refers to one of the variants basedon the famous Blademaster mixset, **Hayasol**. Composed mainly of the **Hayabusa Feather**,various **Silver Sol** parts, as well as potentially Lodestar or even Vaik parts, you typicallyreplace one of the skills - usually Razor Sharp - with the shot type up of your choice. If usingPierce, replace Critical Eye with Shot Booster.
 
-- Esurient R Esurient R has a lot of slots but only access to Normal/RapidUp. This is great if you’re, say, doing a RF Normal-focused LBG set.
+- **Esurient R:** Esurient R has a lot of slots but only access to Normal/RapidUp. This is great if you’re, say, doing a RF Normal-focused LBG set.
 
-G-Rank (Hub G1-G4*) I really discourage using full sets in G-Rank, since most sets don’t provide the correct skillset of what you need. Use Mixsets instead. The following listedare particularly good or notable sets which can become better with good charms.
+**G-Rank (Hub G1-G4*)**
 
-- Rathalos X Rathalos X has Attack Up (L) and Weakness Exploitby itself, but it has Hearing +6 for some reason. Even though you’re a Gunner and have littleto no use for this.
+I really discourage using full sets in G-Rank, since most sets don’t provide the correct skillset of what you need. Use Mixsets instead. The following listedare particularly good or notable sets which can become better with good charms.
 
-- Rathalos / Lagi Mix X Same as in High Rank, but with the parts replacedby their G-Rank versions. You have enough slots on the set to get Pierce/Pierce and WeaknessExploit from gem-ins on the armor naturally, so use that charm bonus to get more Attack points, if nothing else.
+- **Rathalos X:** Rathalos X has Attack Up (L) and Weakness Exploitby itself, but it has Hearing +6 for some reason. Even though you’re a Gunner and have littleto no use for this.
 
-- Esurient XR Esurient XR features multiple Normal/Rapid Up pointsacross its armor pieces, making you have 22 points in Normal/Rapid Up. Obviously, youwant to mix this into Normal focused sets.
+- **Rathalos / Lagi Mix X:** Same as in High Rank, but with the parts replacedby their G-Rank versions. You have enough slots on the set to get Pierce/Pierce and WeaknessExploit from gem-ins on the armor naturally, so use that charm bonus to get more Attack points, if nothing else.
+
+- **Esurient XR:** Esurient XR features multiple Normal/Rapid Up pointsacross its armor pieces, making you have 22 points in Normal/Rapid Up. Obviously, youwant to mix this into Normal focused sets.
 
 ### Skill Recommendations
 
-- Normal/Rapid Up, Pierce/Pierce Up, Pellet/Spread Up Your essential damage boosting skill in G-Rank. Increasesyour damage by 10%, or 30% if using Pellet S, as long as you use the correct ammotype. Since you’ll mostly be using the one ammo type, this is an easy boost to your overall damage.
+- **Normal/Rapid Up, Pierce/Pierce Up, Pellet/Spread Up:** Your essential damage boosting skill in G-Rank. Increasesyour damage by 10%, or 30% if using Pellet S, as long as you use the correct ammotype. Since you’ll mostly be using the one ammo type, this is an easy boost to your overall damage.
 
-- Shot Booster Shot Booster provides a +50% extension to your CriticalDistance. You should only use this for Pierce focused sets, as that’ll make it a lot easier to make it hit in Critical Distance. Also of note: you don’t necessarily need this if you’re a god of positioning. Perfect distancing and movement will allow you to always hit in Critical Distance, more or less. But since most people aren’t gods (and if you’re reading this, you definitely aren’t a god), Shot Booster is pretty useful.
+- **Shot Booster:** Shot Booster provides a +50% extension to your CriticalDistance. You should only use this for Pierce focused sets, as that’ll make it a lot easier to make it hit in Critical Distance. Also of note: you don’t necessarily need this if you’re a god of positioning. Perfect distancing and movement will allow you to always hit in Critical Distance, more or less. But since most people aren’t gods (and if you’re reading this, you definitely aren’t a god), Shot Booster is pretty useful.
 
-- Weakness Exploit Provides 50% Affinity as long as you hit weakspots. You’re a Gunner, so unless the monster is literally made of shitzones or it has a weakspot which you can’t hit consistently, this skill is always valued.
+- **Weakness Exploit:** Provides 50% Affinity as long as you hit weakspots. You’re a Gunner, so unless the monster is literally made of shitzones or it has a weakspot which you can’t hit consistently, this skill is always valued.
 
-- Repeat Offender Provides up to 30% Affinity as long as you keep hitting the monster. Useful if you don’t have access to Weakness Exploit or can’t use it well forwhatever reason.
+- **Repeat Offender:** Provides up to 30% Affinity as long as you keep hitting the monster. Useful if you don’t have access to Weakness Exploit or can’t use it well forwhatever reason.
 
-- Critical Boost Critical Boost boosts your Attack even further ifyou do a Critical Hit. Very useful if you have a bunch of Affinity, either from skills or naturally.
+- **Critical Boost:** Critical Boost boosts your Attack even further ifyou do a Critical Hit. Very useful if you have a bunch of Affinity, either from skills or naturally.
 
-- Critical Eye Critical Eye is typically used to round out a set, but is hard to get in large amounts in G-Rank, unless you use Hayabusa Feather.
+- **Critical Eye:** Critical Eye is typically used to round out a set, but is hard to get in large amounts in G-Rank, unless you use Hayabusa Feather.
 
-- Challenger On the other hand, Challenger points can be gotten fairly easily in G-Rank, and G-Rank monsters enrage easily. A great skill, especially if you get +2.
+- **Challenger:** On the other hand, Challenger points can be gotten fairly easily in G-Rank, and G-Rank monsters enrage easily. A great skill, especially if you get +2.
 
-- Combo Pro Very situationally useful, but if you don’t run MassCombiner on longer hunts (why wouldn’t you) this maximizes your combine count, which makes it easier to maintain damage over the hunt.
+- **Combo Pro:** Very situationally useful, but if you don’t run MassCombiner on longer hunts (why wouldn’t you) this maximizes your combine count, which makes it easier to maintain damage over the hunt.
 
-- Peak Performance Peak Performance is a simple +20 raw when you’re atmaximum health. Blademasters can’t use it, but if you’re a Gunner, you won’t take chip damage or significant damage as easily as Blademasters will, letting you take advantage of this.
+- **Peak Performance:** Peak Performance is a simple +20 raw when you’re atmaximum health. Blademasters can’t use it, but if you’re a Gunner, you won’t take chip damage or significant damage as easily as Blademasters will, letting you take advantage of this.
 
-- [Elem] Atk, Elemental Atk Up Use this on elemental sets. Since Elemental S’s damagescales with your raw, Elemental Atk Up bolsters your damage even further, required to make the most use of the Internal-only P.Element Lv. 2 RFs.
+- **[Elem] Atk, Elemental Atk Up:** Use this on elemental sets. Since Elemental S’s damagescales with your raw, Elemental Atk Up bolsters your damage even further, required to make the most use of the Internal-only P.Element Lv. 2 RFs.
 
-- Ammo Saver Essential on Internal-focus sets. Since you can’tcombine more of Internals, this is essential to maintaining your Internal shots for as long as possible.
+- **Ammo Saver:** Essential on Internal-focus sets. Since you can’tcombine more of Internals, this is essential to maintaining your Internal shots for as long as possible.
 
-- TrueShot Up Boosts the damage of Internal Shots by 20%. If youreally want to squeeze everything out of your Internal shots, then you should use this.
+- **TrueShot Up:** Boosts the damage of Internal Shots by 20%. If youreally want to squeeze everything out of your Internal shots, then you should use this.
 
-- Bonus Shot Increases the number of shots in a single Rapid Firevolley by one. Great for amplifying your damage on Rapid Fire volleys, but keep in mind thatyou’ll also stand in place longer as you’re shooting those shots. Plus, this isn’t the easiestskill to get.
+- **Bonus Shot:** Increases the number of shots in a single Rapid Firevolley by one. Great for amplifying your damage on Rapid Fire volleys, but keep in mind thatyou’ll also stand in place longer as you’re shooting those shots. Plus, this isn’t the easiestskill to get.
 
-- Load Up Useful on certain low-capacity sets, most prominently P.Elemental Lv. 2 RF, since they have naturally low-capacity. This skill will lessen the amount of reloads needed to perform over the hunt.
+- **Load Up:** Useful on certain low-capacity sets, most prominently P.Elemental Lv. 2 RF, since they have naturally low-capacity. This skill will lessen the amount of reloads needed to perform over the hunt.
 
-- Elemental Crit If you can somehow get both Elemental and Criticaldamage on the same LBG, then this skill is great, as it will amplify your elemental damage by 35% on crits.
+- **Elemental Crit:** If you can somehow get both Elemental and Criticaldamage on the same LBG, then this skill is great, as it will amplify your elemental damage by 35% on crits.
 
-- Status Atk Useful on God’s and basically only God’s in the endgame. This skill’s usefulness also depends on a bunch of math that I won’t get into, but basicallyif getting this skill would let you get status one shot earlier or get one more status, then it’s useful.
+- **Status Atk:** Useful on God’s and basically only God’s in the endgame. This skill’s usefulness also depends on a bunch of math that I won’t get into, but basicallyif getting this skill would let you get status one shot earlier or get one more status, then it’s useful.
 
-- Recoil Down Recoil management is core to God’s, since it’ll need Minimum to fire the Status shots recoillessly.
+- **Recoil Down:** Recoil management is core to God’s, since it’ll need Minimum to fire the Status shots recoillessly.
 
-- Trap Master Useful for HAME runs since you can lay down trapsfaster, extending the status chain even further and allowing the HBG to pour DPS down ontothe monster.
+- **Trap Master:** Useful for HAME runs since you can lay down trapsfaster, extending the status chain even further and allowing the HBG to pour DPS down ontothe monster.
 
-- Artillery Novice Useful if using Crag S on Explosive Bowgun sets, thiswill increase their damage.
+- **Artillery Novice:** Useful if using Crag S on Explosive Bowgun sets, thiswill increase their damage.
 
 ## Final Thoughts
 

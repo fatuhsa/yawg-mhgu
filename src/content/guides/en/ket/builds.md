@@ -21,9 +21,9 @@ Honestly, you can use pretty much any cat for progression because you’ll get s
 
 ### Quasar Rang Spam
 
-Gathering / Assist / Bombing / Protection Forte
+**Gathering / Assist / Bombing / Protection Forte**
 
-Palico Abilities:
+**Palico Abilities:**
 
 Furbidden Acorn
 
@@ -39,7 +39,7 @@ Emergency Escape
 
 Far-cat-ster
 
-Palico Skills:
+**Palico Skills:**
 
 Boomerang Pro
 
@@ -53,33 +53,33 @@ Ranged Attack Up
 
 Attack Up (L) / Attack Up (S)
 
-Weapons:
+**Weapons:**
 
-F Silverwind Star XX / F Bloodbath Hammer
+- **F Silverwind Star XX / F Bloodbath Hammer**
 
-F Agnaktor Lance XR
+- **F Agnaktor Lance XR**
 
-F Incarnadine Greed
+- **F Incarnadine Greed**
 
-F Fatalis Rod
+- **F Fatalis Rod**
 
-F Snowbaron Stick XX
+- **F Snowbaron Stick XX**
 
-F La Venyasss / F Katzenlampe XR
+- **F La Venyasss / F Katzenlampe XR**
 
-F Deadeye Fan XX
+- **F Deadeye Fan XX**
 
-F Naja Pungi XR
+- **F Naja Pungi XR**
 
-F Exalted Parasol
+- **F Exalted Parasol**
 
-F Searing Whiskers
+- **F Searing Whiskers**
 
 ### Beast Hipster
 
-Beast Forte (duh)
+**Beast Forte (duh)**
 
-Palico Abilities:
+**Palico Abilities:**
 
 Release the Beast (duh)
 
@@ -101,7 +101,7 @@ Weapon Upgrade
 
 Far-cat-ster
 
-Palico Skills:
+**Palico Skills:**
 
 World’s Strongest
 
@@ -117,27 +117,27 @@ Critical Up (L)
 
 Attack Up (L) / Attack Up (S)
 
-Weapons:
+**Weapons:**
 
-F Bloodbath Hammer / F Guildcalibur X / F Spirits Pickaxe
+- **F Bloodbath Hammer / F Guildcalibur X / F Spirits Pickaxe**
 
-F Dreadking Blade XX
+- **F Dreadking Blade XX**
 
-F Mizutsune Parasol XR
+- **F Mizutsune Parasol XR**
 
-F Thunderlord’sRoar XX / F Mewsurper’s Peal XR
+- **F Thunderlord’s Roar XX / F Mewsurper’s Peal XR**
 
-F Barioth Knife X / F Kushala Wand X
+- **F Barioth Knife X / F Kushala Wand X**
 
-F Dragon Comet / F Escador Scythe X
+- **F Dragon Comet / F Escador Scythe X**
 
-F Rathian Rapier XR
+- **F Rathian Rapier XR**
 
-F Naja Pungi XR
+- **F Naja Pungi XR**
 
-F Exalted Parasol
+- **F Exalted Parasol**
 
-F Havoc Eye / F Searing Whiskers
+- **F Havoc Eye / F Searing Whiskers**
 
 Monster Matchups Why Do Kets Suck?
 

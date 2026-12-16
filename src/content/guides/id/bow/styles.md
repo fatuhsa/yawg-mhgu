@@ -49,7 +49,9 @@ Dua slot Hunter Art (1 SP Art). Akses tanpa batas ke Power Shot dan Arc Shot.
 
 - Di udara, A - Jumping Swipe
 
-Guild Style secara umum merupakan pilihan yang solid, meskipun kalah bersaing dengan style “tekan tombol langsung menang”, yaitu Valor dan Adept. Pastikan untuk memanfaatkan Backstep dan Backroll sebaik mungkin, namun berhati-hatilah saat menggunakannya -- keduanya memakan banyak stamina untuk dieksekusi. Jika digunakan secara efektif, Backstep dan Backroll bisa menjadi alat pengatur jarak yang kuat, baik untuk mendekat maupun menjauh dari monster, tetapi dalam praktiknya tidak terlalu sering berguna. Rekomendasi Hunter Arts:
+Guild Style secara umum merupakan pilihan yang solid, meskipun kalah bersaing dengan style “tekan tombol langsung menang”, yaitu Valor dan Adept. Pastikan untuk memanfaatkan Backstep dan Backroll sebaik mungkin, namun berhati-hatilah saat menggunakannya -- keduanya memakan banyak stamina untuk dieksekusi. Jika digunakan secara efektif, Backstep dan Backroll bisa menjadi alat pengatur jarak yang kuat, baik untuk mendekat maupun menjauh dari monster, tetapi dalam praktiknya tidak terlalu sering berguna.
+
+**Rekomendasi Hunter Arts:**
 
 - Haste Rain III
 
@@ -61,7 +63,9 @@ Guild Style secara umum merupakan pilihan yang solid, meskipun kalah bersaing de
 
 - Tidak bisa melakukan Power Shot.
 
-Striker Style sangat mengecewakan karena tidak adanya Power Shot. Power Shot dapat dengan mudah menyumbang 30% atau lebih dari damage per detik Bow, sehingga kehilangan akses ke serangan tersebut demi Hunter Art Bow yang umumnya kurang memuaskan terasa sangat merugikan. Kamu masih memiliki akses ke Insta-Charge, jadi kamu tetap bisa menggunakannya untuk mendekati monster dengan cukup baik. Rekomendasi Hunter Arts:
+Striker Style sangat mengecewakan karena tidak adanya Power Shot. Power Shot dapat dengan mudah menyumbang 30% atau lebih dari damage per detik Bow, sehingga kehilangan akses ke serangan tersebut demi Hunter Art Bow yang umumnya kurang memuaskan terasa sangat merugikan. Kamu masih memiliki akses ke Insta-Charge, jadi kamu tetap bisa menggunakannya untuk mendekati monster dengan cukup baik.
+
+**Rekomendasi Hunter Arts:**
 
 - Haste Rain III
 
@@ -85,7 +89,9 @@ Striker Style sangat mengecewakan karena tidak adanya Power Shot. Power Shot dap
 
 - Setelah Fire Downwards, A - Fire Second Shot Downwards (menembakkan Charge Lv. 2)
 
-Aerial Style benar-benar sampah, dan jika aku melihatmu menggunakannya, kamu tidak akan pernah menjadi pengguna Bow sejati. Namun, hal yang perlu dicatat adalah kamu bisa menembakkan hingga 3 shot di udara dengan melakukan X, A, A. Memang tidak akan menutupi output damage-nya yang buruk, tapi setidaknya kamu bisa pura-pura membantu? Rekomendasi Hunter Arts:
+Aerial Style benar-benar sampah, dan jika aku melihatmu menggunakannya, kamu tidak akan pernah menjadi pengguna Bow sejati. Namun, hal yang perlu dicatat adalah kamu bisa menembakkan hingga 3 shot di udara dengan melakukan X, A, A. Memang tidak akan menutupi output damage-nya yang buruk, tapi setidaknya kamu bisa pura-pura membantu?
+
+**Rekomendasi Hunter Arts:**
 
 - Tactical Retreat III
 
@@ -107,7 +113,9 @@ Aerial Style benar-benar sampah, dan jika aku melihatmu menggunakannya, kamu tid
 
 - Setelah Adept Dodge, A - Arrow Lunge
 
-Adept Style cukup solid, dengan kemampuan melakukan Insta-Charge setelah menghindari serangan, dan tanpa pengorbanan yang dibutuhkan untuk melakukan charge secara reguler seperti pada beberapa senjata Adept Style lainnya. Karena kamu jarang menggunakan Arc Shot juga, Adept bisa dianggap sebagai jaring pengaman tambahan saat memakai Bow, yang sangat bagus untuk beberapa matchup. Rekomendasi Hunter Arts:
+Adept Style cukup solid, dengan kemampuan melakukan Insta-Charge setelah menghindari serangan, dan tanpa pengorbanan yang dibutuhkan untuk melakukan charge secara reguler seperti pada beberapa senjata Adept Style lainnya. Karena kamu jarang menggunakan Arc Shot juga, Adept bisa dianggap sebagai jaring pengaman tambahan saat memakai Bow, yang sangat bagus untuk beberapa matchup.
+
+**Rekomendasi Hunter Arts:**
 
 - Haste Rain III
 
@@ -151,7 +159,9 @@ Saat Valor State aktif:
 
 - Setelah menembakkan Valor Arc Shot, A - Power Arc Shot
 
-Valor Style pada Bow mudah untuk diisi gauge-nya, tetapi ingatlah tipe Arc Shot milikmu, karena hal itu sangat memengaruhi posisi saat menembakkan Valor Arc Shot tersebut. Begitu terisi penuh, kamu mendapatkan peningkatan kecepatan charge yang sangat besar serta Power Shot kedua yang menghasilkan damage 30% lebih besar. Tak perlu diragukan lagi, TrueShot Up sangat berharga pada Valor Bow, dan bahkan tanpa skill itu pun Valor Bow tampil luar biasa baik di sebagian besar matchup. Pastikan kamu membidik Power Shot tersebut dengan baik dan kamu akan melihat hasil yang sangat memuaskan. Rekomendasi Hunter Arts:
+Valor Style pada Bow mudah untuk diisi gauge-nya, tetapi ingatlah tipe Arc Shot milikmu, karena hal itu sangat memengaruhi posisi saat menembakkan Valor Arc Shot tersebut. Begitu terisi penuh, kamu mendapatkan peningkatan kecepatan charge yang sangat besar serta Power Shot kedua yang menghasilkan damage 30% lebih besar. Tak perlu diragukan lagi, TrueShot Up sangat berharga pada Valor Bow, dan bahkan tanpa skill itu pun Valor Bow tampil luar biasa baik di sebagian besar matchup. Pastikan kamu membidik Power Shot tersebut dengan baik dan kamu akan melihat hasil yang sangat memuaskan.
+
+**Rekomendasi Hunter Arts:**
 
 - Haste Rain III / Tactical Retreat III / Absolute Readiness
 
@@ -169,7 +179,9 @@ Valor Style pada Bow mudah untuk diisi gauge-nya, tetapi ingatlah tipe Arc Shot 
 
 - Untuk mengisi Alchemy Barrel lebih cepat, daratkan tembakan di dalam Critical Distance.
 
-Alchemy Style pada Bow, seperti kebanyakan kombinasi Alchemy Style lainnya, cukup mengecewakan karena harus mengorbankan Power Shot. Alchemy Coating sebenarnya tidak meningkatkan damage-mu, sehingga permainan solo tidak benar-benar mendapatkan banyak keuntungan dari style ini. Memasang Coating lebih cepat mungkin terlihat bagus untuk Status Bow, tetapi kemudian kamu sadar bahwa Status Bow sebenarnya tidak terlalu hebat. Namun jika kamu tetap harus memainkan style ini, fokuslah menghasilkan damage dengan Power Coating, lalu gunakan stok Alchemy Coating untuk memberikan dukungan SP-state secara terus-menerus kepada rekan satu timmu. Rekomendasi Hunter Arts:
+Alchemy Style pada Bow, seperti kebanyakan kombinasi Alchemy Style lainnya, cukup mengecewakan karena harus mengorbankan Power Shot. Alchemy Coating sebenarnya tidak meningkatkan damage-mu, sehingga permainan solo tidak benar-benar mendapatkan banyak keuntungan dari style ini. Memasang Coating lebih cepat mungkin terlihat bagus untuk Status Bow, tetapi kemudian kamu sadar bahwa Status Bow sebenarnya tidak terlalu hebat. Namun jika kamu tetap harus memainkan style ini, fokuslah menghasilkan damage dengan Power Coating, lalu gunakan stok Alchemy Coating untuk memberikan dukungan SP-state secara terus-menerus kepada rekan satu timmu.
+
+**Rekomendasi Hunter Arts:**
 
 - Haste Rain III
 

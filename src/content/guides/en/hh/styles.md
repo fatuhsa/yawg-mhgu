@@ -59,7 +59,9 @@ Two Hunter Art slots (1 SP Art). Has the utility ofFlourish, the power of the in
 
 - In Midair while unsheathed, X, A, or X + A -Jumping Swing (Note added depends on button pressed) - 36% damage, 20 KO, 20 Exhaust
 
-Guild Style is the classic style which is generally solid for most situations. Provides flexibility and damage with its moveset, and provides solid support with the Recitals. Recommended Hunter Arts:
+Guild Style is the classic style which is generally solid for most situations. Provides flexibility and damage with its moveset, and provides solid support with the Recitals.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion
 
@@ -95,7 +97,9 @@ Fortissimo Forward + X, R, Left + R A combo good for approaching while Reciting 
 
 - X + A - Sweep ‘n Slam (Note 3)
 
-Striker Style has the same moveset as FU, while alsohaving the Recital mechanic of the modern games. This leads to bad times. Not only are you stuckin recovery after performing Sweep ‘n Slam, but you don’t have Flourish to pump out the notesthat are more awkward to get. All this for an extra HA slot… with which you can do… what exactly? Recommended Hunter Arts:
+Striker Style has the same moveset as FU, while alsohaving the Recital mechanic of the modern games. This leads to bad times. Not only are you stuckin recovery after performing Sweep ‘n Slam, but you don’t have Flourish to pump out the notesthat are more awkward to get. All this for an extra HA slot… with which you can do… what exactly?
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion
 
@@ -119,7 +123,9 @@ Slur A, A, A A quick way to smack the monster’s tail to help sever it.
 
 - After Aerial Flourish and upon landing, R -Aerial Recital (leads into other Encores as normal)
 
-Aerial Style removes your ability to perform Flourishesin exchange for a faster Flourish with which you can do any two combinations of notes, rather than starting the first with Note 2. You also get a very quick Aerial Recital, which doesn’t attack butstarts the Recital animation sooner. It’s usefulif you can jump on the monster frequently, so if you really want to go in hard, you can get an HH with Negate Stamina Use. Recommended Hunter Arts:
+Aerial Style removes your ability to perform Flourishesin exchange for a faster Flourish with which you can do any two combinations of notes, rather than starting the first with Note 2. You also get a very quick Aerial Recital, which doesn’t attack butstarts the Recital animation sooner. It’s usefulif you can jump on the monster frequently, so if you really want to go in hard, you can get an HH with Negate Stamina Use.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -139,7 +145,9 @@ Sharp Key Signature Forward + X, X, B, then Post-Aerial Hop, (any twonote combin
 
 - Post-Adept Dodge, R -Adept Recital(has iframes before the Melody is played)
 
-Adept Style is like Aerial Style in terms of which moves are removed, but it lets you perform an enhanced Flourish post-Adept Dodge. The combo is quitelengthy, but you can dodge between the attacks you perform, allowing you to continue to combo. However, you can only perform a Recital when you finish the Forward Slam section of the combo. Recommended Hunter Arts:
+Adept Style is like Aerial Style in terms of which moves are removed, but it lets you perform an enhanced Flourish post-Adept Dodge. The combo is quitelengthy, but you can dodge between the attacks you perform, allowing you to continue to combo. However, you can only perform a Recital when you finish the Forward Slam section of the combo.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -177,7 +185,9 @@ Common Time B, then Post-Adept Dodge, (any 3 note combinations),R, R The basic P
 
 - After Valor Bravura, R -Valor Virtuoso - 45% + 15% = 60% damage, 15 + 25 = 40 KO, 15 + 25 = 40 Exhaust
 
-Valor Style can be quite potent, but is otherwise similar to Guild in execution, which explains why people can use it as a substitute for Guild. When in Valor State, you can perform Valor Bravuras, which are much faster than your standard Recitals. Recommended Hunter Arts:
+Valor Style can be quite potent, but is otherwise similar to Guild in execution, which explains why people can use it as a substitute for Guild. When in Valor State, you can perform Valor Bravuras, which are much faster than your standard Recitals.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -207,7 +217,9 @@ Tuplet While in Valor State: Forward + X, B, R, R A way to perform the Valor Bra
 
 - To charge the Alchemy Barrel faster, performSweep ‘n Slam.
 
-Alchemy Style seems to be a better executed Striker Style, being more similar to Adept or Aerial in terms of moveset restrictions. The only significant thing removed is the ability to perform Back Slam from idle, which reduces your ability to maneuver away from the monster. Seems to be an otherwise solid style choice, if you want to double down on “Support”ing your allies. Recommended Hunter Arts:
+Alchemy Style seems to be a better executed Striker Style, being more similar to Adept or Aerial in terms of moveset restrictions. The only significant thing removed is the ability to perform Back Slam from idle, which reduces your ability to maneuver away from the monster. Seems to be an otherwise solid style choice, if you want to double down on “Support”ing your allies.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion (SP)
 

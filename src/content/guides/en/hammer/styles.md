@@ -59,7 +59,9 @@ Two Hunter Art slots (1 SP Art), unlimited accessto Charge Attacks.
 
 - Release Charge Lv. 1 in midair -Jumping Charge Lv.3 - 80% damage, 40 KO, 10 Exhaust
 
-Guild Style is the most popular and most reliable of all of Hammer’s Styles. Most of the time you’llbe waiting just outside of the range of the monster near the head and waiting for an opportune time to perform a gapcloser on the head and start a combo. Despite the small moveset, Guild can also extend its combos by feeding into another charge attack, generally Charge Lv. 1. Recommended Hunter Arts:
+Guild Style is the most popular and most reliable of all of Hammer’s Styles. Most of the time you’llbe waiting just outside of the range of the monster near the head and waiting for an opportune time to perform a gapcloser on the head and start a combo. Despite the small moveset, Guild can also extend its combos by feeding into another charge attack, generally Charge Lv. 1.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion
 
@@ -81,7 +83,9 @@ Downed Monster Combo A, X, X, Hold R, release, (repeat) This combo is best for s
 
 - Weak Smash, X - Striker Power Pound- 60% damage, 40 KO, 10 Exhaust
 
-Striker Style loses the golf swing, easily the best part about Hammer. It gains an HA slot, but Hammer’s HAs aren’t anything particularly specialeither and auto-Focus to charge up faster isn’t really worth it. If you want to Overhead Smash, useAlchemy instead. Recommended Hunter Arts:
+Striker Style loses the golf swing, easily the best part about Hammer. It gains an HA slot, but Hammer’s HAs aren’t anything particularly specialeither and auto-Focus to charge up faster isn’t really worth it. If you want to Overhead Smash, useAlchemy instead.
+
+**Recommended Hunter Arts:**
 
 - Absolute Evasion
 
@@ -107,7 +111,9 @@ Extended Gap-Closing Combo Hold R until first flash, X, X, (repeat) This combo i
 
 - Post-Aerial Hop, R -Charge
 
-Aerial Style is quite solid ironically. It maintainsthe Golf Swing and loses Charge Lv. 3 altogether, which means you always have the Dash Attack to gapclose.Being Hammer however, you will be using a lot of Stamina, so keep an eye on it. Furthermore,if you want to use Aerial Double Down, be sure you’re hitting the monster, as if you miss you’ll have greater recovery frames when you hit the ground. Recommended Hunter Arts:
+Aerial Style is quite solid ironically. It maintainsthe Golf Swing and loses Charge Lv. 3 altogether, which means you always have the Dash Attack to gapclose.Being Hammer however, you will be using a lot of Stamina, so keep an eye on it. Furthermore,if you want to use Aerial Double Down, be sure you’re hitting the monster, as if you miss you’ll have greater recovery frames when you hit the ground.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -141,7 +147,9 @@ Hop Spam B, then after successfully Aerial Hopping, A, B (sideways),Hold R until
 
 - Adept Strong Charge until second flash, release in midair - Adept Jumping Charge Lv. 3- 90% damage, 45 KO, 10 Exhaust
 
-Adept Style is quite solid since you don’t really lose much, only the Charge Lv. 2’s Rushing Uppercut. You still maintain Charge Lv. 1’s gapclosing abilityand Charge Lv. 2 also becomes a slightly stronger Charge Lv. 1 so you’re not completely gimped in termsof being able to close in on a monster. You do get the ability to perform Strong Charges after you Adept Dodge, and if you use these well you can really put the smacking on a monster. Recommended Hunter Arts:
+Adept Style is quite solid since you don’t really lose much, only the Charge Lv. 2’s Rushing Uppercut. You still maintain Charge Lv. 1’s gapclosing abilityand Charge Lv. 2 also becomes a slightly stronger Charge Lv. 1 so you’re not completely gimped in termsof being able to close in on a monster. You do get the ability to perform Strong Charges after you Adept Dodge, and if you use these well you can really put the smacking on a monster.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
@@ -199,7 +207,9 @@ Strong Charge Strike: B, then after Adept Dodging an attack, Hold R untilsecond 
 
 - Valor Jumping 3rd Charge 2 - 100% damage, 50 KO, 10Exhaust
 
-Valor Style puts a heavy focus on chaining together Charge Attacks in order to forcefully and quickly put the nails on a monster, and to KO them even faster.Thanks to the Valor Stance Hook, you can charge it up extremely quickly, and you can even neglect to charge the first two attacks in the chain to get to Lv. 3 quickly as well. It’s no wonder thatit’s the second-most popular style for Hammer. Recommended Hunter Arts:
+Valor Style puts a heavy focus on chaining together Charge Attacks in order to forcefully and quickly put the nails on a monster, and to KO them even faster.Thanks to the Valor Stance Hook, you can charge it up extremely quickly, and you can even neglect to charge the first two attacks in the chain to get to Lv. 3 quickly as well. It’s no wonder thatit’s the second-most popular style for Hammer.
+
+**Recommended Hunter Arts:**
 
 - Absolute Readiness
 
