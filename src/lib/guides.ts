@@ -4,7 +4,7 @@ import type { StyleSection } from '@/components/islands/StyleTabs';
 
 export type GuideEntry = CollectionEntry<'guides'>;
 
-export async function getOrderedGuides(locale: 'en' | 'id' = 'en') {
+export async function getOrderedGuides(locale: 'en' | 'id' | 'es' = 'en') {
   const all = await getCollection('guides', ({ data }) => data.locale === locale);
   return all.sort(
     (a, b) => a.data.weaponOrder - b.data.weaponOrder || a.data.sectionOrder - b.data.sectionOrder
