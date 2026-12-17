@@ -1,0 +1,72 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:vault/00 - Home",
+      "color": {
+        "a": 1,
+        "rgb": 16750848
+      }
+    },
+    {
+      "query": "tag:#architecture",
+      "color": {
+        "a": 1,
+        "rgb": 11629055
+      }
+    },
+    {
+      "query": "tag:#moc",
+      "color": {
+        "a": 1,
+        "rgb": 16096779
+      }
+    },
+    {
+      "query": "tag:#weapon",
+      "color": {
+        "a": 1,
+        "rgb": 52224
+      }
+    },
+    {
+      "query": "path:src/content/guides/en",
+      "color": {
+        "a": 1,
+        "rgb": 3978097
+      }
+    },
+    {
+      "query": "path:src/content/guides/id",
+      "color": {
+        "a": 1,
+        "rgb": 15284285
+      }
+    },
+    {
+      "query": "path:src/content/guides/es",
+      "color": {
+        "a": 1,
+        "rgb": 15904843
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 1,
+  "close": true
+}

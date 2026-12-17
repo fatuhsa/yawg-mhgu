@@ -1,0 +1,155 @@
+{
+  "nodes": [
+    {
+      "id": "group-arch",
+      "type": "group",
+      "x": -620,
+      "y": -320,
+      "width": 560,
+      "height": 640,
+      "color": "6",
+      "label": "Engineering & Architecture"
+    },
+    {
+      "id": "group-weapons",
+      "type": "group",
+      "x": 120,
+      "y": -320,
+      "width": 640,
+      "height": 640,
+      "color": "4",
+      "label": "MHGU Content & Weapon Guides"
+    },
+    {
+      "id": "node-home",
+      "type": "file",
+      "file": "vault/00 - Home.md",
+      "x": -180,
+      "y": -500,
+      "width": 360,
+      "height": 120,
+      "color": "2"
+    },
+    {
+      "id": "node-arch",
+      "type": "file",
+      "file": "vault/01 - Project Architecture.md",
+      "x": -590,
+      "y": -280,
+      "width": 500,
+      "height": 130
+    },
+    {
+      "id": "node-islands",
+      "type": "file",
+      "file": "vault/02 - Components & Astro Islands.md",
+      "x": -590,
+      "y": -120,
+      "width": 500,
+      "height": 130
+    },
+    {
+      "id": "node-i18n",
+      "type": "file",
+      "file": "vault/03 - i18n & Translation Workflow.md",
+      "x": -590,
+      "y": 40,
+      "width": 500,
+      "height": 130
+    },
+    {
+      "id": "node-data",
+      "type": "file",
+      "file": "vault/04 - Data Pipeline & Scripts.md",
+      "x": -590,
+      "y": 200,
+      "width": 500,
+      "height": 100
+    },
+    {
+      "id": "node-moc",
+      "type": "file",
+      "file": "vault/10 - Weapon Guides MOC.md",
+      "x": 160,
+      "y": -280,
+      "width": 560,
+      "height": 130,
+      "color": "3"
+    },
+    {
+      "id": "node-styles",
+      "type": "file",
+      "file": "vault/11 - Hunting Styles & Fortes.md",
+      "x": 160,
+      "y": -120,
+      "width": 270,
+      "height": 140
+    },
+    {
+      "id": "node-glossary",
+      "type": "file",
+      "file": "vault/12 - MHGU Terminology Glossary.md",
+      "x": 450,
+      "y": -120,
+      "width": 270,
+      "height": 140
+    },
+    {
+      "id": "node-blademaster",
+      "type": "text",
+      "text": "### Blademaster (13)\n- [[vault/weapons/gs|Great Sword]]\n- [[vault/weapons/ls|Long Sword]]\n- [[vault/weapons/sns|Sword and Shield]]\n- [[vault/weapons/db|Dual Blades]]\n- [[vault/weapons/hammer|Hammer]]\n- [[vault/weapons/hh|Hunting Horn]]\n- [[vault/weapons/lance|Lance]]\n- [[vault/weapons/gl|Gunlance]]\n- [[vault/weapons/sa|Switch Axe]]\n- [[vault/weapons/cb|Charge Blade]]\n- [[vault/weapons/ig|Insect Glaive]]\n- [[vault/weapons/ms|Magnet Spike (Mod)]]\n- [[vault/weapons/tonfa|Tonfa (Mod)]]",
+      "x": 160,
+      "y": 50,
+      "width": 270,
+      "height": 250,
+      "color": "1"
+    },
+    {
+      "id": "node-gunner-prowler",
+      "type": "text",
+      "text": "### Gunner (3)\n- [[vault/weapons/lbg|Light Bowgun]]\n- [[vault/weapons/hbg|Heavy Bowgun]]\n- [[vault/weapons/bow|Bow]]\n\n### Prowler (1)\n- [[vault/weapons/ket|Prowler (Ket)]]",
+      "x": 450,
+      "y": 50,
+      "width": 270,
+      "height": 250,
+      "color": "5"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-home-arch",
+      "fromNode": "node-home",
+      "fromSide": "left",
+      "toNode": "node-arch",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-home-moc",
+      "fromNode": "node-home",
+      "fromSide": "right",
+      "toNode": "node-moc",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-moc-styles",
+      "fromNode": "node-moc",
+      "fromSide": "bottom",
+      "toNode": "node-styles",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-moc-glossary",
+      "fromNode": "node-moc",
+      "fromSide": "bottom",
+      "toNode": "node-glossary",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-i18n-glossary",
+      "fromNode": "node-i18n",
+      "fromSide": "right",
+      "toNode": "node-glossary",
+      "toSide": "left"
+    }
+  ]
+}

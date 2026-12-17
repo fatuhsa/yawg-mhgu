@@ -1,0 +1,21 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "vault/inbox",
+  "attachmentFolderPath": "vault/assets",
+  "useMarkdownLinks": false,
+  "showUnsupportedFiles": false,
+  "strictLineBreaks": false,
+  "readableLineLength": true,
+  "showFrontmatter": true,
+  "foldHeading": true,
+  "foldIndent": true,
+  "userIgnoreFilters": [
+    "node_modules/",
+    "dist/",
+    ".astro/",
+    ".git/",
+    "bun.lock",
+    "data/yawg-raw/"
+  ]
+}
