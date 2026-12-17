@@ -10,6 +10,7 @@ export interface NavWeaponItem {
   abbr: string;
   weaponSlug: string;
   category: 'Blademaster' | 'Gunner' | 'Prowler';
+  isMod?: boolean;
   overviewHref: string;
   sections: { key: string; label: string; href: string }[];
 }
@@ -137,13 +138,20 @@ export function MobileNav({
                             : 'text-muted-foreground hover:bg-accent/60 hover:text-foreground'
                         )}
                       >
-                        <span className="inline-flex items-center gap-2">
+                        <span className="inline-flex items-center gap-2 min-w-0">
                           <ChevronRight
-                            className={cn('h-3.5 w-3.5 transition-transform', expanded && 'rotate-90 text-primary')}
+                            className={cn('h-3.5 w-3.5 shrink-0 transition-transform', expanded && 'rotate-90 text-primary')}
                           />
-                          {w.weapon}
+                          <span className="truncate">{w.weapon}</span>
                         </span>
-                        <span className="font-mono text-[11px] text-muted-foreground">{w.abbr}</span>
+                        <span className="inline-flex items-center gap-1.5 shrink-0">
+                          {w.isMod && (
+                            <span className="rounded bg-primary/15 px-1.5 py-0.5 text-[10px] font-semibold text-primary">
+                              Mod
+                            </span>
+                          )}
+                          <span className="font-mono text-[11px] text-muted-foreground">{w.abbr}</span>
+                        </span>
                       </a>
 
                       {expanded && (

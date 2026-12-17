@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { Search, FileText, ArrowRight } from 'lucide-react';
+import { Search, FileText, ArrowRight, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
@@ -12,6 +12,7 @@ export interface SearchEntry {
   abbr: string;
   weaponSlug: string;
   category: 'Blademaster' | 'Gunner' | 'Prowler';
+  isMod?: boolean;
   section: string;
   sectionLabel: string;
   href: string;
@@ -179,6 +180,12 @@ export function SearchModal({
                         <Badge variant={catVariant} className="text-[10px] px-1.5 py-0">
                           {item.abbr}
                         </Badge>
+                        {item.isMod && (
+                          <Badge variant="secondary" className="gap-0.5 text-[10px] px-1.5 py-0">
+                            <Sparkles className="h-2.5 w-2.5 text-primary" />
+                            Mod
+                          </Badge>
+                        )}
                       </div>
                       <p className="mt-0.5 truncate text-xs text-muted-foreground pl-6 sm:pl-5">
                         {matchedHeading ? matchedHeading : item.snippet}

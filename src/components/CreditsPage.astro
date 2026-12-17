@@ -196,34 +196,73 @@ const jsonLd = {
         <h2 class="text-xl sm:text-2xl font-semibold tracking-tight">{t.communityModsHeading}</h2>
       </div>
 
-      <Card>
-        <CardHeader className="p-4 sm:p-5 pb-3">
-          <div class="flex flex-wrap items-center gap-2">
-            <CardTitle className="text-base">MHGU-Wilds-Long-Sword (zeta233)</CardTitle>
-            <Badge variant="secondary" className="text-[11px]">Long Sword</Badge>
-          </div>
-          <CardDescription className="text-sm leading-relaxed">
-            {t.wildsLsModDesc}
-          </CardDescription>
-        </CardHeader>
-        <CardContent className="p-4 sm:p-5 pt-0 flex flex-wrap gap-2.5">
-          <a
-            href={sectionHref('ls', 'styles', locale)}
-            class={buttonVariants({ variant: 'secondary', size: 'sm' })}
-          >
-            {t.readGuide}
-          </a>
-          <a
-            href="https://github.com/zeta233/MHGU-Wilds-Long-Sword"
-            target="_blank"
-            rel="noopener noreferrer"
-            class={buttonVariants({ variant: 'outline', size: 'sm' })}
-          >
-            {t.viewModRepo}
-            <ExternalLink className="h-3.5 w-3.5" />
-          </a>
-        </CardContent>
-      </Card>
+      <div class="space-y-3.5">
+        <Card>
+          <CardHeader className="p-4 sm:p-5 pb-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <CardTitle className="text-base">MHGURecomp-Magnet-Spike (403JT)</CardTitle>
+              <Badge variant="secondary" className="text-[11px]">Magnet Spike</Badge>
+              <Badge variant="secondary" className="text-[11px]">Tonfa</Badge>
+              <Badge variant="outline" className="text-[11px]">v0.4.3</Badge>
+            </div>
+            <CardDescription className="text-sm leading-relaxed">
+              {t.msTonfaModDesc}
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="p-4 sm:p-5 pt-0 flex flex-wrap gap-2.5">
+            <a
+              href={sectionHref('ms', 'overview', locale)}
+              class={buttonVariants({ variant: 'secondary', size: 'sm' })}
+            >
+              Magnet Spike — {t.readGuide}
+            </a>
+            <a
+              href={sectionHref('tonfa', 'overview', locale)}
+              class={buttonVariants({ variant: 'secondary', size: 'sm' })}
+            >
+              Tonfa — {t.readGuide}
+            </a>
+            <a
+              href="https://github.com/403JT/MHGURecomp-Magnet-Spike"
+              target="_blank"
+              rel="noopener noreferrer"
+              class={buttonVariants({ variant: 'outline', size: 'sm' })}
+            >
+              {t.viewModRepo}
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+          </CardContent>
+        </Card>
+
+        <Card>
+          <CardHeader className="p-4 sm:p-5 pb-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <CardTitle className="text-base">MHGU-Wilds-Long-Sword (zeta233)</CardTitle>
+              <Badge variant="secondary" className="text-[11px]">Long Sword</Badge>
+            </div>
+            <CardDescription className="text-sm leading-relaxed">
+              {t.wildsLsModDesc}
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="p-4 sm:p-5 pt-0 flex flex-wrap gap-2.5">
+            <a
+              href={sectionHref('ls', 'styles', locale)}
+              class={buttonVariants({ variant: 'secondary', size: 'sm' })}
+            >
+              {t.readGuide}
+            </a>
+            <a
+              href="https://github.com/zeta233/MHGU-Wilds-Long-Sword"
+              target="_blank"
+              rel="noopener noreferrer"
+              class={buttonVariants({ variant: 'outline', size: 'sm' })}
+            >
+              {t.viewModRepo}
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+          </CardContent>
+        </Card>
+      </div>
     </section>
 
     <section id="source-documents" class="space-y-3.5 scroll-mt-20">

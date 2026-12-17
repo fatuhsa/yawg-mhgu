@@ -1228,5 +1228,157 @@
       "Beast Hipster"
     ],
     "snippet": "Honestly, you can use pretty much any cat for progression because you’ll get slow times regardless of the cat. We’ll just cover “meta” endgame cats here to make it simple. Gatherin..."
+  },
+  {
+    "id": "ms-overview",
+    "weapon": "Magnet Spike",
+    "abbr": "MS",
+    "weaponSlug": "ms",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "overview",
+    "sectionLabel": "Overview",
+    "href": "/guides/ms",
+    "headings": [
+      "Intro",
+      "Mod Scope & Compatibility",
+      "At A Glance",
+      "How Do I Play Magnet Spike?",
+      "Key Notes & Known Gaps (v0.4.3)"
+    ],
+    "snippet": "Community Mod porting Frontier's dual-form Cutting & Impact Magnet Spike with Marker, Pin, and Magnetise to MHGURecomp."
+  },
+  {
+    "id": "ms-styles",
+    "weapon": "Magnet Spike",
+    "abbr": "MS",
+    "weaponSlug": "ms",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "styles",
+    "sectionLabel": "Styles & Controls",
+    "href": "/guides/ms/styles",
+    "headings": [
+      "Controls & Style Rundown",
+      "Cutting Form (Community Mod)",
+      "Impact Form (Community Mod)",
+      "Magnet & Pin Mechanics (Community Mod)",
+      "MHGU Hunting Styles (Community Mod)"
+    ],
+    "snippet": "Cutting & Impact form inputs, Magnetic Marker/Pin controls, Glaive-style aiming, and MHGU Hunting Style notes."
+  },
+  {
+    "id": "ms-arts",
+    "weapon": "Magnet Spike",
+    "abbr": "MS",
+    "weaponSlug": "ms",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "arts",
+    "sectionLabel": "Hunter Arts",
+    "href": "/guides/ms/arts",
+    "headings": [
+      "Hunter Arts",
+      "Universal Hunter Arts",
+      "Recommended Armor Skills",
+      "Core Damage & Sharpness",
+      "Utility & Form-Specific Picks"
+    ],
+    "snippet": "Shared Hunter Arts compatibility and recommended MHGU Blademaster skills for Magnet Spike in MHGURecomp."
+  },
+  {
+    "id": "ms-builds",
+    "weapon": "Magnet Spike",
+    "abbr": "MS",
+    "weaponSlug": "ms",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "builds",
+    "sectionLabel": "Weapons & Builds",
+    "href": "/guides/ms/builds",
+    "headings": [
+      "Smithy & Progression Overview",
+      "Armor Set Progression (MHGU Templates)",
+      "Installation & Safe Uninstall (v0.4.3)",
+      "Installing on Windows x64 MHGURecomp 0.18.0",
+      "Safe Removal Warning"
+    ],
+    "snippet": "Smithy crafting (136 families), balance policy, progression/endgame skill sets, and MHGURecomp installation & safe uninstall."
+  },
+  {
+    "id": "tonfa-overview",
+    "weapon": "Tonfa",
+    "abbr": "Tonfa",
+    "weaponSlug": "tonfa",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "overview",
+    "sectionLabel": "Overview",
+    "href": "/guides/tonfa",
+    "headings": [
+      "Intro",
+      "Mod Scope & Compatibility",
+      "At A Glance",
+      "How Do I Play Tonfa?",
+      "Known Gaps in v0.4.3"
+    ],
+    "snippet": "Community Mod bringing Frontier's agile Short/Long Mode Tonfas, EX Evade, Aerial Bounces, Ryuki, and Sengoku Kenbu to MHGURecomp."
+  },
+  {
+    "id": "tonfa-styles",
+    "weapon": "Tonfa",
+    "abbr": "Tonfa",
+    "weaponSlug": "tonfa",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "styles",
+    "sectionLabel": "Styles & Controls",
+    "href": "/guides/tonfa/styles",
+    "headings": [
+      "Controls & Style Rundown",
+      "Short Mode (Community Mod)",
+      "Long Mode (Community Mod)",
+      "Aerial & EX Evade (Community Mod)",
+      "Ryuki & Sengoku Kenbu (Community Mod)"
+    ],
+    "snippet": "Short & Long Mode movesets, EX Evade, Guard Points, Aerial Bounce combos, Ryuki Finisher, and Sengoku Kenbu inputs."
+  },
+  {
+    "id": "tonfa-arts",
+    "weapon": "Tonfa",
+    "abbr": "Tonfa",
+    "weaponSlug": "tonfa",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "arts",
+    "sectionLabel": "Hunter Arts",
+    "href": "/guides/tonfa/arts",
+    "headings": [
+      "Hunter Arts",
+      "Universal Hunter Arts",
+      "Wired Armor Skills (`tf_skills.c`)",
+      "Evade, Stamina & Aerial Skills",
+      "Charge, Guard & Utility Skills"
+    ],
+    "snippet": "Universal Hunter Arts and MHGU armor skills directly wired in Tonfa's skill engine (tf_skills.c)."
+  },
+  {
+    "id": "tonfa-builds",
+    "weapon": "Tonfa",
+    "abbr": "Tonfa",
+    "weaponSlug": "tonfa",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "builds",
+    "sectionLabel": "Weapons & Builds",
+    "href": "/guides/tonfa/builds",
+    "headings": [
+      "Smithy & Weapon Catalog (`v0.4.3`)",
+      "Armor Set & Skill Builds",
+      "Installation & Safe Uninstall (v0.4.3)",
+      "Installing on Windows x64 MHGURecomp 0.18.0",
+      "Critical Safe-Uninstall Warning"
+    ],
+    "snippet": "Smithy catalog (124 enabled families), MHGU skill templates, and safe install/uninstall steps for Tonfa in v0.4.3."
   }
 ]

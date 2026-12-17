@@ -74,7 +74,9 @@ export interface UiStrings {
   eightFortes: string;
   language: string;
   communityModsHeading: string;
+  communityModLabel: string;
   wildsLsModDesc: string;
+  msTonfaModDesc: string;
   viewModRepo: string;
   gameAssetsHeading: string;
   mhgenDbTitle: string;
@@ -111,7 +113,7 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     heroEyebrow: 'Monster Hunter Generations Ultimate',
     heroTitle: 'Yet Another Weapon Guide',
     heroDesc: 'Pick your weapon to learn the controls, best Hunting Styles, Hunter Arts, and gear builds from Low Rank to Endgame.',
-    heroStats: '14 weapons + Prowler · 6 styles · LR to Endgame',
+    heroStats: '14 weapons + Prowler + 2 Mods · 6 styles · LR to Endgame',
     weaponsCount: (n) => (n === 1 ? '1 weapon' : `${n} weapons`),
     badgeWeapons: '14 Weapons + Prowler',
     badgeStyles: '6 Hunting Styles',
@@ -134,7 +136,9 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     eightFortes: '8 Fortes',
     language: 'Language',
     communityModsHeading: 'Community Mods',
+    communityModLabel: 'Community Mod',
     wildsLsModDesc: "Ports Monster Hunter Wilds Long Sword moveset & Lingyue Boost Bracer to MHGU Recomp / Switch Forge across all 6 styles, built by zeta233 (based on Akumi-xu's MHW LS port).",
+    msTonfaModDesc: 'Brings Monster Hunter Frontier Magnet Spike (Cutting & Impact forms, Marker/Pin, Magnetise) and Tonfa (Short/Long modes, EX Evade, Ryuki, Sengoku Kenbu) to Windows x64 MHGURecomp 0.18.0, built by 403JT.',
     viewModRepo: 'View Mod Repo',
     gameAssetsHeading: 'In-Game Icons & Assets',
     mhgenDbTitle: 'Gathering Hall Studios — MHGenDatabase (MHGUDB)',
@@ -169,7 +173,7 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     heroEyebrow: 'Monster Hunter Generations Ultimate',
     heroTitle: 'Yet Another Weapon Guide',
     heroDesc: 'Pilih senjatamu untuk mempelajari kontrol, Hunting Style terbaik, Hunter Arts, serta progresi gear dari Low Rank sampai Endgame.',
-    heroStats: '14 senjata + Prowler · 6 style · LR hingga Endgame',
+    heroStats: '14 senjata + Prowler + 2 Mod · 6 style · LR hingga Endgame',
     weaponsCount: (n) => `${n} senjata`,
     badgeWeapons: '14 Senjata + Prowler',
     badgeStyles: '6 Hunting Style',
@@ -192,7 +196,9 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     eightFortes: '8 Forte',
     language: 'Bahasa',
     communityModsHeading: 'Mod Komunitas',
+    communityModLabel: 'Community Mod',
     wildsLsModDesc: 'Porting moveset Long Sword Monster Hunter Wilds & ekspansi Lingyue Boost Bracer untuk MHGU Recomp / Switch Forge di seluruh 6 style, karya zeta233 (berbasis port MHW LS oleh Akumi-xu).',
+    msTonfaModDesc: 'Menghadirkan Magnet Spike (Cutting & Impact form, Marker/Pin, Magnetise) dan Tonfa (Short/Long Mode, EX Evade, Ryuki, Sengoku Kenbu) dari Monster Hunter Frontier ke Windows x64 MHGURecomp 0.18.0, karya 403JT.',
     viewModRepo: 'Buka Repo Mod',
     gameAssetsHeading: 'Ikon & Aset In-Game',
     mhgenDbTitle: 'Gathering Hall Studios — MHGenDatabase (MHGUDB)',
@@ -227,7 +233,7 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     heroEyebrow: 'Monster Hunter Generations Ultimate',
     heroTitle: 'Yet Another Weapon Guide',
     heroDesc: 'Elige tu arma para aprender los controles, los mejores Hunting Styles, Hunter Arts y progresión de equipo desde Low Rank hasta Endgame.',
-    heroStats: '14 armas + Prowler · 6 styles · LR a Endgame',
+    heroStats: '14 armas + Prowler + 2 Mods · 6 styles · LR a Endgame',
     weaponsCount: (n) => (n === 1 ? '1 arma' : `${n} armas`),
     badgeWeapons: '14 Armas + Prowler',
     badgeStyles: '6 Hunting Styles',
@@ -250,7 +256,9 @@ export const UI_STRINGS: Record<Locale, UiStrings> = {
     eightFortes: '8 Fortes',
     language: 'Idioma',
     communityModsHeading: 'Mods Comunitarios',
+    communityModLabel: 'Community Mod',
     wildsLsModDesc: 'Port del moveset de Long Sword de Monster Hunter Wilds y la expansión Lingyue Boost Bracer para MHGU Recomp / Switch Forge en los 6 styles, por zeta233 (basado en el port MHW LS de Akumi-xu).',
+    msTonfaModDesc: 'Lleva Magnet Spike (formas Cutting e Impact, Marker/Pin, Magnetise) y Tonfa (modos Short/Long, EX Evade, Ryuki, Sengoku Kenbu) de Monster Hunter Frontier a Windows x64 MHGURecomp 0.18.0, por 403JT.',
     viewModRepo: 'Ver Repo del Mod',
     gameAssetsHeading: 'Iconos y Recursos del Juego',
     mhgenDbTitle: 'Gathering Hall Studios — MHGenDatabase (MHGUDB)',

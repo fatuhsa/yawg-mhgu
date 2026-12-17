@@ -20,6 +20,7 @@ const guides = defineCollection({
     summary: z.string(),
     styles: z.array(z.string()),
     sourceRepo: z.string().url(),
+    isMod: z.boolean().optional().default(false),
   }),
 });
 

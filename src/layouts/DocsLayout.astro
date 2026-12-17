@@ -253,7 +253,14 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
                         />
                         <span class="truncate">{w.weapon}</span>
                       </span>
-                      <span class="font-mono text-[11px] text-muted-foreground">{w.abbr}</span>
+                      <span class="inline-flex items-center gap-1.5 shrink-0">
+                        {w.isMod && (
+                          <span class="rounded bg-primary/15 px-1.5 py-0.5 text-[10px] font-semibold text-primary">
+                            Mod
+                          </span>
+                        )}
+                        <span class="font-mono text-[11px] text-muted-foreground">{w.abbr}</span>
+                      </span>
                     </a>
 
                     {isExpanded && (

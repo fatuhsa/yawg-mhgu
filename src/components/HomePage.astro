@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
 import { getOrderedGuides, sectionHref } from '@/lib/guides';
 import { SITE_URL, UI_STRINGS, localePath, type Locale } from '@/lib/i18n';
-import { ChevronRight, Search, Shield, Crosshair, Cat } from 'lucide-react';
+import { ChevronRight, Search, Shield, Crosshair, Cat, Sparkles } from 'lucide-react';
 
 interface Props {
   locale: Locale;
@@ -116,8 +116,16 @@ const jsonLd = {
                 </span>
 
                 <span class="min-w-0 flex-1">
-                  <span class="block text-sm font-semibold leading-tight text-foreground transition-colors group-hover:text-primary truncate">
-                    {guide.data.weapon}
+                  <span class="flex items-center gap-1.5">
+                    <span class="text-sm font-semibold leading-tight text-foreground transition-colors group-hover:text-primary truncate">
+                      {guide.data.weapon}
+                    </span>
+                    {guide.data.isMod && (
+                      <Badge variant="secondary" className="shrink-0 gap-1 px-1.5 py-0 text-[10px] font-semibold">
+                        <Sparkles className="h-2.5 w-2.5 text-primary" />
+                        {t.communityModLabel}
+                      </Badge>
+                    )}
                   </span>
                   <span class="mt-0.5 block text-xs leading-snug text-muted-foreground line-clamp-1 sm:line-clamp-2">
                     {guide.data.summary}

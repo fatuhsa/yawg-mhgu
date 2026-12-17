@@ -8,7 +8,7 @@ import { Separator } from '@/components/ui/separator';
 import { StyleTabs } from '@/components/islands/StyleTabs';
 import { sectionHref, splitStylesHtml, processGuideHtml, type GuideEntry } from '@/lib/guides';
 import { SITE_URL, UI_STRINGS, localePath, type Locale } from '@/lib/i18n';
-import { ChevronLeft, ChevronRight, ChevronDown, List } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ChevronDown, List, Sparkles } from 'lucide-react';
 
 interface Props {
   guide: GuideEntry;
@@ -120,6 +120,12 @@ const jsonLd = [
           <Badge variant={categoryVariant} className="text-[11px] font-medium">
             {guide.data.category}
           </Badge>
+          {guide.data.isMod && (
+            <Badge variant="secondary" className="gap-1 text-[11px] font-semibold">
+              <Sparkles className="h-3 w-3 text-primary" />
+              {t.communityModLabel}
+            </Badge>
+          )}
         </div>
       </div>
     </div>

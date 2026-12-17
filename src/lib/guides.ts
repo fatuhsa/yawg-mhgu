@@ -33,6 +33,7 @@ export function buildSidebarGroups(
         abbr: g.data.abbr,
         weaponSlug: g.data.weaponSlug,
         category: g.data.category,
+        isMod: g.data.isMod,
         overviewHref: sectionHref(g.data.weaponSlug, 'overview', locale),
         sections: [],
       });

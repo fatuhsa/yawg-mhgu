@@ -1228,5 +1228,157 @@
       "Beast Hipster"
     ],
     "snippet": "Jujur saja, kamu bisa memakai kucing mana pun untuk progresi karena waktu perburuanmu tetap akan lambat terlepas dari kucing yang dipilih. Kita hanya akan membahas kucing endgame y..."
+  },
+  {
+    "id": "ms-overview",
+    "weapon": "Magnet Spike",
+    "abbr": "MS",
+    "weaponSlug": "ms",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "overview",
+    "sectionLabel": "Ringkasan",
+    "href": "/id/guides/ms",
+    "headings": [
+      "Intro",
+      "Cakupan & Kompatibilitas Mod",
+      "Sekilas Tentang Magnet Spike",
+      "Bagaimana Cara Bermain Magnet Spike?",
+      "Catatan & Kekurangan Diketahui (v0.4.3)"
+    ],
+    "snippet": "Mod komunitas yang menghadirkan Magnet Spike (Cutting & Impact form, Marker, Pin, Magnetise) dari Frontier ke MHGURecomp."
+  },
+  {
+    "id": "ms-styles",
+    "weapon": "Magnet Spike",
+    "abbr": "MS",
+    "weaponSlug": "ms",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "styles",
+    "sectionLabel": "Style & Kontrol",
+    "href": "/id/guides/ms/styles",
+    "headings": [
+      "Kontrol & Rincian Style",
+      "Cutting Form (Community Mod)",
+      "Impact Form (Community Mod)",
+      "Magnet & Pin Mechanics (Community Mod)",
+      "MHGU Hunting Styles (Community Mod)"
+    ],
+    "snippet": "Kontrol form Cutting & Impact, Magnetic Marker/Pin, bidik ala Insect Glaive, dan catatan Hunting Style di MHGU."
+  },
+  {
+    "id": "ms-arts",
+    "weapon": "Magnet Spike",
+    "abbr": "MS",
+    "weaponSlug": "ms",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "arts",
+    "sectionLabel": "Hunter Arts",
+    "href": "/id/guides/ms/arts",
+    "headings": [
+      "Hunter Arts",
+      "Hunter Arts Universal",
+      "Rekomendasi Armor Skill",
+      "Damage & Sharpness Utama",
+      "Skill Utilitas & Form"
+    ],
+    "snippet": "Kompatibilitas Hunter Arts universal dan rekomendasi skill Blademaster MHGU untuk Magnet Spike di MHGURecomp."
+  },
+  {
+    "id": "ms-builds",
+    "weapon": "Magnet Spike",
+    "abbr": "MS",
+    "weaponSlug": "ms",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "builds",
+    "sectionLabel": "Senjata & Build",
+    "href": "/id/guides/ms/builds",
+    "headings": [
+      "Ringkasan Smithy & Progresi",
+      "Progresi Armor Set (Template MHGU)",
+      "Pemasangan & Uninstall Aman (v0.4.3)",
+      "Memasang di Windows x64 MHGURecomp 0.18.0",
+      "Peringatan Uninstall Aman"
+    ],
+    "snippet": "Progresi smithy (136 family), kebijakan balance, template armor MHGU, serta cara pasang dan uninstall aman di MHGURecomp."
+  },
+  {
+    "id": "tonfa-overview",
+    "weapon": "Tonfa",
+    "abbr": "Tonfa",
+    "weaponSlug": "tonfa",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "overview",
+    "sectionLabel": "Ringkasan",
+    "href": "/id/guides/tonfa",
+    "headings": [
+      "Intro",
+      "Cakupan & Kompatibilitas Mod",
+      "Sekilas Tentang Tonfa",
+      "Bagaimana Cara Bermain Tonfa?",
+      "Kekurangan Diketahui di v0.4.3"
+    ],
+    "snippet": "Mod komunitas yang menghadirkan Tonfa dari Frontier (Short/Long Mode, EX Evade, Aerial Bounce, Ryuki, Sengoku Kenbu) ke MHGURecomp."
+  },
+  {
+    "id": "tonfa-styles",
+    "weapon": "Tonfa",
+    "abbr": "Tonfa",
+    "weaponSlug": "tonfa",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "styles",
+    "sectionLabel": "Style & Kontrol",
+    "href": "/id/guides/tonfa/styles",
+    "headings": [
+      "Kontrol & Rincian Style",
+      "Short Mode (Community Mod)",
+      "Long Mode (Community Mod)",
+      "Aerial & EX Evade (Community Mod)",
+      "Ryuki & Sengoku Kenbu (Community Mod)"
+    ],
+    "snippet": "Kontrol Short & Long Mode, EX Evade, Guard Point, Aerial Bounce combo, Ryuki Finisher, dan Sengoku Kenbu untuk Tonfa."
+  },
+  {
+    "id": "tonfa-arts",
+    "weapon": "Tonfa",
+    "abbr": "Tonfa",
+    "weaponSlug": "tonfa",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "arts",
+    "sectionLabel": "Hunter Arts",
+    "href": "/id/guides/tonfa/arts",
+    "headings": [
+      "Hunter Arts",
+      "Hunter Arts Universal",
+      "Armor Skill yang Terhubung (`tf_skills.c`)",
+      "Skill Evade, Stamina & Udara",
+      "Skill Charge, Guard & Utilitas"
+    ],
+    "snippet": "Hunter Arts universal dan daftar armor skill MHGU yang terhubung langsung ke sistem skill Tonfa (tf_skills.c)."
+  },
+  {
+    "id": "tonfa-builds",
+    "weapon": "Tonfa",
+    "abbr": "Tonfa",
+    "weaponSlug": "tonfa",
+    "category": "Blademaster",
+    "isMod": true,
+    "section": "builds",
+    "sectionLabel": "Senjata & Build",
+    "href": "/id/guides/tonfa/builds",
+    "headings": [
+      "Katalog Senjata & Smithy (`v0.4.3`)",
+      "Progresi Armor Set & Skill Build",
+      "Pemasangan & Uninstall Aman (v0.4.3)",
+      "Memasang di Windows x64 MHGURecomp 0.18.0",
+      "Peringatan Penting Uninstall Aman"
+    ],
+    "snippet": "Katalog smithy (124 family aktif), template armor MHGU sesuai tf_skills.c, serta panduan pasang dan uninstall aman v0.4.3."
   }
 ]
